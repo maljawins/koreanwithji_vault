@@ -1235,3 +1235,85 @@ flowchart LR
 본질 점검: 문제 = 빌드가 Ji의 결정 기록과 기준을 망가뜨려도 되돌릴 수 있게 하는 것. 핵심 전제 = 고칠 파일만 고르면 Ji가 아직 안 본 지움을 기록하지 않는다, 출처 = git status. 따진 결과 = 그대로.
 
 추천: 응. branch는 지금 것(pre-arrange-1023).
+
+### Round 14 Ji 답과 실행 (2026-12-14 17:36)
+
+> brian과 dwight의 system prompt (적절한 곳)에 아래 내용 추가해줘
+> - 지속적으로 발전해서 ji의 취향에 맞게 draft의 퀄리티를 지속발전시켜서 200개의 레슨을 batch create할 수 있는 수준까지 지속발전 하는 게 두 agent 모두의 존재의 목적 그 자체임.
+> R14 Q1 - OK
+> R14 Q2 - agent lesson system 별도 이름의 branch로 push까지 해놓는다. https://github.com/maljawins/koreanwithji_vault
+
+**정리**: Q1 받아들임. Q2 바꿈(지금 branch 대신 새 branch, push까지).
+
+- 존재의 목적: [brian.md](../../.claude/agents/brian.md), [dwight.md](../../.claude/agents/dwight.md) 머리 소개 바로 뒤, "시작할 때" 앞에 "## 존재의 목적 (Ji 2026-12-14)" 절로 넣음. 두 파일의 다른 줄과 부딪히는 곳 없음.
+- git: 새 branch `agent-lesson-system`(pre-arrange-1023에서 나눔), 빌드가 고칠 파일과 결정 기록 27개만 commit 01767126, origin에 push. 다른 작업 트리 변경(지움 10,850 등)은 넣지 않음. 지금 작업 branch는 agent-lesson-system.
+
+## 빌드 1 실행 보고 (메인 세션, 2026-12-14 17:40~)
+
+Ji: "1번까지 실행".
+
+| 자리 | 한 일 |
+|---|---|
+| [production_guide_v3](../02_course_creation/instructions/production_guide_v3.md) step 3 | "누가" 줄을 바퀴 한 줄(판정 안, 완성본, FINAL, 셈, 협업 보고, 칸 7)과 카드 포인터로. "메인 세션 몫" 절: 지시서, dwight 보고 저장, ji_edit 사본 이름, 완성본은 Brian, 판정은 첫 ji_edit만, FINAL 저장·상태 칸·인덱스(R14 Q1). conti는 협업 보고와 따로. 산출물 줄에 `_dwight`·`_brian` |
+| [CLAUDE.md](../../CLAUDE.md) §5 | 링크 규칙 한 줄(R9 Q2), 최종 갱신 줄. 197줄 |
+| [계획서](261212_brian_dwight_계획.md) 머리 | "지금 흐름은 이 문서가 아니다" 한 줄 |
+| [brian_guide](../../.claude/agent-memory/brian/brian_guide.md) | §1 계획서 행, §3 머리(흐름은 production_guide_v3, 링크 사슬은 입력 링크 + 인덱스), 3-2 G4(가), B1 쓰는 것(인덱스 행, 상태 칸은 메인), B2 다시 씀(문장 운명 표 A~F, 90% + 표본 5, shortcut 둘, 완성본, 판정은 첫 ji_edit, 예측 파일 끝 절), B3(상태 칸 줄 뺌, dwight 지표 정의), B4(지표표 칸과 식, 목표 90~100%, 자체 확인 둘, §8 줄, Hangul-1 대리) |
+| [dwight_guide](../../.claude/agent-memory/dwight/dwight_guide.md) | §1 계획서 행, §2 네 판이 쓰이는 길, §3 머리에 D1 카드, §4 파일 머리 입력 링크와 "링크 사슬"(규칙 한 곳), §7 칸 7 dwight 생존율 정의, 쓰는 법 |
+| Brian [MEMORY](../../.claude/agent-memory/brian/MEMORY.md) | 79줄 → 48줄: 지금 상태 6줄, 데이터 색인(링크 표, 겹친 R36-R42 줄 하나로), 규칙 메모(옛 미정 가~마 닫힘 포인터). 옛 전문 사본 `_archive/261214_세션기록정리/brian/` |
+| dwight [MEMORY](../../.claude/agent-memory/dwight/MEMORY.md) | 지금 상태(Hangul-1 끝, 다음 Hangul-2 칸 7, 두 수는 Hangul-2부터), 데이터 색인, 배운 것은 dwight_guide §4 |
+| [brian.md](../../.claude/agents/brian.md) | 메모리 표 링크로, patterns.md 줄과 언급 둘 지움(R11 Q1 승인) |
+| 빈 `.claude/agent-memory/brian/edits/` | 지움 |
+| [link_check.py](../../.claude/scripts/link_check.py) | 검사 4 "깨진 입력 링크" 더함(레슨 산출물 머리 30줄의 "입력:" 줄만) |
+| 옮김표 | MEMORY 사본 한 줄(행이 아니라 문단. 행으로 넣으면 살아 있는 MEMORY.md가 옛 경로로 잡힘) |
+
+- 링크 검사: 깨진 1(대사_guide_v3 §3의 Ji_목소리_프로필.md, 빌드 2 묶음 3에서 풀림), inbox 0, 옛 경로 0, 입력 0. 검사 4는 가짜 줄로 자체 확인함.
+- 안 한 것: brian.md "시작할 때" 2번(B5 grilling 기록도 brian_guide를 열게, "절" → "카드")은 Ji 파일이라 Ji 응 대기.
+- 찾은 것(바꾸지 않음): revision_guide_v1:85의 "brian_guide §3-4 6"은 2026-12-13 날짜 붙은 기록 줄이라 그대로 둠.
+
+### Ji (2026-12-14 17:45)
+
+> 현재 설계로 brian과 dwight이 draft 작성 시 지금껏 그랬듯 대사내에는 의도와 별도로 작성보고서를 남기게 되어있는지? 그리고 이 때 남은 둘의 판단데이터를 어떻게 활용하게 되어있는지?
+> Q1 - OK
+> Q2 - 아니 아직
+
+**정리**: brian.md 시작 2 고침(레슨 작업과 grilling 기록이면 brian_guide의 카드). 빌드 1 commit은 아직 안 함.
+
+### 답: 의도 주석과 작성 보고, 판단 데이터 쓰임
+
+- 둘 다 남긴다. dwight: 대사 덩어리마다 의도·배경 주석과 판단이 든 문장의 주석(dwight.md "지킬 것", dwight_guide §4), 작성 보고 9칸(dwight_guide §5, 메인이 dwight/reports/에 저장). Brian: Brian판에서 고친 곳마다 수정 의도 주석(B1 하는 것 2), 고치기 전 예측 목록(revisions/), 보고(B1 하는 것 6).
+- 쓰임: B1(Brian이 dwight 주석·보고 §5·§7을 읽고 원인을 기준 문서와 dwight의 길로 갈라 가이드·지시서 개선 안) → B2(예측 대 Ji ji_edit = 적중, 문장 운명 표 = 놓친 쪽) → B4(범주별 적중 → 다음 B2 가름, 레슨 지표표) → B3(모든 판의 의도와 FINAL을 맞대 원리 → v4 제안 행 → 시험 중 → 다음 레슨 셀프 점검, dwight 몫 → 칸 7 → dwight "배운 것").
+- 빈틈 1: 의도 주석이 셈에 안 들어간다. 운명 표는 "남았나"만 보고 "의도가 맞았나"는 안 본다. Hangul-1 협업보고_1 §7-1은 (가) 의도 같음·표현 빗나감, (나) 의도 다름으로 갈랐고, 이 가름이 고칠 곳(가이드·지시서 대 프로필·실례집)을 정한다. 지금은 B3에서 사람이 읽는 재료로만 쓰인다.
+- 빈틈 2: Brian 보고를 어디에 저장하는지 B1에 없다(Hangul-1은 brian/reports/).
+
+#### Round 15 - Q1 - 문장 운명 표에 "의도" 칸 하나를 더할까
+
+- B2가 고친 자리(B, C, D, E)마다 그 자리 Agent 주석의 의도와 Ji 결과를 대어 "의도 맞음, 표현 빗나감" / "의도 다름"을 매긴다.
+- B3은 이 칸으로 고칠 곳을 가른다: 의도 다름 → 대사_guide·지시서·outline 쪽 v4 행, 의도 맞음·표현 빗나감 → 프로필·실례집 §11-4.
+- 레슨 지표표에 "의도 적중률" 한 칸(dwight, Brian 따로).
+- 의도: 주석에 쌓인 판단 데이터가 "다음에 어디를 고칠지"를 바로 가리키게 한다.
+- 배경: 협업보고_1 §7-1의 가름, 대사_guide_v3 §0.
+
+본질 점검: 문제 = Ji가 고친 자리마다 Agent가 무엇을 몰랐는지(무엇을 말할지 대 어떻게 말할지)를 가려 그 원인 자리를 고치는 것. 핵심 전제 = 주석에 의도가 늘 적혀 있다, 출처 = dwight.md "지킬 것", brian_guide B1 하는 것 2. 따진 결과 = 그대로.
+
+추천: 응.
+
+#### Round 15 - Q2 - Brian 보고 저장 자리를 B1에 한 줄로 적을까
+
+- `reports/{YYMMDD}_{L}_brian_보고.md`(Brian이 씀). 메인 세션이 Brian 답을 Ji에게 전하고, 원문은 이 파일이다.
+- 의도: B3가 "각 보고"를 열 때 찾는 자리가 하나이게 한다.
+
+본질 점검: 문제 = 협업 보고가 Brian의 판단 기록을 빠짐없이 읽게 하는 것. 핵심 전제 = Hangul-1 이름 모양을 잇는다, 출처 = reports/261213_Hangul-1_v3_brian_보고.md 등. 따진 결과 = 그대로.
+
+추천: 응.
+
+### Round 15 Ji 답과 실행 (2026-12-14 17:48)
+
+> R15 Q1 - OK, Q2 - OK dwight도 보고를 남기게 한다. 파일 형식을 동일하게
+
+**정리**: Q1 받아들임. Q2 받아들임 + 더함(dwight도 보고 파일을 직접 남기고, Brian과 같은 파일 형식).
+
+- 보고 형식 한 곳: [dwight_guide](../../.claude/agent-memory/dwight/dwight_guide.md) §5 "dwight와 Brian이 같은 파일 형식". 이름 `{YYMMDD}_{L}_vN_dwight_보고.md` / `_brian_보고.md`, 각자 `reports/`에 직접 씀, 머리는 §4 파일 머리(입력 링크), 칸 1~9 같음, 10은 Brian만(고친 곳, 예측 위치, 두 v1, dwight 보고 처리, 개선 안). Hangul-1 보고는 옛 이름 그대로.
+- 맞춘 곳: dwight.md "reports/" 줄(dwight가 직접 씀), production_guide_v3 메인 세션 몫(저장 줄 → 각자 씀), brian_guide B1 여는 것 3·하는 것 6·쓰는 것, §4 나무 주석, link_check 입력 검사에 dwight/reports.
+- 의도 칸: brian_guide B2 운명 표 아래(고친 자리 B~E마다 "의도 맞음, 표현 빗나감" / "의도 다름", dwight·Brian 따로, 의도 적중률), B3(의도 칸으로 고칠 곳 가름), B4 지표표 칸.
+- 따라 바뀐 것(Ji 결정에서 나옴, 알림): "각자 자기 수만"(R11 Q2)에 따라 의도 적중률을 dwight 칸 7과 B3 "dwight 몫", Brian MEMORY "내 수"에도 넣음. "두 수" 표현을 "수"로.
+- 링크 검사: 깨진 1(프로필, 빌드 2), 나머지 0.

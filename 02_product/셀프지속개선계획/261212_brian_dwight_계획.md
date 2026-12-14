@@ -1,6 +1,7 @@
 # Brian·dwight 세팅 계획: Hangul-1 대사부터 대사 가이드 v3까지
 
 상태: 2026-12-12 작성(메인 세션). 같은 날 Ji 답으로 고침(잠정목록 번복, Ji가 dwight와 Brian을 직접 부름, 완료 조건 B, grilling Round 3의 revision_guide_v1 시점, Round 4 뒤 대조 검토, Brian·dwight 읽기 체계 개편과 brian_guide·dwight_guide). Ji가 붙여 넣은 계획(아래 "Ji 원문")과 같은 날 Ji 답(계획서 위치, 폴더 위치, dwight 메모리, 파일 이름, revision_guide 시점)으로 썼다. 진행 상태는 Brian MEMORY.md가 맡고, 이 문서는 흐름과 정한 것만 둔다.
+**지금 흐름은 이 문서가 아니다(2026-12-14).** 레슨 한 바퀴(판정 안, 셈, 협업 보고, 지난 레슨 피드백 포함)는 [production_guide_v3](../02_course_creation/instructions/production_guide_v3.md) step 3이 정한다. 이 문서의 §1 도표와 §2 단계는 2026-12-12 흐름이고, 왜 그렇게 정해졌는지의 경위로만 읽는다(대사퀄리티 지속개선 grilling 빌드 전 점검 꼭 2).
 대상: Ji, Brian, 메인 세션. dwight는 이 문서를 지시로 읽지 않는다(dwight의 지시는 dwight_guide와 Brian의 지시서다).
 Brian이 읽고 쓰는 길: [`.claude/agent-memory/brian/brian_guide.md`](../../.claude/agent-memory/brian/brian_guide.md). dwight가 읽고 쓰는 길: [`.claude/agent-memory/dwight/dwight_guide.md`](../../.claude/agent-memory/dwight/dwight_guide.md)
 

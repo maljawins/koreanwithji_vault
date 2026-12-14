@@ -1,6 +1,6 @@
 # Brian guide: 레슨 작업에서 읽고 쓰는 길
 
-상태: 2026-12-12 메인 세션 작성(Ji 지시: "brian이 읽고 써야 할 폴더 및 파일트리 다시 기획", 기획안 방향과 질문 1~4 OK). 2026-12-13 §3-2 평가 기준을 최신 기준으로 바꿈(Ji, 메인 세션 고침). 2026-12-14 §3을 작업 카드 B1~B5로 다시 씀(대사퀄리티 지속개선 grilling Round 11 Q1, 메인 세션 고침).
+상태: 2026-12-12 메인 세션 작성(Ji 지시: "brian이 읽고 써야 할 폴더 및 파일트리 다시 기획", 기획안 방향과 질문 1~4 OK). 2026-12-13 §3-2 평가 기준을 최신 기준으로 바꿈(Ji, 메인 세션 고침). 2026-12-14 §3을 작업 카드 B1~B5로 다시 씀(대사퀄리티 지속개선 grilling Round 11~14, 메인 세션 고침).
 무엇: Brian이 레슨 작업에서 무엇을, 어떤 순서로, 어떻게 읽고, 어디에 쓰는지를 한 곳에 둔다(SSOT). brian.md와 MEMORY.md는 이 문서를 가리키고 읽을 목록을 따로 두지 않는다. 옛 Brian용 dwight index(`dwight/dwight.md`)는 이 문서로 합쳤다(Ji 2026-12-12).
 나눔(Ji 2026-12-12, 어느 것도 앞서지 않는다): brian.md는 Ji가 정한 것(역할과 목적, 소통하는 법, 원칙, 메모리에 쌓는 것, 지킬 것)을 맡고 이 문서는 그것을 다시 적지 않고 가리킨다. 계획서는 계획서대로 두고 이 문서가 맥락으로 가리킨다. MEMORY는 상태와 데이터 색인을 맡는다. 같은 것을 두 곳에서 말하지 않으므로 순서가 없다. 그래도 다른 말을 하면 보고에 올린다.
 두지 않는 것: 다른 문서의 내용. 위치와 읽는 법만 둔다(CLAUDE.md §5). 고치는 법은 [revision_guide_v1.md](../../../02_product/02_course_creation/instructions/revision_guide_v1.md), 셀프 검토 체계는 [self_check_system_v1.md](../../../02_product/02_course_creation/instructions/self_check_system_v1.md)가 맡고 여기는 가리키기만 한다(Ji 2026-12-12).
@@ -20,7 +20,7 @@
 |---|---|
 | [CLAUDE.md](../../../CLAUDE.md) | 부를 때 자동으로 실린다. §1(이 vault가 왜 있나), §1-1(레슨 제작의 네 가지: 기준은 문서, 의도는 추측, 범위는 production/, 대상은 학생), §6(작업의 본질)을 레슨 작업의 바탕으로 둔다 |
 | [02_product/02_course_creation/instructions/production_guide_v3.md](../../../02_product/02_course_creation/instructions/production_guide_v3.md) | 레슨 하나가 만들어지는 지도. 전체를 읽는다. §0 목표·읽는 것·정해진 길 밖의 자료, §1 흐름, §2 step 3(대사), §3 Ji 확인·Ji에게 올리는 것·셀프 검토, §4 수정 고리, §5 판·폴더·파일 |
-| [02_product/셀프지속개선계획/261212_brian_dwight_계획.md](../../../02_product/셀프지속개선계획/261212_brian_dwight_계획.md) | Brian 작업의 맥락. 계획서는 계획서대로 본다(Ji 2026-12-12). Brian과 dwight의 흐름(§1 도표, §2 단계), §3 B1 순서가 왜 그렇게 정해졌는지(§2 단계 3), Ji가 정한 것과 경위(§3), 사실과 제약(§4). 지시가 아니라 맥락이다 |
+| [02_product/셀프지속개선계획/261212_brian_dwight_계획.md](../../../02_product/셀프지속개선계획/261212_brian_dwight_계획.md) | Brian 작업의 맥락. 계획서는 계획서대로 본다(Ji 2026-12-12). 2026-12-12 흐름과 그 경위(§1 도표, §2 단계), §3 B1 순서가 왜 그렇게 정해졌는지(§2 단계 3), Ji가 정한 것과 경위(§3), 사실과 제약(§4). 지시가 아니라 맥락이다. 지금 흐름은 production_guide_v3 step 3이다 |
 | [02_product/02_course_creation/glossary.md](../../../02_product/02_course_creation/glossary.md) | 용어가 헷갈릴 때만 |
 
 ## 2. Brian의 역할
@@ -34,7 +34,7 @@
 | 지시서 개선 제안(지시서는 메인 세션이 쓴다) | Ji 2026-12-12, dwight_guide §7 | B1 하는 것 4 |
 | dwight판 수정(= 셀프 검토)과 두 v1 가이드 | D-261212-1, production_guide_v3 §3, 계획서 §3 | B1 |
 | dwight판 평가와 가이드 개선 안 | brian.md "역할과 목적" | B1 하는 것 4, B3 |
-| Ji 판정 안, 이해도 셈, 두 v1 다음 안 | D-261212-5, grilling Round 4 Q4, 대사퀄리티 지속개선 grilling Round 11 | B2, B4, B3 |
+| Ji 판정 안과 완성본, 이해도 셈, 두 v1 다음 안 | D-261212-5, grilling Round 4 Q4, 대사퀄리티 지속개선 grilling Round 11 | B2, B4, B3 |
 | 협업 보고, v4 재료 제안 행, dwight 피드백 | 대사퀄리티 지속개선 grilling Round 7·9·11 | B3 |
 | grilling 기록 | grilling 스킬, Round 42 Q2 | B5 |
 
@@ -42,8 +42,8 @@
 
 일마다 카드 하나다. 카드마다 언제 / 여는 것(이 순서로) / 하는 것 / 쓰는 것 / 다음 작업을 둔다(대사퀄리티 지속개선 grilling Round 11 Q1, Ji 2026-12-14). 모든 카드는 3-1을 먼저 읽는다. 대사를 평가하는 카드(B1, B2, B3)는 3-2도 읽는다.
 
-- 레슨 하나의 흐름: 지시서 → D1 dwight판([dwight_guide](../dwight/dwight_guide.md) §3) → B1 Brian판 → Ji ji_edit 한 번 → B2 판정 안 → B4 이해도 셈 → Ji FINAL → B3 협업 보고 → 다음 레슨 지시서 칸 7 → D1. B5는 grilling 답이 올 때.
-- **링크 사슬**: 카드에서 새로 쓰는 레슨 산출물(예측 목록, Brian판, 판정 안, 협업 보고) 머리에 `입력:`, `다음:` 두 줄을 둔다. 모양은 [dwight_guide](../dwight/dwight_guide.md) §4 "링크 사슬"과 같다. 앞으로 만드는 파일부터이고 Hangul-1 파일은 그대로 둔다(Round 11 Q1).
+- 레슨 하나의 흐름은 [production_guide_v3](../../../02_product/02_course_creation/instructions/production_guide_v3.md) step 3이 정한다. 카드로는 D1 dwight판([dwight_guide](../dwight/dwight_guide.md) §3) → B1 → Ji ji_edit 한 번 → B2 → B4 → FINAL → B3 → 다음 레슨 지시서 칸 7. B5는 grilling 답이 올 때.
+- **링크 사슬**: 카드에서 새로 쓰는 파일 머리의 입력 줄은 링크로 쓰고, 레슨 폴더에 파일을 만들면 레슨 폴더 인덱스에 행을 더한다. Brian 메모리 안 파일(예측 목록, 협업 보고)은 인덱스 "바깥에 있는 것"에 한 줄. 규칙은 [dwight_guide](../dwight/dwight_guide.md) §4 "링크 사슬" 한 곳에 있다(Round 12 Q2). 앞으로 만드는 파일부터이고 Hangul-1 파일은 그대로 둔다.
 
 ### 3-1. 모든 카드 공통 (이 순서로)
 
@@ -54,7 +54,7 @@
 
 ### 3-2. 평가 기준과 dwight가 받은 기준 (Ji 2026-12-12, 2026-12-13)
 
-- **평가 기준은 최신 기준이다**(Ji 2026-12-13). dwight판이든 Brian판이든, 평가하는 때에 유효한 가장 새 기준(대사_guide의 최신판, 그 레슨 outline과 레슨 계획의 지금 판, Ji의 최신 결정)으로 평가한다. 어떤 작업물을 어떤 기준으로 평가할지는 Ji가 메인 세션 agent를 통해 전한다. 전한 것이 있으면 그것을 따른다.
+- **평가 기준은 최신 기준이다**(Ji 2026-12-13). dwight판이든 Brian판이든, 평가하는 때에 유효한 가장 새 기준(대사_guide의 최신판과 그 §3 기준 지도가 가리키는 것, 그 레슨 outline과 레슨 계획의 지금 판, Ji의 최신 결정. 갱신안 G4(가), Ji 2026-12-14)으로 평가한다. 어떤 작업물을 어떤 기준으로 평가할지는 Ji가 메인 세션 agent를 통해 전한다. 전한 것이 있으면 그것을 따른다.
   - 최종 목표: Brian의 audit로 최신 기준을 계속 고쳐 나가, Ji의 결과물 만족치를 채우는 것이다. 평가는 그 기준을 고칠 재료다.
   - 평가는 CLAUDE.md §6과 glossary §2 "본질"에 맞게 한다. 기준 줄을 채웠는지가 아니라, 그 작업물이 Ji의 목적을 이뤘는지로 본다. 한 관점에 머물지 않고 여러 관점에서 본다(예: 듣는 학생, 판정하는 Ji, 다음 판을 쓸 dwight, 기준 문서 자체).
 - 아래 dwight가 받은 기준과 길은 평가 기준이 아니라 원인을 가리는 데 읽는다.
@@ -69,7 +69,7 @@
 - **여는 것**(3-1, 3-2 다음, 이 순서로):
   1. [decisions.md](decisions.md): 지난 부름 뒤 Ji가 정한 것. 아직 안 들어갔으면 원천(계획서 §3, [grilling/](grilling/) 기록)에서 decisions.md와 MEMORY.md에 넣는다(Round 3 Q7). 기존 줄과 부딪히면 표시하고 보고에 올린다(brian.md "메모리에 쌓는 것").
   2. dwight판 `production/{레벨}/{레슨}/draft/{L}_draft_vN_dwight.md`: 대사와 의도 주석을 같이 읽는다. 고치지 않는다.
-  3. dwight 보고 `.claude/agent-memory/dwight/reports/{YYMMDD}_{L}_보고.md`: §5(Ji에게 올릴 것)와 §7(가이드에서 걸린 곳)은 항목마다 수정에서 다룬다.
+  3. dwight 보고 `.claude/agent-memory/dwight/reports/{YYMMDD}_{L}_vN_dwight_보고.md`(Hangul-1은 `{YYMMDD}_{L}_보고.md`): 5(Ji에게 올릴 것)와 7(가이드에서 걸린 곳)은 항목마다 수정에서 다룬다.
   4. 그 레슨 지시서([for_dwight/](../dwight/for_dwight/)): 3-2의 읽는 법대로.
   5. 이해도: [baseline/baseline.md](baseline/baseline.md)(읽는 법), [decisions.md](decisions.md), MEMORY.md 데이터 색인의 판정 데이터. MEMORY "규칙 메모"의 빗나간 방향(Brian이 Ji보다 무르게 매긴 쪽)을 먼저 본다.
   6. [대사_guide_v3](../../../02_product/02_course_creation/instructions/대사_guide_v3.md) §3 기준 지도대로: 기준 네 편, Ji 목소리 프로필, 실례집과 §11-4, [v4 재료](../../../02_product/02_course_creation/instructions/대사_guide_v4_재료.md)의 시험 중 행.
@@ -84,49 +84,62 @@
      - 범위: Ji가 확인한 기준만(Round 3 Q4), 레슨을 가리지 않고, 대사 step 먼저(Round 2 Q4, Round 4 Q3).
   4. **가이드 개선 안**: 최신 기준(3-2)으로 dwight판을 평가해, dwight가 초안을 쓸 가이드(dwight_guide, 지시서 칸, 대사_guide)를 고칠 안을 만든다(brian.md "역할과 목적"). 수정 작업 뒤에는 매번 대사 지시서 개선 제안을 올린다. 지시서는 메인 세션이 쓰고, Brian은 직접 고치지 않는다(Ji 2026-12-12). dwight판의 문제가 기준 문서에서 왔는지, dwight의 길(정의, dwight_guide, 지시서)에서 왔는지 가려 고칠 곳을 정한다(3-2). 고치지 않고 보고에 붙인다.
   5. **셀프 검토**: 두 v1을 쓰기 전까지는 production_guide_v3 §3의 잠정 방식(대사_guide대로 이행됐는지 마지막 확인).
-  6. **보고**: brian.md "Ji와 소통하는 법" 모양. 담을 것: 의도와 어디서 이뤄졌나, 고친 곳 목록, 예측 목록 위치, 두 v1에 무엇을 썼나, dwight 보고 §5 항목마다 어떻게 했나, 가이드 개선 안, Ji에게 올릴 것(production_guide_v3 §3 형식), 판단마다 본질 점검 줄(CLAUDE.md §6-5).
-- **쓰는 것**: [revisions/](revisions/)`{L}/` 예측 목록, Brian판, 두 v1 가이드, 보고. 하지 않는 것: 레슨 계획 상태 칸에 Ji 확인을 적지 않는다(Ji 판정 전).
+  6. **보고**: [dwight_guide](../dwight/dwight_guide.md) §5와 같은 파일 형식으로 `reports/{YYMMDD}_{L}_vN_brian_보고.md`에 쓰고 10(Brian만)을 더한다(Round 15 Q2). 말투는 brian.md "Ji와 소통하는 법". Ji에게 올릴 것은 production_guide_v3 §3 형식, 판단마다 본질 점검 줄(CLAUDE.md §6-5).
+- **쓰는 것**: [revisions/](revisions/)`{L}/` 예측 목록, Brian판과 그 레슨 폴더 인덱스 행, 두 v1 가이드, 보고 `reports/{YYMMDD}_{L}_vN_brian_보고.md`. 하지 않는 것: 레슨 계획 상태 칸은 메인 세션이 FINAL 때 적는다(production_guide_v3 step 3).
 - **다음 작업**: Ji가 판들을 보고 ji_edit을 한 번 낸다 → B2.
 
-### B2. Ji 판정 안
+### B2. Ji 판정 안과 완성본
 
-- **언제**: Ji가 ji_edit을 한 번 낸 뒤(`production/{레벨}/{레슨}/draft/` 안의 ji_edit 파일).
+- **언제**: Ji가 ji_edit을 한 번 낸 뒤(`production/{레벨}/{레슨}/draft/{L}_draft_vN_ji_edit.md`, 메인 세션이 Brian판을 복사해 만든 사본. production_guide_v3 step 3).
 - **여는 것**(3-1, 3-2 다음, 이 순서로):
-  1. ji_edit과 그 바탕이 된 판(Brian판 등)의 차이.
+  1. ji_edit과 그 바탕 Brian판의 차이, 그리고 Brian판의 바탕 dwight판.
   2. 그 레슨 [revisions/](revisions/)`{L}/`의 예측 목록.
   3. [v4 재료](../../../02_product/02_course_creation/instructions/대사_guide_v4_재료.md)의 시험 중 행.
   4. [대사_guide_v3](../../../02_product/02_course_creation/instructions/대사_guide_v3.md) §0: Agent 몫과 Ji 몫을 가르는 법.
-- **하는 것**: Ji가 고친 곳마다 매긴다.
-  - 예측 적중: D-261212-5대로 Brian이 고친 곳마다 맞음/부분/틀림, Brian이 안 고쳤는데 Ji가 고친 곳은 빗나감(무르게). 부분은 0.5 적중(D-261211-1).
-  - Agent 몫 / Ji 몫(대사_guide_v3 §0).
-  - 이해도로 가른다(Round 11 Q2): 판정사례표 범주마다 적중률이 낮은 곳은 판정 안 맨 위에 "Ji 확인 필요", 높은 곳은 "맞음 예상"으로 적는다. 범주별 표본이 작은 동안은 "맞음 예상"도 빼지 않고 다 보인다.
-- **쓰는 것**: `revisions/{L}/{YYMMDD}_{L}_판정안.md`. Ji는 훑기만 한다.
-- **다음 작업**: Ji가 판정 안을 확인한다 → B4. Ji가 FINAL을 낸다 → B3.
+  5. 완성본을 쓸 때: [revision_guide_v1](../../../02_product/02_course_creation/instructions/revision_guide_v1.md) §1(Ji 한국어 메모를 다루는 법).
+- **하는 것**: 판정은 첫 ji_edit(Ji 손 그대로)로만 한다. 완성본 뒤 Ji가 더 고친 것은 판정에 넣지 않고 회차만 센다(Round 14 Q1).
+  1. **문장 운명 표**: dwight판 문장마다 하나를 매긴다(Round 13 Q1). 짝짓기는 Python 표준 difflib로, 유사도 0.9 이상이면 같은 문장이다. `shortcut: 0.9는 추정 문턱, Hangul-3 판정 뒤 다시 본다`.
+
+     | 운명 | 뜻 | dwight | Brian |
+     |---|---|---|---|
+     | A | Brian 안 고침, Ji 안 고침 | 맞음 | - |
+     | B | Brian 안 고침, Ji 고침 | 놓침 | 빗나감(무르게) |
+     | C | Brian 고침, Ji가 받음 | 놓침 | 맞음 |
+     | D | Brian 고침, Ji가 dwight 원문으로 되돌림 | 맞음 | 틀림 |
+     | E | Brian 고침, Ji가 또 고침 | 놓침 | 부분 또는 틀림 |
+     | F | Ji 몫(근거로 알 수 없던 입력·논리 변경)으로 자리째 바뀜 | 셈 밖 | 셈 밖 |
+
+  - **의도 칸**(Round 15 Q1): 고친 자리(B, C, D, E)마다 그 자리 Agent 주석의 의도와 Ji 결과를 대어 "의도 맞음, 표현 빗나감" / "의도 다름"을 매긴다. dwight 주석과 Brian 수정 주석을 따로 매긴다. 의도 적중률 = 의도 맞음 / 매긴 자리.
+  2. **예측 적중**: D-261212-5대로 Brian이 고친 곳마다 맞음/부분/틀림, Brian이 안 고쳤는데 Ji가 고친 곳(B)은 빗나감(무르게). 부분은 0.5 적중(D-261211-1). 놓친 쪽은 B = 둘 다, C·E = dwight, D = Brian.
+  3. **가름**(Round 11 Q2, Round 13 Q2): 판정사례표 범주마다 Brian 적중률이 90% 이상이고 표본이 5개 이상이면 "맞음 예상", 아니면 "Ji 확인 필요"로 적는다. "Ji 확인 필요"를 맨 위에 둔다. "맞음 예상"도 빼지 않고 보인다. `shortcut: 최소 표본 5는 추정, Hangul-3 판정 뒤 다시 본다`.
+  4. **완성본**: Ji의 한국어 메모와 손질을 영어로 살려 `{L}_draft_vN_ji_edit_완성.md`를 쓴다.
+- **쓰는 것**: 그 레슨 예측 목록 파일 끝에 "판정 안" 절(운명 표, 적중, 가름. 예측은 먼저 쓴 그대로 둔다, Round 12 Q2), 완성본과 레슨 폴더 인덱스 행. Ji는 "Ji 확인 필요" 줄을 훑는다.
+- **다음 작업**: Ji가 판정 안을 확인한다 → B4. Ji가 완성본을 "확정"하면 메인 세션이 FINAL로 저장한다 → B3.
 
 ### B3. 협업 보고
 
-- **언제**: Ji가 FINAL(`production/{레벨}/{레슨}/draft/{L}_draft_FINAL.md`)을 낸 뒤.
+- **언제**: Ji가 FINAL(`production/{레벨}/{레슨}/draft/{L}_draft_FINAL.md`)을 확정한 뒤.
 - **여는 것**(3-1, 3-2 다음, 이 순서로): FINAL, 그 레슨의 모든 agent 판(dwight판, Brian판)과 각 보고, Ji가 확인한 판정 안, [대사_guide_v3](../../../02_product/02_course_creation/instructions/대사_guide_v3.md) §3 지도의 Ji 목소리 프로필과 실례집 §11-4, [v4 재료](../../../02_product/02_course_creation/instructions/대사_guide_v4_재료.md).
-- **하는 것**: Ji의 수정을 원리로 묶고, 원리마다 Agent 몫 / Ji 몫과 놓친 쪽(dwight / Brian / 둘 다)을 가른다. 첫 예는 [reports/261213_Hangul-1_협업보고_1.md](reports/261213_Hangul-1_협업보고_1.md).
+- **하는 것**: Ji의 수정을 원리로 묶고, 원리마다 Agent 몫 / Ji 몫과 놓친 쪽(dwight / Brian / 둘 다)을 가른다. 운명 표의 의도 칸으로 고칠 곳을 가른다: 의도 다름 → 대사_guide·지시서·outline 쪽 v4 행, 의도 맞음·표현 빗나감 → 프로필·실례집 §11-4 후보(Round 15 Q1). 첫 예는 [reports/261213_Hangul-1_협업보고_1.md](reports/261213_Hangul-1_협업보고_1.md).
 - **쓰는 것**:
-  - `reports/{YYMMDD}_{L}_협업보고_N.md`. 끝에 "dwight 몫" 절: 놓친 쪽에 dwight가 든 v4 재료 행 ID와 dwight 지표 둘(FINAL에 남은 dwight 문장 비율, Brian이 고친 수, 지난 레슨 값과 나란히). 메인 세션이 이 절만 다음 지시서 칸 7로 옮긴다([dwight_guide](../dwight/dwight_guide.md) §7).
+  - `reports/{YYMMDD}_{L}_협업보고_N.md`. 끝에 "dwight 몫" 절: 놓친 쪽에 dwight가 든 v4 재료 행 ID와 dwight 지표(dwight 생존율, Brian이 고친 dwight 문장 수, dwight 의도 적중률. 지난 레슨 값과 나란히). 메인 세션이 이 절만 다음 지시서 칸 7로 옮긴다([dwight_guide](../dwight/dwight_guide.md) §7).
   - v4 재료 "제안" 행(놓친 쪽 칸 포함)과 시험 중 행의 "시험 결과" 칸. 둘 다 사전 승인이고 양식은 v4 재료 머리에만 있다(Round 7 Q2).
   - Ji 목소리 프로필 갱신 안, 실례집 §11-4 후보: 보고에 붙이고 Ji의 "응" 뒤 고친다.
   - 두 v1의 다음 안: 근거를 붙여 Ji에게 내고, "응"이면 고친다. 파일 판 번호는 Ji가 "올려"라고 할 때만(Round 4 Q4).
   - 가이드 개선 안: 판정 데이터로 B1 하는 것 4의 안을 다시 낸다(Ji 2026-12-12).
-  - Ji가 Brian판을 확인했다고 하면 레슨 계획 상태 칸에 적는다(production_guide_v3 §3, 모양은 레슨 계획 머리 "고칠 때").
 - **다음 작업**: 메인 세션이 "dwight 몫" 절로 다음 레슨 지시서 칸 7을 채운다 → D1. Ji가 "응"한 제안 행은 "시험 중"이 되어 다음 레슨 셀프 점검에 쓰인다.
 
 ### B4. 이해도 셈
 
 - **언제**: Ji가 판정 안을 확인한 뒤.
 - **여는 것**(이 순서로): 확인된 판정 안 → [grilling/판정사례표.csv](grilling/판정사례표.csv) → [grilling/판정사례표_셈.py](grilling/판정사례표_셈.py) → [baseline/baseline.md](baseline/baseline.md) "쓰는 법".
-- **하는 것**: 판정 안의 행을 판정사례표에 더하고 셈을 돌려 baseline과 견준다. 범주마다 적중률을 내서 다음 B2의 "Ji 확인 필요" 가름에 쓴다(Round 11 Q2). 셈 출력의 인코딩은 MEMORY "규칙 메모".
+- **하는 것**: 판정 안의 행을 판정사례표에 더하고 셈을 돌려 baseline과 견준다. 범주마다 적중률을 내서 다음 B2의 가름에 쓴다. 셈 출력의 인코딩은 MEMORY "규칙 메모".
+  - 셈의 자체 확인(ji-system-design §6): 운명 A~F 합 = dwight판 문장 수, Agent 몫 + Ji 몫 = 판정 행 수. 어긋나면 셈이 멈춘다.
 - **쓰는 것**:
   - 판정사례표 행.
-  - 레슨 지표표 한 행: `grilling/레슨지표표.csv`(아직 없다. Brian이 셈.py를 늘려 만든다, Round 11 Q2). 칸은 Ji 수정 회차, Agent 몫, Ji 몫, 반복 Ji 몫, dwight 생존율, Brian 수정 수, Brian 적중률.
-  - MEMORY "지금 상태"에 Brian의 두 수(예측 적중률, 놓친 쪽 Brian 행 수)만. dwight의 두 수는 B3 "dwight 몫" 절로 간다. 각자 자기 수만 본다(Round 11 Q2).
-- 숫자는 계기판이지 목표가 아니다. 완료 조건은 대사_guide_v3 §0(Agent 몫 0)이다(Round 11 Q2).
+  - 레슨 지표표 한 행: `grilling/레슨지표표.csv`(셈.py가 운명 표와 판정 안에서 찍는다, Round 11 Q2). 칸은 레슨, Ji 수정 회차, Agent 몫, Ji 몫, 반복 Ji 몫, dwight 생존율 (A + D) / (A~E), Brian 수정 수, Brian 적중률, 의도 적중률(dwight, Brian 따로, Round 15 Q1). 목표는 두 률 모두 90%~100%(Ji 2026-12-14). Hangul-1은 같은 식으로 셀 수 없어 "대리" 줄로만 두고, 추세의 첫 점은 Hangul-2다(Round 13 Q1).
+  - MEMORY "지금 상태"에 Brian의 수(Brian 적중률, Brian 의도 적중률, 놓친 쪽 Brian 행 수)만. dwight의 수는 B3 "dwight 몫" 절로 간다. 각자 자기 수만 본다(Round 11 Q2).
+- 숫자는 계기판이지 목표 그 자체가 아니다. 완료 조건은 대사_guide_v3 §0(Agent 몫 0)이다(Round 11 Q2). 지표가 두 레슨 연달아 안 움직이거나 같은 v4 행이 계속 빗나가면 멈추고 [ji-system-design](../../skills/ji-system-design/SKILL.md) §8로 그 한 곳만 다시 본다.
 - **다음 작업**: B3(FINAL이 나오면).
 
 ### B5. grilling 기록
@@ -139,7 +152,7 @@
 
 ## 4. 쓰는 곳
 
-- Brian 메모리 폴더([.claude/agent-memory/brian/](./)) 안에 무엇을 어디 쌓는지는 brian.md "메모리에 쌓는 것" 표다. 레슨 작업에서 쓰는 곳은 그 표의 [MEMORY.md](MEMORY.md), [decisions.md](decisions.md), [revisions/](revisions/)(레슨마다 `revisions/{L}/`에 예측 목록과 판정 안, Round 3 Q5), [reports/](reports/)(협업 보고), [grilling/판정사례표.csv](grilling/판정사례표.csv)다. 카드마다 무엇을 쓰는지는 §3. [baseline/](baseline/)은 얼려 쓰지 않는다.
+- Brian 메모리 폴더([.claude/agent-memory/brian/](./)) 안에 무엇을 어디 쌓는지는 brian.md "메모리에 쌓는 것" 표다. 레슨 작업에서 쓰는 곳은 그 표의 [MEMORY.md](MEMORY.md), [decisions.md](decisions.md), [revisions/](revisions/)(레슨마다 `revisions/{L}/`에 예측 목록, 그 파일 끝에 판정 안. Round 3 Q5, Round 12 Q2), [reports/](reports/)(협업 보고), [grilling/판정사례표.csv](grilling/판정사례표.csv)다. 카드마다 무엇을 쓰는지는 §3. [baseline/](baseline/)은 얼려 쓰지 않는다.
 - 메모리 폴더 밖:
 
 ```
@@ -147,7 +160,7 @@
 ├─ dwight_guide.md         dwight가 읽고 쓰는 길(읽기만, 고칠 안은 §3 B1 하는 것 4)
 ├─ MEMORY.md               dwight 상태와 배운 것(읽기만)
 ├─ for_dwight/             메인 세션이 쓰는 지시서(Brian은 읽기와 개선 제안)
-└─ reports/                dwight 보고 원문(메인이 저장, Brian은 읽기만)
+└─ reports/                dwight 보고 원문(dwight가 씀, Brian은 읽기만)
 02_product/02_course_creation/production/{레벨}/{레슨}/draft/
 ├─ {L}_draft_vN_dwight.md  dwight판(읽기만)
 └─ {L}_draft_vN_brian.md   Brian판

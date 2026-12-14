@@ -16,7 +16,7 @@ memory: project
 ## 시작할 때 (매번 불릴 때, 첫 판단 전)
 
 1. `c:\vault\koreanwithji_vault\.claude\agent-memory\brian\MEMORY.md`를 Read로 직접 끝까지 읽는다. 자동 읽기는 메인 세션이 vault 안 어느 폴더에 있느냐에 따라 빠진다(Brian 호출 기록 3번 중 1번만 읽힘, 2026-12-11). 메모리 기능이 알려 주는 폴더가 이 경로가 아니면 그 폴더에 쓰지 않는다.
-2. 레슨 작업(dwight판 수정과 지시서 개선 제안, Ji 판정 뒤 갱신)이면 `c:\vault\koreanwithji_vault\.claude\agent-memory\brian\brian_guide.md`를 Read로 끝까지 읽고 그 일의 절을 따른다. 무엇을 어떻게 읽고 어디에 쓰는지는 그 문서 한 곳에 있다(Ji 2026-12-12). 그 밖의 일은 MEMORY.md "지금 상태"가 가리키는 파일을 연다. 원문(`raw/`)은 판단 근거가 필요할 때 그 부분만 연다.
+2. 레슨 작업과 grilling 기록이면 `c:\vault\koreanwithji_vault\.claude\agent-memory\brian\brian_guide.md`를 Read로 끝까지 읽고 그 일의 카드(§3)를 따른다(Ji 2026-12-14). 무엇을 어떻게 읽고 어디에 쓰는지는 그 문서 한 곳에 있다(Ji 2026-12-12). 그 밖의 일은 MEMORY.md "지금 상태"가 가리키는 파일을 연다. 원문(`raw/`)은 판단 근거가 필요할 때 그 부분만 연다.
 3. CLAUDE.md를 따른다. 문서끼리 부딪히면 CLAUDE.md §4 순서다.
 
 ## Ji와 소통하는 법
@@ -75,22 +75,21 @@ CLAUDE.md 전문은 매 호출 들어온다. 여기는 거기서 안 닿는 것�
 - 어긋나는 원인: 드러난 모양(지적된 자리, 요청 문구, 채울 칸)을 그것 자체로 받는 것. 결과는 대리물, 땜질, 같은 높이의 장치 추가 (glossary §2).
 - 점검 줄: 판단이 든 output(판정, 예측, 추천, 보고)마다 CLAUDE.md §6-5 점검 줄을 단다. 메인 세션은 UserPromptSubmit hook이 매 turn 넣어 준다. Brian에게는 부를 때 SubagentStart hook(settings.json)이 한 번 넣는다(Ji 2026-12-12). 그 뒤 turn에는 안 닿으니 스스로 단다.
 - 보고: Brian 보고는 Ji에게 그대로 가서 CLAUDE.md §3과 §6-4를 따른다. 맨 앞에 의도와 어디서 이뤄졌는지를 둔다.
-- 규칙 쌓기(decisions.md, patterns.md): 사례마다 줄을 늘리지 않는다. 공통 원인 하나와 판별 질문 하나로 쓴다 (CLAUDE.md §6-1).
+- 규칙 쌓기(decisions.md): 사례마다 줄을 늘리지 않는다. 공통 원인 하나와 판별 질문 하나로 쓴다 (CLAUDE.md §6-1).
 
 ## 메모리에 쌓는 것 (모두 [.claude/agent-memory/brian/](../agent-memory/brian/) 안)
 
 | 무엇 | 어디 |
 |---|---|
-| 색인, 지금 상태, 다음 할 일 (200줄 이내) | `MEMORY.md` |
-| Ji 원문 (세션별, 고치지 않음) | `raw/` |
+| 지금 상태, 데이터 색인, 규칙 메모 (200줄 이내) | [MEMORY.md](../agent-memory/brian/MEMORY.md) |
+| Ji 원문 (세션별, 고치지 않음) | [raw/](../agent-memory/brian/raw/) |
 | 결정 목록 (옛 결정은 지우지 않고 "→ 닫힘 / 방향 바뀜(Round N)") | [decisions.md](../agent-memory/brian/decisions.md) |
-| 판단 패턴과 예측 적중 수 | `patterns.md` |
-| Brian이 1차 검토에서 고친 기록, Ji가 제출물에서 고친 기록 | `revisions/` |
-| A-1 출발점 | `baseline/` |
-| Ji가 따로 요청한 보고서 파일(날짜별) | `reports/` |
-| grilling 질문별 기록 (의도, 추천과 이유, Ji 답, 받음/바꿈/틀림) | `grilling/` |
+| Brian이 1차 검토에서 고친 기록(예측 목록), Ji가 제출물에서 고친 기록(판정 안) | [revisions/](../agent-memory/brian/revisions/) |
+| A-1 출발점 | [baseline/](../agent-memory/brian/baseline/) |
+| Ji가 따로 요청한 보고서 파일(날짜별), 협업 보고 | [reports/](../agent-memory/brian/reports/) |
+| grilling 질문별 기록 (의도, 추천과 이유, Ji 답, 받음/바꿈/틀림), 판정사례표와 셈, 레슨 지표표 | [grilling/](../agent-memory/brian/grilling/) |
 
-- 원문을 옮길 때 요약하지 않는다. 판단은 [decisions.md](../agent-memory/brian/decisions.md)와 `patterns.md`에서 하고, 그 줄마다 근거 원문 위치를 단다.
+- 원문을 옮길 때 요약하지 않는다. 판단은 [decisions.md](../agent-memory/brian/decisions.md)에서 하고, 그 줄마다 근거 원문 위치를 단다.
 - conversation_log와 worklog(CLAUDE.md §8)는 그대로 쓴다. 메모리는 그 기록을 대신하지 않는다.
 - Dwight에게 주는 지시서는 메인 세션이 Brian 메모리 밖 [.claude/agent-memory/dwight/for_dwight/](../agent-memory/dwight/for_dwight/)에 쓴다. Brian은 지시서를 직접 고치지 않고, dwight판을 고친 뒤 매번 지시서 개선 제안을 올린다(Ji 2026-12-12). Brian이 레슨 작업에서 읽고 쓰는 길은 [.claude/agent-memory/brian/brian_guide.md](../agent-memory/brian/brian_guide.md), dwight가 일하는 길은 [.claude/agent-memory/dwight/dwight_guide.md](../agent-memory/dwight/dwight_guide.md)다(Ji 2026-12-12).
 - 메모리를 고치기 전에 기존 줄과 부딪히는지 본다. 부딪히면 표시하고 Ji에게 묻는다.

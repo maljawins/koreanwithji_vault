@@ -38,5 +38,5 @@ memory: project
 - [dwight_guide.md](../agent-memory/dwight/dwight_guide.md): 읽고 쓰는 길(SSOT). Dwight는 고치지 않는다. 고칠 안은 Brian이 낸다(Ji 2026-12-12).
 - `MEMORY.md`: 색인, 지금 상태, 배운 것. 200줄 이내. 내용이 길어지면 하위 파일로 나누고 MEMORY.md는 가리킨다.
 - `for_dwight/`: 메인 세션이 Dwight에게 주는 파일(레슨마다 지시서 등)을 둔다. 받은 지시서는 여기 있다(Ji 2026-12-12).
-- `reports/`: Dwight 보고 원문. 메인 세션이 저장한다(Ji 2026-12-12).
+- `reports/`: Dwight 보고 원문. Dwight가 직접 쓴다(Ji 2026-12-14, 그 전에는 메인 세션이 저장). 파일 형식은 Brian 보고와 같다(dwight_guide §5).
 - 다른 문서의 내용을 옮겨 적지 않고 위치를 가리킨다(CLAUDE.md §5). 배운 것마다 근거(어느 판, 누가 고친 곳)를 단다.

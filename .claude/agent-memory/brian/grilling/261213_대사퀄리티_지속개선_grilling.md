@@ -213,3 +213,9 @@ Brian이 낸 audit와 개선 제안(`reports/261213_대사체계_audit_보고.md
 - R13 Q1·Q2 Ji 답: 응. 받아들임. 최종 점검 요청.
 - 빌드 전 총점검(ji-system-design): 꼭 3(ji_edit→FINAL 주인 없음, 계획서 옛 흐름을 맥락으로 줌, 되돌릴 자리 임시 폴더뿐), 해야 3(brian.md 시작 2가 B5에 안 닿음, 레슨 계획 상태 칸 주인, link_check가 입력 링크 안 봄), 좋음 1(conti와 B3).
 - R14 Q1 ji_edit 사본은 메인, 완성은 Brian(B2와 같은 부름), 판정은 첫 ji_edit로만, FINAL 저장·상태 칸은 메인. 추천 응(완성 맡는 쪽은 내 추정). R14 Q2 빌드 파일만 git commit. 추천 응. 답 대기.
+- R14 Q1 Ji: OK. 받아들임. R14 Q2 Ji: 바꿈(새 branch agent-lesson-system으로 push까지). 실행: commit 01767126(27개), push.
+- Ji 지시(17:36): brian.md·dwight.md에 "존재의 목적"(200 레슨 batch create 수준까지 지속 발전) 절 넣음.
+- 빌드 1(메인 세션) 끝(2026-12-14): production_guide_v3 step 3 바퀴와 메인 몫, CLAUDE.md §5 링크, 계획서 머리, brian_guide B1~B4, dwight_guide D1·링크 사슬·칸 7, 두 MEMORY, brian.md 표, edits/ 지움, link_check 검사 4. 남은 것: brian.md 시작 2(Ji 응 대기). 다음 빌드 2(Brian).
+- 빌드 1 뒤 Q1(brian.md 시작 2) Ji: OK, 고침. Q2(빌드 1 commit) Ji: 아직. 
+- Ji 질문(17:45): 주석·작성 보고가 남나, 판단 데이터를 어떻게 쓰나. 답: 둘 다 남음, B1→B2→B4→B3 고리. 빈틈 둘(의도 주석이 셈에 안 들어감, Brian 보고 자리 없음). R15 Q1 운명 표에 의도 칸, R15 Q2 Brian 보고 자리. 추천 응, 답 대기.
+- R15 Q1 Ji: OK. R15 Q2 Ji: OK + 더함(dwight도 보고 파일을 직접, 같은 형식). 실행: 보고 형식 dwight_guide §5 한 곳(`_vN_dwight_보고`/`_vN_brian_보고`, 10은 Brian만), 운명 표 의도 칸, 의도 적중률(지표표, 칸 7, MEMORY).

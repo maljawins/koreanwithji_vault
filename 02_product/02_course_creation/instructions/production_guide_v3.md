@@ -88,10 +88,14 @@ step마다 여섯 줄이다. 목적과 판별 질문 두 줄은 가이드가 생
 
 **step 3 영어 대사 + 화면 메모**
 - 목적과 판별 질문: [대사_guide_v3.md](대사_guide_v3.md) §0·§1
-- 누가: Agent → 셀프 검토 → Ji 확인(검수. Ji는 ji_edit 사본에 직접 고칠 수 있다)
-- dwight 지시서: dwight에게 대사를 쓰게 할 때 지시서는 메인 세션이 [dwight_guide](../../../.claude/agent-memory/dwight/dwight_guide.md) §7대로 쓴다. Brian은 수정 뒤 지시서 개선 제안만 올린다(Ji 2026-12-12)
+- 누가와 흐름(대사퀄리티 지속개선 grilling Round 11~14, Ji 2026-12-14): 메인 세션 지시서 → dwight판 → Brian 검토와 Brian판 → Ji ji_edit 한 번 → Brian 판정 안과 완성본 → Ji 확인(더 고치면 완성만 되풀이) → FINAL → Brian 셈과 협업 보고 → 다음 레슨 지시서 "지난 레슨 피드백" 칸. 일마다 여는 것과 쓰는 것(작업 카드)은 dwight는 [dwight_guide](../../../.claude/agent-memory/dwight/dwight_guide.md) §3 D1, Brian은 [brian_guide](../../../.claude/agent-memory/brian/brian_guide.md) §3에 있다. dwight와 Brian은 Ji가 메인 세션에서 부른다. FINAL 뒤 step 4 conti는 메인 세션이 협업 보고와 따로 한다.
+- 메인 세션 몫:
+  - 지시서: [dwight_guide](../../../.claude/agent-memory/dwight/dwight_guide.md) §7대로 쓴다. Brian은 수정 뒤 지시서 개선 제안만 올린다(Ji 2026-12-12).
+  - dwight와 Brian은 보고를 각자 `reports/`에 같은 형식으로 직접 쓴다([dwight_guide](../../../.claude/agent-memory/dwight/dwight_guide.md) §5, Ji 2026-12-14). 메인 세션은 그 답을 Ji에게 전한다.
+  - ji_edit 사본: Brian판을 복사해 `{L}_draft_vN_ji_edit.md`(N은 Brian판 번호, 머리 입력 줄은 Brian판 링크)로 Ji에게 준다. 완성본은 Brian이 `{L}_draft_vN_ji_edit_완성.md`로 쓴다(Ji 한국어 메모는 [revision_guide_v1](revision_guide_v1.md) §1). 판정은 첫 ji_edit(Ji 손 그대로)로만 센다(Round 14 Q1).
+  - Ji가 "확정"하면 `{L}_draft_FINAL.md`로 저장하고, 레슨 계획 상태 칸(§3)과 레슨 폴더 인덱스 행(§5)을 적는다.
 - 입력: 2차까지 Ji 확인을 받은 outline 판과 가이드뿐이다. 앞선 대화 맥락은 근거가 아니다. → 닫힘(2026-12-08 대사 퀄리티 Round 29 Q2, Round 33 Q3): Ji 확인을 받은 outline, 가이드, 레슨 계획, 레슨 계획이 가리킨 raw, outline이 가리킨 연관 레슨(레슨 계획에서 찾은 연관 레슨, Ji 2026-12-11·12-12)의 Ji 확인 대사(잠정). 앞선 대화 맥락은 근거가 아니다.
-- 산출물: `draft/{L}_draft_vN.md`. 화면이 맡을 것은 대사 사이에 짧은 메모로 단다(무엇을 보여 주는지만)
+- 산출물: `draft/{L}_draft_vN.md`(dwight판은 `_dwight`, Brian판은 `_brian`을 붙인다. Ji 결정, 계획서 §3). 화면이 맡을 것은 대사 사이에 짧은 메모로 단다(무엇을 보여 주는지만)
 - 가이드: 대사_guide_v3. 대사를 쓰면서 무엇을 말로 하고 무엇을 화면에 맡길지 같이 정한다(Ji 2026-12-08). 이유: 말과 화면을 가르는 판단은 흐름을 쓰는 쪽만 제대로 할 수 있다. 대사 뒤에 다른 단계가 화면을 붙이면 화면이 할 일을 대사가 이미 말해 버리고(과정_기록 #8), 화면을 먼저 정하면 대사가 화면 칸에 끌려간다. 대사가 설명을 화면으로 떠넘겨 말을 줄이지 않았는지는 Ji의 대사 확인에서도 본다. 원칙은 display_guide
 
 **step 4 conti**
