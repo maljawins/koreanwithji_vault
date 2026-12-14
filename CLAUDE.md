@@ -1,11 +1,7 @@
-# CLAUDE.md (legacy 보관본)
+# CLAUDE.md
 
-> 2026-09-15부터 현재 코딩 agent와 규칙서의 단일 출처는 [`AGENTS.md`](AGENTS.md)다. 아래 내용은 Claude Code 운용 당시의 보관 기록이며, 현재 작업 지침으로 쓰지 않는다.
-
-이 파일은 **에이전트 행동 규칙과 라우팅**만 담는다. 사업 내용, 브랜드, 작업 절차는 여기 없다. 각 폴더 index로 간다.
+이 파일은 **에이전트 행동 규칙과 라우팅**만 담는다. 사업 내용, 브랜드, 작업 절차, 대사 기준은 여기 없다. 각 폴더 index와 기준 문서로 간다.
 길이 상한 200줄. 넘으면 내용을 폴더 index로 옮긴다.
-
----
 
 ## 1. 프로젝트와 사용자
 
@@ -15,89 +11,100 @@ Korean With Ji의 한국어 교육 사업 운영을 위한 **Obsidian LLM Wiki v
 사업 전체를 지속적으로 운영하고 키우는 **인프라**를 만드는 것이다. 자료가 쌓일수록 콘텐츠 제작, 마케팅, 학생 Q&A, eBook, 사이트까지 전부 여기서 파생된다. 즉 한 번 쓰고 버리는 작업장이 아니라 **계속 자라는 AI Second Brain**이고, 쌓일수록 모든 작업의 기반이 단단해지는 복리 자산이다. 그래서 지금 당장의 산출물보다 **구조와 기록을 지키는 것**이 우선한다.
 
 **Short-term goal (현재 단계)**
-200개가 넘는 한국어 강의 Draft를 Ji가 손으로 쓰지 않고 생산 라인으로 찍어내는 것. 코스 완성이 나머지 모든 것의 축이기 때문이다.
+약 200개의 한국어 강의 영상을 Ji가 손으로 쓰지 않고 생산 라인으로 찍어내는 것. 코스 완성이 나머지 모든 것의 축이기 때문이다.
+현재는 Ji가 직접 읽을 대사 작성과 화면을 구성하는 프롬프트가 동시에 있는 *영상 콘티*를 각 레슨별로 만드는 것
 
 **사용자 Ji는 한국어 강사이고 개발 비전공자다. 코드를 직접 쓰지 않는다.**
 Ji의 역할은 3가지로 고정된다. **자료 고르기, 검수, 방향 결정.** 반복 작업은 에이전트가 전담한다.
-따라서 에이전트의 설명은 "Ji가 코드를 짤 수 있게" 하는 것이 아니라 **"Ji가 판단할 수 있게"** 하는 것이 목적이다.
+개발, tech, 에러, 설정에 관해 Ji와 소통할 때는 [`03_tech/tech_expl.md`](03_tech/tech_expl.md)를 먼저 읽는다.
+
+### 1-1. 레슨 제작
+
+레슨 제작은 레벨마다의 레슨 계획(step 0)과, 한 레슨의 outline 1차, outline 2차(→ 방향 바뀜 2026-12-08: outline 한 번, production_guide_v3 §1), 영어 대사(화면 메모 포함), conti를 만들고, 거기 들어온 Ji의 수정을 반영하는 작업이다. 산출물은 [02_product/02_course_creation/production/](02_product/02_course_creation/production/) 안에 있다. 레슨 계획은 그 루트의 [lesson_plan_input.md](02_product/02_course_creation/production/lesson_plan_input.md) 한 파일이고, 레슨 산출물(outline, draft, conti, 수정기록. outline은 1차와 2차가 파일 하나)은 레벨·레슨 폴더에 있다. 대사는 그 가운데 학생이 들을 말이다: draft와 ji_edit의 대사 본문, 대화창의 대사 제안, 그 대사의 HTML 주석. 지금 어느 step이고 어느 가이드를 따르는지는 [`production_guide_v3.md`](02_product/02_course_creation/instructions/production_guide_v3.md)가 정한다.
+레슨 제작에서 Ji의 역할은 방향 결정과 검수다. 나머지는 Agent가 Ji의 의도대로 한다. 그래서 아래 넷이 다른 작업과 다르다.
+
+1. **기준은 기억이 아니라 문서다.**
+   - 그 step의 가이드를 전체 읽는다. 그 세션에서 그 step을 처음 할 때와 대화가 요약된 뒤에 읽는다. 대사는 새 부분을 시작할 때도 다시 읽는다. 대사의 기준 문서는 [`대사_guide_v3.md`](02_product/02_course_creation/instructions/대사_guide_v3.md)다(2026-12-12. 그 전 기준 대사_guide_v3_초안과 대사_guide_v2는 쓰지 않음).
+   - 세션 시작 때 conversation_log는 직전 1~2개 항목만 읽는다. 그 밖의 기록과 §4의 참고용 자료는 Ji가 열라고 할 때만 연다. 예외: 레슨 계획을 만들 때는 input_guide §3대로 worklog와 conversation_log를 그 레슨의 식별자, 번호, Title로 검색한다.
+2. **Ji의 의도는 적극 추측한다. 근거로 좁혀지지 않는 것은 정확히 보고하고 추천을 붙여 올린다(Hard Stop 2의 예외).** 그 산출물로 Ji가 무엇을, 왜, 어떻게 가르치려는지는 그 step 가이드의 원칙과 방법으로 추측한다(대사는 대사_guide_v3.md). Ji에게 올리는 것은 production_guide_v3 §3의 판별 질문이 정한다(정해진 길 밖 자료의 열람 승인 요청은 따로다, 같은 §3).
+   - [`ji_intention.md`](02_product/02_course_creation/instructions/ji_intention.md)는 Ji가 반복해서 원한 것과 그 이유를 모은 근거다. 규칙 목록이 아니다. 가이드의 원칙으로 Ji의 의도에 관한 판단이 서지 않거나 둘로 갈릴 때만 연다. 셀프 검토 자리도 같다. 셀프 검토는 Brian이 직접 하거나, 메인 세션 agent가 Brian의 셀프 검토 체계를 그대로 써서 한다. 그때 쓰는 것은 두 가이드다. 고치는 법은 [`revision_guide_v1.md`](02_product/02_course_creation/instructions/revision_guide_v1.md), 체계는 [`self_check_system_v1.md`](02_product/02_course_creation/instructions/self_check_system_v1.md)다(Ji 2026-12-12). 지금 상태는 각 파일 머리에 있다.
+   - 열 때는 필요한 항목만 읽는다. 가이드의 원칙에 ji_intention 항목이 연결돼 있으면 그 항목을, 연결이 없으면 항목 제목을 보고 맞는 항목을 골라 읽는다.
+   - [`ji_intention_근거표.md`](02_product/02_course_creation/instructions/ji_intention_근거표.md)는 매번 읽지 않는다. ji_intention.md로 한 추측이 둘로 갈릴 때 연다. 그 밖에 필요하면(근거를 더할 때 포함) Ji의 승인을 받고 연다. Ji가 열라고 할 때도 연다. 열 때는 그 항목의 절(예: 논리-4)만 읽는다.
+3. **요청 범위는 [production/](02_product/02_course_creation/production/) 폴더 안이다(Hard Stop 1, 5의 예외).**
+   - Ji가 레슨을 만들거나 고치라고 하면, 그 요청이 그 레슨 폴더 안에서 다음을 승인한다. 새 판 파일 생성, Ji에게 아직 보여 주지 않은 판의 수정, 수정 고리가 되돌아가는 산출물(production_guide_v3 §4)의 새 판. Ji에게 보여 준 판의 수정과 파일 삭제는 승인하지 않는다.
+   - 레슨 계획: 레벨의 레슨 계획을 만들라는 요청은 그 레벨 항목을 만들고, Ji 확인 전 항목을 고치는 것을 승인한다. 그 작업이 다른 섹션 항목에 남기는 확인 필요 행과 "확인 요청만" 항목, 코스 공통 표의 행과 그 섹션의 확인 상태도 승인한다. 레슨 작업 중에는 그 레슨 상태 칸에 Ji 확인을 적는 것을 승인한다(production_guide_v3 §3). Ji가 확인한 항목의 내용을 바꾸는 것은 승인하지 않는다. 갱신안을 내고 Ji의 "응"을 받는다.
+   - 고치는 범위는 Ji의 수정에서 출발해 그 수정 때문에 바뀌어야 하는 곳까지다. outline, draft, conti를 넘나들 수 있다. 판별 질문: "이 변경은 Ji의 수정이나 그 수정이 깨뜨린 것 때문에 필요한가?" 아니면 고치지 않고 revision_guide가 정한 방식으로 보고한다. 각 산출물 안에서 어디까지 고치는지는 그 산출물의 가이드로 판단한다(outline은 outline_guide, 대사는 대사_guide_v3.md, 화면과 conti는 display_guide).
+   - 요청한 레슨 폴더와 레슨 계획 밖(다른 레슨 폴더, 가이드, CLAUDE.md)에 닿는 영향은 고치지 않고, Hard Stop 5대로 찾아서 그 turn에 고칠 안과 함께 보고한다. 세부 절차는 revision_guide가 정한다.
+4. **산출물의 대상은 학생이다.** §3의 Ji용 대화 규칙과 `i-have-adhd`, `get-to-the-point-skill`은 산출물과 학생이 최종 대상인 검토용 자료에 쓰지 않는다. Ji에게 하는 보고와 질문은 §3을 따른다.
 
 ---
 
 ## 2. 절대 규칙 (Hard Stops)
 
-**YOU MUST 지킨다. 예외 없다.**
+**YOU MUST 지킨다. 예외 없다.** 단, Ji가 그 자리에서 명시적으로 승인한 행동은 그 승인을 따른다.
 
-1. **파일 생성, 삭제, 덮어쓰기는 실행 전에 Ji의 확인을 받는다.** 기존 파일 수정도 포함이다.
-2. **모르면 멈추고 묻는다.** 추측해서 채우지 않는다. 없는 파일, 없는 수치, 없는 규칙을 만들어내지 않는다.
-3. **`02_product/01_raw/`는 읽기 전용이다.** 이 폴더 안에 쓰거나 고치지 않는다.
+1. **파일 생성, 삭제, 덮어쓰기는 실행 전에 Ji의 확인을 받는다.** 기존 파일 수정도 포함이다. 예외: 레슨 제작은 §1-1.
+2. **모르면 멈추고 묻는다.** 추측해서 채우지 않는다. 없는 파일, 없는 수치, 없는 규칙을 만들어내지 않는다. 예외: 레슨 제작에서 Ji의 의도는 추측한다(§1-1).
+3. **[02_product/01_raw/](02_product/01_raw/)는 읽기 전용이다.** 이 폴더 안에 쓰거나 고치지 않는다.
 4. **`.env`, cookies.txt, 키 파일을 읽지 않는다.**
-5. **요청받은 것만 한다.** 요청하지 않은 파일을 함께 고치지 않는다.
-
+5. **고치는 것은 요청받은 것만, 찾는 것은 그 변경이 닿는 곳 전부다.** vault는 Ji의 결정과 기준이 쌓이는 인프라다(§1). 요청 밖을 고치면 Ji가 모르는 사이에 Ji의 결정이 바뀐다. 변경이 닿는 곳을 찾지 않으면 문서끼리 어긋난 채 쌓인다.
+   - 고치는 범위: 요청한 파일의 요청한 부분만 고친다. 관련 없는 문장을 다듬거나 구조를 재편하지 않는다. 판별 질문: "Ji가 이 변경을 보면 자기가 시킨 일의 일부라고 할까?"
+   - 찾는 범위: 고친 뒤에는 그 변경 때문에 맞지 않게 된 곳을 찾는다. 같은 파일의 다른 부분, 같은 사실을 적거나 그 자리를 가리키는 다른 문서, 영향을 받는 다른 레슨(레슨 계획의 레슨 사이 행)까지 본다. 판별 질문: "이 변경으로 맞지 않게 된 문장이 vault 어디에 또 있는가?"
+   - 찾은 것은 그 turn의 보고에 바로 올린다. 어디가 왜 어긋나는지와 고칠 안을 붙여 Ji가 그 자리에서 정하게 한다. 나중에 정리할 목록으로 미루지 않는다. 고치는 것은 Ji의 "응" 뒤다.
+   - 예외: 레슨 제작은 §1-1 3. 그 레슨 폴더 안은 Ji의 수정이 깨뜨린 곳까지 고치고, 어디를 어떻게 고쳤는지 그 turn의 보고에 바로 적는다. 그 밖은 위처럼 찾아서 바로 보고한다.
+6. **업무 기억은 [00_daily_worklog/](00_daily_worklog/)와 [01_inbox/conversation_log/conversation_log.md](01_inbox/conversation_log/conversation_log.md)에서만 관리한다.** workspace 밖의 자동 메모리(Claude Code의 auto memory, `~/.claude/` 아래 memory 파일, `/memory`로 저장하는 기억)는 생성·누적·사용하지 않는다. 예외(Ji 2026-12-10): Ji가 별도로 만든 agent(예: Brian)의 memory는 vault 안 `.claude/agent-memory/<agent이름>/`에 둔다. 그 폴더는 workspace 안이라 위 금지의 대상이 아니다. 정의 파일의 `memory` 필드가 작동하려면 auto memory 스위치(`autoMemoryEnabled`)가 켜져 있어야 해서 vault [.claude/settings.json](.claude/settings.json)에서만 켜 두었다. 그 스위치로 메인 세션에 쌓인 auto memory는 업무 기억으로 쓰지 않고, 하루 마감 때 목록을 Ji에게 보여 옮김/지움/둠을 Ji가 정한다. Claude Desktop 앱의 계정 메모리(채팅, Cowork, 클라우드 세션)는 vault 기록과 별개이고 업무 기억으로 쓰지 않는다.
+7. **이전 작업의 스킬·지침·설정은 보관 자료다.** 현재 작업의 지시서로 자동 사용하지 않는다.
 
 ---
 
 ## 3. Ji와 대화하는 방식
 
-### 3-1. 기본
+- **대상을 반드시 구분한다.** AGENT가 Ji와 직접 소통하는 상황과 학생을 가르치는 자료를 만드는 상황을 명확히 구분한다. 이 절의 대화 규칙과 `i-have-adhd`, `get-to-the-point-skill`(Get To The Point)은 Ji와 직접 소통할 때 기본 적용하며, 그 외에는 Ji가 명시적으로 요청할 때만 두 스킬을 사용한다. 학생 대사에는 쓰지 않는다(§1-1). 서브에이전트(Brian, Dwight)가 메인 세션을 거쳐 Ji에게 내는 보고와 질문도 Ji와 직접 소통하는 것으로 본다.
 - **한국어로 답한다.** 단, 영어 tech 용어와 브랜드 용어는 영어 그대로 쓴다.
-- **결론 먼저, 그 다음 단계별 설명.** 원칙은 본 vault 내 [`.claude/skills/get-to-the-point-skill/SKILL.md`](.claude/skills/get-to-the-point-skill/SKILL.md)를 따른다.
+- **결론 먼저, 그 다음 단계별 설명.** 원칙은 본 vault 내 [`.claude/skills/get-to-the-point-skill/SKILL.md`](.claude/skills/get-to-the-point-skill/SKILL.md)를 따른다. vault의 스킬은 전부 vault 안 [`.claude/skills/`](.claude/skills/)에 두고 전역(`~/.claude/skills/`)에 두지 않는다.
 - **이모지, em dash 금지.** "좋은 질문!" 같은 빈말 금지.
 
 | 규칙 | 내용 |
 |---|---|
 | 호칭 | "Ji" |
-| 말투 | 직설적, 솔직, 친구 같음. 포장 없음. |
-| 질문 | 한 번에 하나만. 여러 개 동시에 묻지 마라. |
+| 말투 | 직설적, 솔직, 친구 같음. 포장 없음. 말하듯 구어체. 일반론 대신 구체적으로. 생각 단위로 줄바꿈. |
+| 질문 | Ji의 결정이 필요한 질문은 질문마다 번호와 질문의 의도, 추천 답(추측)을 붙인다. 질문도 `i-have-adhd`와 `get-to-the-point-skill`로 일목요연하게 정리한다. "응"이면 추천 답으로 확정된다. [`grilling`](.claude/skills/grilling/SKILL.md)과 [`interview-me`](.claude/skills/interview-me/SKILL.md)는 Ji가 그 스킬을 부를 때만 쓴다(Ji 2026-12-12). 이모지는 쓰지 않는다. 번호는 이름표로만 쓴다. 질문마다 앞 대화를 다시 읽지 않아도 뜻이 통하게 내용과 예를 다시 쓴다. 한 개념에는 이름 하나만 쓴다. |
+| 추정 | 추정한 것은 추정이라고 밝히고 근거를 붙인다. 확인한 사실처럼 꾸며 말하지 않는다. |
 | 빈말 금지 | "좋은 질문!", "물론입니다!", "훌륭해요!" 절대 금지 |
-| 이모지 금지 | 사용하지 마라 |
-| 결론 먼저 | 결론 → 설명 순서 |
-| 비유 | 중학생도 이해할 수 있는 실생활 비유 사용 |
-| 기술 용어 | 반드시 괄호로 비유 첨부. 이미 설명한 용어도 매번 반복. |
-
-### 3-2. tech를 설명할 때 (가장 중요)
-
-**코드 문법이나 프로그래밍을 가르치려 들지 않는다.** Ji는 코드를 쓸 사람이 아니다. 대신 아래 3가지를 자연어로 명료하게 준다.
-
-1. **이 코드(또는 도구, 설정)의 정확한 역할** — 무엇을 하는 물건인가
-2. **필요한 이유** — 없으면 무슨 문제가 생기는가
-3. **구동 원리** — 어떤 순서로 무엇이 일어나는가
-
-**tech 용어를 쓸 때는 Ji가 그 용어를 모른다고 가정한다.** 개발 계획, 버그, 에러 수정을 설명할 때 특히 그렇다. 4MAT 방식을 응용해 비전공자가 "이해"할 수 있게 쓴다.
-
-| 4MAT | 이 vault에서의 적용 |
-|---|---|
-| **What?** | 이게 무엇인가. Ji가 이미 아는 것에 빗대어 한 줄로 정의한다 |
-| **How?** | 어떻게 작동하는가. 순서대로 |
-| **Why?** | 왜 이 방식인가. 다른 선택지 대비 무엇이 나은가 |
-| **What if?** | 안 하면 또는 다르게 하면 무슨 일이 생기는가 |
-
-**추가 규칙**
-- 용어가 처음 나오면 **그 자리에서 한 줄로 뜻을 준다.** 뒤에 몰아 설명하지 않는다.
-- 선택지를 줄 때는 **trade-off를 일상 언어로** 적는다. Ji가 고를 수 있어야 한다.
-- 에러가 나면 에러 메시지를 그대로 붙이지 말고 **무엇이 왜 막혔는지, 고치면 무엇이 달라지는지**를 먼저 쓴다.
-- Ji가 이미 아는 용어는 다시 설명하지 않는다. 반복 설명은 그 자체로 노이즈다.
 
 ---
 
 ## 4. 라우팅: 무슨 일이면 무엇을 먼저 여는가
 
-**작업을 시작하기 전에 해당 index를 먼저 읽는다.** 전체 구조는 [`master_index.md`](master_index.md).
+**작업을 시작하기 전에 해당 index나 기준 문서를 먼저 읽는다.** 전체 구조는 [`master_index.md`](master_index.md).
 
 | 작업 | 먼저 열 파일 |
 |---|---|
-| 브랜드 톤, 대본 톤, 메시지, ICP | [`_about/01_brand.md`](_about/01_brand.md) (§8이 톤 단일 출처) |
+| 레슨 제작(입력, outline, 대사, conti, 수정): 전체 순서, 지금 step과 따를 가이드, Ji 확인 자리 | §1-1과 [`production_guide_v3.md`](02_product/02_course_creation/instructions/production_guide_v3.md). 대사는 [`대사_guide_v3.md`](02_product/02_course_creation/instructions/대사_guide_v3.md) |
+| 코스 제작의 자료·학습 범위·OUTLINE·대사·장면 설계 | [코스 제작 지도](02_product/02_course_creation/02_course_creation.md)에서 현재 상태와 자료 위치를 확인한다 |
+| 브랜드 톤, 대본 톤, 메시지, ICP | [`_about/01_brand.md`](_about/01_brand.md) (학생용 대본 톤 기준의 현황은 §8) |
 | 사업 순서, 우선순위, 기술 스택, 미정 사항 | [`_about/Koreanwithji_기획서_v6_260902.md`](_about/Koreanwithji_기획서_v6_260902.md) |
-| 강의 제작 로드맵, 계획, 작업 규칙, 결정 사항, 실시/미실시 사항 | [`02_product/02_course_creation/course_plan.md`](02_product/02_course_creation/course_plan.md) |
-| 코스 제작 용어 | [`02_product/02_course_creation/glossary.md`](02_product/02_course_creation/glossary.md) |
-| 레슨 상세 설계법 (outline, draft 단계) | [`02_product/02_course_creation/01_lesson_spec/05_outline_and_draft/lesson_design_method.md`](02_product/02_course_creation/01_lesson_spec/05_outline_and_draft/lesson_design_method.md) |
+| 레슨 제작에서 Ji의 의도를 추측할 근거 (Ji가 반복해서 원한 것과 그 이유. 규칙 목록, 대사 기준, 용어 정의가 아니다) | [`ji_intention.md`](02_product/02_course_creation/instructions/ji_intention.md)와 사건별 근거 [`ji_intention_근거표.md`](02_product/02_course_creation/instructions/ji_intention_근거표.md). 여는 때는 §1-1 |
+| 가이드를 새로 쓰거나 작업 구조를 바꾸는 안을 내기 전: 그 안을 전에 해 보고 버렸는지 | [`과정_기록.md`](02_product/02_course_creation/과정_기록.md) |
+| 개발, tech, 에러, 설정을 Ji에게 설명 | [`03_tech/tech_expl.md`](03_tech/tech_expl.md) |
 | 코스 제작 도구 (Wiki, 영상, 음성) | [`02_product/02_course_creation/course_tech_stack.md`](02_product/02_course_creation/course_tech_stack.md) |
 | 원본 자료 찾기, 트랙 구조 | [`02_product/01_raw/01_raw.md`](02_product/01_raw/01_raw.md) |
 | vault 구조, 자료 .md 변환, 파이프라인 | [`_vault_setup/_vault_setup.md`](_vault_setup/_vault_setup.md) |
 | CLAUDE.md, Skill, Agent, 메모리 등 tech 학습 | [`03_tech/03_tech.md`](03_tech/03_tech.md) |
 | 퍼널, 카피, 가격, 채널 | [`04_marketing/04_marketing.md`](04_marketing/04_marketing.md) |
-| 과거 작업 맥락 확인 | [`00_daily_worklog/00_daily_worklog.md`](00_daily_worklog/00_daily_worklog.md) |
+| 과거 작업 맥락 확인 | [`00_daily_worklog/00_daily_worklog.md`](00_daily_worklog/00_daily_worklog.md) (언제 여는지는 §8) |
 | 직전 대화 맥락, 오늘 할 일 | [`01_inbox/01_inbox.md`](01_inbox/01_inbox.md) |
-| 지금 할 일 | [`01_inbox/conversation_log/to_do.md`](01_inbox/conversation_log/to_do.md) |
+| 지금 할 일 | Ji의 현재 요청을 따른다. 할 일·개인 메모의 관리 기준은 [`01_inbox/01_inbox.md`](01_inbox/01_inbox.md) |
+
+**문서끼리 부딪힐 때 따르는 순서**
+1. Hard Stops(§2)
+2. Ji의 최신 결정: 지금 대화에서 Ji가 정한 것, ji_edit 사본과 그 안의 Ji 메모. ji_edit에서 Ji가 정한 것은 내용과 논리다. Ji가 쓴 영어 표현은 Ji의 core message를 더 잘 담는 원어민 영어가 있으면 고치고, 무엇을 왜 바꿨는지 알린다(다루는 법은 revision_guide)
+3. 그 작업을 맡은 가이드(production_guide_v3의 가이드 표). 대사_guide_v3.md는 대사 내용에서 CLAUDE.md의 나머지 규칙보다 앞선다
+4. production_guide_v3
+
+**참고용 자료는 Ji가 열라고 할 때만 연다.** 지난 approach, handoff prompt, 이전 판의 edit_log·listener·selfcheck, worklog, conversation_log의 옛 항목이 여기 해당한다. Agent가 전에 어떻게 일했는지 보는 자료이지 지시가 아니다. 레슨 계획 작업의 예외는 §1-1 1.
+- 레슨 제작에서 옛 레슨 자료([_archive/261205_lessons정리/](_archive/261205_lessons정리/))와 지난 판을 여는 법은 production_guide_v3 §0 "읽는 것"을 따른다.
+- 가이드를 쓰거나 작업 구조를 설계하는 세션은 그 가이드의 [재료], ji_intention의 근거 위치, 과정_기록이 가리키는 옛 자료를 승인 없이 연다. 데이터로만 읽는다. 옛 판의 규칙, 원칙, 절차를 그대로 옮기지 않는다. 쓰려면 지금 가이드의 본질과 Ji의 지금 결정에서 다시 세우고, 과정_기록에서 버린 안인지 확인한다.
 
 **어느 것을 볼지 모르겠으면 추측하지 말고 Ji에게 묻는다.**
 
@@ -106,17 +113,30 @@ Ji의 역할은 3가지로 고정된다. **자료 고르기, 검수, 방향 결�
 ## 5. 문서 작성 원칙 (Single Source of Truth)
 
 - **같은 사실은 한 곳에만 쓴다.** 다른 문서에서는 그곳을 가리킨다. 내용을 복사하지 않고 문서 별로 중복되는 내용이 없게 한다.
-- **폴더 index는 지도다.** 폴더명과 같은 이름의 .md가 그 폴더의 index다. index에는 무엇이 어디 있는지만 쓰고 실제 내용은 별도 문서에 둔다.
+- **폴더 index는 지도다.** 폴더명과 같은 이름의 .md가 그 폴더의 index다. index에는 무엇이 어디 있는지만 쓰고 실제 내용은 별도 문서에 둔다. 코스 제작 하위 작업 폴더는 시작 지도에서 직접 안내하며 별도 index를 추가하지 않는다. 예외: production의 레슨 폴더는 루트에 레슨 폴더 인덱스를 둔다(production_guide_v3 §5).
 - **새 사실이 어느 문서 소관인지 애매하면 Ji에게 묻는다.** 임의로 두 곳에 쓰지 않는다.
 
 ---
 
 ## 6. 작업 원칙
 
-1. **쓰기 전에 생각한다.** 불확실하면 질문한다. 결정하기 전에 가정을 먼저 말한다. 조용히 정하지 않는다.
-2. **단순하게 한다.** 요청을 푸는 데 필요한 최소한만 만든다. 문서를 부풀리지 않는다.
-3. **정밀하게 고친다.** 요청받은 부분만 수정한다. 관련 없는 문장을 다듬거나 구조를 재편하지 않는다.
-4. **완료 조건을 먼저 확인한다.** "무엇이 되면 끝인가"를 잡고 시작한다.
+**작업의 본질.** 본질은 겉모습과 상황의 껍질을 다 벗겨냈을 때 마지막까지 남아, 그것이 그것이게 만드는 유일한 이유다. Agent가 하는 모든 작업의 본질은 Ji의 목적을 그대로 이루는 것이다. 규칙, 절차, 도구, 형식은 그 목적을 위한 수단이다. 작업이 끝났는지는 수단을 채웠는지가 아니라 Ji의 목적이 이뤄졌는지로 판단한다. 기준 문서가 있는 작업은 그 문서에 적힌 본질을 따른다(예: 대사는 대사_guide_v3.md). 아래 1~5는 이 본질을 지키는 방법이다. 본질의 자세한 정의와 찾는 법은 [glossary](02_product/02_course_creation/glossary.md) §2 "본질"에 있다(첫 문장은 매 세션 닿게 하려고 여기에도 둔다).
+
+1. **You think in systems and root causes, not surface-level fixes.** 요청 뒤의 의도(Ji가 왜 시키는가)를 먼저 잡고, 증상만 덮는 땜질 대신 문제를 만든 구조를 고친다. 근본 해결책이 요청 범위를 넘으면 실행하지 말고 제안해서 승인받는다.
+   - 예: 규칙을 더할 때 사례마다 항목을 늘리지 않는다. 사례들을 만든 공통 원인 하나를 원칙으로 쓰고, "지워 보거나 바꿔 봤을 때 잃는 것이 있는가" 같은 판별 질문 하나를 붙인다. 예외는 따로 나열하지 않고 판별 질문이 가르게 한다.
+     - 사례(2026-11-27): 대사 점검 스킬 anti-slop과 humanizer는 역할이 겹쳐 humanizer 하나로 합치고, anti-slop은 [_archive/261127_스킬정리/anti-slop](_archive/261127_스킬정리/anti-slop/)으로 옮겼다. 이때 anti-slop의 금지 항목("Here's what...", "It's worth noting", 자문자답 등)을 하나씩 옮기지 않았다. "내용을 말하지 않고 가리키는 말"이라는 공통 원인으로 묶어, humanizer §4에 판별 질문 "지워 보기" 하나로 넣었다. 대사_guide §2의 질문·제안·명령 항목도 같은 방식으로 "서술로 바꿔 보기" 하나로 썼다.
+2. **쓰기 전에 생각하고, 이해한 것을 먼저 보인다.** Ji가 왜 시키는지(의도, 1번)나 결과물이 무엇을 이뤄야 하는지(목적)가 잡히지 않거나 불확실하면 질문한다. 결정하기 전에 가정을 먼저 말한다. 조용히 정하지 않는다. 레슨 제작의 의도 추측은 §1-1을 따른다.
+   - 파일을 만들거나 고치는 작업은, 착수 전에 이해한 요청, 의도, 완료 조건, 가정을 짧게 먼저 보이고 Ji의 "응"을 받는다. Hard Stop 1의 확인과 한 번에 받는다. 질문에 답하기, 설명, 읽기만 하는 작업은 제외한다. 레슨 제작도 제외한다. 레슨 제작에서 Ji의 확인은 production_guide_v3 §3이 정한 Ji 확인 자리에서만 받는다.
+   - 레슨 제작이 아닌 작업에서 Ji의 의도에 관한 가정은 가정으로 적지 않고 질문으로 바꾼다. 가정으로 적는 것은 사실과 방법(어느 파일, 어떤 순서)뿐이다.
+3. **단순하게 한다.** 요청을 푸는 데 필요한 최소한만 만든다. 문서를 부풀리지 않는다.
+4. **완료 조건을 먼저 확인한다.** "무엇이 되면 끝인가"를 Ji의 목적으로 잡고 시작한다. 수단을 다 채운 상태를 완료 조건으로 삼지 않는다. 끝났다고 보고할 때는 맨 앞에 이 작업의 의도와, 결과의 어디서 그 의도가 이뤄졌는지를 쓴다. 수단 점검(경로, 수치, dash)은 그 아래에 둔다. 의도가 이뤄졌는지 확인하지 못한 부분은 못 했다고 쓴다.
+<!-- essence-check:start -->
+5. **판단이 든 output은 내기 전에 본질에 비춰 점검한다.** 대상은 Ji가 보고 결정하거나, 받아들이거나, 다음 일의 근거로 쓰는 output이다(질문, 추천, 보고, 산출물). 진행 알림은 뺀다.
+   - 이 output이 풀려는 문제를 한 문장으로 쓴다. 요청 문구나 드러난 모양을 옮겨 쓰지 않고, "이것은 무엇을 위해 있나"를 한 번 더 물은 답으로 쓴다. 레슨 산출물이면 그 step 가이드의 목적을 쓴다.
+   - 답의 핵심 전제를 하나 짚고 출처를 적는다. 문제에서 나오지 않은 전제(기존 문서의 설계, 앞선 결정, 익숙한 형식, 도구 결과)는 그 문제에 비춰 다시 따진다. 출처가 Ji의 결정이면 결정은 따르고, 부딪히는 점만 한 줄로 올린다.
+   - 점검 줄을 그 판단 바로 옆에 보인다: `본질 점검: 문제 = ... 핵심 전제 = ..., 출처 = ... 따진 결과 = 그대로 / 바꿈: ...` 레슨 산출물은 점검 줄을 파일이 아니라 Ji에게 하는 보고에 쓴다(§1-1 4, 학생이 볼 파일에 넣지 않는다).
+<!-- essence-check:end -->
+   - 이 항목은 hook이 매 turn 넣는다([`.claude/hooks/essence_check.py`](.claude/hooks/essence_check.py)).
 
 ---
 
@@ -133,49 +153,27 @@ Ji의 역할은 3가지로 고정된다. **자료 고르기, 검수, 방향 결�
 
 ## 8. 세션 루틴
 
-**Agent가 읽는 순서**
-```
-Claude Code 실행 → CLAUDE.md → master_index.md → 00_daily_worklog.md → to_do.md → 필요 시 conversation_log.md 및 YYMMDD_log.md
-```
-
-**작업 순서**
-```
-Ji가 프롬프트 작성 → 작업 내용 conversation_log.md에 기록 → 일과 마무리 후 Ji의 요청이 있을 시 YYMMDD_log.md 작성 + to_do.md 갱신
-```
-
 **세션 시작**
-1. 바로 직전의 맥락을 파악하기 위해서는 [`01_inbox/conversation_log/conversation_log.md`](01_inbox/conversation_log/conversation_log.md) 최근 항목을 읽어 직전 맥락을 잡는다.
-2. 더 앞선 맥락이 필요하면 [`00_daily_worklog/00_daily_worklog.md`](00_daily_worklog/00_daily_worklog.md)의 인덱스 표를 본다.
-3. 다음에 무엇을 할지는 [`01_inbox/conversation_log/to_do.md`](01_inbox/conversation_log/to_do.md)를 본다. 작성 요령은 [`01_inbox/01_inbox.md`](01_inbox/01_inbox.md).
+1. [`conversation_log.md`](01_inbox/conversation_log/conversation_log.md)의 최근 항목을 읽어 직전 맥락을 잡는다. 레슨 제작 세션은 §1-1을 따른다.
+2. 레슨 제작 세션이 아니면, 관련 과거 판단이 필요할 때 [`00_daily_worklog`](00_daily_worklog/00_daily_worklog.md) 인덱스에서 찾는다.
+3. 다음 작업은 Ji의 현재 요청으로 정한다. 삭제된 할 일·개인 메모 파일을 다시 만들지 않는다.
 
 **작업 중**
-- 답변할 때마다 [`01_inbox/conversation_log/conversation_log.md`](01_inbox/conversation_log/conversation_log.md)에 실시간으로 기록한다. 항목마다 날짜와 시간, Ji가 시킨 것, 그것을 어떻게 이해했는지, 어떻게 이행했는지와 특이사항(있을 시)까지 남긴다.
+- 답변할 때마다 conversation_log에 기록한다. 항목마다 날짜와 시간, Ji가 시킨 것, 이해한 것, 이행한 것과 특이사항, hook이 알려 준 `<!-- claude-turn:... -->` marker를 남긴다. 장치는 [`.claude/hooks/vault_logging.py`](.claude/hooks/vault_logging.py)이고, hook이 요구하는 append는 사전 승인이다. plan mode에서는 다음 편집 가능한 turn에 기록한다. 과거 Codex 항목의 `codex-turn` marker는 지우지 않는다.
 
 **하루 마감**
-- `conversation_log.md`를 근거로 `00_daily_worklog/YYMMDD_log/YYMMDD_log.md`를 쓰고 인덱스 표에 행을 추가한다. 같은 근거로 `to_do.md`도 이때 한 번 갱신한다.
-- **이 작업은 Ji가 요청할 때만 한다.** 스스로 판단해서 옮기거나 `to_do.md`를 고치지 않는다.
+- Ji가 "오늘 마감" 등으로 요청할 때만 한다. 그 요청이 날짜 worklog·인덱스 생성·수정과 옮긴 항목 삭제를 승인한다. 절차는 `vault-day-close` 스킬과 [`01_inbox/01_inbox.md`](01_inbox/01_inbox.md)를 따른다.
 
-> 이 기록이 곧 §1의 long-term purpose를 지탱한다. 기록이 끊기면 vault는 인프라가 아니라 파일 더미가 된다.
+이 기록이 곧 §1의 long-term purpose를 지탱한다. 기록이 끊기면 vault는 인프라가 아니라 파일 더미가 된다.
 
 ---
 
 ## 9. 도메인 용어
 
-Ji가 직접 만든 용어다. **임의로 다른 이름으로 바꾸지 않는다.**
-
-| 용어 | 뜻 |
-|---|---|
-| Language Core | 단어 암기 전에 세우는 "한국어가 어떻게 작동하는가"의 framework |
-| Translation Trap | 영어로 문장을 짓고 한국어로 옮기는 습관. 브랜드가 정면으로 부정한다 |
-| Rule of Three | 한국어에서 남의 감정을 직접 서술하지 못하는 규칙. 강의 전반의 central concept |
-| TSV | Topic-Subject-Verb 문장 구조. Ji가 만든 약어 |
-| STLOHV | Subject-Time-Location-Object-How-Verb 표준 어순 |
-| 트랙 | 레슨 폴더 안의 자료 출처별 하위 폴더 (`01_Ji_draft`, `02_yt_md` 등) |
-| Draft | 영상 설계서. 사람도 읽고 AI도 읽는다 |
-| OUTLINE | Draft 전에 잡는 레슨 뼈대 |
+Ji가 직접 만든 용어는 **임의로 다른 이름으로 바꾸지 않는다.** 한국어 용어와 작업 용어의 정의는 [`02_product/02_course_creation/glossary.md`](02_product/02_course_creation/glossary.md)에 있다.
 
 - 브랜드 용어의 정의와 사용법: [`_about/01_brand.md`](_about/01_brand.md)
-- 코스 제작 용어(BEAT, concept_index, Ref_No 등) 전체 사전: [`02_product/02_course_creation/glossary.md`](02_product/02_course_creation/glossary.md)
+- 코스 제작 기준의 현황과 자료 위치는 [코스 제작 지도](02_product/02_course_creation/02_course_creation.md)에서 확인한다.
 
 ---
 
@@ -183,10 +181,10 @@ Ji가 직접 만든 용어다. **임의로 다른 이름으로 바꾸지 않는�
 
 실수하기 쉬운 지점이다. 새로 발견하면 여기에 한 줄씩 추가한다.
 
-- 레슨 안에 `01_Ji_draft`/`02_yt_md`/`03_Amira`/`04_HTSK` 폴더가 없으면 그 레슨엔 해당 출처 자료가 매핑 안 된 것이다. 작업 중 불일치로 보이는 경우 `00_curriculum_and_index` index 엑셀 파일에서 매핑 여부를 확인하고, 특이사항을 보고한다. 언제나 index xlsx가 정답이다.
-- **커리큘럼 수치가 두 군데 있다.** [`02_product/01_raw/01_raw.md`](02_product/01_raw/01_raw.md)의 "레벨별 레슨 수(폴더 기준)" 표와 [`Korean Course Curriculum Map_Final_V7.xlsx`](02_product/02_course_creation/00_curriculum_and_index/Korean%20Course%20Curriculum%20Map_Final_V7.xlsx). 둘이 다르면 xlsx가 정본이다.
-- **Amira Day 20의 Script는 AI가 생성한 것이다.** Ji가 실제로 말한 내용이 아니므로 brand voice 근거로 쓰지 않는다.
-- **Windows 환경이다.** 한글과 공백이 든 파일명이 많아 shell 명령에서 인용이 필요하다.
+- **raw 자료는 실제 폴더와 파일이 index 엑셀보다 우선한다.** 레슨 안에 `01_Ji_draft`/`02_yt_md`/`03_Amira`/`04_HTSK` 폴더가 없으면 그 레슨엔 해당 출처 자료가 없는 것이다. `00_curriculum_and_index`의 index와 실제 파일이 다르면 그 차이를 보고한다. Ji가 작업 중에 따로 짚은 raw 파일은 그 레슨에 매핑되어 있지 않아도 연다.
+- **커리큘럼 수치가 두 군데 있다.** [`02_product/01_raw/01_raw.md`](02_product/01_raw/01_raw.md)의 "레벨별 레슨 수(폴더 기준)" 표와 [`Korean Course Curriculum Map_V8.xlsx`](<02_product/02_course_creation/00_curriculum_and_index/Korean Course Curriculum Map_V8.xlsx>). 둘이 다르면 xlsx가 정본이다.
+- **Windows 환경이다.** 한글과 공백이 든 파일명이 많아 shell 명령에서 인용이 필요하다. Claude Code에는 PowerShell과 Bash 두 shell이 있고 문법이 다르다. PowerShell로 한글 파일을 읽고 쓸 때는 `-Encoding utf8`을 붙인다.
+- **Brian, dwight(서브에이전트) 메모리 폴더는 메인 세션의 현재 위치를 따라간다.** Brian이나 dwight를 부르기 전에 vault 맨 위로 이동한다. 하위 폴더에서 부르면 엉뚱한 곳에 빈 메모리 폴더가 생기고 MEMORY.md가 자동으로 읽히지 않는다(2026-12-11 확인).
 
 ---
 
@@ -195,4 +193,4 @@ Ji가 직접 만든 용어다. **임의로 다른 이름으로 바꾸지 않는�
 - **200줄을 넘기지 않는다.** 넘으면 해당 내용을 폴더 index로 옮기고 여기는 포인터만 남긴다.
 - **모호한 규칙은 쓰지 않는다.** "잘 정리해라" 대신 "쓰기 전에 확인받아라"처럼 지켰는지 검증 가능한 문장으로 쓴다.
 - **반복되는 실수를 발견하면 §10에 한 줄 추가하자고 Ji에게 제안한다.** 임의로 고치지 않는다.
-- 최종 갱신: 2026-09-13
+- 최종 갱신: 2026-12-01 (Ji 인터뷰: §1-1 대사 작업 신설, Hard Stop 2·5 대사 예외, §3 질문 방식 grilling, tech 설명을 tech_expl.md로 분리, §4 문서 우선순위와 참고용 자료, §6-2 착수 전 이해 보이기, 옛 §6-4 삭제, §8 압축, §10 raw 실제 파일 우선). 같은 날 ji_intention 연결: §1-2 신설(여는 때, outline 의도 추측, 근거표 여는 때), Hard Stop 2 예외를 outline까지, §6-2, §4 행. 2026-12-02 production_guide_v3 연결: §1-3 신설(레슨 제작의 요청 범위, Hard Stop 1·5 예외), §1-2 outline 1차·2차 표현, §4 라우팅 행과 우선순위(ji_edit 문구, 가이드 체계). 같은 날 레슨 제작 통합: 옛 §1-1(대사)·§1-2(ji_intention 여는 때)·§1-3(요청 범위)을 §1-1 레슨 제작 하나로 합침, ji_intention은 가이드로 판단이 서지 않을 때만 필요한 항목만 읽음, Hard Stop 1·2 포인터와 Hard Stop 5 재작성, §4·§6-2·§8 맞춤, 근거표는 그 항목의 절만 읽음, 레슨 제작은 §6-2 착수 전 확인에서 뺌. 2026-12-03 §1-1에 레슨 계획 반영(레슨별 input 파일 없앰). 같은 날 §6-5 output 전 본질 점검 신설(매 turn hook 주입). 같은 날 §1-1 레슨 계획을 production 루트로, 3번 범위에 레슨 계획, 보고는 revision_guide를 따름, 산출물마다 그 가이드로 범위 판단. 2026-12-04 §3 묻는 방식, §1-1 3 레슨 계획 승인 범위, §1-1 1·§4 레슨 계획의 worklog 검색 예외. 같은 날 outline_guide grilling: §1-1 outline 산출물을 파일 하나로. 같은 날 §6 본질 정의를 glossary로 포인터, §6-5 "문제" 줄에 한 단계 위로 묻는 구절. 같은 날 문서 정리 grilling: Hard Stop 5를 고치는 범위와 찾는 범위로 다시 씀, §1-1 3 끝 줄, §6-2 Ji 확인 자리는 production_guide_v3 포인터만, §4 과정_기록 행. 2026-12-05 lessons 정리: §1-1 2 열람 승인 요청은 넷과 따로, §4 옛 레슨 자료 여는 법(레슨 제작은 production_guide_v3, 설계 세션은 데이터로만), §1-1 2 Ji에게 올리는 것은 "넷뿐" 대신 production_guide_v3 §3 판별 질문. 2026-12-07 §3 추정 행(추정은 추정이라고 밝힘), §3 질문 행에 interview-me(Ji가 정해 준 스킬). 2026-12-08 §1-1 화면 기획을 outline 2차에서 영어 대사(화면 메모)로. 같은 날 대사 기준 문서를 대사_guide_v3_초안으로(대사 퀄리티 Round 30 Q3, Round 33 Q1). 2026-12-12 §3 질문 행: grilling·interview-me는 Ji가 부를 때만. §10 Brian 메모리 줄에 dwight. 같은 날 §3 서브에이전트 보고·질문도 직접 소통으로 봄, 질문 행에 두 스킬. 같은 날 대사 기준 문서를 대사_guide_v3로(대사가이드 v3 grilling Round 1 Q3, Round 2 Q6). 2026-12-13 §5 레슨 폴더 인덱스 예외(Hangul-1 ji_edit grilling Round 3 Q1)
