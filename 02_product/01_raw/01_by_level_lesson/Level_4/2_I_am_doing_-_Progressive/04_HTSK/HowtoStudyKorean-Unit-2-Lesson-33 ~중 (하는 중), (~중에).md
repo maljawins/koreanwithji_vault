@@ -1,6 +1,9 @@
 ---
 Ref_No: "HTSK-4-2-2"
 ---
+
+Ji 메모: "~는 중" 관련 내용만 발췌한다. 
+
 Lesson 33: ~중 (하는 중), (~중에)
 
 Introduction

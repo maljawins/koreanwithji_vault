@@ -12,6 +12,8 @@ Ref_No: "YT-9-7-6"
 
 ---
 
+Ji 메모: "기만 하다" "기만 하면" 관련 내용만 발췌한다.
+
 ## Teaching Points
 
 ### Overview

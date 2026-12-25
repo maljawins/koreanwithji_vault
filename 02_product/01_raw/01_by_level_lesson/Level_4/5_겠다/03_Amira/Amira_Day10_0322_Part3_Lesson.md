@@ -18,7 +18,7 @@ Ref_No: "Amira-4-5-6"
 
 ## Lesson Overview
 
-This recording concludes the Day 10 lesson on Korean future tense and the versatile suffix `겠다`. Picking up from the previous part, Ji finishes explaining the use of `겠다` in questions, specifically focusing on rhetorical questions and formal inquiries. The lesson then transitions into a "special case" study of the verbs `알다` (to know) and `모르다` (to not know), illustrating how the addition of `겟` shifts the meaning from a binary "yes/no" state to a more thoughtful, polite, or nuanced expression of understanding.
+This recording concludes the Day 10 lesson on Korean future tense and the versatile suffix `겠다`. Picking up from the previous part, Ji finishes explaining the use of `겠다` in questions, specifically focusing on rhetorical questions and formal inquiries. The lesson then transitions into a "special case" study of the verbs `알다` (to know) and `모르다` (to not know), illustrating how the addition of `겠` shifts the meaning from a binary "yes/no" state to a more thoughtful, polite, or nuanced expression of understanding.
 
 Ji’s teaching style continues to be highly contextual. He uses relatable scenarios—such as a mother looking for a lost daughter or a friend asking about a blind date—to demonstrate why `모르겠어요` is often preferred over the blunt `몰라요`. Amira remains engaged, acknowledging that while the concepts are new and somewhat ambiguous compared to English, Ji’s examples make the distinctions clear. The session ends with a comprehensive assignment designed to help Amira apply these nuanced future and intentional endings in her own speech.
 
@@ -34,7 +34,7 @@ Ji explains two primary ways `겠다` functions in questions:
     *   **제가 그 돈을 왜 받겠습니까?** / Why would I receive that money?
 
 ### 2. Special Case: `알다` vs. `알겠어요`
-Ji introduces the concept that adding `겟` implies the speaker has "thought about" whether they know or not.
+Ji introduces the concept that adding `겠` implies the speaker has "thought about" whether they know or not.
 *   **알아요 (I certainly know):** Used for binary facts or established skills.
     *   **이 가수를 알아요?** / Do you know this singer?
     *   **기타를 칠 줄 알아요.** / I know how to play the guitar.
@@ -57,8 +57,8 @@ Ji highlights a subtle difference when talking about a third person:
 ## Lesson Flow
 
 *   **Rhetorical Questions with `겠다`:** Ji starts by explaining how `겠다` functions like "would" in English rhetorical questions. He gives the example of someone sleeping at 3 AM and the other person asking, "Would he answer the phone?" (`전화를 받겠어?`).
-*   **Honorifics Review:** Ji revisits the "tree" metaphor to show the placement of `-(으)시-` before `겟`. He uses the example `괜찮으시겠어요?` to show how to ask if someone will be okay in a respectful way.
-*   **The "Thoughtfulness" of `겟`:** Ji introduces the special cases of `알다` and `모르다`. He explains that `겟` adds an element of "thinking before replying." Amira listens as Ji explains that `알겠어요` is for new concepts, while `알아요` is for things you already knew.
+*   **Honorifics Review:** Ji revisits the "tree" metaphor to show the placement of `-(으)시-` before `겠`. He uses the example `괜찮으시겠어요?` to show how to ask if someone will be okay in a respectful way.
+*   **The "Thoughtfulness" of `겠`:** Ji introduces the special cases of `알다` and `모르다`. He explains that `겠` adds an element of "thinking before replying." Amira listens as Ji explains that `알겠어요` is for new concepts, while `알아요` is for things you already knew.
 *   **Politeness and `모르겠어요`:** Ji emphasizes that `몰라요` can be rude. He uses a scenario of a mother looking for her daughter. If a stranger says `몰라요`, it sounds dismissive. `모르겠어요` sounds like "I'm sorry, I don't think I've seen her." Amira agrees, noting the importance of the "feeling" behind the words.
 *   **Contextual Examples:** Ji provides a scenario about a blind date (`소개팅`). Even if the student hated the date, saying `잘 모르겠어요` (I'm not sure) is the polite way to respond to the friend who set it up.
 *   **Wrap-up and Assignment:** Ji summarizes that Korean is a contextual language. He assigns Amira to write 10 sentences for each future tense (`ㄹ 거다`, `ㄹ게요`, `ㄹ래요`) and 20 sentences using `겠다` across its various uses. He also encourages her to use a podcast to find and break down natural sentences.
@@ -74,15 +74,15 @@ Ji highlights a subtle difference when talking about a third person:
 
 > **Note:** Transcript reconstructed from this Zoom recording via local Whisper (large-v3) with VAD; speakers separated by context. May contain minor recognition or attribution errors.
 
-**Ji:** `겟` in this sense could sound a bit similar to "would" in English. For example, A says "진호가 전화를 안 받아." 진호 does not receive a phone. Meaning, he's not answering his phone call. And B goes "걔 새벽..." 새벽 means morning, before sunrise when it's still dark. "새벽 3시에 잤어." He slept at 3 o'clock in the morning. "전화를 받겠어?" 받다 means to receive or to pick up in this sense. Would he answer the call? Right? Or as in "why would he answer?" He slept so late. Last night, he would not answer your call. 받겠어? It's a rhetorical question. So it can be used to ask a rhetorical question and to be formal.
+**Ji:** `겠` in this sense could sound a bit similar to "would" in English. For example, A says "진호가 전화를 안 받아." 진호 does not receive a phone. Meaning, he's not answering his phone call. And B goes "걔 새벽..." 새벽 means morning, before sunrise when it's still dark. "새벽 3시에 잤어." He slept at 3 o'clock in the morning. "전화를 받겠어?" 받다 means to receive or to pick up in this sense. Would he answer the call? Right? Or as in "why would he answer?" He slept so late. Last night, he would not answer your call. 받겠어? It's a rhetorical question. So it can be used to ask a rhetorical question and to be formal.
 
-**Ji:** Okay, let's look at some another example using honorific, right? Again, `으시` is used here after the stem. `으시` and then `겟`. 괜찮? 괜찮아? 괜찮으시겠어요? 저는 집에 혼자 갈게요. I will go. 갈게요. Remember, `-(을)ㄹ게요` form. I can go or I will. 갈게요. As a promise, not intention. A could say 갈래요. But 갈게요 would sound just more polite and more respectful. 갈게요. 저는 집에 혼자. 혼자 means alone or by myself, by oneself. I will go home alone. 날씨가 추워요. It's cold. 괜찮으시겠어요? Are you going to be okay? Are you sure you're going to be okay? 괜찮으시겠어요?
+**Ji:** Okay, let's look at some another example using honorific, right? Again, `으시` is used here after the stem. `으시` and then `겠`. 괜찮? 괜찮아? 괜찮으시겠어요? 저는 집에 혼자 갈게요. I will go. 갈게요. Remember, `-(을)ㄹ게요` form. I can go or I will. 갈게요. As a promise, not intention. A could say 갈래요. But 갈게요 would sound just more polite and more respectful. 갈게요. 저는 집에 혼자. 혼자 means alone or by myself, by oneself. I will go home alone. 날씨가 추워요. It's cold. 괜찮으시겠어요? Are you going to be okay? Are you sure you're going to be okay? 괜찮으시겠어요?
 
 **Ji:** Okay, so I've summarized all these uses of `겠다` in these two slides here. With example sentences and which subjects you could use and the purpose of this `겠다` ending. A declarative sentence could be used like this. And with an inquisitive sentence could be used like this to confirm politely or to ask a question, rhetorical question. Any question on `겠다` so far?
 
 **Amira:** Not really.
 
-**Ji:** Okay. Now there is one more use with `겠다`. This is like a special location that applies to these two verbs. 알다 to know and 모르다 to not know. And, you know, there are things that you know for sure. But other things you sort of have to think about whether you know it or not, right? And so for things that you know you know or you don't know, you don't need to use `겟`. But if you have to think about it before answering or responding, you would have to use `겟` here. So they sound in English: 알아요, which doesn't have `겟`, "I certainly know." 알겠어요, "I think I know." Sort of like "I got it" or "I understand" in English. 몰라요, "I certainly don't know." I don't know. Just like straightforward "I don't know," right? But 모르겠어요 is "I don't think I know. I'm not sure."
+**Ji:** Okay. Now there is one more use with `겠다`. This is like a special location that applies to these two verbs. 알다 to know and 모르다 to not know. And, you know, there are things that you know for sure. But other things you sort of have to think about whether you know it or not, right? And so for things that you know you know or you don't know, you don't need to use `겠`. But if you have to think about it before answering or responding, you would have to use `겠` here. So they sound in English: 알아요, which doesn't have `겠`, "I certainly know." 알겠어요, "I think I know." Sort of like "I got it" or "I understand" in English. 몰라요, "I certainly don't know." I don't know. Just like straightforward "I don't know," right? But 모르겠어요 is "I don't think I know. I'm not sure."
 
 **Ji:** Let me show you what I mean. Let's first look at 알다 to know, right? 알아요 is useful for things that you know for sure. So "이 가수를 알아요?" 가수 means singer. Do you know this singer? It's a simple question, right? You either know this singer or not, right? It's a binary concept, right? "기타를 칠 줄 알아요." This is another grammar point which we haven't covered yet but it means "how to." 칠 줄 알아요. Do you know how to play the guitar? 기타를 칠 줄 알아요. Again, binary. Simple question. So if you knew it, if you knew the singer or if you knew how to play the guitar, you would answer "네, 알아요." Without the `게`.
 
@@ -104,7 +104,7 @@ Ji highlights a subtle difference when talking about a third person:
 
 **Ji:** And so, saying 모르겠어요 would be more appropriate here. Sort of like, "oh, no, I'm sorry. I'm sorry that you lost her. I don't think I've seen her, though." Is the feeling you get. Does that make sense to you?
 
-**Amira:** It does, yeah. You just have to feel it. Like, you know, because `겟` is a concept that doesn't exist in English.
+**Amira:** It does, yeah. You just have to feel it. Like, you know, because `겠` is a concept that doesn't exist in English.
 
 **Ji:** Okay. And next example here. A little bit of context, right? A little bit of story type. Now, Sarah arranged a blind date. 소개팅 means blind date. Blind date for Kim. You know, she set someone up with her. And she wants to know if she, if Kim, likes the guy or not. And asks. "소개팅 어땠어?" 어떠하다? 어떠하다 is a descriptive verb to be certain way. Which is where 어떻게, "how," comes from. We're going to learn about this later. "마음에 들었어?" 마음에 들다. Literally, it means to enter one's heart. 마음 means heart, mind. But it's an idiom. So, means to casually like something. 마음에 들다. 마음에 들었어. How was the date? Did you like him? And Kim didn't like the guy. She didn't like the guy. She somehow, like, you know, the date wasn't great. She didn't like it. She didn't like the guy. And she goes "잘 모르겠어요." Even though she is sure that she didn't like the guy. She's just being polite because Sarah set her up with him. She's being more respectful here. Okay?
 

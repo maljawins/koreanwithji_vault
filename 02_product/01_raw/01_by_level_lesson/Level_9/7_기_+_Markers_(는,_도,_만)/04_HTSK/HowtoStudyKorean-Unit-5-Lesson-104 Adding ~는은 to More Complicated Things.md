@@ -1,6 +1,9 @@
 ---
 Ref_No: "HTSK-9-7-2"
 ---
+
+Ji 메모: Topic marker "~는/은"이 어떤 뉘앙스를 갖는지에 이어 "~기는" 관련 내용을 중점적으로 발췌한다.
+
 Lesson 104: Adding ~는/은 to More Complicated Things
 
 Introduction

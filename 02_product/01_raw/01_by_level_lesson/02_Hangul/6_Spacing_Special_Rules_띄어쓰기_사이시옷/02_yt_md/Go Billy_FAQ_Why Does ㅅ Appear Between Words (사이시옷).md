@@ -87,3 +87,23 @@ So then you might be wondering, well Billy, how can I use this? I want to make m
 Let's say you take the Korean word 새 for bird and combine it with 집 for house. So you want to say 새집, right? You want to say a birdhouse. Well there already is the Korean word 새집, birdhouse. And if you were to try to say 샛집, that would be very unnatural because that does not exist. So if this only happened when it happened, and it's not something that, unfortunately, we can just add ourselves to make new compound words. But it is useful to be aware so that at least you can know where they came from and how to correctly pronounce them.
 
 So again, use this knowledge to help yourself to break apart words that you see that have this, but don't try to use this to create new words on your own because they will be incorrect as in both of these cases. So where have you seen this letter before? Are there any interesting words that you know that use it? Let me know in the comments. Thanks for watching and I will see you guys again next time. 그럼 다음에 또 봐!
+
+
+---
+### Ji가 별도로 복사해 옴. (출처: Ref_No: "YT-1-6-2" # Go Billy | Possessive Marker 의 | Live Class Abridged)
+
+### Intermediate Concept: 사이시옷 (The Between S)
+
+The instructor introduces the 사이시옷, which is the letter `ㅅ` (siot) placed at the bottom of a syllable in the middle of certain compound words. He describes this as a "squished version of 의." This occurs when two words are combined into a single new word that is recognized in the dictionary. 
+
+There are specific rules for when this `ㅅ` appears:
+1. The first word must end in a vowel.
+2. At least one of the words must be native Korean (not Sino-Korean).
+3. The first consonant of the second word often becomes a double consonant in pronunciation.
+
+Examples shown include:
+- `김치` + `국` (stew) becomes `김칫국` (kimchi stew), pronounced "kim-chit-kkuk."
+- `차` (tea) + `집` (house) becomes `찻집` (teahouse), pronounced "chat-tchit."
+- `고추` (pepper) + `가루` (powder) becomes `고춧가루` (red pepper flakes), pronounced "go-chut-kka-ru."
+
+Even if the `ㅅ` is not written (because the first word ends in a consonant), the doubling of the following consonant still happens, as in `물고기` (fish), which is pronounced "mul-kko-gi."

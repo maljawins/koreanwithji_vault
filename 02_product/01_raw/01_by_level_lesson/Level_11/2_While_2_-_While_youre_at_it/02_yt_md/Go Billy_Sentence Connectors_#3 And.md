@@ -12,6 +12,9 @@ Ref_No: "YT-11-2-3"
 
 ---
 
+Ji 메모: "겸 and 겸사겸사" 관련 내용 발췌
+
+
 ## Teaching Points
 
 ### Overview

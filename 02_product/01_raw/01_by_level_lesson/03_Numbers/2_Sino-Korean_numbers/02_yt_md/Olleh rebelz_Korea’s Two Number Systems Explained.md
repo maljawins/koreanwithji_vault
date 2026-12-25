@@ -45,7 +45,7 @@ Negative numbers are expressed by placing the word `마이너스` (minus) before
 ---
 
 ### Native Korean Numbers (Cardinal System)
-The second system is the Native Korean or "pure" Korean system, used primarily for counting (cardinal numbers). These sound entirely different from the Sino-Korean set: 1 is `하나`, 2 is `둘`, 3 is `셋`, 4 is `넷`, 5 is `다섯`, 6 is `여섯`, 7 is `일곱`, 8 is `여덟`, 9 is `아홉`, and 10 is `열`. Unlike the Sino-Korean system, the multiples of ten in this system have unique names that must be memorized: 20 is `스물`, 30 is `서른`, 40 is `마흔`, 50 is `신`, 60 is `예순`, 70 is `이른`, 80 is `여든`, and 90 is `아흔`.
+The second system is the Native Korean or "pure" Korean system, used primarily for counting (cardinal numbers). These sound entirely different from the Sino-Korean set: 1 is `하나`, 2 is `둘`, 3 is `셋`, 4 is `넷`, 5 is `다섯`, 6 is `여섯`, 7 is `일곱`, 8 is `여덟`, 9 is `아홉`, and 10 is `열`. Unlike the Sino-Korean system, the multiples of ten in this system have unique names that must be memorized: 20 is `스물`, 30 is `서른`, 40 is `마흔`, 50 is `쉰`, 60 is `예순`, 70 is `일흔`, 80 is `여든`, and 90 is `아흔`.
 
 This system generally only goes up to 99. For 100 and above, Koreans typically switch to the Sino-Korean system. The most common everyday use for Native Korean numbers is stating one's age. For example, a 20-year-old would say they are `스물` years old.
 

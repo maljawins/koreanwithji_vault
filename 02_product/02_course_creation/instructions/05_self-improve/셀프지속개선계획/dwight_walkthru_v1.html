@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dwight walkthrough v1: 지시서 첨삭</title>
+<style>
+  :root {
+    --ink: #1f2430; --muted: #6b7280; --line: #d9dde5; --bg: #f6f7f9; --card: #ffffff;
+    --ok: #2f855a; --ok-bg: #e8f5ee;
+    --red: #c53030; --red-bg: #fdecec;
+    --mid: #c05621; --mid-bg: #fdf0e6;
+    --gray: #4a5568; --gray-bg: #edf0f4;
+    --blue: #2b6cb0; --blue-bg: #e8f0fa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+         line-height: 1.6; font-size: 15px; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 32px 24px 64px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  h3 { font-size: 15px; margin: 22px 0 8px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  code { font-family: Consolas, "D2Coding", monospace; font-size: 12.5px; background: #eef0f4; padding: 1px 5px; border-radius: 4px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .verdict { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+  .verdict .card { border-left: 5px solid var(--line); }
+  .verdict b { display: block; margin-bottom: 4px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; align-items: center; font-size: 13px; }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+  .t-keep { background: var(--ok-bg); color: var(--ok); }
+  .t-dup { background: var(--gray-bg); color: var(--gray); }
+  .t-conf { background: var(--red-bg); color: var(--red); }
+  .t-add { background: var(--blue-bg); color: var(--blue); }
+  del { color: #9aa1ad; text-decoration: line-through; text-decoration-color: #c53030; }
+  ins { text-decoration: none; background: #e3f6e9; color: #1d6b40; padding: 0 3px; border-radius: 3px; font-weight: 600; }
+  .map { overflow-x: auto; }
+  .map svg { display: block; min-width: 900px; width: 100%; height: auto; }
+  .map text { font-family: inherit; }
+  .doc { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .blk { display: grid; grid-template-columns: 150px 1fr; border-bottom: 1px solid var(--line); }
+  .blk:last-child { border-bottom: none; }
+  .blk .lab { background: #f0f2f6; padding: 12px; font-size: 13px; font-weight: 700; color: var(--muted); }
+  .blk .body { padding: 10px 14px; }
+  .line { margin: 4px 0; font-size: 14px; }
+  .conf { margin: 8px 0; padding: 8px 10px; background: var(--red-bg); border-radius: 6px; font-size: 13.5px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f0f2f6; font-size: 12.5px; color: var(--muted); }
+  tr:last-child td { border-bottom: none; }
+  td.k { font-weight: 800; width: 44px; color: var(--red); }
+  pre.tpl { background: #1f2430; color: #e6e9ef; padding: 16px 18px; border-radius: 10px; white-space: pre-wrap; font-family: Consolas, "D2Coding", monospace; font-size: 13px; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .opts .card b { display: block; margin-bottom: 6px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 12.5px; }
+  @media (max-width: 760px) { .verdict, .opts { grid-template-columns: 1fr; } .blk { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/dwight/for_dwight/261212_Hangul-1_v2_dwight_02_대사_지시서.md</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/지시서/261212_Hangul-1_v2_dwight_02_대사_지시서.md</code></td></tr><tr><td><code>01_inbox/dwight_walkthru_v1.md</code></td><td><code>02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/dwight_walkthru_v1.md</code></td></tr></table></div>
+
+<div class="wrap">
+
+<h1>dwight walkthrough v1: 개편 뒤 dwight가 지시서를 받았을 때</h1>
+<div class="sub">2026-12-12 메인 세션. 원본은 <code>01_inbox/dwight_walkthru_v1.md</code>. 실제 지시서는 Hangul-1 원본 데이터라 고치지 않았고, 첨삭은 이 문서 안에서만 했다. 가정: Ji가 지금 지시서(Hangul-1)를 주며 dwight를 부르고, dwight는 개편 뒤 파일(정의, MEMORY, dwight_guide)을 들고 있다.</div>
+
+<div class="verdict">
+  <div class="card" style="border-left-color:var(--gray)"><b>대부분은 중복</b>지시서 §1, §3, §4, §5 거의 전부가 dwight_guide와 같은 말이다. 다른 말은 아니다.</div>
+  <div class="card" style="border-left-color:var(--red)"><b>진짜 충돌 넷</b>C1 무엇이 지시인가, C2 "이것만 연다", C3 쓰기 전 질문 자리, C4 보고 "연 것"의 경계.</div>
+  <div class="card" style="border-left-color:var(--mid)"><b>C3는 메인이 만든 것</b>지시서의 "이번에는"을 guide가 늘 그런 것처럼 옮겨 production_guide §3과 부딪힌다. 질문 2와 상관없이 되돌릴 일.</div>
+</div>
+
+<div class="legend">
+  <span class="tag t-keep">유지</span> 레슨 고유라 지시서에 남음
+  <span class="tag t-dup">중복</span> guide에 같은 말
+  <span class="tag t-conf">충돌</span> 둘이 다른 말
+  <span class="tag t-add">더함</span> guide에만 있음
+  &nbsp; <del>지울 말</del> <ins>넣을 말</ins>
+</div>
+
+<h2>1. dwight가 읽는 길</h2>
+<div class="card map">
+<svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="dwight 읽는 순서">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a93a3"/></marker>
+  </defs>
+  <g fill="none" stroke="#8a93a3" stroke-width="1.6">
+    <path d="M170,150 L218,150" marker-end="url(#a)"/>
+    <path d="M370,150 L418,150" marker-end="url(#a)"/>
+    <path d="M590,150 L638,150" marker-end="url(#a)"/>
+  </g>
+  <path d="M505,95 C505,40 725,40 725,95" fill="none" stroke="#c53030" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="615" y="36" text-anchor="middle" font-size="12" fill="#c53030" font-weight="700">C1 C2 C3 C4 부딪힘</text>
+  <path d="M505,205 C505,260 725,260 725,205" fill="none" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <text x="615" y="278" text-anchor="middle" font-size="12" fill="#4a5568">대부분 같은 말(중복)</text>
+
+  <g font-size="13">
+    <rect x="20" y="120" width="150" height="60" rx="8" fill="#e8f0fa" stroke="#2b6cb0" stroke-width="1.5"/>
+    <text x="95" y="144" text-anchor="middle" font-weight="700">dwight 정의</text>
+    <text x="95" y="163" text-anchor="middle" font-size="11" fill="#6b7280">자동으로 실림</text>
+
+    <rect x="220" y="120" width="150" height="60" rx="8" fill="#ffffff" stroke="#8a93a3" stroke-width="1.5"/>
+    <text x="295" y="144" text-anchor="middle" font-weight="700">1. MEMORY</text>
+    <text x="295" y="163" text-anchor="middle" font-size="11" fill="#6b7280">상태, 배운 것</text>
+
+    <rect x="420" y="95" width="170" height="110" rx="10" fill="#e8f5ee" stroke="#2f855a" stroke-width="2.5"/>
+    <text x="505" y="130" text-anchor="middle" font-weight="800">2. dwight_guide</text>
+    <text x="505" y="150" text-anchor="middle" font-size="11" fill="#2f855a">어느 레슨이든 같은 것</text>
+    <text x="505" y="168" text-anchor="middle" font-size="11" fill="#2f855a">맥락, 읽는 법, 쓰는 모양,</text>
+    <text x="505" y="184" text-anchor="middle" font-size="11" fill="#2f855a">보고 틀, 열지 않는 것</text>
+
+    <rect x="640" y="95" width="170" height="110" rx="10" fill="#fdf0e6" stroke="#c05621" stroke-width="2"/>
+    <text x="725" y="130" text-anchor="middle" font-weight="800">3. 지시서</text>
+    <text x="725" y="150" text-anchor="middle" font-size="11" fill="#c05621">Hangul-1 (옛 틀)</text>
+    <text x="725" y="168" text-anchor="middle" font-size="11" fill="#c05621">레슨 입력 + 공통 부분까지</text>
+    <text x="725" y="184" text-anchor="middle" font-size="11" fill="#c05621">다 담고 있음</text>
+  </g>
+</svg>
+</div>
+
+<h2>2. 지금 지시서 첨삭</h2>
+<div class="doc">
+  <div class="blk"><div class="lab">머리</div><div class="body">
+    <div class="line"><span class="tag t-keep">유지</span> 쓴 사람: Brian, 2026-12-12 … 고친 곳 목록</div>
+    <div class="line"><span class="tag t-conf">C1</span> <del>이 지시서가 이번 작업의 지시다.</del> <ins>이 레슨의 입력과 이 레슨에만 걸리는 지시다. 어느 레슨이든 같은 것은 dwight_guide에 있다.</ins></div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>파일 경로는 모두 vault 맨 위 기준이다.</del></div>
+  </div></div>
+
+  <div class="blk"><div class="lab">§0 할 일</div><div class="body">
+    <div class="line"><span class="tag t-keep">유지</span> Hangul-1 Introduction to Hangul 영어 대사(화면 메모 포함)를 레슨 전체 한 번에</div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>대사마다 의도와 배경 HTML 주석</del> · <del>§5 모양으로 보고</del> <ins>보고는 dwight_guide §5</ins></div>
+  </div></div>
+
+  <div class="blk"><div class="lab">§1 큰 그림과 네 자리</div><div class="body">
+    <div class="line"><span class="tag t-dup">중복</span> <del>CLAUDE.md §1, §1-1, §6 / production_guide_v3 §0, §1, §3, §2 step 3 / 계획서 §0~§2 / 네 자리: Brian이 네 판을 검토하고 고쳐 … 가장 좋은 판을 낸다</del> (guide §1, §2)</div>
+  </div></div>
+
+  <div class="blk"><div class="lab">§2 입력</div><div class="body">
+    <div class="line"><span class="tag t-conf">C2</span> 제목 <del>(이것만 연다)</del> <ins>(이 레슨의 입력. 읽는 법은 dwight_guide §3-2)</ins></div>
+    <div class="conf">guide §1은 glossary를 "용어가 헷갈릴 때만", 계획서를 큰 그림으로 열게 한다. "이것만"이 남으면 둘이 막힌다.</div>
+    <div class="line"><b>2-1 outline</b> <span class="tag t-keep">유지</span> 경로 <code>…/Hangul-1_outline_v2.md</code>, 파일 머리 "Ji 확인 전"은 옛 표시, 확인 기록은 상태 칸 "outline v2 Ji 확인 2026-12-09"</div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>출처 표시는 근거 기록이지 읽을 목록이 아니다. outline_ji는 열지 않는다.</del></div>
+    <div class="line"><b>2-2 레슨 계획</b> <span class="tag t-keep">유지</span> Hangul-1 항목, 코스 공통 표 행, Romanization 모음 목록은 Hangul-3 항목의 그 행</div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>머리의 "칸 정의"</del> · <del>"outline Agent는 반드시 읽는다"는 outline Agent 몫</del></div>
+    <div class="line"><b>2-3 raw</b> <span class="tag t-keep">유지</span> 폴더, Miss Vicky 받침 영상 unreleased 부분만(26~33행), Ji_draft 예 "Chrome 비유, Latin 비유"</div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>자료 메모가 가리킨 부분만, 읽는 법은 대사_guide §2-3</del> · <del>Ji_draft outdated, 말과 비유만, 말투는 기준 세 편에서</del></div>
+    <div class="line"><b>2-4 연관 레슨</b> <span class="tag t-keep">유지</span> 이 레슨에는 없다(outline §2) · <span class="tag t-dup">중복</span> <del>바로 앞 레슨이 아니라 레슨 계획에서 찾은 연관 레슨</del></div>
+    <div class="line"><b>끝 줄</b> <span class="tag t-dup">중복</span> <del><code>_archive/</code>는 열지 않는다</del></div>
+  </div></div>
+
+  <div class="blk"><div class="lab">§3 기준</div><div class="body">
+    <div class="line"><span class="tag t-keep">유지</span> 13 §2의 3번 "→ 방향 바뀜(Round 35 Q1)" 줄, 10번, 12번. 11번은 Ji가 바꿨다. 예: §5-3보다 "레슨 끝 Summary는 둔다"가 앞선다</div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>대사_guide §0~§6 전체</del> · <del>13의 다른 절은 읽지 않음, 부딪히면 이 셋이 앞섬</del> · <del>기준 세 편이 말투 출발점</del> · <del>display_guide [확정]만</del> · <del>막히면 §6</del></div>
+  </div></div>
+
+  <div class="blk"><div class="lab">§4 쓰는 것</div><div class="body">
+    <div class="line"><span class="tag t-keep">유지</span> 산출물 <code>…/draft/Hangul-1_draft_v2_dwight_02.md</code>, draft/ 폴더는 아직 없으니 만든다</div>
+    <div class="line"><span class="tag t-dup">중복</span> <del>파일 머리 다섯 칸</del> · <del>의도와 배경 주석</del> · <del>화면 메모</del> · <del>파일에는 대사·주석·화면 메모만</del> · <del>내기 전 마지막 확인</del> · <del>MEMORY "지금 상태"만</del></div>
+    <div class="line"><span class="tag t-conf">C3</span> 지시서: "멈추지 않는다. <b>이번에는</b> 쓰기 전에 Ji에게 묻는 자리가 없다." <span class="tag t-keep">유지</span></div>
+    <div class="conf">guide §4가 "이번에는"을 빼고 늘 그런 것처럼 옮겼다(메인). production_guide_v3 §3 "쓰기 전 한 번, 쓴 뒤 한 번 올린다"와 부딪힌다. 첨삭 안: guide 쪽을 <del>쓰기 전에 Ji에게 묻는 자리가 없다</del> <ins>쓰기 전에 올리는 자리를 둘지는 지시서가 정한다. 정하지 않으면 production_guide_v3 §3을 따른다</ins>로 되돌린다.</div>
+  </div></div>
+
+  <div class="blk"><div class="lab">§5 보고</div><div class="body">
+    <div class="line"><span class="tag t-dup">중복</span> <del>1~9칸</del> (guide §5)</div>
+    <div class="line"><span class="tag t-conf">C4</span> 3칸 "연 것": 지시서 <del>이 지시서 밖을 열었으면</del> ↔ guide <ins>지시서와 이 문서 밖을 열었으면</ins>. C2를 풀면 같이 풀린다.</div>
+    <div class="line"><span class="tag t-add">더함</span> guide 7칸 "이 문서와 지시서가 어긋난 곳"</div>
+  </div></div>
+</div>
+
+<h2>3. 첨삭 뒤 지시서 모양 (다음 레슨부터, 예시)</h2>
+<pre class="tpl"># dwight 지시서: {L} 영어 대사
+쓴 사람, 날짜, 고친 곳. 이 레슨의 입력과 이 레슨에만 걸리는 지시다. 어느 레슨이든 같은 것은 dwight_guide에 있다.
+
+## 0. 할 일
+{레슨 이름} 영어 대사(화면 메모 포함)를 레슨 전체 한 번에 쓴다. 보고는 dwight_guide §5.
+
+## 1. 입력 (읽는 법은 dwight_guide §3-2)
+1. outline: {경로}. Ji 확인 기록: {상태 칸}
+2. 레슨 계획: {항목}, {이 레슨에서 볼 공통 표 행}
+3. raw: {폴더}, {파일과 부분, Ji 메모로 좁힌 행}, {Ji_draft에서 가져올 만한 말과 비유 예}
+4. 연관 레슨의 Ji 확인 대사: {경로, 또는 "없음"과 이유}
+
+## 2. 이 레슨에서 고른 Ji 결정 (가이드 본문에 아직 안 들어간 것)
+{13 §2의 줄 번호}, {부딪히는 예}
+
+## 3. 이 레슨에만 걸리는 것
+- 산출물: {경로}
+- 쓰기 전 질문 자리: {있음/없음}
+- {dwight_guide와 다르게 시킬 때는 "dwight_guide §N 대신"이라고 적는다}</pre>
+
+<h2>4. 충돌 정리</h2>
+<table>
+  <tr><th></th><th>무엇</th><th>성격</th><th>풀리는 곳</th></tr>
+  <tr><td class="k">C1</td><td>지시서 "이 지시서가 이번 작업의 지시다" ↔ 정의 시작 2·3</td><td>어느 쪽이 지시인가</td><td>질문 2</td></tr>
+  <tr><td class="k">C2</td><td>지시서 §2 "이것만 연다" ↔ guide §1 glossary·계획서</td><td>여는 범위</td><td>질문 2 + 지시서 틀에서 "이것만" 빼기</td></tr>
+  <tr><td class="k" style="color:var(--mid)">C3</td><td>guide §4 "쓰기 전 묻는 자리 없다"(일반화) ↔ production_guide_v3 §3</td><td>메인이 옮기며 만든 것</td><td>질문 2와 상관없이 guide 되돌리기</td></tr>
+  <tr><td class="k">C4</td><td>보고 3칸 "연 것"의 경계</td><td>보고 모양</td><td>C2와 함께</td></tr>
+</table>
+
+<h2>5. 질문 2의 갈래</h2>
+<div class="opts">
+  <div class="card" style="border-top:4px solid var(--mid)"><b>(가) 지시서가 앞선다 (그 레슨에 한해)</b>지금 정의와 guide 머리에 메인이 넣은 줄. 옛 틀 지시서(Hangul-1)도 그대로 따른다. 대신 C2처럼 옛 틀의 우연한 문구("이것만")가 guide를 덮는다.</div>
+  <div class="card" style="border-top:4px solid var(--ok)"><b>(나) dwight_guide가 앞서고, 지시서는 밝힌 곳만</b>지시서에 "dwight_guide §N 대신"이라고 적은 곳만 지시서가 앞선다. Brian이 다르게 시킬 곳을 의식해서 적게 된다. C1, C2 같은 옛 문구는 guide를 못 덮는다.</div>
+</div>
+
+<footer>내용의 정본은 <code>dwight_walkthru_v1.md</code>다. 둘이 다르면 md를 따른다. 실제 지시서 <code>.claude/agent-memory/dwight/for_dwight/261212_Hangul-1_v2_dwight_02_대사_지시서.md</code>는 고치지 않았다.</footer>
+
+</div>
+</body>
+</html>

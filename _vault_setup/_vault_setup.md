@@ -2,7 +2,7 @@
 
 vault 운영 도구와 외부 자료를 .md로 변환하는 작업의 지도다.
 
-최종 갱신: 2026-10-22
+최종 갱신: 2026-11-12
 
 ## 자료 변환
 
@@ -28,14 +28,19 @@ vault 운영 도구와 외부 자료를 .md로 변환하는 작업의 지도다.
 | 문서 | 주제 |
 |---|---|
 | [Karpathy_LLM_wiki_gist_git.md](02_vault_ops/Karpathy_LLM_wiki_gist_git.md) | LLM Wiki 구조 참고자료 |
-| [Obsidian with Claude Code](02_vault_ops/tech_jaredrhod_How%20I%20Set%20Up%20Obsidian%20with%20Claude%20Code_260831.md) | Obsidian과 에이전트 연결 참고자료 |
+| [Obsidian with Claude Code](<02_vault_ops/tech_jaredrhod_How I Set Up Obsidian with Claude Code_260831.md>) | Obsidian과 에이전트 연결 참고자료 |
 
 ## 현재 지침·스킬·보관 위치
 
 | 위치 | 역할 |
 |---|---|
-| [AGENTS.md](../AGENTS.md) | 현재 에이전트 규칙과 업무 기억 관리 기준 |
-| [get-to-the-point-skill](../.agents/skills/get-to-the-point-skill/SKILL.md) | 간결한 응답을 위한 로컬 스킬 |
-| [i-have-adhd](../.agents/skills/i-have-adhd/SKILL.md) | ADHD 모드 응답을 위한 로컬 스킬 |
-| [_archive index](../_archive/_archive.md) | audit 보관 자료와 수정 전 파일 찾기 |
+| [CLAUDE.md](../CLAUDE.md) | 현재 에이전트 규칙과 업무 기억 관리 기준 |
+| [AGENTS.md](../AGENTS.md) | Codex 시작 지침. 공통 규칙서와 기존 파일을 여는 순서 |
+| [스킬 원본](../.claude/skills/), [Codex 연결](../.agents/skills/) | 두 환경에서 같은 `SKILL.md` 원본 사용. 스킬을 추가하면 Codex 연결도 한 개 등록 |
+| [역할 원본](../.claude/agents/), [Codex 역할 설정](../.codex/agents/) | Brian·Dwight의 정의와 환경별 모델 설정. [역할별 메모리](../.claude/agent-memory/) 공유 |
+| [공유 hook](../.claude/hooks/), [Claude 설정](../.claude/settings.json), [Codex 설정](../.codex/hooks.json) | 본질 점검, 대화 기록과 하루 마감 확인, turn 끝에 장부 없이 사라진 파일 감지([lesson-link-fix.py](../.claude/scripts/lesson-link-fix.py) `detect`) |
+| [_archive index](../_archive/_archive.md) | 이전 보관 자료의 vault 외부 이관 안내 |
+| [이름_장부.md](이름_장부.md) | 파일·폴더를 옮기거나 이름을 바꾸거나 지운 기록(2026-12-23~). 옛 이름을 지금 자리로 찾는 곳 |
 | [03_tech index](../03_tech/03_tech.md) | 일반 tech 학습 자료 찾기 |
+
+Codex 세션을 vault에서 열고 `/hooks`에서 이 vault의 hook 상태를 확인한다. 새 hook이나 변경된 hook은 Codex가 검토를 요청할 때 화면에서 승인한다.

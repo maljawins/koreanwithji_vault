@@ -21,94 +21,9 @@ The lesson is divided into three main parts. First, students learn the rules for
 
 A major theme of this session is understanding the unique nature of Korean as a highly contextual and expressive language. Ji explains that Korean verbs are the most complex but also the most expressive part of the language, carrying information about tense, context, sentence type, and social hierarchy. By the end of the lesson, students are equipped with a 7-step study method to deconstruct and reconstruct Korean sentences effectively.
 
+(Ji 메모: 이 레슨에서 compound 받침 부분 삭제 조치함.)
+
 ## Slide-by-Slide Walkthrough
-
-### Slide 1 — Title Slide
-- **On screen:** KOREAN WITH JI; AMIRA #3; FEB.12.
-- **Ji's teaching:** Hi, Amira! Looking at the lesson notes you sent me, it seems like you're getting really familiar with 한글. So after today, we won't be using romanization anymore. But you can always refer to the visual aid materials I've sent you on your phone.
-
-### Slide 2 — Recap
-- **On screen:** List of previous rules: General 받침 Rule (moves over to ㅇ), Consonant assimilation (Amplifier consonants, Nasal consonants, ㅎ 받침 rules, and Palatalization).
-
-### Slide 3 — Today We Will Cover
-- **On screen:** Bullet points: Compound 받침 – Final part of learning 한글!; Strategy to Build Your Language Core; How Korean works as a language.
-- **Ji's teaching:** Today we have three main goals. First, we will cover compound 받침. This is the final part of learning 한글. After this, you'll be done with the alphabet! Second, I'll show you the strategy to build your language core. Now that we've covered 한글, I'll show you how we’re going to go about building your Korean language core and why this method works. Finally, we'll look at how Korean works as a language. When learning a new language, the first thing people usually learn is basic phrases like "hello," "bye," and "thank you." But before that, we need to understand how Korean functions as a language. Having a clear picture of this will make everything easier. As you know, our main goal is to build your language core—the ability to form sentences in Korean. And to form sentences, you need to know grammar. But before diving into specific grammar rules, you first need to understand where and how grammar applies in Korean.
-
-### Slide 4~5 — Compound 받침 Intro
-- **On screen:** A list of 11 compound 받침: ㄳ ㄵ ㄶ ㄼ ㄽ ㄾ ㅀ ㅄ ㄺ ㄻ ㄿ. On Slide 4, ㄽ is crossed out with an orange 'X' and a note says it is only used in old Korean. On Slide 5, the first letter of the first seven and the second letter of the last three are highlighted with yellow circles to show the "Dominant Letter."
-- **Ji's teaching:** There are 11 compound 받침, but don't worry—they're easier than they look. First, you can ignore ㄽ because it’s only used in old Korean. I can't even think of any modern words that have this 받침, so you can forget about it. That leaves us with 10 compound 받침. I’ll make something clear: these only appear in 받침 positions, meaning you’ll never see them at the beginning of a syllable. Every compound 받침 has one dominant letter and one dominant sound.
-
-### Slide 6 — Dominant Letter Table
-- **On screen:** A table divided into "First letter is dominant" and "Second letter is dominant." 
-    - **First letter dominant:** ㄳ (ㄱ), ㄵ (ㄴ), ㄶ (ㄴ), ㄼ (ㄹ), ㄾ (ㄹ), ㅀ (ㄹ), ㅄ (ㅂ).
-    - **Second letter dominant:** ㄺ (ㄱ), ㄻ (ㅁ), ㄿ (ㅍ).
-    - **Note:** ㄿ 받침 → ㅂ 받침 as there are only 7 받침 sounds (ㄱ ㄷ ㅂ ㄴ ㄹ ㅁ ㅇ).
-- **Ji's teaching:** Except for ㄺ, ㄻ, and ㄿ, the first letter is the dominant one. When there’s only one syllable, you only pronounce that dominant letter. For ㄺ, ㄻ, and ㄿ, the second letter is dominant. Remember that ㅍ in the 받침 position always sounds like ㅂ.
-
-### Slide 7~13 — First Letter Dominant Examples
-- **On screen:** Individual slides showing the transformation from the compound form to the pronounced sound.
-    - Slide 7: 넋 → 넉 (ㄱ is dominant; Spirit).
-    - Slide 8: 앉 → 안 (ㄴ is dominant; Sit - stem of 앉다).
-    - Slide 9: 않 → 안 (ㄴ is dominant; Not - stem of 않다).
-    - Slide 10: 넓 → 널 (ㄹ is dominant; Wide/Roomy - stem of 넓다).
-    - Slide 11: 핥 → 할 (ㄹ is dominant; To lick - stem of 핥다).
-    - Slide 12: 잃 → 일 (ㄹ is dominant; To lose - stem of 잃다).
-    - Slide 13: 값 → 갑 (ㅂ is dominant; Value/Price).
-- **Ji's teaching:** Let's look at the pronunciation for these. For 넋, the pronunciation is 넉. For 앉, it is 안. For 않, the pronunciation is also 안. For 넓, it is 널. For 핥, it is 할. For 잃, it is 일. And for 값, the pronunciation is 갑.
-
-### Slide 14~16 — Second Letter Dominant Examples
-- **On screen:** 
-    - Slide 14: 읽 → 익 (ㄱ is dominant; To read).
-    - Slide 15: 삶 → 삼 (ㅁ is dominant; Life/Livelihood or stem of "to boil").
-    - Slide 16: 읊 → 읍 (ㅍ is dominant, which makes a ㅂ sound; Recite).
-- **Ji's teaching:** Now for the ones where the second letter is dominant. For 읽, the pronunciation is 익. For 삶, it is 삼. For 읊, the pronunciation is 읍. Remember, the ㅍ 받침 makes a ㅂ sound.
-
-### Slide 17~18 — Consonant Assimilation Rules
-- **On screen:** Rules for compound 받침 assimilation. 
-    - Rule 1: When followed by ㅇ (silent), the second letter moves over.
-    - Rule 2: Same consonant assimilation rules apply with the dominant letter.
-    - Rule 3: When followed by non-silent consonants, every compound 받침 is either an amplifier or an aspirator (if it contains ㅎ).
-- **Ji's teaching:** When these 받침 are followed by other consonants, the same consonant assimilation rules apply. The only difference is that, no matter which letter is dominant, all compound 받침 act as either amplifiers or aspirators.
-
-### Slide 19~28 — Followed by ㅇ (Silent Consonant)
-- **On screen:** Slides showing the second letter moving to the next syllable.
-    - Slide 19: 넋이 → 넉시 (ㅅ moves).
-    - Slide 20: 앉아 → 안자 (ㅈ moves).
-    - Slide 21: 않아 → 아나 (ㅎ is crossed out with a red 'X' because it is silent when followed by ㅇ).
-    - Slide 22: 넓어 → 널버 (ㅂ moves).
-    - Slide 23: 핥아 → 할타 (ㅌ moves).
-    - Slide 24: 잃어 → 이러 (ㅎ is crossed out; ㄹ moves).
-    - Slide 25: 값이 → 갑시 (ㅅ moves).
-    - Slide 26: 읽어 → 일거 (ㄱ moves).
-    - Slide 27: 삶은 → 살믄 (ㅁ moves).
-    - Slide 28: 읊어 → 을퍼 (ㅍ moves).
-- **Ji's teaching:** Let’s first look at the easiest rule. If the next syllable starts with ㅇ, the second letter in the compound 받침 moves to the next syllable. So 넋이 becomes 넉시 and 앉아 becomes 안자. Remember, ㅎ goes silent when followed by ㅇ, so 않아 is pronounced 아나 and 잃어 is pronounced 이러. For the others, 넓어 becomes 널버, 핥아 becomes 할타, 값이 becomes 갑시, 읽어 becomes 일거, 삶은 becomes 살믄, and 읊어 becomes 을퍼.
-
-### Slide 29 — Followed by Non-Silent Consonants
-- **On screen:** Text explaining that the same assimilation rules apply to the dominant letter, and every compound 받침 acts as an amplifier (turning ㄱ ㄷ ㅂ ㅅ ㅈ into ㄲ ㄸ ㅃ ㅆ ㅉ) regardless of which letter is dominant.
-
-### Slide 30~42 — Non-Silent Consonant Examples
-- **On screen:** 
-    - Slide 30: 넋만 → 넉만 → 넝만 (ㄱ dominant + ㄴ nasal = ㅇ sound).
-    - Slide 31: 앉다 → 안따 (ㄴ dominant, but ㄵ amplifies ㄷ to ㄸ).
-    - Slide 32: 않고 → 안코 (ㅎ aspirates ㄱ to ㅋ).
-    - Slide 33: 넓다 → 널따 (ㄹ dominant, but ㄼ amplifies ㄷ to ㄸ).
-    - Slide 34: 넓혀 → 널펴 (ㅂ + ㅎ = ㅍ).
-    - Slide 35: 핥다 → 할따 (ㄹ dominant, but ㄾ amplifies ㄷ to ㄸ).
-    - Slide 36: 잃지 → 일치 (ㅎ aspirates ㅈ to ㅊ).
-    - Slide 37: 값도 → 갑또 (ㅂ dominant, amplifies ㄷ to ㄸ).
-    - Slide 38: 값만 → 갑만 → 감만 (ㅂ dominant + ㅁ nasal = ㅁ sound).
-    - Slide 39: 읽는 → 익는 → 잉는 (ㄱ dominant + ㄴ nasal = ㅇ sound).
-    - Slide 40: 읽다 → 익따 (ㄱ dominant, amplifies ㄷ to ㄸ).
-    - Slide 41: 삶다 → 삼따 (ㅁ dominant, amplifies ㄷ to ㄸ).
-    - Slide 42: 읊다 → 읍따 (ㅍ/ㅂ dominant, amplifies ㄷ to ㄸ).
-- **Ji's teaching:** When followed by other consonants, just apply the usual rules to the dominant letter. However, compound 받침 always act as amplifiers or aspirators. In 넋만, the dominant letter is ㄱ, which meets a nasal consonant and becomes an ㅇ sound: 넝만. In 앉다, the dominant letter is ㄴ, but the compound 받침 ㄵ amplifies the 다 sound to 따, so it's 앉따. For 않고, the ㅎ in ㄶ aspirates 고 to 코. In 넓다, ㄹ is dominant but it amplifies 다 to 따. In 넓혀, the ㅂ sound combines with the aspirator ㅎ to make ㅍ: 널펴. In 잃지, the ㅎ in ㅀ aspirates 지 to 치: 일치. In 값만, the ㅂ followed by ㅁ naturally turns into ㅁ: 감만. For 읽는, the dominant ㄱ followed by ㄴ becomes 잉는. Finally, for the second-letter dominant ones: 읽다 becomes 익따, 삶다 becomes 삼따, and 읊다 becomes 읍따. On a side note, 읊다 is the only word that uses the ㄿ 받침.
-
-### Slide 43~45 — Exception: 닭
-- **On screen:** 닭 (Chicken). Note: ㄹ is completely silent.
-    - Slide 44: 닭이 → 닥이 → 다기 (Not 달기).
-    - Slide 45: 닭 하나 → 닥 하나 → 다 카나 (Not 달카나).
-- **Ji's teaching:** The only exception is 닭. The ㄹ sound is completely silent. So 닭이 is pronounced 다기, not 달기. And 닭 하나 is pronounced 다 카나, not 달카나.
 
 ### Slide 46~48 — How to Learn Korean: Wrong Approach
 - **On screen:** Slide 47 shows the "Wrong Approach": Input (English) → Process (Translating) → Output (Awkward Korean). Slide 48 explains why: different word order, words that don't exist in the other language, and high context.
@@ -177,7 +92,6 @@ A major theme of this session is understanding the unique nature of Korean as a 
 - **Ji's teaching:** Let's look at our greetings. 안녕하세요 comes from the descriptive verb 안녕하다. If you remove 다, the stem is 안녕하. We add the honorific polite ending to get 안녕하세요. It’s technically a question meaning "Are you well?" but you don't answer it literally like "How are you?" in English. We just use it as a greeting. 감사합니다 comes from 감사하다 (to be grateful) with a formal polite ending.
 
 ## Teaching Points
-- **Compound 받침 Rules:** There are 11 compound 받침, but ㄽ is obsolete. For most, the first letter is dominant (ㄳ ㄵ ㄶ ㄼ ㄾ ㅀ ㅄ). For three, the second letter is dominant (ㄺ ㄻ ㄿ). When followed by ㅇ, the second letter moves to the next syllable (except ㅎ, which becomes silent). When followed by consonants, they act as amplifiers or aspirators.
 - **The STLOHV Framework:** Korean sentences are structured by Subject, Time, Location, Object, How, and Verb. Grammar particles are attached to the end of each noun section to define its role.
 - **Verb Structure:** Korean verbs consist of a Stem (trunk) and an Ending. The ending is subdivided into Tense (branch), Context/Sentence Type (leaf), and Speech Level (fruit). Adjectives are treated as "descriptive verbs" and follow the same conjugation rules.
 - **Language Philosophy:** Korean is a high-context language where subjects and objects are often omitted. Nuance is expressed through word order and specific verb endings rather than just word choice.

@@ -1,7 +1,7 @@
 # tech_yt_md_guide.md
 
 > Tech 트랙 전용 규칙서. 이 파일 하나만 읽고도 tech 영상 변환 작업이 가능하도록 작성됨.
-> 한국어 강의 영상 변환은 이 파일이 아니라 `korean_yt_md_guide.md`를 따른다.
+> 한국어 강의 영상 변환은 이 파일이 아니라 [korean_yt_md_guide.md](korean_yt_md_guide.md)를 따른다.
 > 두 트랙은 **스크립트까지 완전히 분리**되어 있다. 서로 참조하지 않고 코드도 공유하지 않는다.
 > 최종 갱신: 2026-09-03
 
@@ -9,7 +9,7 @@
 
 ## 1. 프로젝트
 
-`tech_yt_md_convert.xlsx`에 나열된 YouTube 영상을 시청·이해해서 .md 파일로 변환하는 작업.
+[tech_yt_md_convert.xlsx](tech_yt_md_convert.xlsx)에 나열된 YouTube 영상을 시청·이해해서 .md 파일로 변환하는 작업.
 
 **변환된 .md의 목적**
 AI, 코딩, 개발, vault 운영 관련 영상을 Claude가 읽고 **실제 작업에 적용**하기 위한 지식 문서. Claude가 이 vault의 구조를 설계하거나 스크립트를 작성할 때 참고 근거로 쓴다.
@@ -27,7 +27,7 @@ tech .md는 나중에 에이전트가 검색해서 꺼내 쓰는 문서다(RAG =
 | 항목 | Tech 트랙 (이 문서) | Korean 트랙 |
 |---|---|---|
 | 스크립트 | `tech_yt_md_pipeline.py` | `kor_yt_md_pipeline.py` |
-| 입력 xlsx | `tech_yt_md_convert.xlsx` | `korean_yt_md_convert.xlsx` |
+| 입력 xlsx | [tech_yt_md_convert.xlsx](tech_yt_md_convert.xlsx) | [korean_yt_md_convert.xlsx](korean_yt_md_convert.xlsx) |
 | 파일명 접두어 | `tech_` | `kor_` |
 | 결과물 소비자 | Claude (vault 운영·코드 작성) | Ji + Claude (강의 Draft 원료) |
 | 영상 다운로드 화질 | **1080p** | 480p |
@@ -247,7 +247,7 @@ C:\vault\Koreanwithji_vault\_vault_setup\01_md_convert\result_check\convert_F\
 - 설명·서술은 한국어 산문으로 쓴다.
 - 기술 용어 첫 등장 시 한글 + 영어 병기: `컨텍스트 창(context window)`, `토큰(token)`
 - **명령어, 코드, 파일명, 폴더명, 설정 키, 옵션 플래그, 제품명은 영문 원문 그대로.** 번역·음차 절대 금지.
-  - (O): `CLAUDE.md`, `MCP`, `/compact`, `npx`, `Claude Code`, `Agent`
+  - (O): [CLAUDE.md](../../CLAUDE.md), `MCP`, `/compact`, `npx`, `Claude Code`, `Agent`
   - (X): `클로드 점 엠디`, `엠씨피`, `컴팩트 명령어`, `클로드 코드`, `에이전트`
 
 ### Whisper 한글 음차 강제 교정 (**매우 중요**)
@@ -335,7 +335,7 @@ tech 영상은 화면에 코드·터미널·설정 파일이 그대로 뜨므로
 
 `tech_yt_md_pipeline.py` 안에 tech 전용 프롬프트를 둔다. 내용:
 
-- 본 `tech_yt_md_guide.md`의 작성 규칙 전체 (섹션 5, 6, 8)
+- 본 [tech_yt_md_guide.md](tech_yt_md_guide.md)의 작성 규칙 전체 (섹션 5, 6, 8)
 - tech exemplary output 전문 (아래 섹션 13 참고)
 
 korean 프롬프트를 이 스크립트에 넣지 않는다. 두 스크립트는 프롬프트를 공유하지 않는다.
@@ -395,7 +395,7 @@ tech xlsx에 동일 URL이 여러 행에 있는 경우:
 
 ### 1단계: xlsx 상태값 초기화
 
-`tech_yt_md_convert.xlsx`의 `변환완료여부` 컬럼에서 처리할 행을 `X`로 채운다. (현재 전부 공란)
+[tech_yt_md_convert.xlsx](tech_yt_md_convert.xlsx)의 `변환완료여부` 컬럼에서 처리할 행을 `X`로 채운다. (현재 전부 공란)
 
 ### 2단계: `tech_yt_md_pipeline.py` 신규 작성
 

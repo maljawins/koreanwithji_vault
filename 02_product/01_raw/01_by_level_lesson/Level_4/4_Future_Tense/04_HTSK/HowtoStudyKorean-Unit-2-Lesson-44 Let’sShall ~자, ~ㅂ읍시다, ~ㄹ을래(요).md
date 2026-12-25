@@ -1,6 +1,8 @@
 ---
 Ref_No: "HTSK-4-4-3"
 ---
+Ji 메모: 4-4 관련 내용인 "~ㄹ/을래(요)" 관련 내용만 발췌한다.
+
 Lesson 44: Let’s/Shall: ~자, ~ㅂ/읍시다, ~ㄹ/을래(요)
 
 Introduction

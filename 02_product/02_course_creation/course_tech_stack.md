@@ -1,9 +1,9 @@
 # 코스 제작 기술 스택
 
 > 이 문서는 **한국어 코스를 만드는 데 직접 쓰이는 도구와 기술**의 단일 출처다.
-> 사업 전체 도구 스택(사이트 빌더, 이메일 도구, Skool Bot 등)은 `_about/Koreanwithji_기획서_v6_260902.md §3`에 있다. 여기서 다루지 않는다.
-> tech 개념 자체를 공부하거나 참고 문서가 필요하면 [`03_tech/03_tech.md`](../../03_tech/03_tech.md)를 본다.
-> 작업 절차와 STEP 정의는 [[course_plan]]이 단일 출처다. 여기는 **도구**만 다룬다.
+> 사업 전체 도구 스택(사이트 빌더, 이메일 도구, Skool Bot 등)은 [_about/Koreanwithji_기획서_v6_260902.md §3](<../../_about/Koreanwithji_기획서_v6_260902.md#3. 사업 전체 기술 스택>)에 있다. 여기서 다루지 않는다.
+> tech 개념 자체를 공부하거나 참고 문서가 필요하면 [03_tech/03_tech.md](../../03_tech/03_tech.md)를 본다.
+> 제작 현황과 자료 위치는 [코스 제작 지도](02_course_creation.md)에서 확인한다. 이 문서는 코스 제작 도구를 다룬다.
 > 최종 갱신: 2026-09-15
 
 ---
@@ -12,9 +12,9 @@
 
 | 용도 | 도구 | 결정 상태 | 비고 |
 |---|---|---|---|
-| 강의 Draft 작성 | Obsidian LLM Wiki + Codex | 확정 | 아래 §2 |
-| Vault와 Codex 연결 | Obsidian MCP + Skill | 확정 | DP-1 확정 완료 |
-| 유튜브 자료 .md 변환 | 자체 파이프라인 (Whisper + LLM) | 운영 중 | 규칙서는 [`_vault_setup/01_md_convert/korean_yt_md_guide.md`](../../_vault_setup/01_md_convert/korean_yt_md_guide.md) |
+| 강의 Draft 작성 | Obsidian LLM Wiki + Claude Code | 확정 | 아래 §2 |
+| Vault와 Claude Code 연결 | Obsidian MCP + Skill | 확정 | DP-1 확정 완료 |
+| 유튜브 자료 .md 변환 | 자체 파이프라인 (Whisper + LLM) | 운영 중 | 규칙서는 [_vault_setup/01_md_convert/korean_yt_md_guide.md](../../_vault_setup/01_md_convert/korean_yt_md_guide.md) |
 | 강사 등장 영상 | HeyGen (얼굴과 목소리 cloning) | 확정 방향 | 아래 §3 |
 | 한글 모션 그래픽 | Remotion 또는 HeyFrames | **둘 중 미정** | 코드 기반 합성이라는 방향만 확정 |
 | 영상 스타일 일관성 | Replicate | 확정 방향 | 모델은 미정 |
@@ -27,8 +27,8 @@
 ## 2. Obsidian LLM Wiki (Draft 작성 핵심 도구)
 
 > Karpathy의 LLM Wiki 패턴을 이 사업에 맞게 적용한 것이다.
-> 패턴 원리 자체의 단일 출처는 [`_vault_setup/02_vault_ops/Karpathy_LLM_wiki_gist_git.md`](../../_vault_setup/02_vault_ops/Karpathy_LLM_wiki_gist_git.md). 여기서 재설명하지 않는다.
-> 실제 vault 세팅은 [`_vault_setup/02_vault_ops/tech_jaredrhod_How I Set Up Obsidian with Claude Code_260831.md`](../../_vault_setup/02_vault_ops/tech_jaredrhod_How%20I%20Set%20Up%20Obsidian%20with%20Claude%20Code_260831.md)를 응용했다. 이 문서도 Karpathy의 LLM Wiki를 기반으로 하되 더 고도화된 실전 세팅을 담고 있다.
+> 패턴 원리 자체의 단일 출처는 [_vault_setup/02_vault_ops/Karpathy_LLM_wiki_gist_git.md](../../_vault_setup/02_vault_ops/Karpathy_LLM_wiki_gist_git.md). 여기서 재설명하지 않는다.
+> 실제 vault 세팅은 [_vault_setup/02_vault_ops/tech_jaredrhod_How I Set Up Obsidian with Claude Code_260831.md](<../../_vault_setup/02_vault_ops/tech_jaredrhod_How I Set Up Obsidian with Claude Code_260831.md>)를 응용했다. 이 문서도 Karpathy의 LLM Wiki를 기반으로 하되 더 고도화된 실전 세팅을 담고 있다.
 
 ### 2-1. 왜 RAG가 아니라 Wiki인가
 - 강의 Draft의 핵심은 "다중 자료 종합 + Ji의 brand voice 일관성"이다.
@@ -39,7 +39,7 @@
 
 ### 2-2. 역할 분담
 
-| Ji | Codex |
+| Ji | Claude Code |
 |---|---|
 | 자료 소싱하고 Vault에 반입 | 자료를 읽고 Wiki 페이지 생성 및 갱신 |
 | 방향 결정과 검수 | cross-reference 유지, 모순 발견 시 플래그 |
@@ -83,7 +83,7 @@ Python이 영상을 직접 그리지 않는다. API 호출, subprocess로 렌더
 **Phase 1에서 실제로 필요한 것만 적는다.**
 
 - Obsidian 설치와 설정, Vault 구조 이해, MCP 연결
-- Codex 운용: AGENTS.md, Skills, Agent
+- Claude Code 운용: [CLAUDE.md](../../CLAUDE.md), Skills, Agent, Hooks
 - OpenAI API 호출과 Structured output (대량 스크립트 생성)
 - 파일 입출력과 배치 처리 (200개 레슨 단위 처리)
 - HeyGen API 또는 UI, 음성 API 호출
@@ -102,5 +102,3 @@ Python이 영상을 직접 그리지 않는다. API 호출, subprocess로 렌더
 | 음성 트랙 | HeyGen vs ElevenLabs API | 샘플 비교 후 |
 | Replicate 모델 | 어떤 모델을 쓸지 | PoC 시점 |
 | PoC | 레슨 1개를 Draft에서 실제 영상까지 끝까지 만들어보기 | 미실시 |
-
-> 코스 제작 절차상의 결정 사항은 [[course_plan]]이 관리한다. 여기는 도구 관련 항목만 둔다.

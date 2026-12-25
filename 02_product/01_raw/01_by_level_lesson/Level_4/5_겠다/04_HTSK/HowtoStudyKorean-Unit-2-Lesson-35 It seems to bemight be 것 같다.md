@@ -1,6 +1,9 @@
 ---
 Ref_No: "HTSK-4-5-2"
 ---
+
+Ji 메모: "Expressing Possibility with ~겠다" 섹션만 발췌한다. - 사유: 현재 4-5 지점에서는 "것 같다"를 아직 안 배운 상태 (6-4에서 가르칠 예정). 
+
 Lesson 35: It seems to be/might be: 것 같다
 
 Introduction

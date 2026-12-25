@@ -16,6 +16,8 @@ Ref_No: "Amira-4-4-5"
 
 ---
 
+Ji 메모: 4-4 레슨에 필요한 Future tense 관련 내용만 발췌한다.
+
 ## Lesson Overview
 
 This recording continues the Day 10 lesson on Korean future tense, picking up immediately after a Zoom session restart. Ji transitions from the basic future tense `(을)ㄹ 것이다` into more complex variations, specifically focusing on how to incorporate honorifics and negation into these structures. The lesson then moves into a detailed comparison of three distinct future-oriented endings: `(을)ㄹ게요` (promising/informing), `(을)ㄹ래요` (intention/asking), and the highly versatile `겠다` (willingness/conjecture/formal notification).

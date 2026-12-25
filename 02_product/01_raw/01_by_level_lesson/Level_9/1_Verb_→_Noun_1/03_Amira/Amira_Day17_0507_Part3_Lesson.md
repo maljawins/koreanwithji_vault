@@ -17,6 +17,8 @@ Ref_No: "Amira-9-1-5"
 
 ---
 
+Ji 메모: 본 레슨의 메인 주제는 Nominalization이다 - Level 7에 배운 Modifiers의 개념을 Recap하고 가르칠 예정
+
 ## Lesson Overview
 This final part of the session concludes the discussion on fixed grammatical expressions, specifically focusing on **~기로 하다** (deciding to do) and **~기 시작하다** (starting to do), along with the adverb **그만** (stopping). Ji emphasizes the importance of learning these as whole phrases. The lesson ends with a comprehensive review of the 17-lesson journey so far, as Amira prepares for a month-long break. Ji provides a detailed strategy for independent study using a specific Korean podcast, focusing on the "Input-Process-Output" method to improve listening and sentence structure recognition.
 

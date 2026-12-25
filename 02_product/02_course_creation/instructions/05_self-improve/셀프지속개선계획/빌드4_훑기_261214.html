@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>빌드 4 Ji 훑기 (2026-12-14)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true, theme:'neutral'});</script>
+<style>
+body{font-family:-apple-system,"Malgun Gothic",sans-serif;max-width:1040px;margin:24px auto;padding:0 18px;line-height:1.6;color:#222}
+h1{font-size:1.5em;margin-bottom:4px}
+h2{font-size:1.2em;border-bottom:2px solid #e8833a;padding-bottom:3px;margin-top:34px}
+.sub{color:#666;font-size:.9em}
+.box{background:#fff1e6;border-left:4px solid #e8833a;padding:10px 14px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.92em}
+th,td{border:1px solid #ccc;padding:6px 8px;vertical-align:top;text-align:left}
+th{background:#f3f3f3}
+td.n{font-weight:bold;white-space:nowrap;text-align:center}
+.rec{color:#1d6b2f;font-weight:bold}
+.old{background:#fdecea}
+.new{background:#eef6ee}
+code{background:#f4f4f4;padding:0 3px}
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/feedback/feedback_brian/</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/feedback/ (보고), {레슨}/self-check/ (출처표, 협업보고)</code></td></tr></table></div>
+
+<h1>빌드 4: Ji가 훑을 것</h1>
+<div class="sub">2026-12-14 · 메인 세션 · 셀프 지속개선 체계 빌드 2(Brian)·3(메인) 결과 · 대사퀄리티 지속개선 grilling 기록 <a href="1213_대사퀄리티%20지속개선%20grilling.md">1213 grilling</a></div>
+
+<div class="box">
+<b>결론: 17개 항목, 전부 추천이 있습니다.</b> 추천대로면 <b>"전부 응"</b>. 다른 것만 번호로 답하면 됩니다(예: "전부 응, 9는 B안, 16은 볼게").<br>
+"응"하면 v4 행(1~5)은 <b>시험 중</b>이 되어 Hangul-2에서 dwight와 Brian의 셀프 점검에 쓰이고, 고칠 안(10~15)은 메인 세션이 고칩니다.<br>
+이 훑기가 끝나면 빌드 5(Hangul-2 지시서 → dwight)로 갑니다.
+</div>
+
+<pre class="mermaid">
+flowchart LR
+  A["Ji 훑기<br/>(이 페이지)"] --> B["v4 행 1~5<br/>응 → 시험 중"]
+  A --> C["고칠 안 10~15<br/>응 → 메인 세션이 고침"]
+  A --> D["질문 6~9<br/>Ji 결정"]
+  B --> E["Hangul-2 지시서 칸 7<br/>(협업보고_2 §7 dwight 몫)"]
+  C --> F["dwight·Brian이 읽는 기준"]
+  D --> F
+  E --> G["빌드 5: dwight Hangul-2"]
+  F --> G
+  classDef ji fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+  class A ji
+</pre>
+
+<h2>A. v4 재료 제안 행 (1~5)</h2>
+<p>Brian이 Hangul-1에서 Ji가 고친 28곳을 다시 갈라(Agent 몫 11, Ji 몫 17), Agent 몫을 공통 원인 다섯으로 묶은 것입니다. "응"이면 상태가 <b>시험 중</b>이 되고, 다음 레슨 셀프 점검에서 판별 질문을 씁니다. 원문: <a href="../02_course_creation/instructions/대사_guide_v4_재료.md">대사_guide_v4_재료</a>, 근거: <a href="../../.claude/agent-memory/feedback/feedback_brian/Hangul-1/261214_Hangul-1_협업보고_2.md">협업보고_2</a> §1·§2. 놓친 쪽은 다섯 모두 "둘 다"(dwight와 Brian).</p>
+<table>
+<tr><th>#</th><th>ID</th><th>원리</th><th>판별 질문</th><th>Hangul-1에서 (협업보고_2 §1 행)</th><th>추천</th></tr>
+<tr><td class="n">1</td><td>V4-001</td><td>다른 자리(화면 소제목 카드, 바로 앞 예, 앞 문장, 인사)가 이미 하는 일은 말로 다시 하지 않는다. 넘어가는 말, 다시 짚기, 재등장 밝히기, 부분 끝 맺음 줄, 설득과 안내가 여기 든다. 남기는 연결은 "~도 다르다", "또 하나"가 아니라 앞 내용이 다음 내용의 원인이 되는 관계를 말한다.</td><td>이 문장을 지우면, 화면과 바로 앞 문장과 예 자체가 이미 주는 것 말고 학생이 잃는 관계(원인, 이유)가 있는가?</td><td>Agent 몫 14·17·18·19·24, Ji 몫 2·22(같은 결). 가장 큰 원인(Agent 몫 11곳 중 5곳)</td><td class="rec">응</td></tr>
+<tr><td class="n">2</td><td>V4-002</td><td>학생이 헷갈릴 의문을 처음 품는 문장이 outline이 답을 둔 자리보다 앞이면, outline 자리를 따르지 말고 옮길지 Ji에게 올린다.</td><td>학생이 이 의문을 처음 품는 문장은 어디인가? outline이 답을 둔 자리와 같은가?</td><td>7(Disclaimer 자리)</td><td class="rec">응</td></tr>
+<tr><td class="n">3</td><td>V4-003</td><td>영어와 한국어를 맞댈 때는 한쪽을 다 보인 뒤 다른 쪽을 한 번에 준다. Hangul-1에서는 Ji 몫이었고, 기록됐으니 다음 레슨부터 Agent 몫이다.</td><td>이 부분에서 영어와 한국어를 오가는 횟수가 한 번인가?</td><td>16(Ji 몫). 질문 8과 묶임</td><td class="rec">응</td></tr>
+<tr><td class="n">4</td><td>V4-004</td><td>한 레슨의 Ji 메모나 Ji가 그 레슨에서 쓴 모양(예: 1-5 "뜻을 말하지 않아도 됨", 1-2 학생 물음 인용)을 다른 레슨의 규칙으로 쓰지 않는다. 그 레슨의 근거로 다시 판단한다.</td><td>이 판단의 근거가 이 레슨의 Ji 결정이나 가이드 원칙인가, 다른 레슨 한 자리의 메모나 모양인가?</td><td>3, 23</td><td class="rec">응</td></tr>
+<tr><td class="n">5</td><td>V4-005</td><td>outline "Ji의 선택"과 레슨 계획에 적힌 물음, 명령, 당부는 그 자리가 전할 내용이다. 문장 모양은 정하지 않는다. 모양은 §5-1대로 서술로 먼저 쓴다.</td><td>이 물음(명령)을 지우고 같은 내용을 서술로 말해도 그 자리가 하는 일이 같은가?</td><td>3·5·11. 질문 7과 묶임</td><td class="rec">응</td></tr>
+</table>
+
+<h2>B. Brian 질문 (6~9)</h2>
+<p>원문: <a href="../../.claude/agent-memory/feedback/feedback_brian/Hangul-1/261214_Hangul-1_협업보고_2.md">협업보고_2</a> §8. 9가 새로 나온 것입니다.</p>
+<table>
+<tr><th>#</th><th>질문</th><th>의도</th><th>추천</th></tr>
+<tr><td class="n">6</td><td>63.8%(Hangul-1 Brian 예측, 고르기 대리 셈)를 판정사례표 밖에 둘까</td><td>예비 Round 7 Q2("판정사례표에 대리로 넣는다")와 Round 13("CSV 밖, 지표표 대리 줄로만")이 부딪힘</td><td class="rec">응, 밖에 둔다(뒤 결정 Round 13. 넣으면 범주 적중률에 대리 셈이 섞임). 지금 이미 밖에 있음</td></tr>
+<tr><td class="n">7</td><td>outline "Ji의 선택"에 물음 모양으로 적힌 것(#3 "중국어도 배워야 하나?", #5 "ㄱ은 G야 K야?")을 Agent 몫으로 셀까</td><td>이 답에 따라 V4-005(항목 5)가 서거나 무너짐</td><td class="rec">응, Agent 몫. 대사_guide_v3 §2-1 "outline은 문장 모양은 정하지 않는다", Ji가 지운 이유도 "서술형이 흐름에 더 좋다"</td></tr>
+<tr><td class="n">8</td><td>Hangul-1에서 Ji 몫이었던 V4-003(대비 순서)도 v4 재료에 둘까</td><td>v4 재료 "원리" 칸 정의가 "Agent 몫 공통 원인"이라 Ji 몫 행과 안 맞음</td><td class="rec">둔다. 그리고 v4 재료 머리 "원리" 칸 정의에 "또는 Ji가 v4 재료로 모으라고 한 Ji 몫" 한 줄을 더함(Ji가 예비 Round 1 Q1에서 모으라고 함)</td></tr>
+<tr><td class="n">9</td><td><b>(새로)</b> 대사_guide_v3 §5-7 "첫머리에 인사를 하지 않는다. 기준 1-1·1-2처럼 레슨의 첫 물음으로 바로 시작한다"를 기준 편에 맞게 고칠까</td><td>기준 넷 중 셋이 인사로 엶(1-1 "Welcome to the first lesson of Level One, ...", 2-1 "Congratulations on finishing Level one!", Hangul-1 "Welcome to the Hangul section ..."). 1-2만 인사 없음. 그대로 두면 Hangul-2에서 dwight는 인사를 빼고 Ji는 다시 넣음. 메인 세션이 1-1 FINAL 첫 대사를 직접 확인함</td><td class="rec">A안: "첫머리는 이 레슨이 코스의 어디에 있고 왜 지금인지를 잡는다. 인사 한 구절은 그 일을 같은 문장에서 할 때 쓴다(1-1, 2-1, Hangul-1). 인사만 하고 넘어가는 문장은 쓰지 않는다."<br>B안: "기준 1-1·1-2처럼"만 지우고 "레슨마다 Ji가 정한다"</td></tr>
+</table>
+
+<h2>C. 고칠 안 (10~15)</h2>
+<p>모두 파일은 아직 안 고쳤습니다. "응"이면 메인 세션이 고치고 링크 검사를 돌립니다.</p>
+
+<h3>10. self_check_system_v1 §1 [확정] 23행 (빌드 3, 묶음 8)</h3>
+<p>왜: 23행은 "Ji가 두 판을 판정할 때 고친 곳마다 맞음/부분/틀림을 매긴다"인데, Hangul-1에서 볼 곳이 64개라 실제로 돌지 않았습니다. 리셋 뒤 Round 1 Q2(Ji 응), Round 13 Q1, Round 14 Q1로 "Brian이 첫 ji_edit과 판들을 맞대 판정 안을 쓰고 Ji는 훑기만"으로 바뀌었고, <a href="../02_course_creation/instructions/production_guide_v3.md">production_guide_v3</a> step 3과 brian_guide B2는 이미 새 흐름입니다. [확정] 줄이라 Ji만 바꿀 수 있습니다.</p>
+<table>
+<tr><th>지금</th><th>고친 안</th></tr>
+<tr><td class="old"><b>판정에서 이해도 셈까지</b>: Brian 수정본에서 고친 곳 하나하나가 "Ji가 이렇게 원할 것"이라는 예측이다. Ji가 두 판을 판정할 때 고친 곳마다 맞음/부분/틀림을 매긴다. Brian이 안 고쳤는데 Ji가 고친 곳은 빗나감(무르게)으로 센다(D-261212-5). 적중률은 (맞음 + 0.5 x 부분) / 판정 수다(D-261211-1). 식과 판정어 뜻은 판정검토표_용어.md.</td>
+<td class="new"><b>판정에서 이해도 셈까지</b>: Brian 수정본에서 고친 곳 하나하나가 "Ji가 이렇게 원할 것"이라는 예측이다(D-261212-5). <u>Ji는 고친 곳마다 매기지 않는다. Ji가 Brian판에 ji_edit을 한 번 내면, Brian이 그 첫 ji_edit을 Brian판·dwight판과 맞대어 판정 안(문장 운명 A~F, 맞음/부분/틀림, Agent 몫/Ji 몫)을 예측 목록 파일 끝 절에 쓰고, Ji는 "Ji 확인 필요" 줄을 훑어 확인한다. 판정은 첫 ji_edit으로만 한다(대사퀄리티 지속개선 grilling 리셋 뒤 Round 1 Q2, Round 13 Q1, Round 14 Q1, Ji 2026-12-14).</u> Brian이 안 고쳤는데 Ji가 고친 곳은 빗나감(무르게)으로 센다(D-261212-5). 적중률은 (맞음 + 0.5 x 부분) / 판정 수다(D-261211-1). <u>하는 법은 brian_guide §3 B2, 셈은 B4.</u> 식과 판정어 뜻은 판정검토표_용어.md.</td></tr>
+</table>
+<p>같이 바뀌는 곳(같은 "응"에 포함):</p>
+<ul>
+<li>같은 파일 §3 [열림] 44행 "두고 본 곳을 셈에 어떻게 넣나"에 <code>(→ 닫힘 2026-12-14: 운명 표에서 Brian이 안 고치고 Ji도 안 고친 문장은 운명 A, Brian 칸은 "-"로 Brian 적중에 넣지 않는다. 빗나감 B만 센다. brian_guide B2, Round 13 Q1)</code>.</li>
+<li>같은 파일 머리 "지금 상태"에 한 줄: <code>2026-12-14 메인 세션: §1 23행을 Round 1 Q2·13·14 흐름으로, §3 44행 닫힘(Ji 빌드 4 응)</code>.</li>
+</ul>
+<p>본질 점검: 문제 = Brian 이해도를 재는 판정 데이터가 Ji 수고를 늘리지 않고 레슨마다 같은 잣대로 나오게 하는 것. 핵심 전제 = Ji의 첫 ji_edit만으로 판정이 나온다, 출처 = Ji 결정(리셋 뒤 Round 1 Q2, Round 14 Q1). 따진 결과 = 그대로. 판정 기준은 여전히 Ji 손(첫 ji_edit)이고, 바뀐 것은 누가 매기느냐뿐이다.</p>
+<p class="rec">추천: 응.</p>
+
+<h3>11. 실례집 §0 "세 편" → "네 편"</h3>
+<p><a href="../02_course_creation/instructions/15_실례집.md">15_실례집</a> §0 "퀄리티 기준은 1-1, 1-2, 2-1 세 편이다"가 지금 기준 네 편(대사_guide_v3 §3)과 다르고, 새 §11-4는 Hangul-1을 "기준 넷째 편"으로 씁니다. 한 파일 안에서 어긋납니다.<br>
+안: §0을 "네 편(Hangul-1 FINAL을 더함, 2026-12-13)"으로. §11-3 "목소리" 머리에 "네 편 전체의 관찰은 Ji_목소리_프로필. 여기는 2026-12-08 세 편 표본이다" 한 줄. (협업보고_2 §6 안 4)</p>
+<p class="rec">추천: 응.</p>
+
+<h3>12. brian_guide B3 의도 가름 줄</h3>
+<p>지금: "의도 맞음·표현 빗나감 → 프로필·실례집 §11-4 후보". Hangul-1에서 #3, 5, 11, 17, 19는 의도가 맞았는데 v4 행으로 갔습니다. 빗나간 것이 말투가 아니라 대사_guide가 다루는 것(모양 최소, 맺음, 문장 사이 관계)이라서입니다.<br>
+안: 그 줄 뒤에 "빗나간 것이 말투(낱말, 리듬)일 때. 대사_guide가 다루는 것(모양 최소, 맺음, 문장 사이 관계)이 빗나갔으면 의도가 맞아도 v4 행". (협업보고_2 §6 안 1)</p>
+<p class="rec">추천: 응.</p>
+
+<h3>13. revision_guide_v1 §2에 한 줄</h3>
+<p>Hangul-1에서 Ji가 Brian 수정 대신 dwight 원문을 고른 곳이 4곳입니다(V1-13·14·16·18). Brian이 기준에 어긋나지 않는 문장까지 바꾼 것입니다.<br>
+안: "dwight 문장을 고치는 것은 그 자리가 기준(대사_guide_v3, outline, Ji 결정)에 어긋날 때다. 원어민 귀에 걸리지 않는 문장을 글자 그대로 읽기만으로 다른 모양으로 바꾸지 않는다. 판별 질문: 이 문장이 Ji 앞에 그대로 가면 Ji가 고칠까?" §2는 "Ji 판정 전, 기준 아님" 절이라 넣어도 기준이 되지는 않습니다. (협업보고_2 §6 두 v1 다음 안)</p>
+<p class="rec">추천: 응.</p>
+
+<h3>14. 과정_기록 #66 (G7)</h3>
+<p><a href="../02_course_creation/과정_기록.md">과정_기록</a> 끝에 한 행. 날짜 2026-12-13~14. 바뀐 것: "Ji 수정을 사례마다 기록 → Ji 최종판 뒤 모든 agent 판과 맞대 원리로 묶는 협업 보고(v4 재료 제안 행, dwight 몫 절), Ji 글자만으로 쓴 목소리 프로필". 왜: "Ji가 같은 자리를 레슨마다 다시 고쳤다. Ji가 실제로 어떻게 말하는지 적은 곳이 없었다. #3, #39, #64, brand_voice_analysis(11-21)와 다른 점: Ji 글자만 바탕 판 diff로 가림, 인용 스크립트 대조, '한 레슨에만' 칸". 반영된 곳: brian_guide B3, 대사_guide_v3 §3, Ji_목소리_프로필, 15_실례집 §11-4, 대사_guide_v4_재료. 근거 log: 2026-12-13 22:29, 2026-12-14. (협업보고_1 원문의 "최고 예는 dwight가 읽지 않음"은 Ji 번복으로 뺌.)</p>
+<p class="rec">추천: 응.</p>
+
+<h3>15. v4 재료 머리 "원리" 칸 정의 (질문 8이 "둔다"일 때만)</h3>
+<p>"Agent 몫 수정 여럿을 만든 공통 원인 하나" 뒤에 "또는 Ji가 v4 재료로 모으라고 한 Ji 몫"을 더함.</p>
+<p class="rec">추천: 응(8과 같이).</p>
+
+<h2>D. Ji 확인 전 산출물 (16~17)</h2>
+<p>Brian이 빌드 2에서 썼고, Ji 확인 전입니다. Hangul-2 dwight가 쓰기 직전에 읽습니다. 다 읽지 않아도 됩니다. 걸리는 곳만 말해 주면 Brian이 다음 협업 보고에서 고칩니다.</p>
+<table>
+<tr><th>#</th><th>파일</th><th>무엇</th><th>훑을 곳</th><th>추천</th></tr>
+<tr><td class="n">16</td><td><a href="../02_course_creation/instructions/Ji_목소리_프로필.md">Ji_목소리_프로필</a></td><td>기준 네 편에서 Ji가 쓴 글자만으로 본 관찰 45개(여러 레슨 35, 한 레슨에만 10). 인용 110개 원문 대조. Hangul-1은 Ji가 쓴 문장만 인용</td><td>§1 레슨 첫머리, §5 안심·당부, §8 한 레슨에만, §9 부딪히는 곳</td><td class="rec">응(이대로 Hangul-2에 씀)</td></tr>
+<tr><td class="n">17</td><td><a href="../02_course_creation/instructions/15_실례집.md">15_실례집</a> §11-4</td><td>기능 여섯(여는 말, 설명, 헷갈림 답, 비유, 다리, 맺음)의 최고 예. 기능마다 Hangul-1 예와 다른 기준 편 예. "옮겨 쓸 문장이 아니라 잣대", 베끼기 판별 질문</td><td>"그 자리가 해야 할 일" 칸</td><td class="rec">응(이대로 Hangul-2에 씀)</td></tr>
+</table>
+
+<h2>참고: 빌드 2·3에서 한 것</h2>
+<ul>
+<li>Brian: decisions.md(12-14 결정 D-261214-1~4), v4 제안 행 5, <a href="../../.claude/agent-memory/feedback/feedback_brian/Hangul-1/261214_Hangul-1_협업보고_2.md">협업보고_2</a>(Hangul-2 지시서로 넘길 dwight 몫 §7 포함), 출처 표(대리), 프로필, §11-4.</li>
+<li>메인 세션: 셈 스크립트 고침(레슨 판정 칸, 불변식 둘, 레슨 지표 계산), 레슨지표표.csv(Hangul-1 대리 줄), 중단으로 생긴 불일치 정리, 이 페이지(빌드 3 안 포함).</li>
+<li>확인: 깨진 링크 0, 셈 확인 기준 통과, Brian이 건드리면 안 되는 파일 그대로.</li>
+<li>비용(API 정가 환산): 빌드 2 Brian 두 번 약 $10.60.</li>
+</ul>
+</body>
+</html>

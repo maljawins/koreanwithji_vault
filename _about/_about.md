@@ -21,8 +21,8 @@ _about\
 
 | 항목 | 역할 |
 |---|---|
-| [`01_brand.md`](01_brand.md) | **브랜드의 단일 출처.** 브랜드 정체성, 슬로건, 교육 철학, 학생에게 주는 약속, 타깃 페르소나(ICP), Ji의 Origin Story, 차별화 요소, 가격 포지션 원칙. 강의 Draft, VSL, 마케팅 카피의 톤과 메시지는 전부 여기서 나온다 |
-| [`Koreanwithji_기획서_v6_260902.md`](Koreanwithji_기획서_v6_260902.md) | **사업 로드맵의 단일 출처.** 보유 자산 현황, Phase 1~5 진행 순서, 사업 전체 기술 스택, Phase별 Agent 설계, Ji 학습-사업 동기화, 미정 사항, 핵심 원칙 |
+| [01_brand.md](01_brand.md) | **브랜드의 단일 출처.** 브랜드 정체성, 슬로건, 교육 철학, 학생에게 주는 약속, 타깃 페르소나(ICP), Ji의 Origin Story, 차별화 요소, 가격 포지션 원칙. 강의 Draft, VSL, 마케팅 카피의 톤과 메시지는 전부 여기서 나온다 |
+| [Koreanwithji_기획서_v6_260902.md](Koreanwithji_기획서_v6_260902.md) | **사업 로드맵의 단일 출처.** 보유 자산 현황, Phase 1~5 진행 순서, 사업 전체 기술 스택, Phase별 Agent 설계, Ji 학습-사업 동기화, 미정 사항, 핵심 원칙 |
 
 ---
 
@@ -36,6 +36,6 @@ Ji는 17세에 기본 영어만 아는 상태로 캐나다에 단신 이주해 6
 
 ## 작업 시작 전 확인할 것
 
-- 브랜드 톤이나 메시지 관련 판단이면 [`01_brand.md`](01_brand.md)를 연다. 사업 순서나 우선순위 판단이면 [기획서 v6](Koreanwithji_기획서_v6_260902.md)를 연다. 둘을 섞지 않는다.
-- 가격의 구체적 숫자는 이 폴더에 없다. [`04_marketing/marketing_plan.md`](../04_marketing/marketing_plan.md) §3이 단일 출처다.
-- 코스 제작 실행 방법도 이 폴더에 없다. [`02_product/02_course_creation/02_course_creation.md`](../02_product/02_course_creation/02_course_creation.md)가 단일 출처다.
+- 브랜드 톤이나 메시지 관련 판단이면 [01_brand.md](01_brand.md)를 연다. 사업 순서나 우선순위 판단이면 [기획서 v6](Koreanwithji_기획서_v6_260902.md)를 연다. 둘을 섞지 않는다.
+- 가격의 구체적 숫자는 이 폴더에 없다. [04_marketing/marketing_plan.md §3](<../04_marketing/marketing_plan.md#3. 비즈니스 모델>)이 단일 출처다.
+- 코스 제작 실행 방법도 이 폴더에 없다. [02_product/02_course_creation/02_course_creation.md](../02_product/02_course_creation/02_course_creation.md)가 단일 출처다.

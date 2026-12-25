@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>셀프 지속개선 대사 퀄리티 프로젝트: 1차 계획서</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+  mermaid.initialize({ startOnLoad: true, theme: "base", securityLevel: "loose",
+    themeVariables: { fontFamily: "Pretendard, Malgun Gothic, sans-serif", fontSize: "14px",
+      primaryColor: "#eef2f7", primaryBorderColor: "#4a6fa5", lineColor: "#555", primaryTextColor: "#222" },
+    flowchart: { htmlLabels: true, curve: "basis" } });
+</script>
+<style>
+  :root { --blue:#4a6fa5; --ji:#e8833a; --ok:#2d8a4e; --rec:#c99a06; --open:#c0392b; --bg:#f7f8fa; }
+  body { font-family: "Pretendard", "Malgun Gothic", sans-serif; max-width: 1080px; margin: 0 auto; padding: 28px 22px 80px; line-height: 1.6; color: #222; background: #fff; }
+  h1 { font-size: 1.7em; margin-bottom: 4px; }
+  .sub { color: #666; margin-top: 0; }
+  h2 { font-size: 1.3em; margin-top: 2.6em; padding: 6px 12px; background: var(--bg); border-left: 6px solid var(--blue); border-radius: 4px; }
+  h3 { font-size: 1.05em; margin-top: 1.5em; }
+  nav { background: var(--bg); border-radius: 8px; padding: 10px 16px; font-size: 0.92em; }
+  nav a { margin-right: 14px; color: var(--blue); text-decoration: none; white-space: nowrap; }
+  .hero { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin: 18px 0; }
+  .goal { background: #fff8e1; border: 2px solid #e0c060; border-radius: 10px; padding: 16px 20px; font-size: 1.08em; }
+  .goal b.big { font-size: 1.15em; color: #8a5a00; }
+  .jibox { background: #fff1e6; border: 2px solid var(--ji); border-radius: 10px; padding: 14px 18px; }
+  .jibox h4 { margin: 0 0 6px; color: var(--ji); }
+  .jibox ol { margin: 0; padding-left: 20px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 14px 0; }
+  .card { border: 1px solid #d6dce5; border-radius: 10px; padding: 12px 15px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+  .card h4 { margin: 0 0 6px; font-size: 1em; }
+  .card ul { margin: 0; padding-left: 18px; font-size: 0.92em; }
+  .card.src1 { border-top: 5px solid #6c8ebf; } .card.src2 { border-top: 5px solid #82b366; } .card.src3 { border-top: 5px solid #9673a6; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0; }
+  .kpi { border-radius: 10px; padding: 14px; text-align: center; background: var(--bg); border: 1px solid #d6dce5; }
+  .kpi .v { font-size: 1.9em; font-weight: bold; color: var(--blue); line-height: 1.2; }
+  .kpi .n { font-weight: bold; margin-top: 4px; }
+  .kpi .d { font-size: 0.82em; color: #555; margin-top: 4px; }
+  .mer { background: #fff; border: 1px solid #e2e6ec; border-radius: 10px; padding: 14px; margin: 12px 0; overflow-x: auto; text-align: center; }
+  .cap { font-size: 0.86em; color: #555; text-align: center; margin-top: -4px; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 0.92em; }
+  th, td { border: 1px solid #ccd3dd; padding: 7px 9px; vertical-align: top; text-align: left; }
+  th { background: #eef2f7; }
+  .pill { display: inline-block; padding: 1px 9px; border-radius: 10px; font-size: 0.8em; font-weight: bold; color: #fff; white-space: nowrap; }
+  .p-ok { background: var(--ok); } .p-rec { background: var(--rec); } .p-open { background: var(--open); } .p-ji { background: var(--ji); }
+  .check { background: #f0f4fa; border-left: 4px solid var(--blue); padding: 8px 12px; font-size: 0.88em; margin: 12px 0; border-radius: 0 6px 6px 0; }
+  .avoid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+  .avoid div { border: 1px dashed var(--open); border-radius: 8px; padding: 10px 12px; font-size: 0.88em; background: #fdf3f2; }
+  .avoid b { color: var(--open); }
+  code { background: #f1f1f1; padding: 1px 4px; border-radius: 3px; font-size: 0.88em; }
+  .meta { font-size: 0.85em; color: #555; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
+  @media (max-width: 760px) { .hero, .kpis { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/brian/reports/261213_대사체계_audit_보고.md</code></td><td><code>_archive/261221_harness정리/dot_claude/agent-memory/brian/reports/261213_대사체계_audit_보고.md</code></td></tr><tr><td><code>.claude/agent-memory/brian/reports/261213_Hangul-1_협업보고_1.md</code></td><td><code>02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_협업보고_1.md</code></td></tr></table></div>
+
+
+<h1>셀프 지속개선 대사 퀄리티 프로젝트</h1>
+<p class="sub">1차 계획서 · 2026-12-14 · 메인 세션 · Ji 확인 전 · 기준 문서 아님</p>
+
+<nav>
+  <a href="#s0">0 한눈에</a><a href="#s1">1 재료</a><a href="#s2">2 바깥 루프</a><a href="#s3">3 안쪽 루프</a>
+  <a href="#s4">4 단계 흐름</a><a href="#s5">5 기억 자리</a><a href="#s6">6 지표</a><a href="#s7">7 피할 것</a>
+  <a href="#s8">8 결정 현황</a><a href="#s9">9 고칠 파일</a>
+</nav>
+
+<!-- ============ 0 ============ -->
+<h2 id="s0">0. 한눈에</h2>
+<div class="hero">
+  <div class="goal">
+    <b class="big">목표</b><br>
+    Hangul-2부터 레슨마다, Ji 판정 전에 dwight와 Brian이 <b>스스로 피드백을 받아 고치고</b>,
+    Ji 판정은 <b>파일로 쌓여 다음 레슨의 기준</b>이 된다.<br>
+    지금 단계 기준은 <b>Ji의 수정이 전부 "Ji 몫"뿐인 판</b>(Agent 몫 0), 최종 목표는 <b>Ji가 직접 쓴 대사와 구별되지 않는 판</b>이다(대사_guide_v3 §0, 2026-12-14).
+  </div>
+  <div class="jibox">
+    <h4>Ji가 하는 일 (레슨마다)</h4>
+    <ol>
+      <li>열린 질문에 답</li>
+      <li>ji_edit 한 번</li>
+      <li>판정 목록 훑기</li>
+      <li>갱신안에 "응"</li>
+    </ol>
+    <div style="font-size:0.85em;margin-top:6px">Hangul-2만: Intro 한 부분 ji_edit(S1 시험)</div>
+  </div>
+</div>
+
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  subgraph OUTER["바깥 루프: 레슨 하나"]
+    direction LR
+    A["작성<br/>dwight"] --> B["검토·수정<br/>Brian"] --> C["Ji 판정<br/>ji_edit 한 번"] --> D["협업 보고<br/>Brian"] --> E["기준 갱신<br/>Ji 응 뒤 파일에"]
+  end
+  E -. "다음 레슨이 읽음" .-> A
+  subgraph INNER["안쪽 루프: agent 한 명"]
+    direction TB
+    G["읽기<br/>Gather"] --> T["쓰기·고치기<br/>Act"] --> V["셀프 검증<br/>Verify"]
+    V -- "빗나감" --> T
+  end
+  A --- INNER
+  B --- INNER
+  classDef ji fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+  class C,E ji
+</pre></div>
+<p class="cap">주황 = Ji 자리. 점선 화살표가 이 프로젝트의 핵심이다. 협업 보고 결과가 파일로 들어가야 다음 레슨 agent가 새 세션에서도 읽는다.</p>
+
+<div class="check">본질 점검: 문제 = Ji가 같은 수정을 레슨마다 다시 하지 않고 Ji의 수고가 레슨마다 줄게 하는 것. 핵심 전제 = 개선은 대화가 아니라 파일로 쌓인다, 출처 = Agentic Loop 노트 "세션 간 지식 유지", CLAUDE.md Hard Stop 6. 따진 결과 = 그대로.</div>
+
+<!-- ============ 1 ============ -->
+<h2 id="s1">1. 세 재료에서 가져온 것</h2>
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  S1["Brian audit<br/>+ 협업 보고 1"] --> P["셀프 지속개선<br/>계획"]
+  S2["Process_Prompts<br/>George Blackman"] --> P
+  S3["Agentic Loop 노트<br/>E15"] --> P
+  G["grilling 결정<br/>D1~D7"] --> P
+  classDef a fill:#e7eefb,stroke:#6c8ebf
+  classDef b fill:#eaf5e4,stroke:#82b366
+  classDef c fill:#f1eaf5,stroke:#9673a6
+  classDef d fill:#fff8e1,stroke:#c99a06
+  class S1 a
+  class S2 b
+  class S3 c
+  class G d
+</pre></div>
+<div class="cards">
+  <div class="card src1"><h4>Brian audit</h4><ul>
+    <li>P1 판정은 ji_edit 한 번 + Brian 판정 안</li>
+    <li>P2 고칠지는 "학생이 무엇을 놓치나"로</li>
+    <li>P3 열린 질문은 지시서 전에</li>
+    <li>J5 Hangul-2는 변수 하나</li>
+    <li>A1 수단이 Ji 부담을 늘리지 않게</li></ul></div>
+  <div class="card src2"><h4>Process_Prompts</h4><ul>
+    <li>Step 3·5 목소리 프로필</li>
+    <li>Step 4 레슨 끝 협업 보고</li>
+    <li>Step 6 기능별 최고 예</li>
+    <li>FOCUS RULE 쓰기 직전 재독</li>
+    <li>S1 CALIBRATION(Hangul-2 시험만)</li></ul></div>
+  <div class="card src3"><h4>Agentic Loop</h4><ul>
+    <li>Gather / Act / Verify 세 단계</li>
+    <li>쓰기는 세 단계 다, 고치기는 Verify 중심</li>
+    <li>스스로 풀고, 못 푸는 것만 사람에게</li>
+    <li>승인 자리는 루프를 멈춤: 최소로</li>
+    <li>요약되면 앞 지시가 사라짐: 파일에</li>
+    <li>무거운 분석은 subagent, 요약만 받음</li>
+    <li>의존 있으면 순차, 없으면 병렬</li></ul></div>
+</div>
+
+<!-- ============ 2 ============ -->
+<h2 id="s2">2. 바깥 루프: 레슨 하나가 도는 길</h2>
+<div class="mer"><pre class="mermaid">
+flowchart TB
+  subgraph GA["Gather"]
+    I1["지시서"]
+    I2["기준 네 편<br/>1-1, 1-2, 2-1, Hangul-1"]
+    I3["Ji 목소리 프로필"]
+    I4["실례집 + §11-4"]
+    I5["outline, 레슨 계획"]
+  end
+  subgraph AC["Act"]
+    W["dwight 작성"] --> R["Brian 1차 검토·수정<br/>판 하나로 모음"]
+  end
+  subgraph VE["Verify"]
+    J["Ji ji_edit 한 번"] --> DF["Brian 판정 안<br/>diff 스크립트"] --> JK["Ji 훑기"]
+  end
+  subgraph LE["Learn"]
+    CR["Brian 협업 보고"] --> UP["갱신안"]
+  end
+  GA --> AC --> VE --> LE
+  UP --> OK{"Ji 응?"}
+  OK -- "응" --> F["파일에 넣음"]
+  OK -- "아니" --> UP
+  F -. "다음 레슨" .-> GA
+  classDef ji fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+  class J,JK,OK ji
+</pre></div>
+<p class="cap">Process_Prompts 응용은 vault에서 세 번 짝지어졌지만 한 번도 돌지 않았다. 원인은 "파일에 넣음 → 다음 레슨" 고리가 없어서였다.</p>
+
+<!-- ============ 3 ============ -->
+<h2 id="s3">3. 안쪽 루프: agent가 스스로 받는 피드백</h2>
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  subgraph DW["dwight: 새로 씀, 세 단계 다"]
+    direction TB
+    d1["읽기<br/>쓰기 직전 프로필 재독"] --> d2["레슨 전체 한 번에 쓰기<br/>덩어리마다 의도 주석"] --> d3["대사만 이어 읽기<br/>프로필 대조, §11-4 베꼈나"]
+    d3 -- "고칠 곳" --> d2
+  end
+  subgraph BR["Brian: 고침, Verify 중심"]
+    direction TB
+    b1["읽기<br/>dwight 판, 같은 입력, §11-4"] --> b2["세 자리 읽기<br/>학생 → Ji → 기준 문서"] --> b3["최소 수정<br/>고친 곳마다 예측"]
+    b3 --> b2
+  end
+  DW --> BR
+  d3 -. "근거로 못 좁힘" .-> Q["Ji에게 올림<br/>production_guide_v3 §3"]
+  b2 -. "근거로 못 좁힘" .-> Q
+  classDef ji fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+  class Q ji
+</pre></div>
+
+<table>
+  <tr><th>셀프 피드백 장치</th><th>누가</th><th>잡는 것</th><th>근거</th></tr>
+  <tr><td>대사만 이어 읽기</td><td>dwight, Brian</td><td>흐름 끊김, 안내·다리 문장 과잉</td><td>audit A3, 협업 보고 발견 2</td></tr>
+  <tr><td>프로필 대조</td><td>dwight, Brian</td><td>Ji 말투에서 벗어난 자리</td><td>FOCUS RULE</td></tr>
+  <tr><td>§11-4 잣대</td><td>dwight, Brian</td><td>그 자리가 Ji 최고 예만큼 일하나, 모양을 옮겼나</td><td>D5</td></tr>
+  <tr><td>원리 판별 질문</td><td>dwight, Brian</td><td>v4 재료의 원리 여섯</td><td>D1</td></tr>
+  <tr><td>P2 고칠지 가르기</td><td>Brian</td><td>기준 줄 맞추기가 목적이 되는 것</td><td>audit P2</td></tr>
+  <tr><td>예측과 적중</td><td>Brian</td><td>Brian이 Ji를 얼마나 아나(Ji 판정 뒤 갈림)</td><td>D7</td></tr>
+</table>
+
+<div class="check">본질 점검: 문제 = Ji에게 가기 전에 agent가 스스로 잡을 수 있는 빗나감을 잡는 것. 핵심 전제 = 셀프 검증이 Ji 판정을 대신한다, 출처 = Agentic Loop의 Verify. 따진 결과 = 바꿈: 셀프 검증은 Ji에게 갈 빗나감을 줄이는 데까지. 이해도를 재는 바깥 기준은 Ji 판정이다(audit §3, brian.md).</div>
+
+<!-- ============ 4 ============ -->
+<h2 id="s4">4. 단계 흐름 (Hangul-2)</h2>
+<div class="mer"><pre class="mermaid">
+sequenceDiagram
+  autonumber
+  participant M as 메인 세션
+  participant D as dwight
+  participant B as Brian
+  participant J as Ji
+  M->>J: 열린 질문 정리 (P3)
+  J-->>M: 답
+  M->>D: 지시서 (Hangul-1 FINAL 연관 레슨)
+  D->>D: 작성 + 셀프 검증
+  D->>B: dwight 판 + 보고
+  B->>B: 검토·수정 + 예측 목록
+  rect rgb(255, 241, 230)
+  Note over J,D: S1 calibration 시험 (Hangul-2 한 번)
+  B->>J: 수정본
+  J-->>D: Intro만 ji_edit
+  D->>B: 나머지를 맞춰 다시 씀
+  end
+  B->>J: 최신 수정본 하나
+  J-->>B: ji_edit 한 번
+  par 병렬
+    B->>B: 판정 안 (diff)
+  and
+    B->>B: 문장 출처 표
+  end
+  B->>J: 판정 목록
+  J-->>B: 훑기 확인
+  B->>M: 협업 보고 + 갱신안
+  M->>J: 갱신안
+  J-->>M: 응
+  M->>M: 파일에 넣음 (다음 레슨 준비)
+</pre></div>
+<div class="cards">
+  <div class="card"><h4>순차와 병렬</h4><ul><li>작성 → 검토 → 판정은 앞 결과가 입력이라 순차</li><li>판정 안과 출처 표는 의존이 없어 병렬</li></ul></div>
+  <div class="card"><h4>Ji 자리</h4><ul><li>레슨마다 넷: 답, ji_edit, 훑기, 응</li><li>Hangul-2만 하나 더: Intro ji_edit</li><li>승인 자리는 루프를 멈추므로 늘리지 않음</li></ul></div>
+  <div class="card"><h4>변수 하나 <span class="pill p-open">미정</span></h4><ul><li>Hangul-2에서 바꾸는 것은 "프로필·§11-4·기준 네 편을 읽고 쓴다" 하나(J5 안)</li><li>Brian이 처음부터 쓰는 판은 없음</li></ul></div>
+</div>
+
+<!-- ============ 5 ============ -->
+<h2 id="s5">5. 기억을 어디에 두나</h2>
+<p>대화는 요약되면 앞의 지시가 사라지고, 새 세션은 앞 대화를 모른다(Agentic Loop 노트). 그래서 레슨 사이에 넘어갈 것은 전부 파일에 둔다.</p>
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  CR["협업 보고<br/>Brian"]
+  CR -- "Tier 1 목소리" --> PF["Ji_목소리_프로필.md<br/>instructions"]
+  CR -- "Tier 2 최고 예" --> EX["15_실례집 §11-4"]
+  CR -- "원리" --> V4["대사_guide_v4_재료.md<br/>instructions"]
+  CR -- "숫자" --> KP["지속개선_지표.csv<br/>판정사례표"]
+  CR -- "다음 레슨에 닿을 것" --> IS["다음 지시서"]
+  PF --> DW["dwight"]
+  EX --> DW
+  IS --> DW
+  PF --> BR["Brian"]
+  EX --> BR
+  KP --> BR
+  V4 --> MG["메인: v4 쓸 때"]
+  KP --> JI["Ji"]
+  classDef f fill:#eef2f7,stroke:#4a6fa5
+  classDef r fill:#fdf6e3,stroke:#c99a06
+  class PF,EX,V4,KP,IS f
+  class DW,BR,MG,JI r
+</pre></div>
+<table>
+  <tr><th>기억</th><th>파일</th><th>상태</th></tr>
+  <tr><td>Ji 목소리 관찰</td><td><code>instructions/Ji_목소리_프로필.md</code> (확정 대사 네 편으로 Brian이 다시 씀)</td><td><span class="pill p-ok">정함</span></td></tr>
+  <tr><td>기능별 최고 예</td><td><code>15_실례집.md</code> §11-4, 머리에 "옮겨 쓰지 않는 잣대"</td><td><span class="pill p-ok">정함</span></td></tr>
+  <tr><td>원리</td><td><code>instructions/대사_guide_v4_재료.md</code>, 머리에 "기준 아님"</td><td><span class="pill p-ok">정함</span></td></tr>
+  <tr><td>말투 기준 편</td><td>dwight_guide §3-1 기준 네 편</td><td><span class="pill p-ok">정함</span></td></tr>
+  <tr><td>예측 판정</td><td>판정사례표 (대리 셈 표시)</td><td><span class="pill p-ok">정함</span></td></tr>
+  <tr><td>지표</td><td><code>.claude/agent-memory/brian/grilling/지속개선_지표.csv</code></td><td><span class="pill p-rec">추천</span></td></tr>
+  <tr><td>단계 순서</td><td>production_guide_v3 §4 한 곳 (안)</td><td><span class="pill p-open">미정</span></td></tr>
+</table>
+<ul>
+  <li><b>요약 뒤 재독</b> 대화가 요약되면 그 step 가이드와 프로필을 다시 읽는다(CLAUDE.md §1-1 1에 프로필을 더함).</li>
+  <li><b>무거운 분석</b> 판끼리 대조는 Brian(독립 context)과 스크립트가 하고, 메인은 요약만 받는다. 인용은 스크립트로 원문과 맞댄다.</li>
+</ul>
+
+<!-- ============ 6 ============ -->
+<h2 id="s6">6. 무엇으로 재나 <span class="pill p-rec">추천</span></h2>
+<p>리셋 뒤 Round 1 Q1의 안이다. 아래 숫자는 Hangul-1 출발값이다.</p>
+<div class="kpis">
+  <div class="kpi"><div class="v">3회</div><div class="n">Ji 수정 회차</div><div class="d">몇 번 만에 확정했나<br>↓ 줄어야 함</div></div>
+  <div class="kpi"><div class="v">다시 셈</div><div class="n">Agent 몫 수정</div><div class="d">agent가 근거로 미리 잡을 수 있었던 수정<br>목표 0</div></div>
+  <div class="kpi"><div class="v">셈 전</div><div class="n">Agent 문장 생존율</div><div class="d">dwight, Brian 각각 FINAL에 남은 비율<br>↑ 올라야 함</div></div>
+  <div class="kpi"><div class="v">63.8%</div><div class="n">Brian 예측 적중률</div><div class="d">대리 셈(Ji 1차 고르기)<br>↑ 올라야 함</div></div>
+</div>
+<p style="font-size:0.88em;color:#555">지표는 넷에서 멈춘다. 수단이 커지면 Ji 부담이 는다(audit A1).</p>
+
+<!-- ============ 7 ============ -->
+<h2 id="s7">7. 피할 것: 이미 해 보고 버린 안</h2>
+<div class="avoid">
+  <div><b>과정_기록 #3</b><br>Ji 수정마다 규칙 추출 → 규칙 지키기가 목표<br><i>대응: 원리 하나 + 판별 질문 하나, "한 레슨에만" 칸</i></div>
+  <div><b>#39 베끼기</b><br>예문을 옮겨 씀<br><i>대응: §11-4 머리 줄, "왜" 칸, 베끼기 판별 질문</i></div>
+  <div><b>#64 피하기 목록</b><br>지난 지적을 피하며 쓰면 땜질<br><i>대응: 협업 보고는 dwight에게 직접 안 줌</i></div>
+  <div><b>brand_voice_analysis</b><br>인용 38개 중 8개가 AI 문장<br><i>대응: 확정 대사 네 편만, 스크립트 대조</i></div>
+  <div><b>audit A1</b><br>판정 데이터 0, 평가 층만 쌓임<br><i>대응: ji_edit 한 번으로 판정(P1), 지표 넷</i></div>
+</div>
+
+<!-- ============ 8 ============ -->
+<h2 id="s8">8. 결정 현황</h2>
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  ROOT(("셀프<br/>지속개선"))
+  ROOT --> T1["목표와 지표"]
+  ROOT --> T2["Ji 판정 받는 법"]
+  ROOT --> T3["셀프 피드백 순환"]
+  ROOT --> T4["기준 문서"]
+  ROOT --> T5["Hangul-2 시험"]
+  ROOT --> T6["정리"]
+  T1 --> a1["목표: Ji 몫만 남는 판<br/>Agent 몫 0"]
+  T1 --> a2["예측 대리 셈, 출처 표 (D7)"]
+  T2 --> b1["ji_edit 한 번 + 판정 안 (R1 Q2)"]
+  T3 --> c1["단계 순서 적을 곳"]
+  T3 --> c2["원리 여섯 (D1, D2)"]
+  T4 --> e1["프로필 네 편 (D3)"]
+  T4 --> e2["기준 네 편 (D4)"]
+  T4 --> e3["§11-4 dwight도 (D5)"]
+  T4 --> e4["두 가이드 초안 이전 J4, J6, J3"]
+  T5 --> f1["변수 하나 J5, S1, P3"]
+  T5 --> f2["outline v1 확인"]
+  T5 --> f3["레슨 계획 292행 (D6)"]
+  T6 --> g1["plan 원본 위치, MEMORY, P4~P10"]
+  classDef ok fill:#dff0d8,stroke:#2d8a4e
+  classDef rec fill:#fcf3cf,stroke:#c99a06
+  classDef open fill:#f8d7da,stroke:#c0392b
+  class a2,c2,e1,e2,e3,f3 ok
+  class a1,b1 rec
+  class c1,e4,f1,f2,g1 open
+</pre></div>
+<p class="cap"><span class="pill p-ok">초록 정함</span> <span class="pill p-rec">노랑 답 기다림</span> <span class="pill p-open">빨강 아직 안 물음</span></p>
+
+<table>
+  <tr><th>#</th><th>정한 것</th><th>근거</th></tr>
+  <tr><td>D1</td><td>원리 1·2·3·5·6 OK, 4는 "같은 일을 다른 자리가 이미 하면 쓰지 않음". v4 재료 파일에 모음</td><td>예비 R1 Q1, R2 Q1, R3 Q2</td></tr>
+  <tr><td>D2</td><td>설득 문장 삭제 이유 = 인삿말이 이미 납득시킴. 학생 물음은 서술형이 흐름에 나음</td><td>예비 R1 Q2</td></tr>
+  <tr><td>D3</td><td>말투 재료 = 1-1, 1-2, 2-1, Hangul-1 FINAL. raw 제외. 프로필은 instructions/에</td><td>예비 R2 Q1, R3 Q1, R4 Q1</td></tr>
+  <tr><td>D4</td><td>dwight 기준 네 편</td><td>예비 R5 Q1</td></tr>
+  <tr><td>D5</td><td>§11-4는 dwight도 읽음, 옮겨 쓰지 않는 잣대 줄</td><td>예비 R4 Q2, R5 Q2</td></tr>
+  <tr><td>D6</td><td>레슨 계획 Hangul-1 "비교하는 데만"은 뺀 것. 292행과 Hangul-2 outline 근거를 맞춤</td><td>예비 R2 Q2</td></tr>
+  <tr><td>D7</td><td>예측 적중률(대리 표시) + 문장 출처 표로 dwight·Brian 채택 수. dwight도 개선 대상</td><td>예비 R6 Q2, R7</td></tr>
+</table>
+
+<!-- ============ 9 ============ -->
+<h2 id="s9">9. 고칠 파일 (Ji "응" 뒤)</h2>
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  F1["1 프로필 새로<br/>instructions"] --> F2a["2 실례집 §11-4"]
+  F1 --> F2b["2 dwight_guide §3-1"]
+  F2a --- F2b
+  F2b --> F3a["3 v4 재료 새로"]
+  F2b --> F3b["3 brian_guide"]
+  F2b --> F3c["3 판정사례표, 지표 표"]
+  F2b --> F3d["3 레슨 계획 292행<br/>Hangul-2 outline 3-2"]
+  F3a --> F4a["4 기준 세 편 적힌 곳<br/>찾아서 보고"]
+  F3b --> F4b["4 과정_기록 새 행"]
+</pre></div>
+<p class="cap">1이 먼저인 이유: 프로필 경로가 있어야 dwight_guide와 brian_guide가 가리킬 수 있다. 2의 둘은 같은 turn에 넣는다.</p>
+
+<div class="meta">
+  <b>재료 위치</b>
+  Brian audit <code>.claude/agent-memory/brian/reports/261213_대사체계_audit_보고.md</code> ·
+  협업 보고 <code>.claude/agent-memory/brian/reports/261213_Hangul-1_협업보고_1.md</code> ·
+  Agentic Loop <code>03_tech/04_agent_building/tech_새로운 시작 (neosarchizo)_[Claude Code 입문 E15] ..._260902.md</code> ·
+  grilling <code>02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261213_대사퀄리티_지속개선_grilling.md</code> ·
+  Process_Prompts 응용 계획 원본은 vault 밖 plan 파일(옮길지 미정).<br>
+  <b>보는 법</b> Mermaid 그림은 브라우저에서 열면 그려진다(인터넷 연결 필요).
+</div>
+
+</body>
+</html>

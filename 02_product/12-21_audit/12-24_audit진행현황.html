@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>12-21 audit 진행현황 2026-12-24</title>
+<style>
+  :root{--ink:#1f2328;--sub:#59636e;--line:#d0d7de;--bg:#f6f8fa;
+        --done:#2e8b57;--done-bg:#e6f4ea;--prog:#d9822b;--prog-bg:#fff4e5;--todo:#8c959f;--todo-bg:#f3f4f6;
+        --risk:#c2185b;--risk-bg:#fde8ef;--blue:#0b57d0;--blue-bg:#e8f0fe}
+  *{box-sizing:border-box}
+  body{font-family:"Pretendard","Malgun Gothic",system-ui,sans-serif;color:var(--ink);margin:0;background:#fff;line-height:1.6;font-size:15px}
+  main{max-width:1120px;margin:0 auto;padding:28px 22px 70px}
+  h1{font-size:24px;margin:0 0 4px}
+  h2{font-size:19px;margin:40px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 6px}
+  .m{color:var(--sub);font-size:13px}
+  .method{display:inline-block;font-size:12px;font-weight:normal;color:var(--blue);border:1px solid var(--blue);border-radius:10px;padding:0 8px;margin-left:8px;vertical-align:middle}
+  code{background:#eff1f3;padding:1px 5px;border-radius:4px;font-size:13px}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0}
+  th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+  th{background:var(--bg);white-space:nowrap}
+  td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .lead{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}
+  .act{border:2px solid var(--blue);background:var(--blue-bg);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:15.5px}
+  .act b{color:var(--blue)}
+  .check{border-left:4px solid var(--blue);background:var(--blue-bg);padding:8px 12px;border-radius:4px;font-size:14px;margin:12px 0}
+  .abs{border-left:4px solid var(--done);background:var(--done-bg);padding:8px 12px;border-radius:4px;margin:12px 0}
+  /* 상태 표시: 색 + 글자 */
+  .st{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid;white-space:nowrap}
+  .st.done{background:var(--done-bg);border-color:var(--done);color:#1d5e3a}
+  .st.prog{background:var(--prog-bg);border-color:var(--prog);color:#8a4b0f}
+  .st.todo{background:var(--todo-bg);border-color:var(--todo);color:#4b535c}
+  .st.risk{background:var(--risk-bg);border-color:var(--risk);color:#8e1245}
+  /* 진행 막대 */
+  .track{margin:14px 0}
+  .track .name{font-weight:bold;font-size:14.5px;margin-bottom:4px}
+  .track .name span{font-weight:normal;color:var(--sub);font-size:13px}
+  .seg{display:flex;gap:2px}
+  .seg div{flex:1;min-width:0;padding:6px 4px;font-size:12px;text-align:center;border-radius:4px;border:1px solid;line-height:1.3;cursor:default}
+  .seg .done{background:var(--done-bg);border-color:var(--done)}
+  .seg .prog{background:var(--prog-bg);border-color:var(--prog);border-width:2px}
+  .seg .todo{background:#fff;border-color:var(--todo);border-style:dashed;color:var(--sub)}
+  .seg b{display:block;font-size:13px}
+  .legend{font-size:12.5px;color:var(--sub);margin-top:6px}
+  /* 숫자 타일 */
+  .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
+  .tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .tile .v{font-size:26px;font-weight:bold;font-variant-numeric:tabular-nums;line-height:1.2}
+  .tile .k{font-size:12.5px;color:var(--sub)}
+  @media(max-width:860px){.tiles{grid-template-columns:repeat(2,1fr)}}
+  /* 줄어든 정도 막대 */
+  .bars td.bar{width:38%}
+  .meter{position:relative;height:14px;background:var(--done-bg);border-radius:4px;border:1px solid var(--done)}
+  .meter i{position:absolute;left:0;top:0;bottom:0;background:var(--prog);border-radius:3px 0 0 3px}
+  .meter.zero{background:var(--done-bg)}
+  /* 흐름 그림 */
+  .flow{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+  .col{flex:1;min-width:280px;border:1px solid var(--line);border-radius:10px;padding:12px}
+  .col h4{margin:0 0 8px;font-size:15px}
+  .box{border:1px solid var(--line);border-radius:7px;padding:6px 9px;margin:6px 0;font-size:13.5px;background:#fff}
+  .box.blu{background:var(--blue-bg);border-color:var(--blue)}
+  .box.grn{background:var(--done-bg);border-color:var(--done)}
+  .box.org{background:var(--prog-bg);border-color:var(--prog)}
+  .box.red{background:var(--risk-bg);border-color:var(--risk)}
+  .arrow{text-align:center;color:var(--sub);font-size:17px;line-height:1;margin:2px 0}
+  /* 지도 */
+  .map{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+  @media(max-width:860px){.map{grid-template-columns:1fr}}
+  .map .col ol{margin:0;padding-left:22px}
+  .map .col li{margin:4px 0;font-size:13.5px}
+  /* 날짜 */
+  .days{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0}
+  @media(max-width:860px){.days{grid-template-columns:1fr 1fr}}
+  .day{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:8px;padding:10px 12px;font-size:13.5px}
+  .day h4{margin:0 0 6px;font-size:14.5px}
+  .day ul{margin:0;padding-left:18px}
+  .q{border:1px solid var(--blue);border-radius:8px;padding:10px 14px;margin:10px 0}
+  .q h4{margin:0 0 4px;font-size:15px}
+  .q p{margin:3px 0;font-size:14px}
+  details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:10px 0}
+  summary{cursor:pointer;font-weight:bold;font-size:14.5px}
+  ul.tight li{margin:2px 0}
+</style>
+</head>
+<body>
+<main>
+
+<h1>12-21 audit 진행현황</h1>
+<p class="m">2026-12-24 11:40 처음 씀, 12:05 갱신(8단계 5묶음 끝), 17:56 갱신(8단계 옛 이름·모양 끝, 옛자료 총점검), 18:45 갱신(11묶음 §N), 19:05 갱신(12묶음 §N 끝), 21:40 갱신(Obsidian 대조 새 체계, 8단계 끝), 12-25 11:40 갱신(1C 오변환 4곳 되돌림), 12-25 13:10 갱신(본질 재점검, 링크 체계 12단계), 12-25 19:10 갱신(링크 점검을 VS Code 기준으로 방향 전환, Ji), 12-25 19:25 갱신(10단계 VS Code 시험 끝, 12단계 일부), 메인 세션. 근거: <a href="../../01_inbox/conversation_log/conversation_log.md">conversation_log</a> 2026-12-21 21:04 ~ 2026-12-24 21:35 항목, 이 폴더의 계획 HTML 다섯 개, 오늘 다시 돌린 lesson-link-fix 조사와 link_check. 숫자는 오늘 다시 셌다(따로 표시한 것 빼고).</p>
+
+<div class="lead">
+<b>결론</b>: 링크·이름 추적 체계는 13단계 중 10단계가 끝났다(12단계 일부). 12-25 저녁 Ji가 방향을 바꿨다: 링크 점검은 Obsidian이 아니라 <b>VS Code와 파일 그 자체</b>를 기준으로 한다(<a href="link-fix-system_261224.html">link-fix-system_261224</a>). 두 프로그램이 같은 링크를 읽게 맞추느라 라운드마다 새 diff가 나왔기 때문이다. 링크 모양은 그대로다. 본질은 어느 세션에서든 agent가 경로를 찾아 길을 잃지 않고, Ji가 VS Code에서 링크·앵커를 여는 것이다. 순서는 Obsidian 자동 갱신이 알아보는 링크를 최대로(예방), 끝내 못 알아보는 것만 체계(복구). 앞으로는 파일만 보는 점검 하나(대상 파일, 제목 글자, 모양)와 agent용 옮기기 명령 하나(모든 파일 종류의 링크와 장부 줄), Ji용 VS Code 링크 자동 갱신으로 간다. 미리보기에서 한국어 앵커가 안 되는 것은 문제가 아니다(편집 모드로 바꿔 클릭, Ji 12-25). 12-25 낮에 센 545는 맨글자 경로와 html을 빼고 센 숫자였다. 8단계까지 본문 링크 6,705곳을 고쳤다(조사: 깨진 링크 0, 앵커 깨짐 0, 새 모양 아님 0, link_check 0). 12-24에 "Obsidian과 다름 0"으로 끝났다고 본 것은 본문만 잰 숫자였다(12-25 Ji 지적). 가장 큰 위험은 <b>12-14 뒤로 git 커밋이 한 번도 없다</b>는 것이다. 고친 6천여 곳을 되돌릴 길이 임시 폴더(scratchpad)의 백업뿐이다. 커밋은 12단계(링크 점검 체계 완성 때, Ji 12-24 18:19).
+</div>
+
+<div class="act"><b>지금 Ji가 할 일</b>: 스킬 이름 lesson-link-fix → vault-link-fix 바꾸기(Ji가 직접) 뒤 링크 시험, Codex <code>/hooks</code> 승인. 커밋(GitHub 백업)은 링크 점검 체계가 완성됐을 때 한다(Ji 2026-12-24 18:19, <a href="#q">4-4 질문 1</a>).</div>
+
+<h3>한눈에 보는 진행</h3>
+<div class="track">
+  <div class="name">A. 대사 harness 파일 정리 <span>audit 항목 1. 계획: <a href="harness_파일체계안_261224.html">harness_파일체계안_261224</a>(6절 실행 기록)</span></div>
+  <div class="seg">
+    <div class="done" title="12-21 22:53 확정"><b>1</b>체계안 확정<br>끝남</div>
+    <div class="done" title="12-21 23:03, 파일 50개 옮김"><b>2</b>옮기기·보관<br>끝남</div>
+    <div class="done" title="12-21 23:20, draft 36개"><b>3</b>지난 draft 이름<br>끝남</div>
+    <div class="done" title="12-22 01:35 끝, Round 10~16은 12-22 18:35까지"><b>4</b>링크·이름 맞춤<br>끝남</div>
+    <div class="todo" title="Claude, Codex, Omni 세 환경 점검"><b>5</b>세 환경 확인<br>시작 안 함</div>
+  </div>
+</div>
+<div class="track">
+  <div class="name">B. 링크·이름 추적 체계 <span>지금 계획: <a href="link-fix-system_261224.html">link-fix-system_261224</a> 1~13단계 (12-25 저녁 VS Code 기준으로 다시 짬)</span></div>
+  <div class="seg">
+    <div class="done" title="CLAUDE.md §5 링크 규칙, brian.md·dwight.md"><b>1</b>규칙 적기<br>끝남</div>
+    <div class="done" title="261222, 261223 HTML"><b>2</b>계획 갱신<br>끝남</div>
+    <div class="done" title="12-23 20:06"><b>3</b>script·시험<br>끝남</div>
+    <div class="done" title="12-23 20:24"><b>4</b>장부<br>끝남</div>
+    <div class="done" title="12-23 20:38"><b>5</b>turn 끝 감지<br>끝남</div>
+    <div class="done" title="12-24 00:00"><b>6</b>되채우기<br>끝남</div>
+    <div class="done" title="12-24 00:08"><b>7</b>문서 맞추기<br>끝남</div>
+    <div class="done" title="12-24 21:35(1~12묶음, 새 체계 0~2C묶음)"><b>8</b>기존 링크 변환<br>끝남</div>
+    <div class="done" title="9-1 재는 자, 9-2 frontmatter 121곳, 9-3 주석과 백틱 경로 15곳. 9-4는 방향 전환으로 없앰"><b>9</b>Obsidian 밖 줄이기<br>끝남</div>
+    <div class="done" title="Ctrl+클릭 앵커, 문제 창, 탐색기로 옮기기 모두 됨. 공백 없는 새 경로는 꺾쇠가 빠짐"><b>10</b>VS Code 시험<br>끝남</div>
+    <div class="prog" title="점검 하나와 옮기기 명령 하나, Obsidian 부분 걷어냄(tdd, safe-refactor). 꺾쇠 질문 답 뒤 시작"><b>11</b>도구를 VS Code 기준으로<br>다음</div>
+    <div class="prog" title="CLAUDE.md §5, lesson-link-fix SKILL, obsidian-cli 스킬 두 벌 끝. input_guide 한 줄, 과정_기록 한 줄은 Ji 답 뒤"><b>12</b>SKILL·규칙<br>일부 끝남</div>
+    <div class="todo" title="Codex /hooks 승인, 커밋·GitHub 백업"><b>13</b>마무리·백업<br>시작 안 함</div>
+  </div>
+</div>
+<div class="track">
+  <div class="name">C·D. audit 항목 2·3 <span>"체계 audit 및 streamline" 큰 작업의 나머지 (handoff(지금 없는 파일: <code>01_inbox/handoff_링크점검_script_skill_기획.md</code>) §1)</span></div>
+  <div class="seg">
+    <div class="todo"><b>항목 2</b>작성log 스킬<br>시작 안 함</div>
+    <div class="todo"><b>항목 3</b>spector<br>시작 안 함</div>
+  </div>
+</div>
+<p class="legend"><span class="st done">끝남</span> <span class="st prog">진행 중</span> <span class="st todo">시작 안 함</span> 칸에 마우스를 올리면 끝난 시각이 나온다.</p>
+
+<h3>이미 이뤄진 것</h3>
+<div class="tiles">
+  <div class="tile"><div class="v">0</div><div class="k">살아 있는 문서의 깨진 링크<br>(link_check, 파일 120개)</div></div>
+  <div class="tile"><div class="v">6,705</div><div class="k">8단계에서 고친 곳<br>(1~10묶음 5,252 + 11·12묶음 §N 543 + 새 체계 906 + 12-25 되돌림 4, 옮기기 432줄 따로, 모두 diff → 응 → run)</div></div>
+  <div class="tile"><div class="v">0</div><div class="k">Obsidian에서 안 열리는 링크<br>(Obsidian과 다름, 새 체계)</div></div>
+  <div class="tile"><div class="v">0</div><div class="k">옛 이름 흔적<br>(301에서)</div></div>
+  <div class="tile"><div class="v">0</div><div class="k">새 모양 아닌 링크<br>(3,979에서)</div></div>
+  <div class="tile"><div class="v">330</div><div class="k"><a href="../../_vault_setup/이름_장부.md">이름 장부</a> 행<br>(옮김·이름 바꿈 기록)</div></div>
+</div>
+
+<div class="check">본질 점검: 문제 = Ji가 audit 전체의 어디까지 왔는지, 다음에 무엇을 정해야 하는지를 한 번에 보고 결정하게 하는 것. 핵심 전제 = "최종 계획은 Track A(harness 실행 순서 + 4단계 고칠 안)와 Track B(link-fix-system_261223 순서)이고, 항목 2·3은 큰 작업의 나머지다", 출처 = harness_파일체계안 §5, link-fix-system_261223 §4, handoff §1. 따진 결과 = 그대로. 다만 261223 HTML의 상태 칸은 "다음: 7단계"에서 멈춰 있어서, 지금 상태는 이 보고서와 conversation_log를 따른다(261223은 고치지 않음).</div>
+
+<!-- ===================== WHY ===================== -->
+<h2>1. 왜 이 일을 하나 <span class="method">4MAT Why</span><span class="method">CLEAR Calibrate · Link</span></h2>
+<p>Ji가 이미 정한 용어(판 이름, ji판, 장부, 앵커)는 다시 설명하지 않는다. 처음 나오는 말만 그 자리에서 푼다.</p>
+<table>
+<tr><th>때</th><th>무슨 일이 있었나</th><th>그래서 바뀐 것</th></tr>
+<tr><td>12-21 밤</td><td>한 레슨 산출물이 5곳(.claude 안 for_dwight, feedback, revisions, production draft 등)에 흩어져 있었다. Ji 손그림 workflow(지시서 → dwight → Brian → Ji → FINAL)대로 레슨 폴더 하나로 모으기로 했다.</td><td>audit 항목 1 시작</td></tr>
+<tr><td>12-21~22</td><td>파일을 옮기자 링크 1,010개가 깨졌다(12-21 셈, 그때 script). Ji: "처음부터 새 규칙이었던 것처럼 모든 걸 맞춘다."</td><td>기록·_archive까지 이름과 링크를 지금 양식으로</td></tr>
+<tr><td>12-22 저녁</td><td>고친 방식이 땜질이라 다음에 옮기면 또 깨질 구조였다. Ji: "log를 바탕으로 이동·이름을 누적 추적해서, 최소 비용으로 어느 세션에서도 혼선 없게."</td><td>링크·이름 추적 체계(Track B) 설계</td></tr>
+<tr><td>12-23</td><td>링크 모양 시험 24줄로 Obsidian과 VS Code 편집 화면 둘 다에서 제목까지 열리는 모양을 하나 찾았다.</td><td>링크 한 모양 규칙(CLAUDE.md §5)</td></tr>
+</table>
+<p><b>Ji가 세운 판별 기준 셋</b> (작업 전체가 이것으로 맞는지 가린다)</p>
+<ol class="tight">
+<li>한 표시 한 뜻: 한 이름은 한 뜻만 가진다.</li>
+<li>처음부터 지금 양식이었던 것처럼: 옛 이름을 다리 표기로 버티지 않는다.</li>
+<li>agent가 길을 잃지 않는다: 어느 세션(Claude Code, Codex, Brian, dwight)이 어느 문서를 읽든 링크 글자를 따라 바로 그 파일, 그 절에 닿는다.</li>
+</ol>
+
+<!-- ===================== WHAT ===================== -->
+<h2>2. 최종 계획은 무엇인가 <span class="method">4MAT What</span><span class="method">CLEAR Envision · Abstraction</span></h2>
+<div class="abs"><b>한 줄로</b>: 파일을 옮기는 순간에 맥락을 장부에 적고, 링크는 그 기록으로만 고친다. 옮기는 일은 agent는 옮기기 명령, Ji는 VS Code에 맡겨 링크가 같이 고쳐지게 한다(12-25 저녁부터. 그 전에는 Obsidian).</div>
+
+<div class="map">
+  <div class="col">
+    <h4>A. harness 파일 정리 (12-21 ~ 12-22)</h4>
+    <ol>
+      <li>체계안 확정: 판 이름 <code>{L}_draft_v{N}_{담당}_{NN}.md</code>, 레슨 폴더에 지시서/ draft/ feedback/ self-check/ <span class="st done">끝남</span></li>
+      <li>파일 50개 옮김, .claude 124 → 78개 <span class="st done">끝남</span></li>
+      <li>Hangul-1~4 draft 36개 새 이름 + 판 기록 <span class="st done">끝남</span></li>
+      <li>vault 전체 링크·이름·규칙 문장·script 맞춤, frontmatter 88개. 이어서 Round 10~16(lessons 폐지, old-*, 옛 뜻 ji_edit, _archive 이름, 수정기록/) <span class="st done">끝남</span></li>
+      <li>세 환경(Claude, Codex, Omni) 확인 <span class="st todo">시작 안 함</span></li>
+    </ol>
+  </div>
+  <div class="col">
+    <h4>B. 링크·이름 추적 체계 (12-22 ~ 지금)</h4>
+    <ol>
+      <li>링크 규칙을 CLAUDE.md §5, brian.md, dwight.md에 <span class="st done">끝남</span></li>
+      <li>계획 HTML 갱신(261222, 261223) <span class="st done">끝남</span></li>
+      <li>script 고치기와 obsidian-cli 8개 명령 시험 <span class="st done">끝남</span></li>
+      <li>이름 장부 하나로 <span class="st done">끝남</span></li>
+      <li>turn 끝 감지(사라진 파일 잡기) <span class="st done">끝남</span>(Codex는 <code>/hooks</code> 승인 남음)</li>
+      <li>되채우기(옛 이동 기록을 장부로) <span class="st done">끝남</span></li>
+      <li>AGENTS.md, SKILL 일부, 과정_기록 맞춤 <span class="st done">끝남</span></li>
+      <li>본문 링크를 지금 기준으로 <span class="st done">끝남</span>(6,705곳)</li>
+      <li>Obsidian 밖 링크 줄이기(9-1 재는 자·9-2 frontmatter 121곳·9-3 주석과 백틱 경로 15곳) <span class="st done">끝남</span>(9-4는 방향 전환으로 없앰)</li>
+      <li>VS Code 시험(Ctrl+클릭, 문제 창, 탐색기로 옮기기) <span class="st done">끝남</span>(공백 없는 새 경로는 꺾쇠가 빠짐)</li>
+      <li>도구를 VS Code 기준으로(점검 하나, 옮기기 명령 하나, Obsidian 부분 걷어냄) <span class="st prog">다음</span></li>
+      <li>lesson-link-fix SKILL, obsidian-cli 스킬, CLAUDE.md §5 <span class="st prog">일부 끝남</span></li>
+      <li>마무리: Codex 감지, 커밋·GitHub 백업 <span class="st todo">시작 안 함</span></li>
+    </ol>
+  </div>
+</div>
+
+<h3>지금 체계를 이루는 것 다섯</h3>
+<table>
+<tr><th>무엇</th><th>하는 일</th><th>자리</th></tr>
+<tr><td>링크 한 모양</td><td>파일 <code>[이름](&lt;경로.확장자&gt;)</code>, 절 <code>[이름 §5](&lt;경로.확장자#제목 글자&gt;)</code>. frontmatter 따옴표는 Obsidian이 정하고, md 줄 끝은 LF.</td><td><a href="../../CLAUDE.md">CLAUDE.md</a> §5</td></tr>
+<tr><td>obsidian-cli 우선</td><td>옮기기, 이름 바꾸기, 지우기, 만들기 등 8개 명령은 obsidian-cli로. 그래야 Obsidian이 링크를 같이 고친다. 숨김 폴더 파일은 Ji 승인 뒤 lesson-link-fix <code>move</code>.</td><td>CLAUDE.md §5, <a href="../../_archive/261225_스킬정리/dot_claude/skills/obsidian-cli/SKILL.md">obsidian-cli</a> "이 vault에서"</td></tr>
+<tr><td>이름 장부</td><td>모든 옮김·이름 바꿈·지움을 한 표에(날짜, 옛 경로, 새 경로, 종류, 이유, 근거, 누가). <code>where 이름</code>으로 옛 이름의 지금 자리를 찾는다.</td><td><a href="../../_vault_setup/이름_장부.md">_vault_setup/이름_장부.md</a></td></tr>
+<tr><td>turn 끝 감지</td><td>Stop hook(turn이 끝날 때 자동으로 도는 장치)이 장부 없이 사라진 파일을 잡아 한 줄로 묻는다. 약 0.3초.</td><td>lesson-link-fix <code>detect</code>, Claude·Codex hook</td></tr>
+<tr><td>lesson-link-fix</td><td>조사 → diff → Ji "응" → run. run 뒤 자체 확인 7가지(Ji 파일 본문 그대로 등). 기록과 html·csv·json까지 본다.</td><td><a href="../../.claude/scripts/lesson-link-fix.py">lesson-link-fix.py</a>, <a href="../../.claude/skills/lesson-link-fix/SKILL.md">SKILL</a></td></tr>
+</table>
+
+<!-- ===================== HOW ===================== -->
+<h2>3. 어떻게 돌아가고, 어디까지 했나 <span class="method">4MAT How</span></h2>
+
+<h3>3-1. 파일을 옮기면 링크는 누가 고치나</h3>
+<p class="m">아래 그림은 12-25 저녁 방향 전환 전(Obsidian 기준) 체계다. 11·12단계가 끝나면 "agent는 옮기기 명령, Ji는 VS Code 탐색기, 그 밖은 turn 끝 감지"로 바뀐다(<a href="link-fix-system_261224.html">link-fix-system_261224</a> 1절).</p>
+<div class="flow">
+  <div class="col">
+    <h4>경우 1: Obsidian 안에서 옮김</h4>
+    <div class="box blu">Ji가 Obsidian 앱에서, 또는 agent가 obsidian-cli <code>move path=</code>로</div>
+    <div class="arrow">↓</div>
+    <div class="box grn">Obsidian이 md 링크를 같이 고침(꺾쇠 모양 유지)</div>
+    <div class="arrow">↓</div>
+    <div class="box org">lesson-link-fix 조사가 Obsidian이 못 고치는 것(html href, 백틱 경로)과 장부 한 줄을 맡음</div>
+  </div>
+  <div class="col">
+    <h4>경우 2: Obsidian 밖에서 옮김</h4>
+    <div class="box blu">VS Code·탐색기에서, 또는 agent가 obsidian-cli를 안 썼을 때</div>
+    <div class="arrow">↓</div>
+    <div class="box red">링크 안 고쳐짐</div>
+    <div class="arrow">↓</div>
+    <div class="box org">turn 끝 감지가 사라진 파일을 잡아 질문</div>
+    <div class="arrow">↓</div>
+    <div class="box grn">Ji 답 → 장부 한 줄 → diff → "응" → 고침</div>
+  </div>
+  <div class="col">
+    <h4>obsidian-cli가 막는 파일</h4>
+    <div class="box blu"><code>.claude</code>, <code>.agents</code>, <code>.codex</code> 안 파일(Obsidian이 안 봄)</div>
+    <div class="arrow">↓</div>
+    <div class="box red"><code>File not found</code></div>
+    <div class="arrow">↓</div>
+    <div class="box org">멈추고 Ji 승인 요청(auto-accept 모드에서도)</div>
+    <div class="arrow">↓</div>
+    <div class="box grn">lesson-link-fix <code>move</code> diff → "응" → 옮기고 링크·장부 고침</div>
+  </div>
+</div>
+
+<h3>3-2. 날짜별로 한 일</h3>
+<div class="days">
+  <div class="day"><h4>12-21 (일)</h4><ul>
+    <li>grilling Round 1~4, 체계안 HTML 확정</li>
+    <li>A 2단계: 파일 50개 옮김</li>
+    <li>A 3단계: draft 36개 이름</li>
+    <li>작성log.xlsx에 Hangul-1~4 36행</li>
+  </ul></div>
+  <div class="day"><h4>12-22 (월)</h4><ul>
+    <li>새벽 A 4단계: 169개 파일, 검사 셋 0</li>
+    <li>낮 Round 10~16: lessons 폐지, old-*, _archive 이름</li>
+    <li>저녁 링크 체계 handoff, 계획 HTML 261221</li>
+  </ul></div>
+  <div class="day"><h4>12-23 (화)</h4><ul>
+    <li>링크 모양 시험 24줄, 한 모양 확정</li>
+    <li>obsidian-cli 8개 명령 시험</li>
+    <li>frontmatter 50개, CRLF 191개 맞춤</li>
+    <li>B 3·4·5단계, 6단계 시작</li>
+  </ul></div>
+  <div class="day"><h4>12-24 (수)</h4><ul>
+    <li>B 6단계 끝(장부 55행 더함)</li>
+    <li>B 7단계 문서 맞춤</li>
+    <li>B 8단계 1~4묶음 4,727곳</li>
+    <li>5묶음 286곳, omni 판 이름 6개</li>
+    <li>오후 lessons 폴더 지움, Brian 메모리 옮김, 6~10묶음 239곳</li>
+    <li>옛자료 총점검: 장부 18행, 없는 경로 17곳 바로잡음</li>
+    <li>§N 543곳(11·12묶음)</li>
+    <li>저녁: 근본 원인 조사, Obsidian 대조 새 체계, 906곳, 8단계 끝</li>
+  </ul></div>
+</div>
+
+<h3>3-3. 숫자가 어떻게 줄었나</h3>
+<p class="m">같은 도구(lesson-link-fix 조사)로 12-23 3단계 직후와 오늘을 비교한다. 12-21의 1,010은 옛 script로 더 좁은 범위를 센 것이라 같은 줄에 두지 않는다. 막대의 주황 부분이 남은 몫이다.</p>
+<table class="bars">
+<tr><th>칸</th><th>12-23</th><th>오늘</th><th>남은 몫</th><th>남은 것의 성격</th></tr>
+<tr><td>깨지거나 모양이 틀린 링크</td><td class="n">543</td><td class="n">0</td><td class="bar"><div class="meter zero" title="0"></div></td><td>없음(남던 2곳은 02_product/lessons를 지워 사라짐)</td></tr>
+<tr><td>옛 이름 흔적</td><td class="n">191</td><td class="n">0</td><td class="bar"><div class="meter zero" title="0"></div></td><td>없음. 중간에 장부가 늘며 301곳까지 찾아냈고 모두 고침</td></tr>
+<tr><td>새 모양 아님</td><td class="n">3,979</td><td class="n">0</td><td class="bar"><div class="meter zero" title="0"></div></td><td>없음. 레슨 인덱스 "옛이름" 칸 행의 꺾쇠 15곳은 다리로 숨어 있다가 10묶음에서 고침</td></tr>
+<tr><td>후보: 장부에 없는 옛 이름</td><td class="n">256</td><td class="n">0</td><td class="bar"><div class="meter zero" title="0"></div></td><td>없음. 장부 행으로 풀거나 KEPT "둠"으로</td></tr>
+<tr><td>앵커 깨짐</td><td class="n">157</td><td class="n">0</td><td class="bar"><div class="meter zero" title="0"></div></td><td>없음. 표식 앵커는 그 아래 제목으로, VS Code식은 제목 글자로, 사라진 절은 "(지금 없는 절: ...)"으로(5묶음)</td></tr>
+<tr><td>Obsidian 모양 아님</td><td class="n">0</td><td class="n">2</td><td class="bar"><div class="meter" title="2"><i style="width:1%"></i></div></td><td>그 전에 frontmatter 50개, CRLF 191개를 맞춤. 지금 1은 Ji가 작업 중인 Hangul-5_draft_v2_ji_01(frontmatter). CRLF 1은 21:35에 고침</td></tr>
+<tr><td>Obsidian과 다름(새 칸)</td><td class="n">-</td><td class="n">0</td><td class="bar"><div class="meter zero" title="0"></div></td><td>새 체계에서 처음 셈(19:50 조사: 오늘 고친 줄 가운데 Obsidian에서 안 열리는 것 93줄 135링크). 고치지 않는 줄 4는 무게 0 칸에 따로</td></tr>
+</table>
+
+<details>
+<summary>8단계 묶음별 결과 (1~12묶음 끝)</summary>
+<table>
+<tr><th>묶음</th><th>무엇</th><th>고친 곳</th><th>파일</th><th>언제</th><th>상태</th></tr>
+<tr><td>1</td><td>깨진 링크 중 장부·정확한 방법으로 풀리는 것</td><td class="n">479</td><td class="n">56</td><td>12-24 00:13</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>2</td><td>이름 짐작 38곳 중 맞는 34 + lessons outline_ji를 production 사본으로 5</td><td class="n">39</td><td class="n">15</td><td>00:26</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>3</td><td>옛 이름 흔적: 살아 있는 문서 8 + 기록 293(옛 이름 글자를 지금 파일 링크로)</td><td class="n">301</td><td class="n">87+</td><td>00:30, 11:17</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>4</td><td>새 모양 아님: 꺾쇠 없음 3,887, % 인코딩 13, <code>[[ ]]</code> 8</td><td class="n">3,908</td><td class="n">333</td><td>11:26</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>5</td><td>남은 것 정리: 앵커 145(표식 → 아래 제목), 장부 되채우기 7행으로 풀린 옛 이름 37·깨진 링크 13, 손 고침 61(옛 MEMORY 사본 링크, 지금 없는 파일·절 표시, conversation_log 표기 예시를 코드로, 제목 판 번호 등), KEPT 8줄, omni 보관 판 6개 이름과 그 링크 11, 같은 옛 이름이 두 파일로 갈린 곳 17(글 시각으로 가름), frontmatter 3</td><td class="n">286</td><td class="n">60+</td><td>11:59, 12:03</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>6</td><td>지운 뒤 링크: 02_product/lessons, 옛 plan HTML 5, inbox handoff 2를 obsidian-cli로 지운 뒤 장부 지움 8행, 도구 48, 손 고침 13 + 자체 확인 좁히기 뒤 손 고침 14</td><td class="n">75</td><td class="n">셈 안 함</td><td>13:26, 14:07</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>7</td><td>이름 바꿈 사건 줄 7(보이는 글자만 옛 이름, KEPT 4행), 지운 폴더 링크를 지금 없는 폴더 표시로 1. brian/raw Ji 원문 7줄은 12-22 원문으로 되돌리고 고치지 않는 파일로</td><td class="n">8</td><td class="n">셈 안 함</td><td>14:28~14:40</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>8</td><td>Brian 메모리 5곳을 보관 폴더로 옮기기(링크 432줄 86파일, 장부 5행), 옮긴 몫 옛 경로 43, Ji판 머리 주석 3</td><td class="n">46</td><td class="n">33</td><td>15:07, 15:48</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>9</td><td>다리 판별 좁히기(옛이름 칸만 다리, 이름 이력 글은 옛 이름 두고 모양만), 장부 머리말 한 문장, 꺾쇠 17·과정_기록 #99 등 27, 속 빈 <code>[[ ]]</code>는 글</td><td class="n">27</td><td class="n">10</td><td>17:10, 17:12</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>10</td><td>옛자료 총점검: 옛 이름 흔적 B 40, 장부 되채움 18행, 12-24 옮기기가 써넣은 없는 경로 17곳 되돌림, 기록·문서 43(꺾쇠 15 포함), 도구 규칙 셋, KEPT 5줄, _archive 인덱스 23폴더</td><td class="n">83</td><td class="n">41</td><td>17:30~17:56</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>11</td><td>링크 뒤 글자 "§N"을 그 절 앵커 링크로: 제목 하나 453, 절 안 항목(§6-5 등)은 위 제목으로 44(링크 글자는 §6-5 그대로). 여러 절이 이어진 46곳은 12묶음. 도구에 §N 글자 조사 더함</td><td class="n">497</td><td class="n">114</td><td>18:37~18:45</td><td><span class="st done">끝남</span></td></tr>
+<tr><td>12</td><td>여러 절이 이어진 "§N"을 절마다 링크로: 첫 절은 링크 글자에, 뒤 절은 [§M] 링크 하나씩(2절 39, 3절 4, 4절 3). 범위(§0~§6)는 양 끝만</td><td class="n">46</td><td class="n">31</td><td>18:50~19:00</td><td><span class="st done">끝남</span></td></tr>
+</table>
+<p class="m">묶음마다 diff → Ji "응" → run, run 전 백업, run 뒤 자체 확인 7가지 통과. 4묶음은 run 직전 diff를 다시 만들어 Ji가 본 것과 글자까지 같음을 확인했다.</p>
+</details>
+
+<details>
+<summary>단계별 자세한 결과</summary>
+<table>
+<tr><th>단계</th><th>결과</th></tr>
+<tr><td>A 2</td><td>지시서 7 → 레슨 지시서/, dwight 보고 8·brian 보고 7 → feedback/, 출처표·협업보고·revisions 16 → self-check/, 11개 _archive. brian의 grilling·raw·reports·baseline·16_handoff는 spector 기획 때 다시 보기로 해서 .claude에 남음(그래서 계획 32개가 아니라 78개).</td></tr>
+<tr><td>A 4</td><td>링크 992, 옛 이름 → 링크 626, ji_edit 옛 뜻 505, 짧은 이름표 815 등. frontmatter 88개(작성log 칸, 입력). 학생 대사 바뀐 줄 0. 검사 셋 0, Hangul-2~4 지표 같음.</td></tr>
+<tr><td>A Round 10~16</td><td>세 FINAL 검토, lessons 링크 104개를 production으로, old-outline/·old-draft/, 레슨 index 26개, _archive 이름 16개, 기록 깨진 링크 411 → 0, 수정기록/ 폴더, 기록 속 옛 Ji 파일 이름.</td></tr>
+<tr><td>B 3</td><td>앵커가 꺾쇠 밖으로 나가던 버그 고침, 새 조사 칸 셋(앵커 깨짐, 새 모양 아님, Obsidian 모양 아님), self-test 34개. obsidian-markdown 두 사본과 ji_edit_guard.py를 _archive/261223_스킬정리/로.</td></tr>
+<tr><td>B 4</td><td>옛 옮김표 두 개의 209행을 장부로, <code>where</code> 모드, 다리 규칙을 장부 머리말로.</td></tr>
+<tr><td>B 5</td><td><code>detect</code>(사라진 파일만, 바뀐 게 없으면 출력 없음), <code>record</code>(이미 옮긴 것을 장부에).</td></tr>
+<tr><td>B 6</td><td>frontmatter <code>옛이름:</code> 39개를 장부로 옮기고 지움. 사건 8묶음 55행(12-01, 12-05 둘, 12-08, 05_self-improve, 보관 폴더, 작은 사건, 12월 판 이름). 판 이름 행은 지금 규칙 이름으로 바로. 옛 이름 후보 52 → 0.</td></tr>
+<tr><td>B 7</td><td>AGENTS.md 19행(없앤 guard → turn 끝 감지), SKILL 5곳. <a href="../02_course_creation/instructions/05_self-improve/과정_기록.md">과정_기록</a> #98은 12-23에 함.</td></tr>
+</table>
+</details>
+
+<!-- ===================== WHAT IF ===================== -->
+<h2>4. 남은 것과 위험 <span class="method">4MAT What if</span><span class="method">CLEAR Repeat</span></h2>
+
+<h3>4-1. 남은 것 (순서대로)</h3>
+<table>
+<tr><th>#</th><th>할 일</th><th>상태</th><th>걸릴 시간(추정)</th></tr>
+<tr><td>1</td><td>지금까지 작업 커밋</td><td><span class="st todo">링크 점검 체계 완성 뒤</span></td><td>Ji 2026-12-24 18:19: GitHub 백업은 링크 점검 체계가 완성됐을 때. 목록은 18:20에 봄(01_raw 밖, 01_raw 따로, mp4 뺌)</td></tr>
+<tr><td>2</td><td>8단계 첫 갈래(옛 이름, 모양, 앵커): 1~10묶음. 아래 3과 함께 8단계 끝</td><td><span class="st done">끝남</span></td><td>12-24 17:56. 조사: 깨진 0, 앵커 깨짐 0, 옛 이름 흔적 0, 새 모양 아님 0, 장부에 없는 옛 이름 0, 사람이 가름 3(Brian 셈, spector 때), Obsidian 모양 아님 2·레슨 인덱스 1(Ji가 작업 중인 Hangul-5 v2_ji_01 등). link_check 옛 경로 5: KEPT로 둔 이름 바꿈 줄인데 link_check가 KEPT를 모름(고칠 안 보고함)</td></tr>
+<tr><td>3</td><td>8단계 나머지: 링크 뒤 글자 "§N" 543곳(11·12묶음, 19:00). 그 뒤 Obsidian 대조 새 체계로 0~2C묶음 902곳(백틱 경로 521 포함)과 남은 4곳. 13~15묶음(옛 체계 백틱 계획)은 거둠</td><td><span class="st done">끝남</span></td><td>12-24 21:35. Hangul-5 v2_ji_01 두 곳은 Ji 작업이 끝난 뒤</td></tr>
+<tr><td>4</td><td>9단계 Obsidian 밖 링크 줄이기: 9-1 재는 자, 9-2 frontmatter 121곳, 9-3 주석과 백틱 경로 15곳과 꼬리 붙은 백틱 경로 점검. 9-4는 VS Code 기준 전환으로 없앰</td><td><span class="st done">끝남</span></td><td>12-25</td></tr>
+<tr><td>4-1</td><td>10단계 VS Code 시험(끝남 12-25), 11단계 도구를 VS Code 기준으로(tdd 시험 자리 둘: 점검, 옮기기), 12단계 SKILL·CLAUDE.md §5(일부 끝남 12-25), 13단계 Codex <code>/hooks</code>와 커밋·백업</td><td><span class="st prog">11단계 다음</span></td><td>11은 몇 turn, 12는 1 turn</td></tr>
+<tr><td>5</td><td>A 5단계 세 환경 확인. Codex는 바뀐 hook을 <code>/hooks</code>에서 다시 승인해야 함</td><td><span class="st todo">시작 안 함</span></td><td>약 30분(Codex는 Ji가 직접 켜야 함)</td></tr>
+</table>
+<p class="m">그 뒤: audit 항목 2(작성log 스킬, frontmatter로 xlsx 다시 만들기)와 항목 3(spector). Ji 손이 필요한 것: 02_product/lessons 폴더 지우기(깨진 링크 2곳과 새 모양 아님 6곳이 이것 때문에 남음). "§N" 511과 백틱 315는 오늘 11:40에 다시 센 대략 값이다(5묶음 전)(12-23 셈은 503, 464). 백틱이 줄어든 까닭은 3묶음이 옛 이름 글자 일부를 링크로 바꿨기 때문으로 추정한다.</p>
+
+<h3>4-2. Ji가 알아야 할 위험</h3>
+<table>
+<tr><th>#</th><th>위험</th><th>안 다루면</th><th>막는 법</th></tr>
+<tr><td>1</td><td><b>12-14 뒤 커밋 없음.</b> 바뀐 경로 약 1만 1천 줄이 커밋 전. <code>.gitattributes</code>와 이름_장부.md는 git이 아예 모름. run 백업(1~4묶음, 장부 백업 10개)은 모두 scratchpad(재부팅 때 지워질 수 있는 임시 폴더)에 있다.</td><td>PC 재시작이나 실수 하나로 5,013곳 고침과 장부를 되돌릴 길이 없어진다.</td><td>질문 1</td></tr>
+<tr><td>2</td><td>확인 못 한 것: <code>history:restore</code> 뒤 링크가 옛 경로로 돌아가는지, Obsidian 앱이 꺼졌을 때 obsidian-cli 출력, 출처표.py 전체 실행, Codex에서 <code>detect</code> hook 승인 여부</td><td>그 상황이 처음 생길 때 조용히 틀릴 수 있다.</td><td>A 5단계에서 같이 본다</td></tr>
+<tr><td>3</td><td>obsidian-cli는 원본 스킬이라 원본으로 업데이트하면 "이 vault에서" 블록이 사라질 수 있다.</td><td>agent가 <code>file=</code>이나 셸 이동을 쓸 수 있다.</td><td>규칙 정본은 CLAUDE.md §5에 남아 있음</td></tr>
+<tr><td>4</td><td>VS Code 미리보기는 한국어 제목 앵커를 못 찾는다(VS Code 버그).</td><td>미리보기에서 누르면 파일 맨 위가 열린다.</td><td>편집 화면에서 Ctrl+클릭(Ji 결정)</td></tr>
+<tr><td>5</td><td>lesson-link-fix.py가 1,114줄(계획 250), link_check.py 295줄.</td><td>다음에 고칠 때 읽는 비용이 크다.</td><td>11단계에서 Obsidian 부분을 걷어내며 safe-refactor·tdd로 정리(request-refactor-plan은 설치 안 됨)</td></tr>
+</table>
+
+<h3>4-3. 레슨 제작은 다시 해도 되나</h3>
+<p>harness 계획은 "4단계가 끝날 때까지 레슨 작업은 쉰다"였다. 4단계는 12-22 01:35에 끝났고, 살아 있는 문서의 깨진 링크는 지금 0이다(link_check). 그래서 링크 때문에 레슨 제작을 막는 것은 없다고 본다(추정, 근거: link_check 0과 규칙 문장이 새 폴더를 가리키게 바뀐 것). 남은 링크 일은 대부분 _archive와 기록 안이다.</p>
+<p>다시 하기 전에 하면 좋은 것 둘: 커밋(질문 1)과 Codex·Omni로 레슨을 돌릴 계획이면 A 5단계.</p>
+
+<h3 id="q">4-4. Ji가 정할 것</h3>
+<div class="q">
+  <h4>질문 1. 지금까지 audit 작업을 커밋할까?</h4>
+  <p><b>Ji 답(2026-12-24 18:19)</b>: GitHub 백업은 링크 점검 체계가 완성됐을 때 한다. 그때까지 되돌릴 길은 scratchpad 백업뿐이다(4-2 위험 1).</p>
+  <p><b>의도</b>: 되돌릴 길을 scratchpad 백업이 아니라 git에 둔다.</p>
+  <p><b>추천</b>: 응. 먼저 바뀐 파일을 묶음별(audit 작업, 그 밖)로 보여 주고, Ji가 확인한 뒤 지금 브랜치 <code>pre-hangul-3</code>에 커밋한다. audit과 무관해 보이는 변경(예: 지워진 <code>.codex_spreadsheet_work/</code>)도 목록에 따로 보인다.</p>
+</div>
+<div class="q">
+  <h4>질문 2. 답함(12:22): 12-12 계획 문서의 옛 보고 자리</h4>
+  <p><a href="../02_course_creation/instructions/05_self-improve/셀프지속개선계획/261212_brian_dwight_계획.md">261212_brian_dwight_계획.md</a> 75행의 dwight 보고 자리를 지금 harness 체계대로 <code>production/{레벨}/{레슨}/feedback/</code>로 고침. link_check 0. 05_self-improve 폴더는 옛 self-check·self-improve 자료로, spector 기획 때 필요한 내용만 뽑고 나머지는 _archive로(Ji).</p>
+</div>
+<div class="q">
+  <h4>질문 3. 5묶음 뒤 "§N"과 백틱 변환 순서 (지난 질문: 둘 다 끝남, 12-24 21:35)</h4>
+  <p><b>의도</b>: 12-23에 정한 두 변환(§N 503 → 앵커 링크, 백틱 경로 → 링크)을 아직 안 했다. 순서를 정한다.</p>
+  <p><b>추천</b>: 6묶음 "§N"(살아 있는 문서 434곳부터, Ji가 앵커로 절을 바로 여는 효과가 크다), 7묶음 백틱 315곳, 그다음 9단계.</p>
+</div>
+<div class="q">
+  <h4>질문 4. 레슨 제작(Hangul-5 다음)을 언제 다시 시작할까?</h4>
+  <p><b>의도</b>: 200개 레슨 생산이 이 audit보다 앞선 목표다. audit 나머지를 레슨과 같이 갈지 정한다.</p>
+  <p><b>추천(추정)</b>: 커밋 뒤 바로 다시 시작하고, 8단계 나머지와 9단계는 레슨 사이사이에 한다. 레슨을 막는 링크 문제는 없다(4-3).</p>
+</div>
+
+<h3>남은 것 한 장</h3>
+<table>
+<tr><th>Track</th><th>지금</th><th>다음 한 걸음</th></tr>
+<tr><td>A harness 파일 정리</td><td>4/5 끝</td><td>세 환경 확인</td></tr>
+<tr><td>B 링크·이름 추적 체계</td><td>12/13 끝(13단계 일부)</td><td>링크 5,032곳 맞춤, 도구·지침 VS Code 기준, obsidian-cli 스킬 _archive로, GitHub 백업(branch 링크통일_261225) → 스킬 이름 바꾼 뒤 시험 → Codex /hooks</td></tr>
+<tr><td>C·D 항목 2·3</td><td>시작 안 함</td><td>B 끝난 뒤</td></tr>
+<tr><td>git</td><td>12-14 뒤 커밋 없음</td><td>질문 1</td></tr>
+</table>
+
+<p class="m">계획 문서: <a href="harness_파일체계안_261224.html">harness_파일체계안_261224</a>(harness), <a href="link-fix-system_261224.html">link-fix-system_261224</a>(링크 점검, 지금 계획). 그 앞 판(harness 261221 둘, link-fix-system 261221~261223)은 2026-12-24에 지움(<a href="../../_vault_setup/이름_장부.md">이름_장부</a>). 결정의 근거: <a href="../02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261221_harness_파일정리_grilling.md">harness 파일정리 grilling</a> Round 1~16.</p>
+
+</main>
+</body>
+</html>

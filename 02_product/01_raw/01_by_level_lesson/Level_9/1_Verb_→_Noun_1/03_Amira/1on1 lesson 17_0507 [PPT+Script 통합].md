@@ -14,6 +14,8 @@ Ref_No: "Amira-9-1-2"
 
 ---
 
+Ji 메모: 본 레슨의 메인 주제는 Nominalization이다 - Level 7에 배운 Modifiers의 개념을 Recap하고 가르칠 예정
+
 ## Lesson Overview
 
 This lesson focuses on the various ways to transform Korean verbs into other parts of speech, specifically adjectives (modifiers) and nouns (nominalization). The first half of the lesson covers how to change a verb into a modifier so it can directly describe a noun, such as turning "to be cute" into "cute puppy" or "to study" into "a person who studies." Ji explains the grammatical rules for both descriptive and action verbs in the present tense, including several important irregular patterns.

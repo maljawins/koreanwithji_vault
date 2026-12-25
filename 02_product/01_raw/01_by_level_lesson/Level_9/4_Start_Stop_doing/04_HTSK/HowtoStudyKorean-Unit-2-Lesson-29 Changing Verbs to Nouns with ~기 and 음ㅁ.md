@@ -1,6 +1,9 @@
 ---
 Ref_No: "HTSK-9-4-1"
 ---
+
+Ji 메모: 레슨 주제와 관련된 "시작하다"와 "그만하다" 관련 내용을 발췌한다. 
+
 Lesson 29: Changing Verbs to Nouns with ~기 and 음/ㅁ
 
 Introduction

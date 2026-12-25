@@ -1,0 +1,18 @@
+{
+  "왜": "agent가 읽은 뒤 Ji가 파일을 고쳐 디스크의 판이 그때 모양이 아니다. 출처표.py가 이 명세로 그때 모양을 되살려 센다. 원본 파일은 고치지 않는다. 원래 문장은 2026-12-16 메인 세션이 대화 기록에서 되살렸다(conversation_log 2026-12-16 16:16, 핸드오프 v2).",
+  "ji판": {
+    "설명": "Hangul-2_draft_v3_ji_01.md: 메인 세션 검토 뒤 Ji가 고친 4줄(1부터 센 줄 번호)을 처음 읽은 문장으로.",
+    "lines": {
+      "24": "In the last lesson, we covered how 한글 works and how it's pronunced overall. Now we're going to start learning the actual sounds of each letter, beginning with the consonants.",
+      "31": "In Hangul, there are 14 basic consonants and 5 double consonants, which, as you can see, are just basic consonants written twice. But before I show you how they're different from their basic versions, I should first start with the basic consonants. And I'm going to do that with something I borrowed from a creator named Nelson from Teuida('트이다') to help you remember each letter by visually matching it with a picture.",
+      "147": "ㅈ is 지읒, and this picture takes a little creativity: it looks like someone 'jumping'. So, it has a J sound at the top and another D sound at the bottom, so this is 잦.",
+      "155": "ㅊ is 치읓, and this one takes even more imagination. He's keeping his head up as he jumps, looking like 'a champion'. So it has a CH sound, and it's another D at the bottom, so this is 찿."
+    }
+  },
+  "ji_session_1": {
+    "설명": "Hangul-2_draft_v4_ji_edit_01.md(옛 이름 ji_edit_완성, 메인 세션): Ji가 고친 ㄹ 줄 하나를 되돌림.",
+    "replace": [
+      ["It's usually romanized as R, like in \"a rattlesnake.\"", "It's usually romanized as R, so its picture is \"a rattlesnake.\""]
+    ]
+  }
+}

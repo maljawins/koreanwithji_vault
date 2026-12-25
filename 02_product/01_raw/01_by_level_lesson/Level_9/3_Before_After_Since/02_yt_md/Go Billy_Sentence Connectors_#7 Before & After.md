@@ -12,6 +12,9 @@ Ref_No: "YT-9-3-8"
 
 ---
 
+Ji 메모: 본 자료에서 다루는 Before와 After를 나타내는 Grammar form 관련 설명을 발췌한다.
+
+
 ## Teaching Points
 
 ### Overview

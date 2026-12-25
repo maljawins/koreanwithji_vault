@@ -12,6 +12,8 @@ Ref_No: "YT-11-1-5"
 
 ---
 
+Ji 메모: "~었더라면" 관련 내용 발췌
+
 ## Teaching Points
 
 ### Overview

@@ -4,5 +4,5 @@ cookies.txt
 .obsidian/workspace*.json
 __pycache__/
 *.pyc
-.claude/
+.claude/settings.local.json
 _vault_setup/01_md_convert/ji_yt_shorts/*.mp4

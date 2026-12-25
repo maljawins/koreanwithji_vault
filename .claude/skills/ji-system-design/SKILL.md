@@ -1,18 +1,18 @@
 ---
 name: ji-system-design
-description: Korean With Ji vault의 체계 설계와 점검. 새 파일, 새 폴더, 새 단계, 새 규칙, 새 agent 흐름을 만들거나 바꾸기 전에, 그리고 폴더·파일 체계 audit, agent가 읽을 index 정리, 흩어진 자료 정리, Brian 판정 데이터 정리를 할 때 쓴다. "체계", "구조", "정리안", "index", "audit", "흩어져 있다", "파일이 너무 많다", "새 가이드를 만들까", "단계를 더할까" 같은 말이 나오면 이 스킬을 먼저 연다. 학생이 들을 대사 본문에는 쓰지 않는다(그건 ji-script-writing).
+description: Korean With Ji vault의 체계 설계와 점검. 새 파일, 새 폴더, 새 단계, 새 규칙, 새 agent 흐름을 만들거나 바꾸기 전에, 그리고 폴더·파일 체계 audit, agent가 읽을 index 정리, 흩어진 자료 정리, 셀프 체크 데이터 정리를 할 때 쓴다. "체계", "구조", "정리안", "index", "audit", "흩어져 있다", "파일이 너무 많다", "새 가이드를 만들까", "단계를 더할까" 같은 말이 나오면 이 스킬을 먼저 연다. 학생이 들을 대사 본문에는 쓰지 않는다(그건 ji-script-writing).
 ---
 
 # ji-system-design: 복잡도는 최소, 기능성은 최대
 
 Ji가 정한 본질(2026-12-14): **복잡도는 최소, 기능성은 최대.** 체계가 작은 것은 꼭 필요한 것만 남아서이지, 줄이려고 줄인 것이 아니다. 대사 퀄리티에 필요한 것은 하나도 자르지 않는다.
 
-출처: ponytail(사다리, audit, debt), mattpocock codebase-design(deep module, 지워 보기), improve-codebase-architecture(보고 → 고른 것만 grilling), continuous-agent-loop(헛돌 때 복구), self-improvement(반복되면 올림). 원문을 옮기지 않고 vault에 맞게 원리만 가져왔다. 조사 기록: [02_product/셀프지속개선계획/자료/스킬조사_리포트_261214.html](../../../02_product/셀프지속개선계획/자료/스킬조사_리포트_261214.html).
+출처: ponytail(사다리, audit, debt), mattpocock codebase-design(deep module, 지워 보기), improve-codebase-architecture(보고 → 고른 것만 grilling), continuous-agent-loop(헛돌 때 복구), self-improvement(반복되면 올림). 원문을 옮기지 않고 vault에 맞게 원리만 가져왔다. 조사 기록: [02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/자료/스킬조사_리포트_261214.html](../../../02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/자료/스킬조사_리포트_261214.html).
 
 ## 쓰지 않는 곳
 
 - **대사 본문, Ji 목소리 프로필, 실례집의 Ji 문장.** "최소"를 대사에 대면 Ji의 긴 관계 문장, 양보 후 뒤집기, 확신 표현이 군더더기로 잘린다. 대사_guide_v3 §0 최종 목표("Ji가 직접 쓴 대사와 구별되지 않는 판")와 정면으로 부딪힌다.
-- vault 규칙과 겹치는 것은 이 스킬이 다시 말하지 않는다. CLAUDE.md(Hard Stop, §5 SSOT, §6 작업 원칙)가 앞선다.
+- vault 규칙과 겹치는 것은 이 스킬이 다시 말하지 않는다. [CLAUDE.md](../../../CLAUDE.md)(Hard Stop, §5 SSOT, §6 작업 원칙)가 앞선다.
 
 ## 1. 지도 먼저
 
@@ -26,12 +26,12 @@ Ji가 정한 본질(2026-12-14): **복잡도는 최소, 기능성은 최대.** �
 ## 2. 사다리: 만들기 전에 차례로 묻고, 처음 통과하는 칸에서 멈춘다
 
 1. **꼭 있어야 하나?** 아무도 요청하지 않은 파일, 단계, 칸, 옵션은 만들지 않고 한 줄로 알린다.
-2. **이미 있나?** 같은 일을 하는 문서, 절, 표, 스크립트가 vault에 있으면 그것을 가리키거나 그 안에 한 줄을 더한다(CLAUDE.md §5).
-3. **있는 도구로 되나?** git, grep, Python 표준 라이브러리(difflib 등), 이미 있는 스크립트([.claude/agent-memory/brian/grilling/판정사례표_셈.py](../../agent-memory/brian/grilling/판정사례표_셈.py) 등).
+2. **이미 있나?** 같은 일을 하는 문서, 절, 표, 스크립트가 vault에 있으면 그것을 가리키거나 그 안에 한 줄을 더한다([CLAUDE.md §5](<../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)).
+3. **있는 도구로 되나?** git, grep, Python 표준 라이브러리(difflib 등), 이미 있는 스크립트([판정사례표_셈.py](../../../02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/판정사례표_셈.py) 등).
 4. **한 줄로 되나?** 기존 문서의 한 줄, 표의 한 칸.
 5. **그래도 안 되면** 동작하는 최소로 만든다.
 
-새 규칙을 더할 때는 사례마다 항목을 늘리지 않는다. 공통 원인 하나를 원칙으로 쓰고 판별 질문 하나를 붙인다(CLAUDE.md §6-1).
+새 규칙을 더할 때는 사례마다 항목을 늘리지 않는다. 공통 원인 하나를 원칙으로 쓰고 판별 질문 하나를 붙인다([CLAUDE.md §6-1](<../../../CLAUDE.md#6. 작업 원칙>)).
 
 ## 3. 입구는 단순하게, 뒤는 깊게 (deep module)
 
@@ -45,8 +45,8 @@ Ji가 정한 본질(2026-12-14): **복잡도는 최소, 기능성은 최대.** �
 
 - Hard Stop 1~7, Ji의 결정과 그 근거 기록(decisions, grilling 기록, 과정_기록, conversation_log)
 - agent가 Ji 의도를 추측하는 재료: 대사_guide, Ji 목소리 프로필, 실례집, 기준 네 편(목록과 위치는 대사_guide_v3 §3), outline, 레슨 계획
-- 셀프 검증 한 번(dwight의 대사만 이어 읽기, Brian 1차 검토), 협업 보고
-- 출처 표기, 경로·수치 검증(CLAUDE.md §7)
+- 셀프 점검 한 번(dwight의 대사만 이어 읽기), Brian의 dwight판 검토와 수정, 보고
+- 출처 표기, 경로·수치 검증([CLAUDE.md §7](<../../../CLAUDE.md#7. 검증 방법 (작업 후 스스로 확인)>))
 
 ## 5. 근사와 추정은 장부에
 
@@ -57,6 +57,7 @@ Ji가 정한 본질(2026-12-14): **복잡도는 최소, 기능성은 최대.** �
 - 새 스크립트 전에 있는 스크립트를 먼저 쓴다(사다리 2~3).
 - 분기, 반복, 셈이 든 스크립트는 자체 확인을 하나 둔다. 예: 출처 표의 문장 수 합 = FINAL 문장 수.
 - 원본은 고치지 않는다. 결과는 새 파일로.
+- 완료를 재는 셈(조사, 점검표)은 만들기 전에 정하고, 그 셈이 본질 전체를 재는지 본다. 재기 어려운 부분을 "해당 없음"으로 빼면 0이 거짓이 된다(2026-12-24·25 링크 점검: "도구 눈으로 0", "본문만 0". [과정_기록 #100](../../../02_product/02_course_creation/instructions/05_self-improve/과정_기록.md#기록·도구·규칙)).
 
 ## 7. 보고: 바꾸지 않고 먼저 보인다
 
@@ -82,7 +83,7 @@ Ji가 정한 본질(2026-12-14): **복잡도는 최소, 기능성은 최대.** �
 
 - **사례가 없으면 올리지 않는다.** "이 상황에서 이렇게 틀린다"를 댈 수 없는 걱정은 빼고, 지우자는 항목은 vault 전체를 검색해 아무도 가리키지 않는 것을 확인한 뒤 올린다.
 - 끝: `판정:` 한 줄(괜찮음, 또는 무엇부터), `줄일 수 있는 것:` 파일·절 수, `확인 못 한 것:`.
-- 보고는 Ji와 직접 소통하는 글이다: CLAUDE.md §3(한국어, 결론 먼저, i-have-adhd, get-to-the-point). 시각 자료가 필요하면 HTML 보고에 Mermaid로 전/후 그림을 붙인다.
+- 보고는 Ji와 직접 소통하는 글이다: [CLAUDE.md §3](<../../../CLAUDE.md#3. Ji와 대화하는 방식>)(한국어, 결론 먼저, i-have-adhd, get-to-the-point). 시각 자료가 필요하면 HTML 보고에 Mermaid로 전/후 그림을 붙인다.
 - Ji가 거절하고 이유를 말하면, 다음 점검이 같은 안을 다시 내지 않도록 과정_기록에 남기자고 제안한다.
 
 ## 8. 루프가 헛돌 때

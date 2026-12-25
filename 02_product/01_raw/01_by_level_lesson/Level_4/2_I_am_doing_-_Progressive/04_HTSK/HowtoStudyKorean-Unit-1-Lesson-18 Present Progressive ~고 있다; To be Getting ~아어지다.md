@@ -1,6 +1,8 @@
 ---
 Ref_No: "HTSK-4-2-1"
 ---
+Ji메모: 레슨에 필요한 "~고 있다" 관련 내용만 발췌한다. - "가지고 있다"도 발췌 필수. "아/어지다"는 8-4에서 가르칠 예정
+
 Lesson 18: Present Progressive ~고 있다; To be Getting ~아/어지다
 
 Present Progressive (I am \_\_ing): ~고 있다

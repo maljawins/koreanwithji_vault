@@ -1,8 +1,8 @@
 # 01_raw 인덱스
 
-> 이 폴더는 **강의를 만들 재료가 되는 원본 자료 저장소**다. 1,730개의 .md가 들어 있다.
+> 이 폴더는 **강의를 만들 재료가 되는 원본 자료 저장소**다. 레슨별 자료는 현행 1,470개, 제외 보존 269개다. 안내문과 범용 참고 자료는 이 수치에서 제외한다.
 > 에이전트는 여기서 **읽기만 한다.** 작업 산출물은 `02_course_creation`에 쓴다.
-> 최종 갱신: 2026-10-21
+> 최종 갱신: 2026-11-09
 
 ---
 
@@ -19,7 +19,7 @@
 ```
 01_raw\
 ├─ 01_raw.md              ← 이 파일. 폴더 인덱스
-├─ 01_by_level_lesson\    ← 레슨별로 정리된 자료 (핵심). 레벨 16개, 레슨 폴더 196개
+├─ 01_by_level_lesson\    ← 레슨별로 정리된 자료 (핵심). 레벨 16개, 레슨 폴더 191개
 ├─ 02_ext_sources\        ← 레슨에 매이지 않는 범용 참고 자료
 └─ 03_original_PDF\       ← 변환 전 원본 PDF 보관
 ```
@@ -28,59 +28,60 @@
 
 ## 1. 01_by_level_lesson (핵심 자료)
 
-강의 레슨 하나가 폴더 하나다. 그 안에 **자료 출처별 트랙 폴더**가 들어 있다. 폴더 트리는 커리큘럼 맵과 일치한다.
+강의 레슨 하나가 폴더 하나다. 그 안에 **자료 출처별 트랙 폴더**가 들어 있다. 현행 폴더와 _unmapped의 레슨 구조는 별도 파일 Korean Course Curriculum Map_V8.xlsx를 따른다. _unmapped는 해당 V8 레슨에서 제외한 자료이며 현행 매핑 수에서 제외한다.
 
 ```
 01_by_level_lesson\
 └─ Level_1\
-    └─ 5_Verb_101_Present_Tense_Conjugation\
-        ├─ 01_Ji_draft\   ← Ji가 직접 쓴 미완성 Draft
+    └─ 9_Verb_101\
+        ├─ 01_Ji_draft\   ← 과거 Draft: 교수 방식·용어·비유 참고
         ├─ 02_yt_md\      ← 유튜브 영상 변환본
-        ├─ 03_Amira\      ← 1:1 학생 Amira 레슨 자료
-        ├─ 04_HTSK\       ← howtostudykorean.com
-        └─ 05_Reddit\     ← 일부 레슨에만 존재
+        └─ 03_Amira\      ← 1:1 학생 Amira 레슨 자료
 ```
+
+
+Hangul 현행 자료는 `01_by_level_lesson/02_Hangul/`다. [확정 배치표](01_by_level_lesson/02_Hangul/Raw_files_new.xlsx)의 `새매핑`은 Ji의 지정이고 `반영 Ref_No`·`반영 폴더 위치`는 적용 결과다. 현행 사본은 56개(폴더 기준, 2026-12-03)이고 추가 미매핑 4개와 구분하며, 추가 4개는 `01_by_level_lesson/_unmapped/02_Hangul/`에 보존한다. 이전 매핑 원본은 Ji의 아카이브에 있고 현재 레슨 자료로 사용하지 않는다. 공통 발음 팁은 새 2·3·4번 사본으로 연결한다.
 
 ### 레벨별 레슨 수 (폴더 기준)
 
 | 레벨 | 레슨 | 레벨 | 레슨 | 레벨 | 레슨 |
 |---|---|---|---|---|---|
-| 00_VSL | 1 | Level_3 | 14 | Level_8 | 12 |
+| 00_VSL | 1 | Level_3 | 13 | Level_8 | 19 |
 | 01_Intro | 2 | Level_4 | 14 | Level_9 | 12 |
-| 02_Hangul | 6 | Level_5 | 12 | Level_10 | 14 |
-| 03_Numbers | 7 | Level_6 | 12 | Level_11 | 22 |
-| Level_1 | 21 | Level_7 | 20 | Level_12 | 17 |
-| Level_2 | 10 | | | **합계** | **196** |
+| 02_Hangul | 7 | Level_5 | 13 | Level_10 | 13 |
+| 03_Numbers | 7 | Level_6 | 11 | Level_11 | 21 |
+| Level_1 | 20 | Level_7 | 11 | Level_12 | 17 |
+| Level_2 | 10 | | | **합계** | **191** |
 
-> 이 표는 **폴더 실측치**다. 커리큘럼 정본은 [`02_course_creation/00_curriculum_and_index/Korean Course Curriculum Map_Final_V7.xlsx`](../02_course_creation/00_curriculum_and_index/Korean%20Course%20Curriculum%20Map_Final_V7.xlsx)이며, 둘이 어긋나면 xlsx가 이긴다.
+> 이 표는 **현재 매핑된 레슨 폴더 실측치**다. `01_by_level_lesson/_unmapped/`의 보존 자료는 레슨 수·아래 트랙별 매핑 수에서 제외한다. 커리큘럼 정본은 [`02_course_creation/00_curriculum_and_index/Korean Course Curriculum Map_V8.xlsx`](../02_course_creation/00_curriculum_and_index/Korean%20Course%20Curriculum%20Map_V8.xlsx)이며, 둘이 어긋나면 xlsx가 이긴다.
 
 ### 트랙별 자료 수
 
 | 트랙 | .md 개수 |
 |---|---|
-| `01_Ji_draft` | 70 |
-| `02_yt_md` | 849 |
-| `03_Amira` | 438 |
-| `04_HTSK` | 339 |
-| `05_Reddit` | 4 |
-| `06_ext_sources` | 4 |
+| `01_Ji_draft` | 63 |
+| `02_yt_md` | 796 |
+| `03_Amira` | 331 |
+| `04_HTSK` | 275 |
+| `05_Reddit` | 3 |
+| `06_ext_sources` | 6 |
 
 **주의 2가지**
 1. **빈 트랙 폴더는 만들지 않는다.** 레슨 안에 `01_Ji_draft`, `02_yt_md`, `03_Amira`, `04_HTSK`, `05_Reddit`, `06_ext_sources` 중 특정 트랙 폴더가 없으면 그 레슨에는 해당 출처의 자료가 매핑되지 않았다는 뜻이다(폴더 자체를 안 만들어 표시). 반드시 폴더 존재로 자료 유무를 확인하고, 없으면 없다고 보고한다. Ji가 직접 가져오거나 md 변환을 통해서 가져오지 않는 이상 임의로 폴더나 파일을 만들지 않는다.
 
 ---
 
-### 1-1. `01_Ji_draft` (가장 중요)
+### 1-1. `01_Ji_draft` (과거 Draft·설명 참고)
 
-Ji가 직접 작성해 둔 **미완성 Draft** 모음이다.
+Ji가 직접 작성해 둔 **현재 기획을 반영하지 않는 과거 Draft** 모음이다. 현재 레슨 기획의 정본이 아니다.
 
 - Draft가 있는 레슨도 있고 없는 레슨도 있다. 초반부 레벨일수록 완성도가 높다. 1차 Drafting 이후 커리큘럼 맵이 바뀌어서 Draft가 없는 레슨도 있다.
-- Ji의 Rough Idea이므로, 에이전트가 Draft 초안을 만들 때 **Base 자료**로 쓴다.
-- 같은 레슨의 `03_Amira`에 Lesson Script가 매핑되어 있으면, Amira에서 복사된 Ji_draft 본문은 대사 작성에서 중복 자료가 된다. Ji_draft는 Ji의 직접 작성 말투와 Intro 도입을 참고하는 용도로 보존하며, 복사 판정이 있더라도 Intro 작성에 쓸 수 있는 직접 작성 부분만 남긴다.
+- **참고할 것:** Ji가 한국어를 가르치는 방식, 사용하는 용어와 비유. 구체적인 사용 기준과 방법이 불확실할 때는 Ji에게 확인을 요청한다.
+- **판단 근거로 쓰지 않을 것:** 현재 Ji의 레슨 의도·핵심 메시지·학습범위·설명 순서. 완성도나 파일 보유 여부를 근거로 현재 기획의 공란을 채우지 않는다.
+- 같은 레슨의 `03_Amira`에 Lesson Script가 매핑되어 있으면 복사된 부분을 독립된 근거로 중복 계산하지 않는다. Ji가 직접 쓴 도입부도 설명 방식의 참고이며 현행 Intro로 자동 채택하지 않는다. 이 확인을 이유로 raw 본문을 삭제하거나 편집하지 않는다.
 - 현재 `01_Ji_draft` 파일 수는 실제 폴더를 세어 기록한다. 삭제된 파일은 `01_Ji_Draft_index.xlsx`의 현재 매핑 상태와 `이전_매핑`의 Draft 보유여부에 반영한다.
-- **완성도 90% 수준의 본보기 3개**: Level 1-1 *How Korean works*, Level 2-1 *은/는 & 이/가*, Level 2-2 *TSV Sentence Structure #1 - The Rule of Three*. Ji 고유의 설명법과 unique style이 고스란히 들어 있다.
-- **"TSV Sentence Structure"와 "Rule of Three"는 Ji가 직접 만든 용어다.** 특히 "Rule of Three"는 강의 전반에 걸쳐 incorporate될 central concept이다. 임의로 다른 이름으로 바꾸지 않는다.
-- 이 트랙은 **brand voice의 기준**이기도 하다. 톤 규칙의 단일 출처는 [`_about/01_brand.md`](../../_about/01_brand.md) §8.
+- 과거 Level 1-1 *How Korean works*, Level 2-1 *은/는 & 이/가*, Level 2-2 *TSV Sentence Structure #1 - The Rule of Three*도 같은 참고 역할로 읽는다. 현재 대사 품질 비교 기준인 `examples/`의 지정 1-1 golden sample은 [코스 제작 지도](../02_course_creation/02_course_creation.md)에서 별도로 확인한다.
+- **"Context Markers", "TSV Sentence Structure"와 "Rule of Three"는 Ji가 직접 만든 용어다.** 특히 "Rule of Three"는 강의 전반에 걸쳐 incorporate될 central concept이다. 임의로 다른 이름으로 바꾸지 않는다.
 
 ### 1-2. `02_yt_md`
 
@@ -96,7 +97,7 @@ Ji가 직접 1:1로 가르친 학생 **Amira**와의 Zoom 레슨 자료를 `.md`
 
 | 형태 | 파일명 패턴 | 내용 |
 |---|---|---|
-| 1 | `Lesson script.md` | 레슨 전에 미리 써둔 `Script.docx`를 `markitdown`으로 단순 변환한 것. PPTX 직접 변환본은 시각 정보가 유실돼 삭제했다 |
+| 1 | `Lesson script.md` | 레슨 전에 미리 써둔 `Script.docx`를 `markitdown`으로 단순 변환한 것. PPTX 원본은 PDF로 변환하여 02_product\01_raw\03_original_PDF\02_1on1_PDF 에 보관했다.|
 | 2 | `1on1 lesson XX_XXXX [PPT+Script 통합].md` | **레슨 진행 전 준비 자료(Script + PPT)만** 통합한 것. Zoom 녹화본은 쓰지 않았다. 슬라이드를 이미지로 추출해 Gemini Vision(Flash)으로 시각적 의미를 추론한 뒤 Script와 병합했다 |
 | 3 | `Amira_DayXX_XXXX_PartX_Lesson.md` | **실제 진행한 Zoom 녹화 영상**의 내용. Gemini Vision으로 시각 정보를 해석하고, Ji와 Amira가 실제 발화한 내용을 토대로 레슨을 재구성했다 |
 
@@ -122,7 +123,7 @@ Reddit에서 Obsidian Web Clipper로 가져온 .md. 2026-09-02 기준 4개뿐이
 
 ### 1-6. `06_ext_sources`
 
-`02_ext_sources/02_한글`의 공식 자료 중 레슨 주제와 직접 맞는 파일을 **Hangul 1·3·4·6에만** 레슨별 복사본으로 넣은 트랙이다. 복사본 하나는 Ref_No 하나를 가지며, 현재 Ref_No 형식은 `EXT-HG-레슨-문서 순서`다. 실제 매핑·사용 구간·원본 근거는 [`06_ext_sources_index.xlsx`](../02_course_creation/00_curriculum_and_index/06_ext_sources_index.xlsx)가 정본이다.
+`02_ext_sources/02_한글`의 공식 자료를 레슨별 사본으로 연결하는 트랙이다. 현재 Hangul의 매핑된 사본은 **6개**다. 2026-12-03 Ji 결정으로 원본 「한글 맞춤법 표준어 해설 규정」에서 레슨마다 해당 조항만 발췌했다: Hangul-2·3·4·5는 `표준 발음법 발췌.md`, Hangul-6은 `표준 발음법 발췌.md`와 `한글 맞춤법 발췌.md`(띄어쓰기, 사이시옷 표기). 이전 외부 자료 3개는 Ji가 옮긴 `_archive/Hangul_curriculum_update_20261030/02_Hangul/`에 보관되어 있다. 기존 `EXT-HG-xx-yy` 식별자는 유지하며 가운데 숫자를 현재 레슨 번호로 해석하지 않는다. 실제 매핑·사용 구간·원본 근거는 [`06_ext_sources_index.xlsx`](../02_course_creation/00_curriculum_and_index/06_ext_sources_index.xlsx)가 정본이다.
 
 ---
 
@@ -141,7 +142,7 @@ Reddit에서 Obsidian Web Clipper로 가져온 .md. 2026-09-02 기준 4개뿐이
 > Fluent Forever 3종은 **브랜드 교육 철학의 학술적 백본**이다. 활용 방침은 [`_about/01_brand.md`](../../_about/01_brand.md) §9가 단일 출처다.
 
 ### `02_한글\`
-국립국어원 공식 자료. 한글 맞춤법, 발음 법칙, 외래어 표기법 규정집. 원본은 여기 보관하고, 이번에 Hangul 1·3·4·6에 필요한 4개 파일을 `01_by_level_lesson`의 `06_ext_sources` 트랙으로 복사했다. 레슨별 매핑 정본은 [`06_ext_sources_index.xlsx`](../02_course_creation/00_curriculum_and_index/06_ext_sources_index.xlsx)다.
+국립국어원 공식 자료. 한글 맞춤법, 발음 법칙, 외래어 표기법 규정집. 원본은 여기 보관하고, 현행 Hangul 매핑은 2026-12-03 Ji 결정으로 레슨마다 해당 조항만 발췌한 사본 6개(Hangul-2~6)이며, 이전 사본은 Ji의 아카이브에 보관되어 있다. 레슨별 매핑 정본은 [`06_ext_sources_index.xlsx`](../02_course_creation/00_curriculum_and_index/06_ext_sources_index.xlsx)다.
 
 ### `03_textbook\` — 교재 변환본
 Gemini Vision으로 시각 정보까지 캡처했다. 단, **변환이 온전하지 않은 것이 있다.**
@@ -176,7 +177,7 @@ Gemini Vision으로 시각 정보까지 캡처했다. 단, **변환이 온전하
 
 1. **읽기 전용이다.** 이 폴더의 파일을 고치거나 새로 만들지 않는다. 산출물은 `02_course_creation`에 쓴다.
 2. **출처를 반드시 남긴다.** 개념이나 예문을 가져오면 어느 트랙의 어느 파일에서 왔는지 기록한다. 근거 없는 내용은 만들지 않는다.
-3. **`01_Ji_draft`가 톤의 기준이다.** 다른 트랙은 내용의 재료이고, Ji의 말투와 설명 방식은 이 트랙에서 가져온다.
+3. **`01_Ji_draft`는 교수 방식·용어·비유의 참고자료다.** 현재 기획의 근거와 구분하는 방법은 [자료 확인 지시서의 사용 기준](../02_course_creation/instructions/01_자료확인.md#ji-draft-reference)을 따른다. 대사 톤·발화 기준은 [04 대사](../02_course_creation/instructions/04_대사.md#2-말투의-기준과-참고-방법)를 따른다.
 4. **트랙 폴더가 없으면 그 레슨에 해당 자료가 없다는 뜻이다.** 없으면 없다고 보고하고 다음 단계를 Ji에게 묻는다.
 5. **PDF를 직접 읽어야 하면 Ji에게 먼저 알린다.** 토큰 소모가 크다.
-6. **트랙별 index**는 `02_course_creation/00_curriculum_and_index`의 xlsx 5종과 `06_ext_sources_index.xlsx`가 관리한다. `06_ext_sources_index.xlsx`는 Hangul 1·3·4·6의 외부자료 복사본 전용이다. 자료 커버리지를 확인할 때 그쪽을 먼저 본다.
+6. **트랙별 index**는 `02_course_creation/00_curriculum_and_index`의 xlsx 5종과 `06_ext_sources_index.xlsx`가 관리한다. `06_ext_sources_index.xlsx`는 Hangul 외부자료의 현재 매핑과 미매핑 보존 위치를 관리한다. 자료 커버리지를 확인할 때 그쪽을 먼저 본다.

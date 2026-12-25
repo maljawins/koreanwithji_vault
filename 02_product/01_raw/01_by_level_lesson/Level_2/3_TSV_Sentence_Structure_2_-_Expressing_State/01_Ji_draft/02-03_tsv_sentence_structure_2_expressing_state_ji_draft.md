@@ -1,6 +1,9 @@
 ---
 Ref_No: "Ji-2-3-1"
 ---
+
+Ji 메모: 아래는 제작할 레슨의 "일부"일 뿐이다. 아직 Polish 되지 않았음.
+
 **이/가 밉다 & 을/를 미워하다**
 
 밉다 is an interesting word. It’s an irregular verb.

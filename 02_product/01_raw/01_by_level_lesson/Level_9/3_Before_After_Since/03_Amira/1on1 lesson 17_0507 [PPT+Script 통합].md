@@ -14,6 +14,9 @@ Ref_No: "Amira-9-3-2"
 
 ---
 
+Ji 메모: "~기 전" "~은/ㄴ 후" 관련 내용을 발췌한다.
+
+
 ## Lesson Overview
 
 This lesson focuses on the various ways to transform Korean verbs into other parts of speech, specifically adjectives (modifiers) and nouns (nominalization). The first half of the lesson covers how to change a verb into a modifier so it can directly describe a noun, such as turning "to be cute" into "cute puppy" or "to study" into "a person who studies." Ji explains the grammatical rules for both descriptive and action verbs in the present tense, including several important irregular patterns.

@@ -1,6 +1,9 @@
 ---
 Ref_No: "HTSK-10-6-1"
 ---
+
+Ji 메모: "다는 것" 관련 내용 발췌
+
 Lesson 52: Quoting in Korean (~ㄴ/는다고)
 
 Introduction

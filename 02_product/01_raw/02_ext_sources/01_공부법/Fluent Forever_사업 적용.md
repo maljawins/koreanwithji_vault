@@ -1,6 +1,6 @@
 # Fluent Forever → Korean With Ji 사업 적용 보고서
 
-> 기반: `Fluent Forever_학습법 정리.md` (책 내용) + `Koreanwithji_기획서_v5_260530.md` (사업 맥락)
+> 기반: `Fluent Forever_학습법 정리.md` (책 내용) + `Koreanwithji_기획서_v5_260902.md` (사업 맥락)
 > 목적: Gabriel Wyner의 검증된 언어학습 방법론을 Ji의 **브랜드 철학·강의 설계·상품·퍼널·콘텐츠**에 어떻게 녹일지 구체적으로 매핑.
 > 결론 먼저: **Fluent Forever는 Ji 브랜드의 "학술적 백본(backbone)"이 될 수 있다.** Ji의 직관적 포지션("Learn like a grown-up", "Translation Trap", "Language Core", "Input→Process→Output")이 사실상 이 책의 핵심 주장과 거의 1:1로 맞물린다. → Ji의 주장에 **과학적 근거(인지심리·기억연구)**를 부여하는 무기.
 

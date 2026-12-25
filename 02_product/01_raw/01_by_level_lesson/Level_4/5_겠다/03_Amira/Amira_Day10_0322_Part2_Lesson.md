@@ -16,6 +16,8 @@ Ref_No: "Amira-4-5-5"
 
 ---
 
+Ji 메모: 다른 Future form과 "겠다" 비교. "겠다" 관련 내용 발췌한다.
+
 ## Lesson Overview
 
 This recording continues the Day 10 lesson on Korean future tense, picking up immediately after a Zoom session restart. Ji transitions from the basic future tense `(을)ㄹ 것이다` into more complex variations, specifically focusing on how to incorporate honorifics and negation into these structures. The lesson then moves into a detailed comparison of three distinct future-oriented endings: `(을)ㄹ게요` (promising/informing), `(을)ㄹ래요` (intention/asking), and the highly versatile `겠다` (willingness/conjecture/formal notification).

@@ -23,7 +23,7 @@ The learning arc begins with the structural breakdown of the form, including its
 ### Basic Structure and Conjugation
 The form is constructed by taking an action verb stem and attaching 는 둥 followed by 마는 둥 and ending with the verb 하다. Structurally, this involves changing an action verb into its adjective (noun-modifying) form. For example, the verb 하다 (to do) becomes 하는 둥 마는 둥 하다. The instructor notes that for ㄹ-irregular verbs like 살다 (to live), the ㄹ is dropped, resulting in 사는 둥 마는 둥.
 
-The second part of the expression, 마는, comes from the verb 말다, which means to stop or to not do something. This is the same verb found in common negative commands like 하지 마세요 (please don't do it). When 말다 is conjugated into the adjective form, the ㄹ is removed, leaving 많은. Therefore, the literal structure is "doing [verb] 둥, not doing [verb] 둥." While 하다 is the most common ending, the form can occasionally be used with 이다 (to be).
+The second part of the expression, 마는, comes from the verb 말다, which means to stop or to not do something. This is the same verb found in common negative commands like 하지 마세요 (please don't do it). When 말다 is conjugated into the adjective form, the ㄹ is removed, leaving 마는. Therefore, the literal structure is "doing [verb] 둥, not doing [verb] 둥." While 하다 is the most common ending, the form can occasionally be used with 이다 (to be).
 
 ---
 

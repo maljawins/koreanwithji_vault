@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian walkthrough: Hangul-1 dwight판 수정</title>
+<style>
+  :root {
+    --ink: #1f2430; --muted: #6b7280; --line: #d9dde5; --bg: #f6f7f9; --card: #ffffff;
+    --ok: #2f855a; --ok-bg: #e8f5ee;
+    --block: #c53030; --block-bg: #fdecec;
+    --stop: #c05621; --stop-bg: #fdf0e6;
+    --weak: #b7791f; --weak-bg: #fdf6e3;
+    --small: #4a5568; --small-bg: #edf0f4;
+    --open: #2b6cb0; --open-bg: #e8f0fa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+         line-height: 1.55; font-size: 15px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 24px 64px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  .sub { color: var(--muted); font-size: 13px; }
+  code { font-family: Consolas, "D2Coding", monospace; font-size: 12.5px; background: #eef0f4; padding: 1px 5px; border-radius: 4px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+
+  /* 결론 */
+  .verdict { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+  .verdict .card { border-left: 5px solid var(--line); }
+  .verdict .ok { border-left-color: var(--ok); }
+  .verdict .block { border-left-color: var(--block); }
+  .verdict .stop { border-left-color: var(--stop); }
+  .verdict b { display: block; margin-bottom: 4px; }
+
+  /* 범례 */
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; font-size: 12.5px; }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .p-ok { background: var(--ok-bg); color: var(--ok); }
+  .p-block { background: var(--block-bg); color: var(--block); }
+  .p-stop { background: var(--stop-bg); color: var(--stop); }
+  .p-weak { background: var(--weak-bg); color: var(--weak); }
+  .p-small { background: var(--small-bg); color: var(--small); }
+  .p-open { background: var(--open-bg); color: var(--open); }
+
+  /* 지도 */
+  .map { overflow-x: auto; }
+  .map svg { display: block; min-width: 900px; width: 100%; height: auto; }
+  .map .node rect { rx: 8; ry: 8; stroke-width: 1.5; }
+  .map text { font-family: inherit; }
+
+  /* 단계 흐름 */
+  .flow { position: relative; margin-left: 18px; }
+  .flow::before { content: ""; position: absolute; left: 15px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .phase { margin: 18px 0 6px 44px; font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
+  .step { position: relative; display: grid; grid-template-columns: 32px 1fr; gap: 12px; margin: 8px 0; }
+  .dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px;
+         color: #fff; z-index: 1; }
+  .d-ok { background: var(--ok); } .d-block { background: var(--block); } .d-stop { background: var(--stop); }
+  .d-weak { background: var(--weak); } .d-small { background: var(--small); } .d-open { background: var(--open); }
+  .step .card { padding: 12px 14px; }
+  .step .top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .step .title { font-weight: 700; }
+  .step .reads { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .step .brk { margin-top: 8px; padding: 8px 10px; border-radius: 6px; font-size: 13.5px; }
+  .b-block { background: var(--block-bg); } .b-stop { background: var(--stop-bg); } .b-weak { background: var(--weak-bg); }
+  .b-small { background: var(--small-bg); } .b-open { background: var(--open-bg); }
+
+  /* 끊김 표 */
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f0f2f6; font-size: 12.5px; color: var(--muted); }
+  tr:last-child td { border-bottom: none; }
+  td.k { font-weight: 800; font-size: 16px; width: 38px; text-align: center; }
+
+  /* 프롬프트 */
+  pre.prompt { background: #1f2430; color: #e6e9ef; padding: 16px 18px; border-radius: 10px; white-space: pre-wrap;
+               font-family: Consolas, "D2Coding", monospace; font-size: 13px; line-height: 1.6; }
+  .covers { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .note { border-left: 5px solid var(--open); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 12.5px; }
+  @media (max-width: 760px) { .verdict { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Brian walkthrough: Hangul-1 dwight판 수정 지시를 받았을 때</h1>
+<div class="sub">2026-12-12 메인 세션. 원본은 <code>_archive/261214_세션기록정리/01_inbox/brian_walkthru.md</code>, 이 파일은 그것을 보기 좋게 옮긴 판이다. 읽기만 해서 썼고, 이 문서 때문에 고친 파일은 없다. 대상: Ji, 메인 세션(Brian에게 주는 지시 아님).</div>
+
+<div class="verdict">
+  <div class="card ok"><b>순서는 찾아간다</b>MEMORY 1줄 → 계획서 §2 단계 3 → grilling 기록. 다만 MEMORY의 한 구절에만 걸린 약한 길.</div>
+  <div class="card block"><b>Dwight 보고를 못 찾는다</b>보고 파일을 가리키는 문서가 하나도 없다. (a)~(e)가 수정의 핵심 입력인데 길이 없다.</div>
+  <div class="card stop"><b>두 v1 쓰기에서 멈출 수 있다</b><code>instructions/</code>는 CLAUDE.md §1-1 3 범위 밖. Ji 승인 기록이 시작 경로에 없다.</div>
+</div>
+
+<div class="legend">
+  <span class="pill p-ok">닿음</span>
+  <span class="pill p-block">막음</span>
+  <span class="pill p-stop">멈출 수 있음</span>
+  <span class="pill p-weak">약함 / 다르게 읽힘</span>
+  <span class="pill p-small">작음</span>
+  <span class="pill p-open">정한 데 없음(이번에 Brian이 정할 몫)</span>
+</div>
+
+<h2>1. Brian이 따라가는 파일 지도</h2>
+<div class="card map">
+<svg viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brian 시작 경로 파일 지도">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a93a3"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker>
+  </defs>
+
+  <!-- edges -->
+  <g fill="none" stroke="#8a93a3" stroke-width="1.6">
+    <path d="M190,215 L228,215" marker-end="url(#a)"/>
+    <path d="M400,205 C425,205 420,85 448,85" marker-end="url(#a)"/>
+    <path d="M400,215 L448,215" marker-end="url(#a)"/>
+    <path d="M400,225 C425,225 420,345 448,345" marker-end="url(#a)"/>
+    <path d="M620,75 C650,75 655,45 688,45" marker-end="url(#a)"/>
+    <path d="M620,335 C650,335 655,285 688,285" marker-end="url(#a)"/>
+    <path d="M620,350 C650,350 655,365 688,365" marker-end="url(#a)"/>
+  </g>
+  <path d="M620,95 C650,95 655,125 688,125" fill="none" stroke="#c05621" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+  <path d="M620,360 C655,360 650,445 688,445" fill="none" stroke="#c53030" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+
+  <!-- edge labels -->
+  <g font-size="11" fill="#6b7280">
+    <text x="196" y="205">시작 1</text>
+    <text x="404" y="140">지금 상태 1줄</text>
+    <text x="404" y="208">있는 것</text>
+    <text x="404" y="300">지금 상태 1줄</text>
+    <text x="628" y="52">§3 64행</text>
+    <text x="628" y="290">지시서</text>
+  </g>
+  <text x="626" y="122" font-size="11" fill="#c05621">§3 63행 (승인 여기뿐)</text>
+  <text x="630" y="420" font-size="11" fill="#c53030" font-weight="700">연결 없음</text>
+
+  <!-- nodes -->
+  <g class="node" font-size="13">
+    <rect x="20" y="190" width="170" height="50" fill="#e8f0fa" stroke="#2b6cb0"/>
+    <text x="105" y="211" text-anchor="middle" font-weight="700">brian.md</text>
+    <text x="105" y="229" text-anchor="middle" font-size="11" fill="#6b7280">부를 때 자동으로 실림</text>
+
+    <rect x="230" y="190" width="170" height="50" fill="#fdf6e3" stroke="#b7791f"/>
+    <text x="315" y="211" text-anchor="middle" font-weight="700">Brian MEMORY.md</text>
+    <text x="315" y="229" text-anchor="middle" font-size="11" fill="#b7791f">끊김 B, D</text>
+
+    <rect x="450" y="60" width="170" height="50" fill="#e8f5ee" stroke="#2f855a"/>
+    <text x="535" y="81" text-anchor="middle" font-weight="700">계획서</text>
+    <text x="535" y="99" text-anchor="middle" font-size="11" fill="#6b7280">§2 단계 3 순서</text>
+
+    <rect x="450" y="190" width="170" height="50" fill="#edf0f4" stroke="#4a5568"/>
+    <text x="535" y="211" text-anchor="middle" font-weight="700">decisions.md</text>
+    <text x="535" y="229" text-anchor="middle" font-size="11" fill="#4a5568">끊김 D (옛 이름)</text>
+
+    <rect x="450" y="320" width="170" height="50" fill="#edf0f4" stroke="#4a5568"/>
+    <text x="535" y="341" text-anchor="middle" font-weight="700">dwight index</text>
+    <text x="535" y="359" text-anchor="middle" font-size="11" fill="#4a5568">끊김 F</text>
+
+    <rect x="690" y="20" width="190" height="50" fill="#fdf6e3" stroke="#b7791f"/>
+    <text x="785" y="41" text-anchor="middle" font-weight="700">grilling Round1 기록</text>
+    <text x="785" y="59" text-anchor="middle" font-size="11" fill="#b7791f">끊김 C (R4 Q5 보류)</text>
+
+    <rect x="690" y="100" width="190" height="50" fill="#fdf0e6" stroke="#c05621"/>
+    <text x="785" y="121" text-anchor="middle" font-weight="700">두 v1 가이드</text>
+    <text x="785" y="139" text-anchor="middle" font-size="11" fill="#c05621">끊김 H (쓰기 승인)</text>
+
+    <rect x="690" y="260" width="190" height="50" fill="#e8f5ee" stroke="#2f855a"/>
+    <text x="785" y="281" text-anchor="middle" font-weight="700">Dwight 지시서</text>
+    <text x="785" y="299" text-anchor="middle" font-size="11" fill="#6b7280">기준 문서 목록</text>
+
+    <rect x="690" y="340" width="190" height="50" fill="#e8f5ee" stroke="#2f855a"/>
+    <text x="785" y="361" text-anchor="middle" font-weight="700">dwight판 대사</text>
+    <text x="785" y="379" text-anchor="middle" font-size="11" fill="#6b7280">고치지 않는 원본</text>
+
+    <rect x="690" y="420" width="190" height="50" fill="#fdecec" stroke="#c53030" stroke-dasharray="5 3" stroke-width="2"/>
+    <text x="785" y="441" text-anchor="middle" font-weight="700" fill="#c53030">Dwight 보고</text>
+    <text x="785" y="459" text-anchor="middle" font-size="11" fill="#c53030">끊김 E (아무도 안 가리킴)</text>
+  </g>
+</svg>
+</div>
+
+<h2>2. 단계별 흐름 (13단계)</h2>
+<div class="sub">가정한 부르기: vault 맨 위에서, 최소 프롬프트 "Hangul-1 dwight판 수정을 맡긴다". 자동으로 들어가는 것: brian.md, CLAUDE.md, SubagentStart hook의 §6-5 문구.</div>
+
+<div class="flow">
+  <div class="phase">시작</div>
+  <div class="step"><div class="dot d-small">1</div><div class="card">
+    <div class="top"><span class="title">brian.md 시작 1~3</span><span class="pill p-small">A 작음</span></div>
+    <div class="reads">MEMORY 직접 읽기, MEMORY가 가리킨 파일만 열기, CLAUDE.md 따르기</div>
+    <div class="brk b-small">시작 2가 "다음 할 일" 절을 가리키는데 MEMORY에 그 절이 없다. "다음:"은 "지금 상태" 둘째 줄 안에 있다.</div>
+  </div></div>
+  <div class="step"><div class="dot d-weak">2</div><div class="card">
+    <div class="top"><span class="title">MEMORY "지금 상태"</span><span class="pill p-weak">B 약함</span></div>
+    <div class="reads">할 일 파악: Brian 수정본, revisions 기록, 예측 셈 D-261212-5</div>
+    <div class="brk b-weak">"다음" 줄에 메모리 갱신, 예측 목록 먼저, 두 v1 작성이 없다. 계획서까지 가야 보인다. "dwight 맥락 결과 대기"는 끝난 일.</div>
+  </div></div>
+
+  <div class="phase">할 일과 정한 것 파악</div>
+  <div class="step"><div class="dot d-ok">3</div><div class="card">
+    <div class="top"><span class="title">계획서 §2 단계 3, §3 63·64행</span><span class="pill p-ok">닿음</span></div>
+    <div class="reads">순서: 메모리 갱신 → 예측 목록 → 수정본, 수정하며 두 v1. 산출물 자리, 두 v1 경로, 재료와 백업</div>
+  </div></div>
+  <div class="step"><div class="dot d-weak">4</div><div class="card">
+    <div class="top"><span class="title">grilling Round1 기록 Round 2~4</span><span class="pill p-weak">C 다르게 읽힘</span></div>
+    <div class="reads">재료 규칙, 대사 step 먼저, Ji 확인 기준만, 예측 자리 <code>revisions/Hangul-1/</code>, 메모리 반영, 두 가이드 층, 범위와 업그레이드</div>
+    <div class="brk b-weak">R4 Q5가 "보류"로 끝난다. 18:26·18:38 Ji 답(v1 = 재료와 같은 내용, Brian이 덮어씀, 링크는 v1로)이 없어 계획서 63행과 다르게 읽힌다.</div>
+  </div></div>
+
+  <div class="phase">메모리 갱신</div>
+  <div class="step"><div class="dot d-small">5</div><div class="card">
+    <div class="top"><span class="title">decisions와 MEMORY에 grilling 결과 반영 (R3 Q7)</span><span class="pill p-small">D 작음</span></div>
+    <div class="brk b-small">D-261212-1에 옛 이름 <code>self_check_system.md</code>, <code>revision_guide.md</code>. D-261212-2 결과 미기록. MEMORY "아직 없는 것"의 revisions 줄이 R3 Q5와 부딪힘. "있는 것" 표에 grilling 기록과 이해 보고 원문이 없음. Brian이 갱신하며 고칠 몫.</div>
+  </div></div>
+
+  <div class="phase">입력과 기준</div>
+  <div class="step"><div class="dot d-block">6</div><div class="card">
+    <div class="top"><span class="title">dwight index에서 입력 찾기</span><span class="pill p-block">E 막음</span> </div>
+    <div class="reads">dwight판 위치, 지시서, 가이드 목록은 닿음</div>
+    <div class="brk b-block"><b>Dwight 보고</b> <code>dwight/reports/261212_Hangul-1_보고.md</code>를 아무 곳도 가리키지 않는다. 보고 §5 (a)~(e)와 §7을 Brian이 못 찾는다.</div>
+    <div class="brk b-small">F: index의 revisions 자리가 <code>revisions/Hangul-1/</code>과 다르다. ji_intention 줄에 "dwight는 v3 뒤(D-261211-6)" 표시가 없다.</div>
+  </div></div>
+  <div class="step"><div class="dot d-ok">7</div><div class="card">
+    <div class="top"><span class="title">기준 읽기</span><span class="pill p-ok">닿음</span></div>
+    <div class="reads">지시서 §2·§3이 가리킨 것(대사_guide_v3_초안, 13 결정 셋, 기준 세 편, 실례집, outline v2, 레슨 계획) + Brian 이해도(baseline, decisions, 판정사례표). ji_intention은 CLAUDE.md §1-1 2로 필요한 항목만.</div>
+  </div></div>
+
+  <div class="phase">수정</div>
+  <div class="step"><div class="dot d-open">8</div><div class="card">
+    <div class="top"><span class="title">예측 목록을 고치기 전에 남김</span><span class="pill p-open">모양 미정</span></div>
+    <div class="reads">자리 <code>revisions/Hangul-1/</code> (D-261212-5, R3 Q5)</div>
+    <div class="brk b-open">파일 이름과 칸은 정한 데가 없다. self_check_system_v1 층(R4 Q1)이라 이번에 Brian이 정할 몫으로 읽힌다.</div>
+  </div></div>
+  <div class="step"><div class="dot d-small">9</div><div class="card">
+    <div class="top"><span class="title">수정본 <code>Hangul-1_draft_v3_brian_01.md</code></span><span class="pill p-small">G 작음</span></div>
+    <div class="reads">고친 곳마다 수정 의도 주석. dwight판은 고치지 않음. 레슨 폴더 안 새 판이라 CLAUDE.md §1-1 3이 승인.</div>
+    <div class="brk b-small">production_guide_v3 92·159행 이름 규칙에 <code>_dwight</code>, <code>_brian</code>이 없다. Ji 결정(계획서 §3)이 앞서 막지는 않는다.</div>
+  </div></div>
+  <div class="step"><div class="dot d-stop">10</div><div class="card">
+    <div class="top"><span class="title">두 v1 가이드 덮어쓰기</span><span class="pill p-stop">H 멈출 수 있음</span></div>
+    <div class="reads"><code>revision_guide_v1.md</code> 고치는 법, <code>self_check_system_v1.md</code> 체계</div>
+    <div class="brk b-stop"><code>instructions/</code>는 레슨 폴더 밖이다. Ji 승인 기록은 계획서 63행과 grilling R3 Q3뿐이라 Brian이 Hard Stop 1로 멈출 수 있다.</div>
+  </div></div>
+
+  <div class="phase">마무리</div>
+  <div class="step"><div class="dot d-ok">11</div><div class="card">
+    <div class="top"><span class="title">셀프 검토</span><span class="pill p-ok">닿음</span></div>
+    <div class="reads">두 v1 전까지는 production_guide_v3 §3 118행 잠정 방식</div>
+  </div></div>
+  <div class="step"><div class="dot d-small">12</div><div class="card">
+    <div class="top"><span class="title">보고</span><span class="pill p-small">I 작음</span></div>
+    <div class="reads">brian.md 방식으로 메인에, 메인은 원문 그대로 Ji에게</div>
+    <div class="brk b-small">이번 단계 보고에 무엇을 담을지 틀이 없다(Dwight 지시서 §5 같은 것).</div>
+  </div></div>
+  <div class="step"><div class="dot d-ok">13</div><div class="card">
+    <div class="top"><span class="title">하지 않는 것</span><span class="pill p-ok">닿음</span></div>
+    <div class="reads">레슨 계획 상태 칸에 Ji 확인 안 적음, <code>_archive/261212_Hangul_draft/</code>와 잠정목록 안 엶</div>
+  </div></div>
+</div>
+
+<h2>3. 끊김 정리</h2>
+<table>
+  <tr><th></th><th>어디</th><th>크기</th><th>누가 고치나</th></tr>
+  <tr><td class="k" style="color:var(--block)">E</td><td>Dwight 보고를 아무 데도 안 가리킴</td><td><span class="pill p-block">막음</span></td><td>부르는 프롬프트, 또는 dwight index에 한 줄</td></tr>
+  <tr><td class="k" style="color:var(--stop)">H</td><td>instructions 쓰기 승인이 시작 경로에 없음</td><td><span class="pill p-stop">멈출 수 있음</span></td><td>부르는 프롬프트</td></tr>
+  <tr><td class="k" style="color:var(--weak)">B</td><td>MEMORY "다음"에 단계 3 순서와 두 v1이 없음</td><td><span class="pill p-weak">약함</span></td><td>부르는 프롬프트. MEMORY는 Brian이 갱신(R3 Q7)</td></tr>
+  <tr><td class="k" style="color:var(--weak)">C</td><td>grilling 기록 R4 Q5 "보류"</td><td><span class="pill p-weak">다르게 읽힘</span></td><td>메인이 결과 한 줄 더함</td></tr>
+  <tr><td class="k">D</td><td>decisions 옛 이름, D-261212-2 미기록, MEMORY 낡은 줄</td><td><span class="pill p-small">작음</span></td><td>Brian이 메모리 갱신 때(프롬프트에 짚어 줌)</td></tr>
+  <tr><td class="k">F</td><td>dwight index revisions 자리, ji_intention 표시</td><td><span class="pill p-small">작음</span></td><td>메인(index는 메인이 씀)</td></tr>
+  <tr><td class="k">A</td><td>brian.md "다음 할 일" 절 이름</td><td><span class="pill p-small">작음</span></td><td>brian.md는 Ji가 정한 파일이라 Ji 결정</td></tr>
+  <tr><td class="k">G</td><td>production_guide 파일 이름 규칙</td><td><span class="pill p-small">작음</span></td><td>v3 확정 때 또는 지금 한 줄</td></tr>
+  <tr><td class="k">I</td><td>Brian 단계 3 보고 틀 없음</td><td><span class="pill p-small">작음</span></td><td>부르는 프롬프트에 몇 줄</td></tr>
+</table>
+
+<h2>4. 길을 잇는 프롬프트 안</h2>
+<pre class="prompt">`.claude/agent-memory/brian/MEMORY.md`부터 읽어라. 이번 일은 `02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/261212_brian_dwight_계획.md` §2 단계 3이다. 정한 것은 `02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261212_Hangul전정비_Round1.md` Round 2~4에 있다(Round 4 Q5 결과는 계획서 §3 63행).
+
+순서
+1. grilling 결과를 decisions와 MEMORY에 반영한다(Round 3 Q7). decisions D-261212-1의 옛 파일 이름, D-261212-2의 빈 결과, MEMORY "아직 없는 것"의 revisions 줄도 이때 맞춘다.
+2. dwight판을 읽고, 고치기 전에 예측 목록을 `02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/self-check/`에 남긴다(D-261212-5).
+3. `02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v2_dwight_02.md`는 고치지 않고, 같은 폴더에 `Hangul-1_draft_v3_brian_01.md`를 쓴다. 고친 곳마다 수정 의도 주석.
+4. 수정하면서 `02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md`와 `self_check_system_v1.md`를 덮어쓴다. Ji 승인 2026-12-12(grilling Round 3·4).
+
+입력: Dwight 보고 `.claude/agent-memory/dwight/reports/261212_Hangul-1_보고.md`, Dwight 지시서 `02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/지시서/261212_Hangul-1_v2_dwight_02_대사_지시서.md`.
+
+보고: brian.md 방식. 담을 것: 고친 곳 목록, 예측 목록 위치, 두 v1에 무엇을 썼나, Dwight 보고 (a)~(e)를 어떻게 했나, Ji에게 올릴 것.</pre>
+<div class="covers">이 프롬프트가 잇는 끊김: <span class="pill p-block">E</span> <span class="pill p-stop">H</span> <span class="pill p-weak">B</span> <span class="pill p-small">D</span> <span class="pill p-small">I</span></div>
+
+<h2>5. 판정 데이터 한 줄</h2>
+<div class="card note">D-261212-5는 Brian 수정본의 고친 곳을 "Ji가 원할 것" 예측으로 센다. Brian판이 나오기 전에 Ji가 dwight판에 의견을 주면 그 의견이 Brian 입력이 되어 예측이 오염된다. Ji 판정은 Brian판이 나온 뒤가 맞다(추정, D-261212-5에서).</div>
+
+<footer>열지 않은 것: <code>instructions/revision_guide_v1.md</code>, <code>self_check_system_v1.md</code>(세션 지시), <code>_archive/</code>. 내용의 정본은 <code>brian_walkthru.md</code>다. 둘이 다르면 md를 따른다.</footer>
+
+</div>
+</body>
+</html>

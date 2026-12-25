@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>스킬 조사 리포트: 찾은 스킬과 Round 3 적용 계획</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+  mermaid.initialize({ startOnLoad: true, theme: "base",
+    themeVariables: { fontFamily: "Pretendard, Malgun Gothic, sans-serif", fontSize: "14px",
+      primaryColor: "#eef2f7", primaryBorderColor: "#4a6fa5", lineColor: "#666", primaryTextColor: "#222" },
+    flowchart: { htmlLabels: true, curve: "basis" } });
+</script>
+<style>
+  :root { --blue:#4a6fa5; --q1:#2f7d6d; --q2:#8a4fbf; --ji:#e8833a; --bg:#f7f8fa; --red:#c0392b; }
+  * { box-sizing: border-box; }
+  body { font-family: "Pretendard", "Malgun Gothic", sans-serif; max-width: 1040px; margin: 0 auto; padding: 24px 20px 80px; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.55em; margin: 0 0 4px; }
+  .sub { color: #666; margin: 0 0 18px; font-size: 0.92em; }
+  h2 { font-size: 1.22em; margin: 2.4em 0 0.6em; padding: 6px 12px; background: var(--bg); border-left: 6px solid var(--blue); border-radius: 4px; }
+  .next { background: #fff1e6; border: 2px solid var(--ji); border-radius: 12px; padding: 16px 20px; font-size: 1.05em; }
+  .next b.t { color: var(--ji); font-size: 1.1em; }
+  .state { display: flex; gap: 8px; margin: 14px 0 6px; flex-wrap: wrap; }
+  .step { flex: 1; min-width: 120px; text-align: center; padding: 8px 6px; border-radius: 8px; font-size: 0.85em; background: #eceff3; color: #666; }
+  .step.done { background: #dff0d8; color: #2d6a2d; font-weight: bold; }
+  .step.now { background: #fff1e6; color: var(--ji); font-weight: bold; border: 2px solid var(--ji); }
+  .tldr { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+  .box { border-radius: 12px; padding: 14px 18px; }
+  .box.q1 { background: #e8f4f1; border: 2px solid var(--q1); }
+  .box.q2 { background: #f3ecf9; border: 2px solid var(--q2); }
+  .box h3 { margin: 0 0 6px; font-size: 1.05em; }
+  .box.q1 h3 { color: var(--q1); } .box.q2 h3 { color: var(--q2); }
+  .box ul { margin: 0; padding-left: 18px; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .sk { border: 1px solid #d6dce5; border-radius: 10px; padding: 12px 14px; background: #fff; }
+  .sk .name { font-weight: bold; font-size: 0.98em; }
+  .sk .src { font-size: 0.78em; color: #777; font-family: Consolas, monospace; }
+  .sk .what { margin: 6px 0; font-size: 0.92em; }
+  .sk .take { font-size: 0.88em; background: var(--bg); border-radius: 6px; padding: 6px 8px; }
+  .bar { height: 8px; background: #eceff3; border-radius: 4px; margin: 6px 0 2px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--blue); border-radius: 4px; }
+  .inst { font-size: 0.78em; color: #555; }
+  .tag { display: inline-block; font-size: 0.75em; font-weight: bold; color: #fff; padding: 1px 8px; border-radius: 10px; margin-left: 4px; vertical-align: middle; }
+  .t1 { background: var(--q1); } .t2 { background: var(--q2); } .t0 { background: #999; }
+  .mer { border: 1px solid #e2e6ec; border-radius: 10px; padding: 12px; margin: 12px 0; overflow-x: auto; text-align: center; background: #fff; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9em; margin: 10px 0; }
+  th, td { border: 1px solid #ccd3dd; padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: #eef2f7; }
+  .no { color: var(--red); font-weight: bold; }
+  .yes { color: #2d6a2d; font-weight: bold; }
+  .wall { background: #fdf3f2; border: 2px dashed var(--red); border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
+  .check { background: #f0f4fa; border-left: 4px solid var(--blue); padding: 8px 12px; font-size: 0.86em; margin: 12px 0; border-radius: 0 6px 6px 0; }
+  .foot { font-size: 0.82em; color: #666; margin-top: 30px; }
+  code { background: #f1f1f1; padding: 1px 4px; border-radius: 3px; font-size: 0.88em; }
+  @media (max-width: 720px) { .tldr { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<h1>스킬 조사 리포트</h1>
+<p class="sub">찾은 스킬 13개와 Round 3 적용 계획 · 2026-12-14 · 메인 세션 · 설치한 것 없음</p>
+
+<div class="next">
+  <b class="t">지금 할 일 (2분)</b><br>
+  아래 0번 두 상자를 읽고 <b>Round 3 Q1, Q2에 "응" 또는 "아니"</b>로 답해 주세요. 답이 오면 skill-creator로 두 스킬을 만듭니다.
+</div>
+
+<div class="state">
+  <div class="step done">1 스킬 찾기</div>
+  <div class="step done">2 SKILL.md 읽기</div>
+  <div class="step now">3 구성 확인 (Ji)</div>
+  <div class="step">4 skill-creator로 만들기</div>
+  <div class="step">5 첫 일 (체계 audit)</div>
+</div>
+
+<!-- ===== 0 ===== -->
+<h2>0. 한눈에: 두 스킬을 이렇게 만든다</h2>
+<div class="tldr">
+  <div class="box q1">
+    <h3>Q1 설계 스킬 <code>ji-system-design</code></h3>
+    <ul>
+      <li><b>하는 일</b>: vault 체계, 파일, agent 작업 흐름을 짜고 점검</li>
+      <li><b>본질</b>: 복잡도 최소, 기능성 최대</li>
+      <li><b>재료</b>: ponytail 3개 + 설계 스킬 4개</li>
+      <li><b>첫 일</b>: 폴더·파일 체계 audit, Brian 전용 index 안</li>
+      <li><b>안 하는 일</b>: 대사 본문</li>
+    </ul>
+  </div>
+  <div class="box q2">
+    <h3>Q2 대사 작성 스킬 <code>ji-script-writing</code></h3>
+    <ul>
+      <li><b>하는 일</b>: 대사를 쓰는 순서와 셀프 점검 순서</li>
+      <li><b>쓰는 사람</b>: dwight, Brian</li>
+      <li><b>재료</b>: writing 스킬 6개</li>
+      <li><b>담지 않는 것</b>: "좋은 대사"의 기준. 기준은 대사_guide_v3, 프로필, 실례집에 있다</li>
+    </ul>
+  </div>
+</div>
+
+<div class="mer"><pre class="mermaid">
+flowchart LR
+  subgraph S1["설계 재료"]
+    P1["ponytail"]
+    P2["ponytail-audit"]
+    P3["ponytail-debt"]
+    D1["codebase-design"]
+    D2["improve-codebase-<br/>architecture"]
+    D3["self-improvement"]
+    D4["continuous-<br/>agent-loop"]
+  end
+  subgraph S2["writing 재료"]
+    W1["writing-beats"]
+    W2["writing-shape"]
+    W3["stop-slop"]
+    W4["tone-of-voice-<br/>creator"]
+    W5["brand-voice-<br/>enforcement"]
+    W6["youtube-<br/>scriptwriting"]
+  end
+  S1 --> Q1["ji-system-design"]
+  S2 --> Q2["ji-script-writing"]
+  G["기준 문서<br/>대사_guide_v3, 프로필,<br/>실례집, 기준 네 편"] -. "가리키기만" .-> Q2
+  classDef a fill:#e8f4f1,stroke:#2f7d6d,stroke-width:2px
+  classDef b fill:#f3ecf9,stroke:#8a4fbf,stroke-width:2px
+  classDef g fill:#fff8e1,stroke:#c99a06
+  class Q1 a
+  class Q2 b
+  class G g
+</pre></div>
+
+<!-- ===== 1 ===== -->
+<h2>1. 찾은 스킬: 설계 쪽 7개 <span class="tag t1">Q1</span></h2>
+<p style="font-size:0.88em;color:#555">막대 = skills.sh 설치 수(log 눈금). 전부 SKILL.md를 직접 읽고 확인함.</p>
+<div class="skills">
+  <div class="sk"><div class="name">ponytail</div><div class="src">dietrichgebert/ponytail</div>
+    <div class="bar"><span style="width:70%"></span></div><div class="inst">169.2K</div>
+    <div class="what">만들기 전에 사다리를 탄다: 필요한가 → 이미 있나 → 기본 도구로 되나 → 한 줄로 되나 → 최소한. 확인·보안은 절대 안 자른다.</div>
+    <div class="take"><b>가져올 것</b>: 새 파일·단계·규칙 전에 묻는 사다리, "절대 자르지 않는 것" 목록</div></div>
+  <div class="sk"><div class="name">ponytail-audit</div><div class="src">dietrichgebert/ponytail</div>
+    <div class="bar"><span style="width:59%"></span></div><div class="inst">78.6K</div>
+    <div class="what">저장소 전체를 지도부터 그리고 점검한다. 꼭/해야/좋음 순위, 항목마다 네 칸. 사례 없으면 안 올린다. 보고만 한다.</div>
+    <div class="take"><b>가져올 것</b>: 체계 audit 순서와 네 칸 보고(무엇/문제/고칠 안/안 고치면)</div></div>
+  <div class="sk"><div class="name">ponytail-debt</div><div class="src">dietrichgebert/ponytail</div>
+    <div class="bar"><span style="width:58%"></span></div><div class="inst">74.4K</div>
+    <div class="what">일부러 대충 한 곳에 "한계, 언제 다시 볼지"를 표시하고 장부로 모은다.</div>
+    <div class="take"><b>가져올 것</b>: 대리 셈, 추정, "Ji 확인 전"을 한 장부로</div></div>
+  <div class="sk"><div class="name">codebase-design</div><div class="src">mattpocock/skills</div>
+    <div class="bar"><span style="width:95%"></span></div><div class="inst">1.1M</div>
+    <div class="what">"deep module": 겉(쓰는 법)은 작게, 안(하는 일)은 깊게. "지워 보기" 판별: 지웠을 때 복잡함이 여러 곳에 다시 생기면 제 몫을 하는 것.</div>
+    <div class="take"><b>가져올 것</b>: agent 입구(index, 가이드 첫 화면)는 단순하게, 뒤의 내용은 깊게. 지워 보기 판별</div></div>
+  <div class="sk"><div class="name">improve-codebase-architecture</div><div class="src">mattpocock/skills</div>
+    <div class="bar"><span style="width:98%"></span></div><div class="inst">1.4M</div>
+    <div class="what">자주 바뀐 곳부터 훑고 개선 후보를 HTML 보고(전/후 그림)로 낸다. 사용자가 고른 것만 grilling. 거절한 이유는 기록해 다시 안 내게 한다.</div>
+    <div class="take"><b>가져올 것</b>: audit → HTML 보고 → Ji가 고른 것만 grilling. 거절 이유는 과정_기록에</div></div>
+  <div class="sk"><div class="name">self-improvement</div><div class="src">pskoett/pskoett-ai-skills</div>
+    <div class="bar"><span style="width:12%"></span></div><div class="inst">2.4K</div>
+    <div class="what">사용자 교정과 오류를 기록하고, 같은 것이 여러 번 나오면 메모리나 스킬로 올린다.</div>
+    <div class="take"><b>가져올 것</b>: "한 레슨에만 → 여러 레슨" 승격 규칙을 숫자로 둘지의 참고</div></div>
+  <div class="sk"><div class="name">continuous-agent-loop</div><div class="src">affaan-m/ecc</div>
+    <div class="bar"><span style="width:35%"></span></div><div class="inst">13.4K</div>
+    <div class="what">자율 루프의 실패 형태(진전 없는 반복, 같은 원인 재시도, 비용 증가)와 복구(멈춤 → 점검 → 범위 축소 → 기준 명시 후 재시도).</div>
+    <div class="take"><b>가져올 것</b>: 바깥 루프가 헛돌 때 멈추는 기준과 복구 순서</div></div>
+</div>
+
+<!-- ===== 2 ===== -->
+<h2>2. 찾은 스킬: writing 쪽 6개 <span class="tag t2">Q2</span></h2>
+<div class="skills">
+  <div class="sk"><div class="name">writing-beats</div><div class="src">mattpocock/skills</div>
+    <div class="bar"><span style="width:87%"></span></div><div class="inst">607K</div>
+    <div class="what">재료를 "beat"(한 걸음)의 흐름으로 엮는다. 어떤 beat가 기대는 말은 그 전에 먼저 세운다.</div>
+    <div class="take"><b>가져올 것</b>: outline 부분을 beat로 나누기, "이 말을 학생이 이미 들었나" 판별 질문</div></div>
+  <div class="sk"><div class="name">writing-shape</div><div class="src">mattpocock/skills</div>
+    <div class="bar"><span style="width:87%"></span></div><div class="inst">607K</div>
+    <div class="what">모은 재료를 문단 하나씩 다듬어 글로 만든다.</div>
+    <div class="take"><b>가져올 것</b>: 덩어리(문단) 단위로 쓰고 점검하는 순서</div></div>
+  <div class="sk"><div class="name">stop-slop</div><div class="src">hardikpandya/stop-slop</div>
+    <div class="bar"><span style="width:42%"></span></div><div class="inst">22.5K</div>
+    <div class="what">AI 티 나는 패턴 제거: 군말, 공식 같은 구조, 막연함, 단조로운 리듬, 인용구 같은 맺음.</div>
+    <div class="take"><b>가져올 것</b>: vault humanizer에 없는 항목만 보충. 나머지는 humanizer를 가리킴</div></div>
+  <div class="sk"><div class="name">copywriting-tone-of-voice-creator</div><div class="src">samber/cc-skills</div>
+    <div class="bar"><span style="width:25%"></span></div><div class="inst">6.1K</div>
+    <div class="what">브랜드 목소리 문서를 만든다: 목소리 속성, 하는 것/안 하는 것, 어휘, 채널별 규칙.</div>
+    <div class="take"><b>가져올 것</b>: Ji 목소리 프로필 칸 구성의 참고(Brian이 프로필 다시 쓸 때)</div></div>
+  <div class="sk"><div class="name">brand-voice-enforcement</div><div class="src">anthropics/knowledge-work-plugins</div>
+    <div class="bar"><span style="width:19%"></span></div><div class="inst">4.1K</div>
+    <div class="what">정해진 목소리 문서를 글쓰기 직전에 불러와 적용한다.</div>
+    <div class="take"><b>가져올 것</b>: "쓰기 직전 프로필 재독"이 실제로 도는 방식</div></div>
+  <div class="sk"><div class="name">youtube-scriptwriting</div><div class="src">cdeistopened/skill-stack</div>
+    <div class="bar"><span style="width:6%"></span></div><div class="inst">1.3K</div>
+    <div class="what">아이디어를 영상 대본으로: 조사 → hook → 구조 → 본문 → 편집, 단계마다 체크포인트.</div>
+    <div class="take"><b>가져올 것</b>: 영상 강의 대사의 단계별 체크포인트 틀</div></div>
+</div>
+<p style="font-size:0.86em;color:#555">뺀 것: UI design-system 류, 검색 서비스용 knowledge-base 류, 설치 수 100 미만, vault에 이미 있는 humanizer 계열. 못 읽은 것: trailofbits workflow 스킬(파일을 찾지 못함).</p>
+
+<!-- ===== 3 ===== -->
+<h2>3. Q1 설계 스킬: 어떻게 도나</h2>
+<div class="mer"><pre class="mermaid">
+flowchart TD
+  A["요청<br/>새 파일, 새 단계, 새 규칙, 체계 점검"] --> M["1 지도 먼저<br/>누가 무엇을 읽나<br/>(ponytail-audit)"]
+  M --> L{"2 사다리<br/>(ponytail)"}
+  L -- "필요 없음" --> X["만들지 않음"]
+  L -- "이미 있음" --> R["있는 문서·절을 가리킴"]
+  L -- "새로 필요" --> N["최소로 만듦<br/>입구는 단순, 내용은 깊게<br/>(codebase-design)"]
+  R --> K
+  N --> K["3 절대 안 자르는 것 확인<br/>Ji 결정, Hard Stop, 근거,<br/>기준 네 편, 프로필, 협업 보고"]
+  K --> D["4 근사·추정은 장부에<br/>(ponytail-debt)"]
+  D --> H["5 HTML 보고<br/>꼭/해야/좋음, 네 칸<br/>(improve-codebase-architecture)"]
+  H --> J{"Ji가 고름"}
+  J -- "고른 것" --> GR["grilling → Ji 응 → 반영"]
+  J -- "거절 + 이유" --> PR["과정_기록에 남김<br/>다시 안 냄"]
+  LOOP["루프가 헛돌면<br/>멈춤 → 점검 → 범위 축소<br/>(continuous-agent-loop)"] -.-> M
+  classDef ji fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+  classDef keep fill:#fff1e6,stroke:#c0392b,stroke-width:2px
+  class J,GR ji
+  class K keep
+</pre></div>
+<table>
+  <tr><th>단계</th><th>재료 스킬</th><th>vault에 이미 있는 것 (옮기지 않고 가리킴)</th></tr>
+  <tr><td>지도 먼저</td><td>ponytail-audit</td><td>master_index, production_guide_v3 §0 "읽는 것"</td></tr>
+  <tr><td>사다리</td><td>ponytail</td><td>CLAUDE.md §5 SSOT, §6-1 원리 하나 + 판별 질문</td></tr>
+  <tr><td>입구는 단순</td><td>codebase-design</td><td>CLAUDE.md §5 "폴더 index는 지도"</td></tr>
+  <tr><td>절대 안 자르는 것</td><td>ponytail</td><td>Hard Stop 1~7</td></tr>
+  <tr><td>장부</td><td>ponytail-debt</td><td>D7 대리 표시, CLAUDE.md §3 추정 표시</td></tr>
+  <tr><td>보고 → 고른 것만 grilling</td><td>improve-codebase-architecture</td><td>grilling 스킬, 과정_기록</td></tr>
+  <tr><td>헛돌 때 복구</td><td>continuous-agent-loop</td><td>없음 (새로 얻는 것)</td></tr>
+  <tr><td>승격 규칙</td><td>self-improvement</td><td>프로필 "한 레슨에만 / 여러 레슨" 칸</td></tr>
+</table>
+
+<!-- ===== 4 ===== -->
+<h2>4. Q2 대사 작성 스킬: 어떻게 도나</h2>
+<div class="mer"><pre class="mermaid">
+flowchart TD
+  G1["1 읽기<br/>지시서, outline, 레슨 계획"] --> G2["2 쓰기 직전 프로필 재독<br/>(brand-voice-enforcement)"]
+  G2 --> B["3 outline 부분을 beat로<br/>기대는 말은 먼저 세웠나<br/>(writing-beats)"]
+  B --> W["4 덩어리 단위로 쓰기<br/>덩어리마다 의도 주석<br/>(writing-shape)"]
+  W --> C1["5 셀프 점검 ①<br/>대사만 이어 읽기"]
+  C1 --> C2["② 프로필 대조"]
+  C2 --> C3["③ §11-4 잣대<br/>모양을 옮겼나"]
+  C3 --> C4["④ v4 재료 원리<br/>판별 질문"]
+  C4 --> C5["⑤ AI 티 점검<br/>humanizer + stop-slop 보충"]
+  C5 -- "고칠 곳" --> W
+  C5 -- "통과" --> OUT["6 내기 + 보고<br/>(youtube-scriptwriting 체크포인트)"]
+  C4 -. "근거로 못 좁힘" .-> Q["Ji에게 올림"]
+  STD["기준: 대사_guide_v3 · 프로필 · 실례집 · 기준 네 편"] -. "판단은 여기서" .-> C2
+  STD -.-> C3
+  STD -.-> C4
+  classDef ji fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+  classDef std fill:#fff8e1,stroke:#c99a06
+  class Q ji
+  class STD std
+</pre></div>
+<div class="wall">
+  <b>스킬에 넣지 않는 것</b> (과정_기록 #39 베끼기, #64 피하기 목록, CLAUDE.md §5 SSOT)
+  <ul style="margin:6px 0 0">
+    <li>예문, 금지 문장 목록</li>
+    <li>무엇이 좋은 대사인지의 기준 (대사_guide_v3가 정본)</li>
+    <li>dwight_guide §3과 같은 읽기 목록 (정본을 하나로. 만들면서 안을 올림)</li>
+  </ul>
+</div>
+
+<!-- ===== 5 ===== -->
+<h2>5. 두 스킬 사이의 벽</h2>
+<table>
+  <tr><th></th><th style="color:var(--q1)">ji-system-design</th><th style="color:var(--q2)">ji-script-writing</th></tr>
+  <tr><td>"최소" 원칙</td><td class="yes">씀 (파일, 단계, 규칙)</td><td class="no">안 씀 (Ji의 긴 관계 문장이 잘린다)</td></tr>
+  <tr><td>대상</td><td>vault 체계, agent 흐름, 데이터</td><td>학생이 들을 대사</td></tr>
+  <tr><td>쓰는 사람</td><td>메인 세션, Brian(체계 audit)</td><td>dwight, Brian(검토)</td></tr>
+  <tr><td>보고 받는 사람</td><td>Ji (CLAUDE.md §3 대화 규칙)</td><td>학생이 최종 대상 (§3 규칙 안 씀)</td></tr>
+</table>
+
+<div class="check">본질 점검: 문제 = 체계는 가볍게 하고, 대사는 Ji 목소리에 가까워지게 하는 도구를 각각 갖는 것. 핵심 전제 = 두 스킬을 나누면 "최소"가 대사로 새지 않는다, 출처 = Round 2 Q1 최종 목표 (다)와 ponytail 리스크 검토. 따진 결과 = 그대로. 오픈 소스 13개를 다 옮기지 않고 원리만 뽑아 각 스킬을 한 화면 분량으로 만든다.</div>
+
+<!-- ===== 6 ===== -->
+<h2>6. Ji에게 묻는 것</h2>
+<table>
+  <tr><th>#</th><th>질문</th><th>추천</th></tr>
+  <tr><td>Round 3 Q1</td><td>설계 스킬 <code>ji-system-design</code>을 3절 구성으로 만들고, 첫 일로 폴더·파일 체계 audit와 Brian 전용 index 안을 낼까</td><td><b>응</b></td></tr>
+  <tr><td>Round 3 Q2</td><td>대사 작성 스킬 <code>ji-script-writing</code>을 4절 구성으로 만들까. 기준은 담지 않고 순서와 셀프 점검만</td><td><b>응</b> (dwight_guide와 정본 관계는 만들며 안을 올림)</td></tr>
+</table>
+
+<div class="next" style="margin-top:20px">
+  <b class="t">다음 (2분)</b><br>
+  채팅에 "Q1 응, Q2 응"처럼 답해 주세요. 바꿀 재료가 있으면 스킬 이름만 적어도 됩니다.
+</div>
+
+<p class="foot">확인 못 한 것: 각 스킬은 SKILL.md 앞부분과 설명만 읽었고 references 파일은 다 읽지 않았다. 만들 때 필요한 부분을 더 읽는다. 내려받은 사본: scratchpad <code>skills_survey/</code>, <code>ponytail_repo/</code> (vault 밖, 설치 아님). Mermaid 그림은 브라우저에서 열어야 그려진다.</p>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>dwight·Brian 셀프 피드백과 개선 단계 체계 지도 (2026-12-15)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  body{font-family:"Pretendard","Malgun Gothic",sans-serif;max-width:1040px;margin:32px auto;padding:0 20px;color:#222;line-height:1.65;background:#fafafa}
+  h1{font-size:25px;margin-bottom:4px} h2{margin-top:44px;border-bottom:2px solid #e8833a;padding-bottom:6px} h3{margin:20px 0 6px}
+  .lead{background:#fff1e6;border-left:6px solid #e8833a;padding:16px 20px;border-radius:6px;font-size:16.5px}
+  .card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 18px;margin:12px 0}
+  .tag{display:inline-block;font-size:12px;font-weight:bold;padding:2px 8px;border-radius:10px;margin-right:6px;color:#fff}
+  .must{background:#c0392b} .should{background:#e8833a} .nice{background:#7f8c8d} .wait{background:#2c6fbb} .ok{background:#3c8d3c}
+  table{border-collapse:collapse;width:100%;background:#fff;margin:10px 0} th,td{border:1px solid #ddd;padding:7px 9px;text-align:left;font-size:13.5px;vertical-align:top} th{background:#f3f3f3}
+  td.c{text-align:center;font-weight:bold}
+  .W{background:#fde2d0} .R{background:#e3eefb} .X{background:#f8d7d3;color:#a33}
+  code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:12.5px}
+  .mermaid{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px;margin:12px 0}
+  .zones{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  .zone{border-radius:8px;padding:10px 12px;font-size:13px;border:2px solid}
+  .zone b{display:block;font-size:14.5px;margin-bottom:4px}
+  .zd{background:#eef6ee;border-color:#3c8d3c} .zb{background:#eef2fb;border-color:#2c6fbb} .zi{background:#fff8e6;border-color:#c99a1c} .zl{background:#f5eefa;border-color:#8a5bb5}
+  .q{background:#fff;border:2px solid #2c6fbb;border-radius:8px;padding:12px 18px;margin:12px 0}
+  .end{background:#eef6ee;border-left:6px solid #3c8d3c;padding:14px 18px;border-radius:6px}
+  .small{font-size:13px;color:#555}
+  ul{margin:4px 0} li{margin:2px 0}
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/dwight/for_dwight/</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/지시서/</code></td></tr><tr><td><code>brian/revisions/Hangul-2</code></td><td><code>02_product/02_course_creation/production/02_Hangul/2_Consonants/self-check</code></td></tr></table></div>
+
+<h1>dwight·Brian 셀프 피드백과 개선 단계: 체계 지도</h1>
+<p class="small">2026-12-15 · 메인 세션 · ji-system-design §1 지도 먼저 · 출처: dwight_guide, brian_guide §3(B1~B5), brian.md, 대사_guide_v4_재료 머리, 대사퀄리티 지속개선 grilling Round 9 Q1, decisions D-261214-3</p>
+
+<div class="lead">
+<b>Ji 질문의 답: 의도는 맞고, 길은 달랐습니다.</b><br>
+dwight가 <b>자기에 대한 Brian 피드백을 받게 한 것</b>은 Ji 결정입니다(Round 9 Q1, 2026-12-14).<br>
+다만 그 길은 <b>dwight가 Brian 폴더를 여는 것이 아니라</b>, Brian이 쓴 "dwight 몫"을 <b>메인 세션이 지시서 칸 7로 옮겨 주는 것</b>으로 정했습니다.<br>
+그래서 dwight MEMORY 32행과 Hangul-2 지시서의 Brian 폴더 링크는 피드백 길이 아니라 <b>출처를 적다가 남은 링크</b>입니다.
+</div>
+
+<h2>1. 왜 이 길이 됐나 (기록 순서)</h2>
+<div class="mermaid">
+flowchart LR
+  A["12-14 16:00<br/>Ji: dwight도 셀프 개선되게<br/>설계됐나?"] --> B["검토 결과: 반만<br/>빈틈 1: §6이 Brian 폴더를 막아<br/>dwight 배움에 방아쇠 없음<br/>빈틈 3: dwight 지표가 안 감"]
+  B --> C["audit 해법<br/>새 파일·새 호출 없이<br/>이미 읽는 문서에 칸을 얹음"]
+  C --> D["Round 9 Q1 Ji 응<br/>지시서 칸 7 '지난 레슨 피드백'<br/>v4 재료 '놓친 쪽' 칸"]
+  C --> E["audit 꼭 2<br/>프로필이 Brian 폴더 안이라<br/>dwight가 못 읽음<br/>→ instructions로 옮김"]
+  D --> F["D-261214-3<br/>각자 자기 수만<br/>dwight 수: 협업 보고 'dwight 몫'<br/>→ 지시서 칸 7"]
+  style D fill:#fff1e6,stroke:#e8833a
+  style E fill:#fff1e6,stroke:#e8833a
+</div>
+<p class="small">핵심: dwight에게 필요한 것이 Brian 폴더 안에 있을 때, 체계는 <b>폴더를 열어 주지 않고 필요한 것을 밖으로 꺼내는 쪽</b>을 두 번 택했습니다(프로필 이동, 칸 7).</p>
+
+<h2>2. 레슨 한 바퀴의 셀프 피드백 고리</h2>
+<div class="mermaid">
+flowchart TD
+  subgraph LESSON["레슨 폴더 production/레벨/레슨/"]
+    OUT["outline"]
+    DD["dwight판<br/>draft/L_draft_vN_dwight"]
+    BD["Brian판<br/>draft/L_draft_vN_brian"]
+    JE["ji_edit"]
+    FIN["FINAL"]
+  end
+  subgraph DW["dwight 폴더"]
+    INS["지시서 for_dwight/<br/>칸 7 지난 레슨 피드백"]
+    DREP["dwight 보고 reports/"]
+    DMEM["MEMORY<br/>지금 상태 · 배운 것"]
+  end
+  subgraph BR["Brian 폴더 (dwight는 열지 않음)"]
+    PRED["예측 목록 + 판정 안<br/>revisions/L/"]
+    BREP["Brian 보고 reports/"]
+    COL["협업 보고 reports/<br/>'dwight 몫' 절"]
+    CSV["판정사례표 · 레슨지표표<br/>grilling/"]
+    BMEM["MEMORY · decisions"]
+  end
+  subgraph INSTR["공용 기준 instructions/"]
+    V4["대사_guide_v4_재료<br/>시험 중 행 · 놓친 쪽"]
+    PRO["Ji 목소리 프로필 · 실례집"]
+  end
+  MAIN(("메인 세션"))
+  JI(("Ji"))
+  INS -->|D1 읽기| DD
+  OUT --> DD
+  DD --> DREP
+  DD -->|B1| BD
+  BD --> PRED
+  BD --> BREP
+  BD --> JE
+  JI --> JE
+  JE -->|B2| PRED
+  PRED -->|B4 셈| CSV
+  CSV --> BMEM
+  JE --> FIN
+  FIN -->|B3| COL
+  COL --> V4
+  COL -.->|갱신 안, Ji 응| PRO
+  COL -->|"dwight 몫: 행 ID · 지표 수 · 지킬 것"| MAIN
+  MAIN -->|다음 레슨 칸 7| INS
+  V4 -->|셀프 점검| DD
+  INS -->|셀프 점검 때| DMEM
+  classDef br fill:#eef2fb,stroke:#2c6fbb
+  classDef dw fill:#eef6ee,stroke:#3c8d3c
+  classDef ins fill:#fff8e6,stroke:#c99a1c
+  class PRED,BREP,COL,CSV,BMEM br
+  class INS,DREP,DMEM dw
+  class V4,PRO ins
+</div>
+<p class="small">카드 이름: D1 dwight 작성 · B1 Brian 검토·수정 · B2 판정 안 · B4 이해도 셈 · B3 협업 보고. 출처 brian_guide §3, dwight_guide §3 D1.</p>
+
+<h2>3. 폴더 네 구역: 누가 읽고 쓰나</h2>
+<div class="zones">
+<div class="zone zd"><b>dwight 폴더</b>지시서, dwight 보고, MEMORY, dwight_guide. dwight가 매번 읽는 곳.</div>
+<div class="zone zb"><b>Brian 폴더</b>예측·판정 안, Brian 보고, 협업 보고, 셈, 결정. Brian의 판정 자료. <b>dwight는 열지 않음</b>(dwight_guide §6).</div>
+<div class="zone zi"><b>공용 기준</b>v4 재료, 프로필, 실례집, 대사_guide. 둘 다 읽음. 고치는 건 Ji 응 뒤.</div>
+<div class="zone zl"><b>레슨 폴더</b>outline, 두 판, ji_edit, FINAL, 인덱스. 만든 쪽이 인덱스 행.</div>
+</div>
+<table>
+<tr><th>파일</th><th>구역</th><th>dwight</th><th>Brian</th><th>메인 세션</th><th>Ji</th></tr>
+<tr><td>지시서 (칸 7 피드백)</td><td>dwight</td><td class="c R">읽기</td><td class="c R">읽기·개선 제안</td><td class="c W">씀</td><td></td></tr>
+<tr><td>dwight판</td><td>레슨</td><td class="c W">씀</td><td class="c R">읽기</td><td></td><td class="c R">봄</td></tr>
+<tr><td>dwight 보고</td><td>dwight</td><td class="c W">씀</td><td class="c R">읽기</td><td class="c R">전달</td><td class="c R">봄</td></tr>
+<tr><td>dwight MEMORY 배운 것</td><td>dwight</td><td class="c W">씀</td><td class="c R">읽기</td><td></td><td></td></tr>
+<tr><td>Brian판</td><td>레슨</td><td class="c X">안 봄</td><td class="c W">씀</td><td></td><td class="c R">ji_edit</td></tr>
+<tr><td>예측 목록·판정 안</td><td>Brian</td><td class="c X">열지 않음</td><td class="c W">씀</td><td></td><td class="c R">확인</td></tr>
+<tr><td>협업 보고 "dwight 몫"</td><td>Brian</td><td class="c X">열지 않음</td><td class="c W">씀</td><td class="c R">칸 7로 옮김</td><td class="c R">봄</td></tr>
+<tr><td>판정사례표·레슨지표표</td><td>Brian</td><td class="c X">열지 않음</td><td class="c W">셈</td><td></td><td></td></tr>
+<tr><td>v4 재료</td><td>공용</td><td class="c R">시험 중 행</td><td class="c W">제안 행</td><td class="c W">v4 때</td><td class="c W">응</td></tr>
+<tr><td>프로필·실례집</td><td>공용</td><td class="c R">읽기</td><td class="c R">갱신 안</td><td class="c W">응 뒤 고침</td><td class="c W">응</td></tr>
+</table>
+<p class="small">파란색 읽기 · 주황색 씀 · 빨간색 dwight가 열지 않는 곳. Brian판을 dwight가 보지 않는 것은 dwight_guide §2(Brian이 고칠 것을 미리 짐작해 덜 쓰거나 더 쓰지 않는다)에서 나옵니다.</p>
+
+<h2>4. 피드백이 dwight에게 가는 길과 새는 곳</h2>
+<div class="mermaid">
+flowchart LR
+  COL["협업 보고<br/>'dwight 몫' 절<br/>(Brian 폴더)"] -->|메인 세션이 옮김| K7["지시서 칸 7<br/>행 ID · 지표 수 · 지킬 것"]
+  V4["v4 재료 행<br/>(공용)"] --> DW["dwight"]
+  K7 --> DW
+  DW --> MEM["MEMORY 배운 것<br/>원리 한 줄 + 근거 위치 + 내 수"]
+  DW -.->|"막힘: dwight_guide §6"| BRF["Brian 폴더"]
+  L1["새는 곳 1<br/>MEMORY 32행<br/>자리셈 링크"] -.-> BRF
+  L2["새는 곳 2<br/>지시서 47행 칸 7<br/>자리셈 링크 + 4행 면책 줄"] -.-> BRF
+  L3["새는 곳 3<br/>dwight_guide 119행<br/>칸 7 정의 속 자리셈 링크"] -.-> BRF
+  style K7 fill:#fff1e6,stroke:#e8833a
+  style L1 fill:#f8d7d3,stroke:#c0392b
+  style L2 fill:#f8d7d3,stroke:#c0392b
+  style L3 fill:#f8d7d3,stroke:#c0392b
+</div>
+<p class="small">세 곳 모두 같은 숫자(Hangul-1 dwight 자리 적중률 30.3%)의 출처를 적다 생겼습니다. 숫자는 이미 칸 7에 값으로 적혀 있어, dwight가 표를 열 필요는 없습니다.</p>
+
+<h2>5. 고리 셋: 무엇이 쌓이고 언제 쓰이나</h2>
+<table>
+<tr><th>고리</th><th>피드백 재료</th><th>쌓는 곳</th><th>다시 쓰는 때</th></tr>
+<tr><td><b>dwight 고리</b></td><td>지시서 칸 7(놓친 쪽 dwight 행 ID, dwight 생존율·자리 적중률·Brian이 고친 문장 수·의도 적중률, 지킬 것)</td><td>dwight MEMORY "배운 것"</td><td>다음 레슨 셀프 점검(같은 행이 두 레슨 연달아면 먼저 봄)</td></tr>
+<tr><td><b>Brian 고리</b></td><td>Ji 판정 안, 판정사례표 셈</td><td>Brian MEMORY "지금 상태"(Brian 수만), 레슨지표표, decisions</td><td>다음 B2 가름("맞음 예상 / Ji 확인 필요"), 지표 멈춤 감지(§8)</td></tr>
+<tr><td><b>공용 기준 고리</b></td><td>협업 보고의 원리(Agent 몫 / Ji 몫)</td><td>v4 재료(제안 → 시험 중), 프로필·실례집 갱신 안</td><td>시험 중 행은 다음 레슨 셀프 점검, 여러 레슨 맞은 행은 v4 본문</td></tr>
+</table>
+
+<h2>6. 지도에서 찾은 것</h2>
+<div class="card">
+<p><span class="tag must">꼭</span><b>1. dwight 쪽 문서 세 곳이 Brian 폴더를 링크한다</b> (MEMORY 32행, Hangul-2 지시서 4·47행, dwight_guide 119행)</p>
+<ul>
+<li>무엇: 피드백 길(칸 7)과 별도로, 같은 숫자의 출처로 Brian 폴더 표를 링크.</li>
+<li>문제: "열지 않는다"(§6)와 반대 신호. 지시서는 면책 줄로 덮었다. 레슨 200개면 지시서마다 반복된다.</li>
+<li>고칠 안: dwight가 읽는 문서는 값을 적고 출처는 이름으로만(dwight_guide §6에 한 줄, CLAUDE.md §5 링크 규칙에 예외 한 줄).</li>
+<li>안 고치면: dwight가 링크를 따라 Brian 판정 자료와 옛 판 조각을 읽고, 두 판의 차이로 재는 자가 휜다.</li>
+</ul>
+</div>
+<div class="card">
+<p><span class="tag wait">결정</span><b>2. dwight가 받는 피드백에 자기 문장 예가 없다</b> (dwight_guide §7 칸 7 "내용을 옮기지 않고 행 ID와 지표 수만")</p>
+<ul>
+<li>무엇: dwight가 받는 것은 행 ID, 숫자, 지킬 것 한 줄. 자기 어떤 문장이 어떻게 바뀌었는지는 Brian 폴더(판정 안, 협업 보고)에만 있다.</li>
+<li>문제: v4 재료 행의 근거 칸에 예가 일부 있지만, dwight 자기 문장의 "전 → 후"는 없다. Ji가 짚은 "자기 피드백 확인"의 빈자리일 수 있다.</li>
+<li>안 둘: (가) 지금대로 원리만(실수 목록으로 쌓지 않는다, 과정_기록 #64). (나) 칸 7에 놓친 쪽 dwight 행마다 자기 문장 예 하나(전 → Ji 판)를 메인 세션이 붙인다. 최대 3개.</li>
+<li>추천: (나). 행 ID에 묶인 예라 실수 목록이 아니라 원리의 예다. Brian 폴더를 열지 않고 같은 효과.</li>
+</ul>
+</div>
+<div class="card">
+<p><span class="tag should">해야</span><b>3. Brian revisions에 빈 <code>Hangul-2/</code> 폴더</b> (2026-12-15 02:37 생성)</p>
+<ul>
+<li>무엇: omni 테스트 시간대(02:20 세션과 02:55 사이)에 생긴 빈 폴더. omni 바퀴는 예측목록을 이 폴더가 아니라 레슨 폴더 <code>revisions/</code>에 썼다(brian_guide §4와 다름, 지금은 archive에).</li>
+<li>고칠 안: 지운다. Claude 바퀴에서 Brian이 B1 때 다시 만든다.</li>
+<li>안 고치면: 해는 없다. 다만 omni 흔적이 Brian 폴더에 하나 남는다.</li>
+</ul>
+</div>
+
+<h2>7. Ji가 정할 것</h2>
+<div class="q"><b>1. dwight가 읽는 문서는 Brian 폴더를 링크하지 않고, 값을 적고 출처는 이름으로만 쓸까요?</b> (찾은 것 1)<br>
+의도: 피드백 길(칸 7)은 그대로 두고, 새는 링크 세 곳만 막습니다. dwight_guide §6과 CLAUDE.md §5에 한 줄씩, MEMORY 32행·지시서 4·47행·dwight_guide 119행 고침.<br>
+추천: <b>응</b>. (지난 턴 질문 1~3을 이 하나로 합쳤습니다. hook으로 막는 안은 하지 않음.)</div>
+<div class="q"><b>2. 칸 7에 dwight 자기 문장 예를 붙일까요?</b> (찾은 것 2)<br>
+의도: dwight가 Brian 폴더를 열지 않고도 "내 어떤 문장이 어떻게 바뀌었나"를 보게 합니다.<br>
+추천: <b>(나) 응</b>. 놓친 쪽 dwight 행마다 예 하나, 최대 3개. dwight_guide §7 칸 7 정의와 brian_guide B3 "dwight 몫" 절 모양에 한 줄씩.</div>
+<div class="q"><b>3. Brian revisions의 빈 Hangul-2 폴더를 지울까요?</b> (찾은 것 3)<br>
+의도: Claude 바퀴 전에 omni 흔적을 남기지 않습니다.<br>
+추천: <b>응</b>.</div>
+
+<div class="end">
+<b>판정:</b> 피드백 고리 셋은 설계대로 서 있습니다. 새는 링크(꼭 1)만 막으면 Claude 바퀴를 시작해도 됩니다.<br>
+<b>줄일 수 있는 것:</b> 지시서 면책 줄 1줄(원리를 넣으면 필요 없음).<br>
+<b>확인 못 한 것:</b> Hangul-1 협업보고_2의 "dwight 몫" 절을 Hangul-2 지시서 칸 7이 빠짐없이 옮겼는지 줄 단위로 대조하지 않았습니다. brian/revisions/Hangul-2 폴더를 누가 만들었는지는 시각으로만 추정했습니다.
+</div>
+
+<script>mermaid.initialize({startOnLoad:true, theme:"default", flowchart:{htmlLabels:true}});</script>
+</body>
+</html>

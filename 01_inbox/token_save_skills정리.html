@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>토큰을 어디서 줄일까? | Korean With Ji</title>
+<style>
+:root{--paper:#f7f7f2;--ink:#172f34;--dim:#50666a;--line:#d6e0dc;--green:#006b56;--mint:#dff4e9;--amber:#884c0d;--cream:#fff0d8;--blue:#305894;--sky:#e7eefb;--red:#93432e;--rose:#fbe8e0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{width:min(1080px,92%);margin:auto}
+h1,h2,h3,h4,p,figure,ol,dl,dd{margin:0}
+h1,h2,h3,h4{line-height:1.35;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(29px,4.25vw,49px);line-height:1.23;margin:.34em 0}
+h2{font-size:clamp(23px,3vw,31px)}
+h3{font-size:clamp(22px,2.8vw,28px)}
+h4{font-size:18px}
+a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #d7972a;outline-offset:4px}
+header,footer,.row,.cap,nav,.legend,.pick{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:22px 0;font-size:14px}
+header strong{display:flex;gap:10px;align-items:center;letter-spacing:.005em}
+.logo{background:var(--ink);color:#e2ffac;width:31px;height:31px;border-radius:10px 10px 10px 2px;display:inline-grid;place-items:center;font:bold 18px Georgia}
+nav{gap:22px}nav a,footer a{color:var(--ink);font-weight:bold;text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}
+.hero{background:#12383c;color:#fff;border-radius:24px;display:grid;grid-template-columns:1.5fr 1fr;gap:34px;padding:clamp(24px,4.1vw,48px);align-items:center}
+.eyebrow,.num,.q,.tag,.k{font-size:13px;font-weight:800;letter-spacing:.045em}
+.eyebrow{color:#abebd3}.hero em{font-style:normal;color:#dcf7a2}
+.lead{max-width:32em;color:#deeeeb;font-size:17px}
+.hero figure{padding:21px 22px;background:#21474a;border:1px solid #426669;border-radius:16px}
+.hero figcaption{font-weight:700;font-size:15px;margin-bottom:16px}
+.bar{height:14px;display:flex;gap:4px;margin:5px 0 12px}
+.bar i{display:block;background:#89b7b2;border-radius:3px}
+.bar i:nth-child(2){background:#d9f597}
+.bar i:nth-child(3){background:#97b3ec}
+.bar b{border:1px dashed #a3bfba;border-radius:3px}
+.cap{font-size:13px;color:#d3e6e2;gap:4px}
+.legend{gap:8px 13px;justify-content:flex-start;font-size:13px;color:#fff}
+.legend span:before{display:inline-block;content:"";background:var(--c);width:9px;height:9px;border-radius:2px;margin-right:6px}
+.hero small{display:block;font-size:12px;color:#c5dbd8;margin-top:12px}
+section{margin:44px 0;scroll-margin-top:18px}
+.num{color:var(--green);display:block;margin-bottom:6px}
+.muted,.sub,.sources,footer{font-size:14px;color:var(--dim)}
+.sub{margin:8px 0 17px;font-size:15px}
+.sheet,article,.lab,.notes{background:white;border:1px solid var(--line);border-radius:18px}
+.sheet{overflow:hidden}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:15px}
+td,th{padding:16px 18px;vertical-align:middle;border-bottom:1px solid var(--line)}
+thead th{font-size:13px;background:#eef2ee;color:var(--dim);padding-block:11px}
+tbody tr:last-child>*{border-bottom:0}
+tbody tr:hover{background:#f9fcf9}
+tbody th{width:25%}td:nth-child(2){width:21%}td:nth-child(3){width:18%}
+th a{font-size:16px;color:var(--ink)}
+th small{display:block;font-weight:400;color:var(--dim);font-size:13px}
+.tag{display:inline-block;padding:4px 10px;background:var(--soft);color:var(--accent);border-radius:7px;letter-spacing:-.02em;line-height:1.5}
+.sq{--accent:var(--green);--soft:var(--mint)}.op{--accent:var(--blue);--soft:var(--sky)}.ja{--accent:var(--amber);--soft:var(--cream)}.ro{--accent:var(--red);--soft:var(--rose)}
+button,input{font:inherit}
+button{cursor:pointer;color:inherit}
+.pick{margin:18px 0 12px;gap:7px;justify-content:flex-start}
+.pick a,button{border:1px solid #bfcfc9;background:#fff;padding:10px 15px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:bold;color:var(--ink);text-align:center}
+.pick a[aria-current=true],button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.pick a:hover,button:hover{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+.pick button{margin-left:auto}
+article{padding:clamp(19px,3.2vw,36px);margin-bottom:15px;scroll-margin-top:95px;border-top:4px solid var(--accent)}
+article .num,.q{color:var(--accent)}
+article .row{align-items:flex-start}
+article .row>div{flex:1 1 280px}
+.pair{display:grid;grid-template-columns:1fr 1fr;margin:24px 0;gap:32px}
+.q{display:block;margin-bottom:5px;letter-spacing:.02em}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:26px;margin:10px 0 15px}
+.flow li{position:relative;padding:15px;background:var(--soft);border-radius:12px;font-size:15px}
+.flow strong{display:block;color:var(--accent);font-size:16px;margin-bottom:4px}
+.flow li+li:before{content:"→";position:absolute;top:50%;left:-23px;transform:translateY(-50%);color:var(--accent);font-size:18px}
+.case{border-left:3px solid var(--accent);padding:3px 0 3px 16px;margin:22px 0}
+.case p+p{margin-top:9px}
+.case b{color:var(--accent);margin-right:6px}
+.bottom{padding-top:19px;border-top:1px solid var(--line)}
+.bottom strong{font-size:18px}
+.sources{margin-top:12px;line-height:2}
+.sources a{display:inline-block;margin-right:13px}
+details{font-size:15px;color:var(--dim)}
+summary{cursor:pointer;font-weight:700;color:var(--ink)}
+details p{margin-top:9px}
+details.tech{margin:19px 0;padding:13px 16px;background:#f5f7f6;border-radius:10px}
+.lab{padding:clamp(19px,3vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.lab label{display:flex;justify-content:space-between;gap:10px;font-size:15px;font-weight:600}
+.lab output,.lab b{color:var(--green);font-feature-settings:"tnum"}
+input[type=range]{accent-color:var(--green);width:100%;margin:12px 0 17px}
+.result{background:#eef6f1;border-radius:14px;padding:20px 24px}
+.result strong{font-size:30px;line-height:1.3;color:var(--green)}
+.track{background:#d5e5df;height:16px;border-radius:5px;margin:14px 0;display:flex;overflow:hidden}
+.track i{background:#2e7970}.track i+i{background:#d4954b}
+.result p{font-size:15px;margin-bottom:5px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.steps li{border-top:2px solid #71988d;padding:17px 5px 4px;font-size:15px}
+.steps b{display:block;font-size:17px;margin-bottom:5px}
+.notes{padding:19px 23px;margin:13px 0}
+.notes p+p{padding-top:10px;border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:20px 0 30px}
+[hidden]{display:none!important}
+.contrast{display:grid;gap:6px;margin-top:18px}.contrast div{display:grid;grid-template-columns:1fr auto 2.4fr auto 2.4fr;gap:8px;align-items:center;text-align:center;color:var(--accent);font-size:15px}.contrast i{font-style:normal}.contrast span,.contrast b{padding:10px 4px;border-radius:8px;background:var(--soft)}.contrast b{background:var(--accent);color:white}
+@media(max-width:520px){.contrast div{font-size:13px;gap:4px;grid-template-columns:1fr auto 1.9fr auto 1.9fr}.contrast span{padding:7px 2px}}
+@media(max-width:850px){
+.hero{grid-template-columns:1fr;gap:20px}.hero figure{padding:16px 18px}
+.pick a,.pick button{flex:1 1 auto;padding:10px}
+td,th{padding:13px 10px}
+}
+@media(max-width:690px){
+body{font-size:15px}header{padding:14px 0;gap:8px}nav{gap:12px;font-size:13px}header strong{font-size:13px}
+.hero{border-radius:16px;padding:22px 18px}.lead{font-size:15px}
+.hero figcaption{margin-bottom:8px}.bar{height:11px}
+section{margin:32px 0}
+table,tbody{display:block}thead{display:none}
+tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:15px;gap:6px 8px;border-bottom:1px solid var(--line)}
+tbody tr:last-child{border:0}
+tbody tr>*:nth-child(n){width:auto;border:none;padding:0}
+td:nth-child(3){grid-area:1/2;align-self:start}
+td:nth-child(2),td:nth-child(4){grid-column:1/-1}
+td:nth-child(2){font-weight:bold;font-size:14px;color:var(--accent)}
+th small{font-size:12px}th a{font-size:15px}
+.pair,.flow,.lab,.steps{grid-template-columns:1fr;gap:16px}
+.pick{display:grid;grid-template-columns:1fr 1fr}.pick button{grid-column:1/-1;width:100%;padding:7px}
+.pair{margin:19px 0}.flow{gap:23px}.flow li{padding:12px 14px}
+.flow li+li:before{content:"↓";left:50%;top:-12px}
+article{scroll-margin-top:10px}.q{font-size:12px}
+article .row{gap:9px}.steps{gap:10px}.steps li{padding-top:10px}
+.result{padding:16px}.notes{padding:16px}
+}
+@media print{
+body{background:white;font-size:10.5pt}main,header,footer{width:100%}nav,.pick,button,footer a,input{display:none!important}
+.hero,article,.sheet,.lab,.notes,.flow li,.steps li{break-inside:avoid}
+article[hidden]{display:block!important}article{break-before:page;padding:18px}details>*,details::details-content{display:block!important;content-visibility:visible!important}
+section{margin:20px 0}.hero{padding:22px}h1{font-size:26pt}*{print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+<header><strong><span class="logo" aria-hidden="true">Ji</span>Korean With Ji</strong><nav aria-label="보고서 목차"><a href="#compare">비교표</a><a href="#tools">작동 원리</a><a href="#test">절약 계산</a><a href="#plan">시험 방법</a></nav></header>
+<main>
+<div class="hero">
+<div>
+<div class="eyebrow">VAULT 연구 노트　/　2026. 12. 24.</div>
+<h1>토큰을 어디서 줄일까?<br><em>반복 출력부터.</em></h1>
+<p class="lead">긴 검색 결과가 반복된다면 <b>squeez</b>를 먼저 시험해요. 어디서 많이 쓰는지 모르면 <b>Token Optimizer</b>의 진단 방식부터 써요. 대사와 필수 자료는 그대로 읽어요.</p>
+</div>
+<figure aria-label="같은 자료를 읽고 반복 출력만 줄이는 예시">
+<figcaption>AI가 한 번에 읽는 분량</figcaption>
+<div class="cap"><span>압축 전</span><span>반복된 결과도 모두 읽음</span></div>
+<div class="bar" aria-hidden="true"><i style="flex:5"></i><i style="flex:3"></i><i style="flex:2"></i></div>
+<div class="cap"><span>압축 후</span><span>겹친 줄만 덜어냄</span></div>
+<div class="bar" aria-hidden="true"><i style="flex:5"></i><i style="flex:1"></i><i style="flex:2"></i><b style="flex:2"></b></div>
+<div class="legend"><span style="--c:#89b7b2">필수 자료</span><span style="--c:#d9f597">도구 출력</span><span style="--c:#97b3ec">대화</span></div>
+<small>원리 설명용 그림 · 실제 절감률은 미측정</small>
+</figure>
+</div>
+<section id="compare">
+<span class="num">01　/　한눈에 비교</span>
+<h2>네 도구가 바꾸는 건 각각 달라요</h2>
+<p class="sub">토큰은 AI가 글을 읽고 쓸 때 세는 단위예요. 도구 이름을 누르면 실제로 어떤 글이 줄어드는지 볼 수 있어요.</p>
+<div class="sheet">
+<table aria-label="네 저장소의 절약 대상과 도입 판단">
+<thead><tr><th scope="col">도구와 형태</th><th scope="col">바뀌는 것</th><th scope="col">Ji에게 추천</th><th scope="col">이럴 때 검토해요</th></tr></thead>
+<tbody>
+<tr class="sq"><th scope="row"><a href="#squeez">squeez</a><small>명령 결과 압축 도구</small></th><td>읽는 토큰 직접 감소</td><td><span class="tag">좁게 시험</span></td><td>검색·검사 결과에 같은 줄이 자주 반복될 때</td></tr>
+<tr class="op"><th scope="row"><a href="#optimizer">Token Optimizer</a><small>진단 스킬과 자동화 도구</small></th><td>사용량 진단 + 압축</td><td><span class="tag">진단부터</span></td><td>한 작업에서 무엇을 많이 읽었는지 모를 때</td></tr>
+<tr class="ja"><th scope="row"><a href="#janitor">Skills Janitor</a><small>스킬 목록 점검 도구</small></th><td>매번 읽는 소개문 분량</td><td><span class="tag">목록만 점검</span></td><td>같은 환경에서 불필요한 소개문이 겹칠 때</td></tr>
+<tr class="ro"><th scope="row"><a href="#router">Claude Code Router</a><small>요청을 전달하는 프로그램</small></th><td>담당 AI와 이용 단가</td><td><span class="tag">도입 보류</span></td><td>목표가 사용량보다 종량제 비용 절감일 때</td></tr>
+</tbody></table></div>
+<p class="sub"><b>설치 전 판단</b>　긴 글의 대부분이 수업에 필요한 원문이라면 네 도구 모두 보류해도 돼요. 같은 문서를 다시 여는 데에도 이유가 있어요.</p>
+</section>
+<section id="tools">
+<span class="num">02　/　도구별 원리와 적용</span>
+<h2>지금 겪는 문제를 골라 보세요</h2>
+<div class="pick" aria-label="상황별 설명">
+<a href="#squeez">출력이 너무 길다</a><a href="#optimizer">원인을 모른다</a><a href="#janitor">스킬이 겹친다</a><a href="#router">비용이 부담된다</a>
+<button type="button" id="all" aria-pressed="false" hidden>네 개 모두 보기</button>
+</div>
+<article class="sq" id="squeez" aria-labelledby="squeez-title">
+<div class="row"><div><span class="num">squeez</span><h3 id="squeez-title">같은 결과를 여러 번 읽고 있나요?</h3></div><span class="tag">반복 출력만 시험</span></div>
+<div class="pair">
+<p><span class="q">WHY　왜 필요한가</span>가령 파일 검색 결과에서 같은 안내문이 수십 번 나와요. Ji가 필요한 건 어느 파일의 몇 번째 줄을 확인해야 하는지예요. 안내문을 매번 읽는 데도 토큰이 들어요.</p>
+<p><span class="q">WHAT　어떤 도구인가</span><b>중복된 안내문을 접어 주는 편집자</b>예요. 명령이 끝난 뒤 AI가 결과를 읽기 전에 겹치는 부분을 줄여요. 파일 원문과 AI가 받는 결과는 구분해서 봐야 해요.</p>
+</div>
+<h4 class="q">HOW　어떤 순서로 작동하나</h4>
+<ol class="flow"><li><strong>1. 명령 실행</strong>파일을 검색하면 결과가 길게 나와요.</li><li><strong>2. 반복 제거</strong>명령 종류에 맞춰 같은 줄을 묶고 긴 결과는 일부만 남겨요.</li><li><strong>3. 필요한 줄 복원</strong>AI가 요약을 읽고, 빠진 내용은 보관된 원문에서 다시 찾아요.</li></ol>
+<p>지원하는 환경에서는 앞서 본 파일을 다시 열 때 “같음”만 돌려주거나 바뀐 부분만 보여 줘요. <b>복원할 수 있어도 AI가 누락을 알아차려야</b> 다시 꺼낼 수 있어요.</p>
+<div class="case"><h4 class="q">WHAT IF　이 vault에서 쓴다면</h4>
+<p><b>쓸 만한 경우</b> 레슨 폴더에서 특정 표현이 들어간 파일만 찾는다면, 먼저 파일명만 요청해요. 그래도 반복 출력이 길면 복사해 둔 검색 결과 하나로 압축 전후를 비교해요.</p>
+<p><b>주의할 경우</b> 같은 단어가 다른 레슨에 한 번씩 나온 경우를 생각해 봐요. 한 줄로 묶으며 경로나 줄 번호가 사라지면 출처를 놓쳐요. 대사 가이드와 Ji가 고른 기준 네 편은 전문을 읽어요.</p></div>
+<details class="tech"><summary>Windows에서 시험하기 전</summary><p><b>Windows</b>에서 제작자가 안내하는 실행 환경은 Git Bash(명령을 받아 실행하는 창)예요. 지금 쓰는 PowerShell의 모든 결과가 자동으로 줄어든다고 볼 수 없어요. Claude Code는 파일 읽기 결과도 바꿀 수 있지만 Codex CLI의 읽기 제한은 권고에 그쳐요. 기본 설정에는 문서 자동 압축과 답변을 짧게 유도하는 기능도 있어요. 시험은 자동 연결 없이 따로 복사한 출력에만 한정해요.</p></details>
+<div class="bottom"><strong>같은 출처를 모두 찾고, 복원한 분량까지 합쳐도 토큰이 줄어야 해요.</strong>
+<div class="sources"><a href="https://github.com/claudioemmanuel/squeez">claudioemmanuel/squeez</a><a href="https://github.com/claudioemmanuel/squeez/blob/main/src/config.rs">기본 설정</a><a href="https://github.com/claudioemmanuel/squeez/blob/main/src/commands/wrap.rs">Windows 실행 방식</a><a href="../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md">대사 가이드 §3</a></div></div>
+</article>
+<article class="op" id="optimizer" aria-labelledby="optimizer-title">
+<div class="row"><div><span class="num">Token Optimizer</span><h3 id="optimizer-title">왜 작업 중간에 대화가 자꾸 길어질까요?</h3></div><span class="tag">사용량 진단부터</span></div>
+<div class="pair">
+<p><span class="q">WHY　왜 필요한가</span>레슨을 쓸 때 처음부터 들어 있던 지침이 길 수도 있고, 작업 중 같은 검색을 되풀이했을 수도 있어요. 두 경우에 줄일 곳은 달라요.</p>
+<p><span class="q">WHAT　어떤 도구인가</span><b>항목별로 나오는 이용 내역서</b>예요. 무엇에 얼마나 썼는지 보여 주고, 설정에 따라 긴 출력이나 다시 읽는 분량도 줄여요. 내역서를 보기만 하면 사용량은 그대로예요.</p>
+</div>
+<h4 class="q">HOW　어떤 순서로 작동하나</h4>
+<ol class="flow"><li><strong>1. 기준 확인</strong>작업 기록과 설정에서 지침·스킬·도구가 차지한 분량을 나눠 봐요.</li><li><strong>2. 원인 선택</strong>반복 검색인지, 꼭 필요한 재독인지 구분해 바꿀 항목을 하나 골라요.</li><li><strong>3. 전후 비교</strong>바꾼 뒤 같은 일을 다시 해 보고 실제 사용량과 결과를 대조해요.</li></ol>
+<p>예를 들어 파일을 다시 읽을 때 달라진 부분만 돌려주거나, 긴 명령 결과의 원문을 따로 보관하고 일부만 보여 줄 수 있어요. <b>진단과 자동 압축은 따로 판단</b>해야 해요.</p>
+<div class="case"><h4 class="q">WHAT IF　이 vault에서 쓴다면</h4>
+<p><b>쓸 만한 경우</b> Dwight가 새 대사 부분을 시작하며 기준을 다시 읽은 것과, 경로를 잘못 짚어 같은 검색을 거듭한 것을 구분해요. 후자라면 지시서에 확정한 파일 경로를 바로 적는 것만으로도 재검색을 줄일 수 있어요.</p>
+<p><b>주의할 경우</b> “다시 읽었다”는 이유만으로 가이드를 생략하면 Ji가 정한 예외를 놓칠 수 있어요. 또 squeez와 동시에 결과를 줄이면 어느 쪽이 내용을 빠뜨렸는지 가리기 어려워요.</p></div>
+<details class="tech"><summary>Claude Code와 Codex 차이 · 사업용 조건</summary><p><b>환경 차이</b>　Claude Code에서 쓰는 변경분 읽기는 Codex 문서상 비활성이고, 명령 출력 압축도 Codex에선 별도로 켜는 실험 기능이에요. 설치 시 자동 실행 기능과 vault 밖의 세션 보관·복원 범위를 먼저 확인해요. 이 vault의 업무 기억은 지정한 곳에서만 관리해요.<br><br><b>사업용 조건</b>　제작자의 무상 내부 사용 허가는 관계사를 포함한 조직 전체가 근무 인원 5명 미만이고 월평균 총매출이 미화 2만 달러 미만일 때 적용돼요. 일하는 창업자·개인 계약자도 세며 직전 12개월이나 설립 이후 기간이 더 짧으면 그 기간을 써요. Ji의 해당 여부는 판단하지 않았어요.</p></details>
+<div class="bottom"><strong>처음에는 많이 쓴 곳만 찾고, 줄여도 되는 반복인지 따져요.</strong>
+<div class="sources"><a href="https://github.com/alexgreensh/token-optimizer">alexgreensh/token-optimizer</a><a href="https://github.com/alexgreensh/token-optimizer/blob/main/skills/token-optimizer/SKILL.md">진단 순서</a><a href="https://github.com/alexgreensh/token-optimizer/blob/main/docs/codex.md">Codex 지원 범위</a><a href="https://github.com/alexgreensh/token-optimizer/blob/main/LICENSE-SMALL-BUSINESS.md">사업용 허가 원문</a><a href="../CLAUDE.md">vault 원칙 §1·2</a></div></div>
+</article>
+<article class="ja" id="janitor" aria-labelledby="janitor-title">
+<div class="row"><div><span class="num">Skills Janitor</span><h3 id="janitor-title">같은 이름이 두 번 보이면 두 배로 읽을까요?</h3></div><span class="tag">목록만 점검</span></div>
+<div class="pair">
+<p><span class="q">WHY　왜 필요한가</span>스킬이 많으면 시작할 때 읽는 짧은 소개문도 쌓여요. 하지만 스킬 파일이 두 곳에 있다고 해서 한 번의 대화에 둘 다 실린다고 단정할 수는 없어요.</p>
+<p><span class="q">WHAT　어떤 도구인가</span><b>도서관의 책과 목록 카드를 대조하는 사서</b>예요. 목록에서 먼저 읽는 소개문과, 그 스킬을 쓸 때 펼치는 본문을 나눠 봐요. 책 한 권의 분량을 전부 매번 아낀다고 계산하면 과장이에요.</p>
+</div>
+<h4 class="q">HOW　어떤 순서로 작동하나</h4>
+<ol class="flow"><li><strong>1. 목록 만들기</strong>Claude Code와 Codex에서 스킬 이름, 설명, 위치를 찾고 깨진 연결을 확인해요.</li><li><strong>2. 후보 찾기</strong>소개문에 공통으로 쓰인 단어와 사용 기록을 보고 겹칠 만한 항목을 뽑아요.</li><li><strong>3. 용도 확인</strong>같은 환경에서 같은 일을 하는지 사람이 확인해요. 삭제 기능은 따로 있어요.</li></ol>
+<p><b>vault에서 직접 센 결과</b>　두 폴더에 같은 이름이 13쌍 있어요. 12쌍은 Codex 쪽 문서가 원본을 가리켜요. 나머지 한 쌍인 obsidian-cli는 양쪽 본문이 같아요. 이 숫자는 파일 비교 결과예요. 대화에 중복으로 들어간 횟수는 확인하지 않았어요.</p>
+<div class="case"><h4 class="q">WHAT IF　이 vault에서 쓴다면</h4>
+<p><b>쓸 만한 경우</b> 이 보고서에 쓴 ji-system-design이 좋은 예예요. Codex 쪽에는 원본을 열라는 안내가 있고 실제 판단 기준은 Claude 쪽에 있어요. 두 곳을 따라가 보면 왜 둘 다 필요한지 알 수 있어요.</p>
+<p><b>주의할 경우</b> 이름만 보고 Codex 쪽을 지우면 그 환경에서 스킬을 찾기 어려워질 수 있어요. 사용 기록이 드문 하루 마감 스킬도 Ji가 요청하는 날에는 필요해요.</p></div>
+<details class="tech"><summary>점검과 삭제를 구분하는 법</summary><p><b>기능을 고른다면</b>　목록과 중복 후보를 보여 주는 <code>/janitor-report</code>, 소개문과 본문 분량을 나눠 보는 <code>/janitor-value</code>까지만 검토해요. 제작자는 현재 유지보수 위주라고 밝혔어요. 여기서는 두 폴더를 직접 대조했고 Janitor를 실행하지 않았어요.</p></details>
+<div class="bottom"><strong>한 대화에 불필요한 소개문이 실제로 겹쳐 들어갈 때만 절약 여지가 있어요.</strong>
+<div class="sources"><a href="https://github.com/khendzel/skills-janitor">khendzel/skills-janitor</a><a href="https://github.com/khendzel/skills-janitor/blob/main/scripts/paths.sh">검색 위치</a><a href="https://github.com/khendzel/skills-janitor/blob/main/scripts/scan.sh">목록 수집 방식</a><a href="../.agents/skills/ji-system-design/SKILL.md">Codex 안내</a><a href="../.claude/skills/ji-system-design/SKILL.md">스킬 원본</a><a href="../_archive/261225_스킬정리/dot_agents/skills/obsidian-cli/SKILL.md">동일 본문 A</a><a href="../_archive/261225_스킬정리/dot_claude/skills/obsidian-cli/SKILL.md">B</a></div></div>
+</article>
+<article class="ro" id="router" aria-labelledby="router-title">
+<div class="row"><div><span class="num">Claude Code Router</span><h3 id="router-title">가격이 싼 AI에 맡기면 토큰도 줄까요?</h3></div><span class="tag">토큰 절약 목적이면 보류</span></div>
+<div class="pair">
+<p><span class="q">WHY　왜 필요한가</span>같은 분량을 처리해도 AI마다 가격이 다를 수 있어요. 사용한 글의 양을 줄일지, 그 양에 붙는 가격을 낮출지에 따라 선택이 달라져요.</p>
+<p><span class="q">WHAT　어떤 도구인가</span><b>요청을 알맞은 담당자에게 보내는 접수대</b>예요. 내 컴퓨터에서 요청을 받아 미리 정한 조건대로 AI와 서비스 회사를 골라 보내요. 접수대가 내 컴퓨터에 있어도 실제로 글을 받는 곳은 외부일 수 있어요.</p>
+</div>
+<h4 class="q">HOW　어떤 순서로 작동하나</h4>
+<ol class="flow"><li><strong>1. 요청 받기</strong>Claude Code나 Codex에서 보낸 요청을 받아요.</li><li><strong>2. 보낼 곳 선택</strong>지정한 이름이나 요청 내용에 맞는 조건으로 담당 AI를 골라요.</li><li><strong>3. 결과 전달</strong>응답을 돌려줘요. 실패한 경우 설정에 따라 재시도하거나 다른 AI로 넘겨요.</li></ol>
+<p><b>가상 예시</b>　같은 기준으로 1,000토큰을 처리하고 단가만 절반이면 그 부분의 종량제 요금은 절반이에요. 사용량은 여전히 1,000토큰이에요. 정액제 월 구독료가 그만큼 내려간다는 뜻도 아니에요.</p>
+<div class="case"><h4 class="q">WHAT IF　이 vault에서 쓴다면</h4>
+<p><b>쓸 만한 경우</b> 비용 자체가 목표로 바뀐다면, 공개해도 되는 수업 제목 목록을 분류하는 일로만 비교해요. 같은 분류 기준을 적용하고 오분류를 고치는 시간과 재시도 비용까지 세요.</p>
+<p><b>주의할 경우</b> Dwight가 쓴 대사를 Brian이 검토할 때 담당 AI가 중간에 바뀌면 어떤 조건에서 결과가 나왔는지 모호해져요. 미공개 대사와 Ji의 피드백을 받을 회사도 달라질 수 있어요. 지정한 역할과 전달 경로를 유지해요.</p></div>
+<details class="tech"><summary>재시도와 자료 전달 범위</summary><p><b>재시도도 사용량에 포함해요.</b> 첫 요청과 다음 요청이 모두 처리되면 총량이 오를 수 있어요. 실제로 어느 AI가 받았는지, 요청 내용을 어디에 남기는지, 추가 이용료가 생기는지 따로 확인해야 해요.</p></details>
+<div class="bottom"><strong>담당 AI를 바꾸는 것만으로는 입력 분량이 줄지 않아요.</strong>
+<div class="sources"><a href="https://github.com/musistudio/claude-code-router">musistudio/claude-code-router</a><a href="https://github.com/musistudio/claude-code-router/blob/main/packages/core/src/routing/config-compiler.ts">전달 조건</a><a href="https://github.com/musistudio/claude-code-router/blob/main/packages/core/src/routing/execution-plan.ts">재시도와 대체 순서</a><a href="../.codex/agents/dwight.toml">Dwight 역할</a><a href="../.codex/agents/brian.toml">Brian 역할</a></div></div>
+</article>
+</section>
+<section id="test">
+<span class="num">03　/　가상 실험</span>
+<h2>출력을 절반으로 줄이면 전체는 얼마나 줄까요?</h2>
+<p class="sub">한 작업의 입력이 10,000토큰이고, 그중 압축할 수 있는 결과만 절반으로 줄인다고 가정해요. 아래 값을 움직여 보세요.</p>
+<div class="lab">
+<div>
+<label for="share">압축할 수 있는 출력의 비중 <output id="shareOut" for="share">30%</output></label>
+<input id="share" type="range" min="0" max="100" step="5" value="30">
+<label for="back">덜어낸 양 중 다시 읽는 비중 <output id="backOut" for="back">0%</output></label>
+<input id="back" type="range" min="0" max="100" step="10" value="0">
+<p class="muted">다시 읽는 비중을 100%로 옮기면 처음에 아낀 양이 모두 사라져요. 추가 질문까지 해야 한다면 오히려 더 쓸 수도 있어요.</p>
+</div>
+<div class="result" aria-live="polite">
+<p>전체 입력에서 아낀 양</p>
+<strong id="saved">1,500토큰 · 15%</strong>
+<div class="track" aria-hidden="true"><i id="kept" style="width:85%"></i><i id="restored" style="width:0%"></i></div>
+<p id="math">10,000 − 1,500 + 0 = <b>8,500토큰 사용</b></p>
+<div class="legend" style="color:var(--dim)"><span style="--c:#2e7970">처음 읽은 양</span><span style="--c:#d4954b">다시 읽은 양</span><span style="--c:#c2d9ce">아낀 양</span></div>
+</div>
+</div>
+<p class="sub">입력 분량만 다룬 예시예요. 답변 길이와 추가 요청, 이미 읽은 자료에 적용되는 요금 할인은 계산에서 뺐어요.</p>
+</section>
+<section id="plan">
+<span class="num">04　/　vault 적용안</span>
+<h2>첫 시험은 검색 결과 한 건이면 돼요</h2>
+<p class="sub">예를 들어 “받침을 언급한 파일과 줄 번호를 전부 찾아 줘”라는 요청을 골라요. 자료를 건드리지 않고 같은 검색 결과로 두 번 비교해요.</p>
+<figure class="contrast" aria-label="검색 결과를 줄이기 전과 후"><script type="text/vnd.mermaid">flowchart LR
+ A["시험 전"] --> B["검색 결과 전부 전달"] --> C["출처 목록 확인"]
+ D["시험 후"] --> E["반복 줄만 줄여 전달"] --> F["같은 출처인지 대조"]</script><div class="op"><b>시험 전</b><i aria-hidden="true">→</i><span>검색 결과 전부 전달</span><i aria-hidden="true">→</i><span>출처 목록 확인</span></div><div class="sq"><b>시험 후</b><i aria-hidden="true">→</i><span>반복 줄만 줄여 전달</span><i aria-hidden="true">→</i><span>같은 출처인지 대조</span></div></figure>
+<ol class="steps">
+<li><b>1. 꼭 보존할 것 정하기</b>원래 결과에서 경로·줄 번호·일치한 문구를 짝지어요. 같은 문구가 다른 파일에 나오면 둘 다 남겨요.</li>
+<li><b>2. 한 가지만 바꾸기</b>먼저 검색 자체에서 불필요한 주변 줄을 빼요. 그래도 길다면 같은 결과에 squeez만 따로 시험해요. AI와 질문은 고정해요.</li>
+<li><b>3. 계속 쓸지 판정하기</b>빠진 출처가 있으면 중단해요. 전부 같으면 추가로 읽고 답한 토큰까지 합쳐 비교해요. 사용량을 확인할 수 없으면 결론을 보류해요.</li>
+</ol>
+<p><b>추천 범위</b>　검색 결과에서 효과가 반복될 때 그 작업에만 써요. 레슨 계획, 확정한 outline, Ji의 결정 근거, 대사 원문, Brian의 검토는 유지해요.</p>
+<details class="notes"><summary>왜 이 순서인가요?　·　ji-system-design 판단 근거</summary>
+<p><b>꼭 지킬 것 1</b>　대사 가이드가 요구하는 재독을 줄이면 말투와 판단 근거가 빠져요. 자동 압축은 수업 자료와 분리해요. <a href="../02_product/02_course_creation/instructions/production_guide_v3.md">제작 흐름 §2</a></p>
+<p><b>해야 할 것 2</b>　어디서 많이 썼는지 모르면 새 도구의 효과도 구별하기 어려워요. 기존 검색 기능으로 먼저 범위를 좁히고, 비교가 어려울 때만 진단 도구를 검토해요.</p>
+<p><b>하면 좋은 것 3</b>　스킬 목록이 길어지면 한 환경에서 매번 읽는 설명부터 확인해요. 같은 이름만 세면 서로 다른 환경에서 원본을 여는 길까지 지울 수 있어요. <a href="../_vault_setup/_vault_setup.md">vault 운영 지도</a></p>
+<p><b>본질 점검</b>　줄일 대상은 품질을 지키면서 덜 읽어도 되는 글이에요. <a href="../.claude/skills/ji-system-design/SKILL.md">ji-system-design §2~4</a>에 따라 기존 도구로 먼저 시험해요. 지금 삭제를 권하는 파일이나 절은 없어요.</p>
+</details>
+<details class="notes"><summary>조사 범위와 설명 기준　·　4MAT, CLEAR</summary>
+<p>2026년 12월 24일에 각 저장소의 설명서와 도구별로 연결한 구현·설정 파일을 확인했어요. 제작자의 설명과 이 vault에 대한 추천을 구분했어요. 설치, 실제 세션 분석, 압축률 측정, 외부 서비스 연결은 하지 않았어요. 실제 절약량은 같은 작업으로 시험할 때 확인할 수 있어요.</p>
+<p><a href="../05_teaching/4MAT/Preston Chin_Mastering the 4MAT Presentation Method.md">4MAT</a>에 따라 필요성, 정의, 작동 순서, 적용 결과를 설명했어요. <a href="../05_teaching/CLEAR/teaching_Vinh Giang_How to Explain Anything To Anyone (CLEAR_method).md">CLEAR</a>에 따라 익숙한 상황에서 출발해 비유로 연결하고, 흐름을 그려 핵심만 남긴 뒤 판단 기준을 한 줄로 짚었어요. <a href="../03_tech/tech_expl.md">Ji에게 기술을 설명하는 기준</a></p>
+</details>
+</section>
+</main>
+<footer><span>Korean With Ji　/　토큰 절약 도구 검토</span><a href="#top">처음으로 ↑</a></footer>
+<script>
+const byId = id => document.getElementById(id);
+const cards = [...document.querySelectorAll('article')];
+const choices = [...document.querySelectorAll('.pick a')];
+const toggle = byId('all');
+let current = cards[0].id;
+let expanded = false;
+function renderCards(){
+  cards.forEach(card => card.hidden = !expanded && card.id !== current);
+  choices.forEach(link => link.setAttribute('aria-current',String(!expanded && link.hash === '#'+current)));
+  toggle.setAttribute('aria-pressed',String(expanded));
+  toggle.textContent = expanded ? '한 개씩 보기' : '네 개 모두 보기';
+}
+function selectCard(name){
+  if(!cards.some(card => card.id===name)) return false;
+  current=name;
+  expanded=false;
+  renderCards();
+  return true;
+}
+toggle.hidden=false;
+toggle.addEventListener('click',()=>{expanded=!expanded;renderCards()});
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  selectCard(link.hash.slice(1));
+}));
+window.addEventListener('hashchange',()=>{
+  if(selectCard(location.hash.slice(1))) byId(current).scrollIntoView();
+});
+if(!selectCard(location.hash.slice(1))) renderCards();
+function calculate(){
+  const share = Number(byId('share').value);
+  const back = Number(byId('back').value);
+  const cut = 10000 * share / 200;
+  const restored = cut * back / 100;
+  const saved = cut - restored;
+  const fmt = n => n.toLocaleString('ko-KR');
+  byId('shareOut').value=share+'%';
+  byId('backOut').value=back+'%';
+  byId('saved').textContent=fmt(saved)+'토큰 · '+fmt(saved/100)+'%';
+  byId('kept').style.width=(100-cut/100)+'%';
+  byId('restored').style.width=(restored/100)+'%';
+  byId('math').innerHTML='10,000 − '+fmt(cut)+' + '+fmt(restored)+' = <b>'+fmt(10000-saved)+'토큰 사용</b>';
+}
+['share','back'].forEach(id=>byId(id).addEventListener('input',calculate));
+calculate();
+</script>
+</body>
+</html>

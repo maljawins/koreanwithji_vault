@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>대사 작성 harness 파일 체계 (dwight ~ FINAL) 2026-12-24</title>
+<style>
+  :root{
+    --ink:#1f2328; --sub:#59636e; --line:#d0d7de; --bg:#f6f8fa;
+    --sess:#e8f0fe; --sess-b:#4c7bd9;
+    --dw:#e6f4ea;  --dw-b:#2e8b57;
+    --br:#fff4e5;  --br-b:#d9822b;
+    --ji:#fde8ef;  --ji-b:#c2185b;
+    --fin:#ede7f6; --fin-b:#6a3fb5;
+    --sp:#f1f1f1;  --sp-b:#9aa0a6;
+  }
+  *{box-sizing:border-box}
+  body{font-family:"Pretendard","Malgun Gothic",system-ui,sans-serif;color:var(--ink);margin:0;background:#fff;line-height:1.55;font-size:15px}
+  main{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+  h1{font-size:24px;margin:0 0 6px}
+  h2{font-size:19px;margin:38px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px}
+  .lead{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+  .lead b{color:#0b57d0}
+  .muted{color:var(--sub);font-size:13px}
+  code{background:#eff1f3;padding:1px 5px;border-radius:4px;font-size:13px}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0}
+  th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+  th{background:var(--bg);white-space:nowrap}
+  tr.grp td{background:#fafbfc;font-weight:700}
+  .tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;border:1px solid;white-space:nowrap;margin:1px 2px 1px 0}
+  .t-s{background:var(--sess);border-color:var(--sess-b)}
+  .t-d{background:var(--dw);border-color:var(--dw-b)}
+  .t-b{background:var(--br);border-color:var(--br-b)}
+  .t-j{background:var(--ji);border-color:var(--ji-b)}
+  .t-a{background:#eef;border-color:#88a}
+  .t-sp{background:var(--sp);border-color:var(--sp-b);color:#555}
+  .st{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid;white-space:nowrap}
+  .st.done{background:var(--dw);border-color:var(--dw-b)}
+  .st.tent{background:var(--br);border-color:var(--br-b)}
+  .st.todo{background:#fff;border-color:var(--sp-b);border-style:dashed;color:#555}
+  /* workflow */
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:26px;margin:16px 0 8px;position:relative}
+  .stage{border:2px solid;border-radius:12px;padding:12px 12px 10px;position:relative;min-height:250px}
+  .stage:not(:last-child)::after{content:"";position:absolute;right:-24px;top:58px;border:11px solid transparent;border-left:14px solid #8b949e}
+  .stage h4{margin:0 0 2px;font-size:15px}
+  .stage .who{font-size:12px;color:var(--sub);margin-bottom:8px}
+  .stage .ver{font-size:20px;font-weight:800;margin:4px 0 6px}
+  .stage .lbl{font-size:11.5px;font-weight:700;color:var(--sub);margin-top:6px}
+  .stage ul{margin:2px 0 0;padding-left:16px;font-size:12.5px}
+  .stage li{margin:1px 0}
+  .s1{background:var(--sess);border-color:var(--sess-b)}
+  .s2{background:var(--dw);border-color:var(--dw-b)}
+  .s3{background:var(--br);border-color:var(--br-b)}
+  .s4{background:var(--ji);border-color:var(--ji-b)}
+  .s5{background:var(--fin);border-color:var(--fin-b)}
+  .loop{display:block;margin-top:8px;font-size:12px;border:1.5px dashed;border-radius:8px;padding:4px 7px;background:#fff}
+  .spector{margin:14px 0 0;border:2px dashed var(--sp-b);background:var(--sp);border-radius:12px;padding:10px 14px;color:#555;font-size:13.5px}
+  .spector b{color:#333}
+  .pingpong{display:flex;align-items:center;gap:6px;font-size:13px;margin:4px 0}
+  .pp{border:1.5px solid var(--ji-b);border-radius:8px;padding:3px 7px;background:#fff}
+  /* tree */
+  pre.tree{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;font-size:12.8px;line-height:1.5;overflow:auto;margin:0}
+  pre.tree .c{color:#8b949e}
+  pre.tree .k{color:#7ee787}
+  pre.tree .n{color:#79c0ff}
+  pre.tree .o{color:#ffa657}
+  .legend{font-size:12.5px;color:var(--sub);margin:6px 0 0}
+  details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:10px 0}
+  summary{cursor:pointer;font-weight:bold;font-size:14.5px}
+  @media (max-width:900px){.flow{grid-template-columns:1fr}.stage:not(:last-child)::after{display:none}}
+</style>
+</head>
+<body>
+<main>
+
+<h1>대사 작성 harness 파일 체계: dwight부터 FINAL까지</h1>
+<div class="muted">2026-12-24 메인 세션 · audit 항목 1의 지금 모습(실행 1~4단계 끝난 뒤) · <code>harness_파일체계안_261221.html</code>과 <code>harness_4단계_고칠안_261221.html</code>(둘 다 지울 예정)을 대신한다 · 근거: <a href="../02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261221_harness_파일정리_grilling.md">harness 파일정리 grilling</a> Round 1~16, <a href="../../01_inbox/conversation_log/conversation_log.md">conversation_log</a> 2026-12-21 21:04 ~ 2026-12-24 12:06, <a href="link-fix-system_261224.html">link-fix-system_261224</a> 5·6절. worklog는 261220까지만 있어 12-21 뒤 결정은 log와 grilling 기록으로 확인했다.</div>
+
+<div class="lead" style="margin-top:14px">
+  <b>결론:</b> 한 레슨에 쓰는 파일은 <b>레슨 폴더 하나</b>에 있고, <code>.claude</code>에는 시스템 파일과 spector 기획 때까지 두는 Brian 메모리만 있다(76개, 2026-12-24 셈).
+  이 체계로 파일을 옮기고 이름을 바꾸는 일(실행 1~4단계)은 2026-12-22에 끝났다. 남은 것은 5단계(세 환경 확인)뿐이다.<br>
+  <span class="muted">규칙의 정본은 <a href="../02_course_creation/instructions/production_guide_v3.md">production_guide_v3</a> §5(판, 폴더, 파일)다. 이 문서는 그 규칙이 어떤 모양으로 돌아가는지 보여 주는 그림과, 12-21판에서 무엇이 바뀌었는지의 기록이다. 진행 상태는 <a href="harness_총plan_261224.md">harness_총plan_261224.md</a>가 맡는다.</span>
+</div>
+
+<!-- ===================== 1 ===================== -->
+<h2>1. Workflow: 대사 1개가 FINAL까지 가는 길</h2>
+<div class="muted">Ji 손그림(2026-12-21)을 옮김. 칸마다 아래쪽은 그 단계에서 <b>읽는 것</b>과 <b>쓰는 것</b>(지금 자리 기준).</div>
+
+<div class="flow">
+  <div class="stage s1">
+    <h4>① 대사 지시서</h4>
+    <div class="who">메인 세션</div>
+    <div class="ver">지시서</div>
+    <div class="lbl">읽음</div>
+    <ul><li>dwight_guide 지시서 칸</li><li>레슨 계획, outline</li><li>지난 레슨 feedback</li></ul>
+    <div class="lbl">씀</div>
+    <ul><li><code>지시서/</code>에 지시서</li></ul>
+  </div>
+  <div class="stage s2">
+    <h4>② dwight 호출</h4>
+    <div class="who">subagent · 세션 대행 · api</div>
+    <div class="ver">V1</div>
+    <div class="lbl">자동으로 읽힘</div>
+    <ul><li>dwight.md, MEMORY.md</li></ul>
+    <div class="lbl">읽음</div>
+    <ul><li>dwight_guide</li><li>지시서</li><li>기준(대사_guide, 기준 네 편, 프로필, 실례집), raw</li><li><code>self-check/</code>는 지시서가 가리킨 협업 보고만</li></ul>
+    <div class="lbl">씀</div>
+    <ul><li><code>draft/</code> V1</li><li><code>feedback/</code> dwight 보고</li></ul>
+    <span class="loop" style="border-color:var(--dw-b)">Ji 맘에 안 들면 재작성<br>→ <code>v2_dwight_02</code></span>
+  </div>
+  <div class="stage s3">
+    <h4>③ brian 호출</h4>
+    <div class="who">subagent · 세션 대행</div>
+    <div class="ver">V2</div>
+    <div class="lbl">자동으로 읽힘</div>
+    <ul><li>brian.md, MEMORY.md</li></ul>
+    <div class="lbl">읽음</div>
+    <ul><li>brian_guide, revision_guide</li><li>V1, 관련 자료</li></ul>
+    <div class="lbl">씀</div>
+    <ul><li><code>draft/</code> V2 (V1 수정)</li><li><code>feedback/</code> brian 보고</li></ul>
+    <span class="loop" style="border-color:var(--br-b)">Ji 맘에 안 들면 재작성<br>→ 다음 v, 담당 번호 +1</span>
+  </div>
+  <div class="stage s4">
+    <h4>④ Ji 다듬기</h4>
+    <div class="who">Ji · Ji + 메인 세션</div>
+    <div class="pingpong"><span class="pp"><code>_ji_NN</code> Ji 혼자</span>⇄<span class="pp"><code>_ji_edit_NN</code> Ji+세션</span></div>
+    <div class="lbl">읽음</div>
+    <ul><li>직전 판</li><li>revision_guide (세션)</li></ul>
+    <div class="lbl">씀</div>
+    <ul><li><code>draft/</code> V3, V4, V5 …</li><li><code>수정기록/</code>(필요할 때)</li></ul>
+    <span class="loop" style="border-color:var(--ji-b)">FINAL 나올 때까지 반복</span>
+  </div>
+  <div class="stage s5">
+    <h4>⑤ FINAL</h4>
+    <div class="who">Ji 확정</div>
+    <div class="ver">FINAL</div>
+    <div class="lbl">씀</div>
+    <ul><li><code>draft/</code> 마지막 판을 복사해 <code>{L}_draft_FINAL.md</code></li><li>레슨 인덱스 행</li><li>레슨 계획 상태 칸</li></ul>
+  </div>
+</div>
+<div class="spector">
+  <b>⑥ spector (audit 항목 3, 아직 기획 전):</b> dwight 발전과정·feedback, brian 발전과정·feedback, FINAL → data → self-check + 개선.
+  자리: 레슨 폴더 <code>self-check/</code>(있음), <code>instructions/05_self-improve/data/</code>(잠정, 아직 안 만듦).
+</div>
+<div class="legend">모든 단계 공통: turn마다 hook 둘(essence_check, vault_logging)이 돌고, turn이 끝날 때 lesson-link-fix <code>detect</code>가 장부 없이 사라진 파일을 잡는다(Claude·Codex). ji판·ji_edit판 본문은 agent가 고치지 않는다(production_guide_v3 §2 나단계, frontmatter·주석 링크는 고칠 수 있음). 판을 하나 쓰면 draft 맨 위 frontmatter(작성log 칸, 입력, 메모)를 채우고 <a href="../02_course_creation/작성log.xlsx">작성log.xlsx</a>에 한 행.</div>
+
+<!-- ===================== 2 ===================== -->
+<h2>2. 이름: 한 레슨의 판 사슬</h2>
+<p>이름 규칙 표의 정본은 <a href="../02_course_creation/instructions/production_guide_v3.md">production_guide_v3</a> §5 "파일명"이고, 담당 넷의 뜻은 <a href="../02_course_creation/glossary.md">glossary</a> §2다. 여기서는 Hangul-4를 예로 모양만 보인다.</p>
+<table>
+<tr><th>순서</th><th>파일</th><th>누가</th></tr>
+<tr><td>1</td><td><code>Hangul-4_draft_v1_dwight_01.md</code></td><td><span class="tag t-d">dwight</span></td></tr>
+<tr><td>2</td><td><code>Hangul-4_draft_v2_brian_01.md</code></td><td><span class="tag t-b">brian</span> V1을 고침</td></tr>
+<tr><td>3</td><td><code>Hangul-4_draft_v3_ji_01.md</code></td><td><span class="tag t-j">Ji</span> 혼자</td></tr>
+<tr><td>4</td><td><code>Hangul-4_draft_v4_ji_edit_01.md</code></td><td><span class="tag t-j">Ji</span> + <span class="tag t-s">메인 세션</span></td></tr>
+<tr><td>5~8</td><td><code>v5_ji_02</code> → <code>v6_ji_edit_02</code> → <code>v7_ji_03</code> → <code>v8_ji_edit_03</code></td><td>④ 반복</td></tr>
+<tr><td>끝</td><td><code>Hangul-4_draft_FINAL.md</code></td><td>마지막 판의 사본</td></tr>
+</table>
+<p class="muted">v는 누가 쓰든 새 판마다 1씩 오르고, 끝 두 자리는 담당마다 따로 센다. 모델·환경은 이름에 넣지 않고 frontmatter와 작성log에 적는다. outline, 기록 파일(지시서, 보고, 예측), 수정기록, 옛 작업물(old-*)의 이름도 §5 표에 있다. 옛 이름과 지금 이름의 대응은 모두 <a href="../../_vault_setup/이름_장부.md">이름_장부.md</a>에 있다(아래 부록 B).</p>
+
+<!-- ===================== 3 ===================== -->
+<h2>3. 폴더: 지금 모습</h2>
+<pre class="tree"><span class="c"># 2026-12-24 실제 폴더. 레슨 폴더 안 파일 이름 틀은 production_guide_v3 §5 그림이 정본</span>
+<span class="k">.claude/</span>                          <span class="c"># 76개</span>
+├─ settings.json  settings.local.json
+├─ agents/    brian.md  dwight.md  spector.md(빈 파일)
+├─ hooks/     essence_check.py  vault_logging.py
+├─ scripts/   lesson-link-fix.py  link_check.py   <span class="c"># 스킬 폴더로 옮기기는 보류</span>
+├─ skills/    13개 (Codex 사본 .agents/skills/ 와 같음, obsidian-cli 포함)
+└─ agent-memory/
+   ├─ brian/   MEMORY.md  brian_guide.md
+   │  └─ <span class="o">grilling/ raw/ reports/ baseline/ 16_handoff</span>   <span class="c"># spector 기획 때 다시 봄(잠정)</span>
+   ├─ dwight/  MEMORY.md  dwight_guide.md
+   └─ spector/ MEMORY.md  spector_guide.md   <span class="c"># 둘 다 빈 파일</span>
+
+<span class="k">02_product/02_course_creation/</span>
+├─ instructions/  production_guide_v3.md  01_input/(draft_tools.py)  02_outline/ 03_draft/ 04_revision/ 05_self-improve/ 06_display/
+├─ 작성log.xlsx                      <span class="c"># frontmatter를 모은 표. 원본은 frontmatter</span>
+└─ production/
+   ├─ lesson_plan_input.md
+   └─ {레벨}/{레슨}/
+      ├─ {레슨}.md      <span class="n">레슨 인덱스</span>
+      ├─ outline/       <span class="c"># + outline_ji/, old-outline/</span>
+      ├─ draft/         <span class="c"># v1 … FINAL, + old-draft/</span>
+      ├─ 수정기록/
+      ├─ 지시서/  feedback/  self-check/
+      ├─ display/  conti/
+
+<span class="k">_vault_setup/이름_장부.md</span>           <span class="c"># 옮김·이름 바꿈·지움의 유일한 기록 (옛 옮김표 둘을 대신)</span>
+<span class="k">01_inbox/</span>  conversation_log/  handoff 1개
+<span class="k">02_product/lessons/</span>                  <span class="c"># 폐지됨. Ji가 지울 예정(아직 있음)</span>
+</pre>
+<div class="legend">초록: 시스템 · 파랑: 레슨 인덱스 · 주황: 잠정으로 남긴 것 · old-outline/, old-draft/는 제작에서 읽지 않는다(Ji 2026-12-22). <code>.codex/</code>와 <code>.agents/skills/</code>는 .claude 경로를 가리키기만 한다.</div>
+
+<!-- ===================== 4 ===================== -->
+<h2>4. 어떤 파일을 누가 언제 쓰나</h2>
+<div class="muted">누가: <span class="tag t-s">세션</span> 메인 세션 <span class="tag t-d">dwight</span> <span class="tag t-b">brian</span> <span class="tag t-j">Ji</span> <span class="tag t-a">자동</span> 도구가 알아서 읽거나 실행</div>
+<table>
+<tr><th>파일</th><th>자리</th><th>누가</th><th>언제</th><th>읽기/쓰기</th></tr>
+<tr class="grp"><td colspan="5">A. 시스템: agent가 켜질 때</td></tr>
+<tr><td>CLAUDE.md / AGENTS.md</td><td>vault 맨 위</td><td><span class="tag t-a">자동</span></td><td>세션 시작마다 (Claude Code·OmniRoute / Codex)</td><td>읽기</td></tr>
+<tr><td>settings.json / .codex/hooks.json, config.toml</td><td><code>.claude/</code>, <code>.codex/</code></td><td><span class="tag t-a">자동</span></td><td>hook 연결</td><td>읽기</td></tr>
+<tr><td>essence_check.py, vault_logging.py</td><td><code>.claude/hooks/</code></td><td><span class="tag t-a">자동</span></td><td>매 turn (essence_check는 subagent 시작 때도)</td><td>실행</td></tr>
+<tr><td>lesson-link-fix.py <code>detect</code></td><td><code>.claude/scripts/</code></td><td><span class="tag t-a">자동</span></td><td>turn 끝(Stop hook, Claude·Codex)</td><td>실행</td></tr>
+<tr><td>dwight.md / brian.md</td><td><code>.claude/agents/</code> (Codex는 <code>.codex/agents/*.toml</code>이 가리킴)</td><td><span class="tag t-a">자동</span></td><td>호출할 때</td><td>읽기</td></tr>
+<tr><td>MEMORY.md, {agent}_guide.md</td><td><code>.claude/agent-memory/{agent}/</code></td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>호출할 때(MEMORY는 자동), 배운 것 생기면 MEMORY에 씀</td><td>읽기·쓰기</td></tr>
+<tr><td>ji-script-writing, humanizer</td><td><code>.claude/skills/</code></td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span> <span class="tag t-s">세션</span></td><td>대사 쓰거나 고칠 때</td><td>읽기</td></tr>
+<tr><td>lesson-link-fix, obsidian-cli</td><td><code>.claude/skills/</code></td><td><span class="tag t-s">세션</span></td><td>파일을 옮기거나 이름을 바꾸거나 지울 때(CLAUDE.md §5)</td><td>읽기</td></tr>
+<tr class="grp"><td colspan="5">B. 기준: 쓰기 전에 읽음</td></tr>
+<tr><td>production_guide_v3.md</td><td><code>instructions/</code></td><td><span class="tag t-s">세션</span> <span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>step 시작할 때</td><td>읽기</td></tr>
+<tr><td>대사_guide_v3.md</td><td><code>instructions/03_draft/</code></td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span> <span class="tag t-s">세션</span></td><td>쓰기 전(§3이 읽을 것의 지도)</td><td>읽기</td></tr>
+<tr><td>기준 네 편(1-1, 1-2, 2-1, Hangul-1 FINAL)</td><td>production 레슨 폴더 <code>draft/</code> (2-1은 <code>2-1_draft_ji_01.md</code>)</td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>쓰기 전 통째로</td><td>읽기</td></tr>
+<tr><td>Ji_목소리_프로필.md, 15_실례집.md</td><td><code>instructions/05_self-improve/</code></td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>쓰기 직전, 셀프 점검</td><td>읽기</td></tr>
+<tr><td>revision_guide_v1.md</td><td><code>instructions/04_revision/</code></td><td><span class="tag t-b">brian</span> <span class="tag t-s">세션</span></td><td>V1 수정, Ji 메모 반영</td><td>읽기</td></tr>
+<tr><td>decisions.md, ji_intention.md(+근거표), glossary.md</td><td><code>05_self-improve/</code>, <code>02_course_creation/</code></td><td><span class="tag t-b">brian</span> <span class="tag t-s">세션</span></td><td>판단이 갈릴 때만</td><td>읽기</td></tr>
+<tr><td>대사_guide_v4_재료.md</td><td><code>05_self-improve/재료/</code></td><td><span class="tag t-sp">spector</span></td><td>쓰기 전에 읽지 않음. FINAL 뒤 spector 몫</td><td>읽기·쓰기</td></tr>
+<tr><td>display_guide.md</td><td><code>instructions/06_display/</code></td><td><span class="tag t-d">dwight</span></td><td>아직 작성 전</td><td>-</td></tr>
+<tr class="grp"><td colspan="5">C. 레슨 입력</td></tr>
+<tr><td>lesson_plan_input.md (레슨 계획)</td><td><code>production/</code></td><td><span class="tag t-s">세션</span> <span class="tag t-d">dwight</span></td><td>지시서, V1</td><td>읽기 (step 0은 쓰기)</td></tr>
+<tr><td>outline (Ji 확인 판)</td><td>레슨 <code>outline/</code></td><td><span class="tag t-s">세션</span> <span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>지시서, V1, V2</td><td>읽기</td></tr>
+<tr><td>raw (지정 부분)</td><td><code>02_product/01_raw/</code> 읽기 전용</td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>레슨 계획이 가리킨 곳만</td><td>읽기</td></tr>
+<tr class="grp"><td colspan="5">D. 레슨 산출물: 레슨 폴더 하나</td></tr>
+<tr><td>대사 지시서</td><td>레슨 <code>지시서/</code></td><td>씀 <span class="tag t-s">세션</span> · 읽음 <span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>① V1 전</td><td>쓰기</td></tr>
+<tr><td>V1 dwight판, V2 brian판</td><td>레슨 <code>draft/</code></td><td><span class="tag t-d">dwight</span> <span class="tag t-b">brian</span></td><td>② ③</td><td>쓰기</td></tr>
+<tr><td>dwight·brian 보고</td><td>레슨 <code>feedback/</code></td><td>씀 <span class="tag t-d">dwight</span> <span class="tag t-b">brian</span> · 읽음 서로, 다음 레슨, spector</td><td>판 직후</td><td>쓰기</td></tr>
+<tr><td>ji판(<code>_ji_NN</code>), ji_edit판(<code>_ji_edit_NN</code>)</td><td>레슨 <code>draft/</code></td><td><span class="tag t-j">Ji</span> <span class="tag t-s">세션</span></td><td>④</td><td>쓰기. agent는 ji판·ji_edit판 본문을 고치지 않음</td></tr>
+<tr><td>FINAL</td><td>레슨 <code>draft/</code> <code>{L}_draft_FINAL.md</code></td><td><span class="tag t-s">세션</span>(Ji 확정 뒤 복사)</td><td>⑤</td><td>쓰기</td></tr>
+<tr><td>예측, 출처표, 협업보고</td><td>레슨 <code>self-check/</code></td><td><span class="tag t-b">brian</span>, 나중에 <span class="tag t-sp">spector</span></td><td>판정 때</td><td>쓰기</td></tr>
+<tr><td>레슨 인덱스</td><td>레슨 폴더 루트 <code>{레슨}.md</code></td><td>그 파일을 만든 쪽</td><td>파일 생길 때, Ji 확인 받을 때</td><td>쓰기</td></tr>
+<tr class="grp"><td colspan="5">E. 기록과 추적</td></tr>
+<tr><td>conversation_log.md</td><td><code>01_inbox/conversation_log/</code></td><td><span class="tag t-s">세션</span></td><td>매 turn</td><td>쓰기</td></tr>
+<tr><td>draft frontmatter → 작성log.xlsx</td><td>판 파일 맨 위 → <code>02_course_creation/</code></td><td><span class="tag t-s">세션</span> · subagent(판 직후) · <span class="tag t-j">Ji</span>(점수, 토큰소모율, omni일 때 환경)</td><td>판 하나 끝날 때</td><td>쓰기. 원본은 frontmatter</td></tr>
+<tr><td>이름_장부.md</td><td><code>_vault_setup/</code></td><td><span class="tag t-s">세션</span>(lesson-link-fix <code>move</code>·<code>record</code>)</td><td>옮기거나 이름을 바꾸거나 지울 때</td><td>덧붙이기만</td></tr>
+</table>
+
+<!-- ===================== 5 ===================== -->
+<h2>5. 12-21판에서 바뀐 것</h2>
+<p>12-21판 두 개(체계안, 4단계 고칠 안)를 그 뒤 결정과 맞춰 본 결과다. 앞 결정과 뒤 결정이 부딪히면 뒤 결정을 따랐다(Ji 2026-12-24). 12-21판을 지운 뒤에는 이 표가 그 검토의 유일한 기록이다. <span class="st tent">잠정</span>은 Ji가 잠정으로 정한 것이다.</p>
+<table>
+<tr><th>#</th><th>12-21판</th><th>지금</th><th>출처</th></tr>
+<tr class="grp"><td colspan="4">상태</td></tr>
+<tr><td>1</td><td>확정본 Ji 확인 대기, 파일은 아직 안 옮김</td><td>실행 1~4단계 끝(12-21 22:53 ~ 12-22 01:35), Round 10~16 후속(12-22 18:35까지). 5단계 남음</td><td>log 12-21 22:53 ~ 12-22 18:35</td></tr>
+<tr><td>2</td><td>4단계가 끝날 때까지 레슨 작업은 쉰다</td><td>조건 충족. 살아 있는 문서 깨진 링크 0(link_check, 2026-12-24 12:17)</td><td>Round 3 Q4, 오늘 셈</td></tr>
+<tr class="grp"><td colspan="4">파일과 폴더</td></tr>
+<tr><td>3</td><td><code>.claude</code> 124 → 32개, agent-memory는 agent마다 MEMORY와 guide만</td><td>76개. Brian의 grilling·raw·reports·baseline·16_handoff는 spector 기획 때까지 Brian 메모리에 <span class="st tent">잠정</span></td><td>Round 1 Q4, log 12-21 23:03, Ji 12-24 00:22 재확인</td></tr>
+<tr><td>4</td><td>레슨 폴더 하위: 지시서/ draft/ feedback/ self-check/</td><td>+ <code>수정기록/</code>, <code>outline/outline_ji/</code>, <code>outline/old-outline/</code>, <code>draft/old-draft/</code>, <code>display/</code>, <code>conti/</code>. old-*는 제작에서 읽지 않음</td><td>Round 12 Q1·Q4, Round 15 Q2, production_guide_v3 §5</td></tr>
+<tr><td>5</td><td>기준 네 편 셋은 02_product/lessons/에</td><td>lessons 폐지, production 레슨 <code>draft/</code>로. 2-1은 <code>2-1_draft_ji_01.md</code>. lessons 폴더는 Ji가 지울 예정</td><td>Round 11 Q1, Round 12 Q6, Round 13 Q1</td></tr>
+<tr><td>6</td><td>레슨 인덱스에 새 하위 폴더 행 추가</td><td><code>outline/</code>·<code>draft/</code>·<code>수정기록/</code>은 파일마다 한 행, 나머지 폴더는 한 줄. 맨 위에 폴더 구조, old-* 행에 log 맥락. 레슨 인덱스 26개</td><td>Round 5 Q4, Round 12 Q4·Q5, Round 15 Q2</td></tr>
+<tr><td>7</td><td>링크 스크립트를 스킬 폴더로 옮기기 보류</td><td>그대로 보류. 두 스크립트는 링크 체계(Track B)로 크게 바뀜</td><td>Round 2 메모, link-fix-system_261224</td></tr>
+<tr><td>8</td><td>셀프체크 데이터 자리 <code>05_self-improve/data/</code></td><td>아직 안 만듦. spector 기획 때 <span class="st tent">잠정</span></td><td>Round 1 Q4</td></tr>
+<tr class="grp"><td colspan="4">이름</td></tr>
+<tr><td>9</td><td>draft 이름 규칙만 있음</td><td>outline <code>{L}_outline_v{N}.md</code>, 판 하나 기록 <code>{YYMMDD}_{L}_v{N}_{담당}_{NN}_{종류}.md</code>, 판 둘을 다룬 보고 <code>..._v5_v6_brian_보고</code>, 수정기록 이름, old-* 번호(새 결과물은 v1부터)</td><td>Round 6 Q3·Q4, Round 7 Q4, Round 12 Q3, Round 15 Q1</td></tr>
+<tr><td>10</td><td>ji_edit의 뜻이 바뀜(12-16 "Ji 혼자 사본" → Ji+세션), 쓰는 문서 10개는 glossary부터</td><td>glossary §2 정의. 옛 뜻 ji_edit(= 지금 _ji)은 Agent 글, _archive 이름, 기록, diff 꼬리표까지 지금 뜻으로 바꿈. <code>[= ji판]</code> 같은 새 표기는 Ji가 거절</td><td>Round 5 Q3, Round 10 Q2, Round 12 Q7, Round 13 Q4, Round 14 Q3, Round 15 Q3</td></tr>
+<tr class="grp"><td colspan="4">frontmatter</td></tr>
+<tr><td>11</td><td>frontmatter 칸은 "2번 작업"에서 정함</td><td>Round 8·9에서 지금 정함. draft는 작성log 칸(날짜, 작성담당, 환경, effort, 모델, 시작시간, 완료시간, 토큰소모량, 토큰소모금액) + 입력 + 메모, 그 밖 산출물은 입력만. 원본은 frontmatter, xlsx는 모은 표</td><td>Round 8 Q1, Round 9 Q1~Q4</td></tr>
+<tr><td>12</td><td>판마다 맨 위 "판 기록" 주석, frontmatter <code>옛이름</code> 칸</td><td>판 기록 주석은 frontmatter로 옮기고 지움. <code>옛이름</code>은 장부로 옮기고 칸을 없앰(39개)</td><td>Round 4 Q1 → Round 9 Q2, Ji 12-23(6단계), log 12-23 21:07</td></tr>
+<tr><td>13</td><td>(없음)</td><td>frontmatter 따옴표는 Obsidian이 정함(손으로 맞추지 않음), md 줄 끝은 LF</td><td>Ji 12-23, CLAUDE.md §5</td></tr>
+<tr class="grp"><td colspan="4">보호와 hook</td></tr>
+<tr><td>14</td><td>ji_edit_guard가 <code>_ji_NN</code>·<code>_ji_edit_NN</code> 판 덮어쓰기를 막음(패턴 고치기)</td><td>guard 없앰(<code>_archive/261223_스킬정리/</code>). agent는 ji판·ji_edit판 본문을 고치지 않고, lesson-link-fix 자체 확인이 "본문 그대로, frontmatter는 링크 말고 값 그대로"를 확인</td><td>Round 3 Q3·Round 14 Q2 → Ji 12-23 16:31, production_guide_v3 §2 나단계</td></tr>
+<tr><td>15</td><td>hook: essence_check, vault_logging, ji_edit_guard</td><td>essence_check, vault_logging + turn 끝 <code>detect</code>(Claude·Codex Stop hook)</td><td>Ji 12-23, log 12-23 20:38</td></tr>
+<tr><td>16</td><td>스킬 16개</td><td>13개. obsidian-cli 들임, obsidian-markdown 보관. Claude·Codex 사본 같음</td><td>Ji 12-23</td></tr>
+<tr class="grp"><td colspan="4">링크와 옛 이름</td></tr>
+<tr><td>17</td><td>링크는 체계 확정 뒤 한 번에 고침</td><td>4단계에서 고침(12-22). 그 뒤 땜질로는 다음 옮김에서 또 깨져서 링크·이름 추적 체계(Track B)로 커짐</td><td>Round 1 Q5, Ji 12-22 19:49</td></tr>
+<tr><td>18</td><td>옛 이름이 남는 "다리 셋": 판 기록 옛이름 줄, 옮김표, 손대지 않는 기록(log, worklog, _archive, 01_raw, 12-21_audit)</td><td>기록과 _archive까지 지금 양식. 기록 속 옛 이름은 지금 파일 링크로. 옛 이름의 유일한 기록은 <a href="../../_vault_setup/이름_장부.md">이름_장부.md</a>, Ji 원문 인용 뒤 <code>[= 새 이름]</code>. 12-05까지 기록 속 이름은 둠(REBOOT), Ji가 "둠"으로 정한 것은 KEPT. 사라진 대상은 "(지금 없는 파일: ...)", "(지금 없는 절: ...)". 손대지 않는 것은 01_raw뿐</td><td>Round 12 Q7, Round 13 Q4, Round 16, Ji 12-23, Ji 12-24(3·5묶음)</td></tr>
+<tr><td>19</td><td>옮김표(<code>_archive/261221_harness정리/옮김표.md</code>)에 이동을 적음</td><td>이름_장부.md 하나. 옛 옮김표 둘은 머리말과 장부를 가리키는 한 줄만 남김</td><td>Ji 12-22, log 12-23 20:19</td></tr>
+<tr><td>20</td><td>lesson-link-fix 수정안 L1~L8</td><td>모두 반영(12-22). L3·L8의 옮김표는 장부로 바뀜. 링크 모양은 CLAUDE.md §5 한 모양</td><td>log 12-22 01:35, link-fix-system_261224</td></tr>
+<tr><td>21</td><td>Brian 셈은 3번 작업 때</td><td>지금 같이 고침. 판정사례표_셈.py·출처표.py가 새 이름과 frontmatter를 읽고, Hangul-2~4 지표 다시 센 값이 같음</td><td>Round 5 Q5 → Round 6 Q5, log 12-22 01:20</td></tr>
+<tr class="grp"><td colspan="4">아직 열린 것</td></tr>
+<tr><td>22</td><td>5단계 세 환경 확인</td><td>시작 안 함. Codex는 바뀐 hook을 <code>/hooks</code>에서 다시 승인해야 함</td><td>Round 3 Q4</td></tr>
+<tr><td>23</td><td>(없음)</td><td>옛 파일 안 Ji 결정을 어떻게 쓸지, self_check B2 자리 <span class="st tent">잠정</span>, spector 기획 때</td><td>Round 13 Q7, Round 14 Q1</td></tr>
+</table>
+
+<!-- ===================== 6 ===================== -->
+<h2>6. 실행 기록 (끝난 일)</h2>
+<table>
+<tr><th>단계</th><th>할 일</th><th>결과</th></tr>
+<tr><td>1</td><td>체계안 확정</td><td>12-21 22:53 <span class="st done">끝남</span></td></tr>
+<tr><td>2</td><td>옮기기, _archive, 삭제</td><td>12-21 23:03 <span class="st done">끝남</span>. 50개 옮김, 11개 <code>_archive/261221_harness정리/</code>, .claude 124 → 78</td></tr>
+<tr><td>3</td><td>지난 레슨(Hangul-1~4) draft 이름</td><td>12-21 23:20 <span class="st done">끝남</span>. 36개</td></tr>
+<tr><td>4</td><td>링크·이름·규칙 문장·스크립트를 한 번에</td><td>12-22 01:35 <span class="st done">끝남</span>. 169개 파일, outline 4·기록 파일 31 이름, frontmatter 88개, 학생 대사 바뀐 줄 0, 검사 셋 0. 후속 Round 10~16(12-22)</td></tr>
+<tr><td>5</td><td>세 환경 확인(Claude, Codex, Omni)</td><td><span class="st todo">시작 안 함</span>. 진행 상태는 <a href="harness_총plan_261224.md">총plan</a></td></tr>
+</table>
+
+<!-- ===================== 부록 ===================== -->
+<h2>부록</h2>
+<details open>
+<summary>A. 옛 기록을 읽을 때: 레슨별 짧은 이름표 → 지금 판 이름</summary>
+<p class="muted">worklog와 옛 보고에는 "dwight v1", "Brian v1" 같은 짧은 이름표가 남아 있다(2026-12-24 셈: worklog 7개 파일). 같은 말이 레슨마다 다른 판이라 이 표로 읽는다. 12-21 4단계 고칠 안 5-3에서 옮겼다.</p>
+<table>
+<tr><th>레슨</th><th>옛 이름표 → 지금 판 이름</th></tr>
+<tr><td>Hangul-1</td><td>session v1 → v1_dwight_01 · dwight v1 → v2_dwight_02 · Brian v1 → v3_brian_01 · dwight v2 → v4_dwight_03 · Brian이 고친 dwight v2(수정본 v2) → v5_brian_02 · Brian이 고친 dwight v1(수정본 v1) → v6_brian_03 · Brian v2 → v7_brian_04 · ji_edit(Ji 1차) → v8_ji_01 · ji_edit 완성 → v9_ji_edit_01 · ji_edit v2(Ji 2차) → v10_ji_02 · v2 완성 → v11_ji_edit_02 · ji_edit v3(Ji 3차) → v12_ji_03 · dwight v3 → v13_dwight_04 · Brian v3 → v14_brian_05</td></tr>
+<tr><td>Hangul-2</td><td>dwight v1 → v1_dwight_01 · Brian v1 → v2_brian_01 · ji_edit → v3_ji_01 · ji_session_1 → v4_ji_edit_01 · ji_session_2 → v5_ji_02</td></tr>
+<tr><td>Hangul-3</td><td>dwight v1(son_dw) → v1_dwight_01 · Brian v1(opu_br) → v2_brian_01 · ji_edit v1 → v3_ji_01 · opu_chat v1 → v4_ji_edit_01 · ast_chat v1 → v5_ji_edit_02</td></tr>
+<tr><td>Hangul-4</td><td>dwight v1 → v1_dwight_01 · Brian v1 → v2_brian_01 · ji_edit v1 → v3_ji_01 · opu_chat v1 → v4_ji_edit_01 · ji_edit v2 → v5_ji_02 · opu_chat v2 → v6_ji_edit_02 · ji_edit v3 → v7_ji_03 · opu_chat v3 → v8_ji_edit_03</td></tr>
+<tr><td>Hangul-5</td><td>gpt_sol v1 / sol_dw v1 → v1_dwight_01. "son_dw v1"은 보관된 다른 판(<code>_archive/261221_Hangul-5/</code>)</td></tr>
+</table>
+<p class="muted">12-21 전 기록의 "ji_edit"은 대개 지금의 ji(Ji 혼자)다. Hangul-1 "ji_edit 완성"만 v9_ji_edit_01이다.</p>
+</details>
+<details>
+<summary>B. 옛 파일 이름 → 지금 이름 (12-21 대응표)</summary>
+<p>12-21판 6절의 draft 대응표 36행, 4단계 고칠 안 5-1·5-2의 outline 4행과 기록 파일 31행은 모두 <a href="../../_vault_setup/이름_장부.md">이름_장부.md</a>에 있다(2026-12-21 행 110개 중 draft 행 40, 표본 7개 확인). 옛 이름을 지금 자리로 찾으려면 vault 맨 위에서 <code>python -I .claude/scripts/lesson-link-fix.py where 옛이름</code>.</p>
+</details>
+
+<h2>끝에</h2>
+<ul>
+<li><b>확인 못 한 것</b>: 12-21의 스킬 16개 셈이 무엇을 셌는지(지금 13개와의 차이 3개 중 obsidian-cli·obsidian-markdown 말고는 기록을 못 찾음). spector.md와 spector 메모리 둘은 0바이트.</li>
+<li><b>Ji가 알아야 할 것</b>: 이 문서는 규칙의 정본이 아니다. 이름·폴더 규칙이 바뀌면 production_guide_v3 §5를 먼저 고치고 이 문서 2·3절 그림을 맞춘다.</li>
+</ul>
+
+</main>
+</body>
+</html>

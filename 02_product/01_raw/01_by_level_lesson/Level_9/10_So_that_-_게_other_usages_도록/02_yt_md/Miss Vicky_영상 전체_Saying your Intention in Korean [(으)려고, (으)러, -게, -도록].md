@@ -11,6 +11,8 @@ Ref_No: "YT-9-10-7"
 
 ---
 
+Ji 메모: "~게"와 "~도록" 관련 내용 발췌
+
 ## Teaching Points
 
 ### Overview

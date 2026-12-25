@@ -13,10 +13,10 @@
 
 ## 자료 목록
 
-- [Preston Chin: Mastering the 4MAT Presentation Method](4MAT/Preston%20Chin_Mastering%20the%204MAT%20Presentation%20Method.md)
-- [Preston Chin: How To Explain Anything To Anyone (4MAT)](4MAT/teaching_Preston%20Chin_How%20To%20Explain%20Anything%20To%20Anyone%20%28The%204MAT%20Method%29.md)
-- [Vinh Giang: The CLEAR Framework](CLEAR/Vinh%20Giang_How%20to%20Explain%20Anything%20to%20Anyone%20%28The%20CLEAR%20Framework%29.md)
-- [Vinh Giang: How to Explain Anything To Anyone (CLEAR_method)](CLEAR/teaching_Vinh%20Giang_How%20to%20Explain%20Anything%20To%20Anyone%20%28CLEAR_method%29.md)
+- [Preston Chin: Mastering the 4MAT Presentation Method](<4MAT/Preston Chin_Mastering the 4MAT Presentation Method.md>)
+- [Preston Chin: How To Explain Anything To Anyone (4MAT)](<4MAT/teaching_Preston Chin_How To Explain Anything To Anyone (The 4MAT Method).md>)
+- [Vinh Giang: The CLEAR Framework](<CLEAR/Vinh Giang_How to Explain Anything to Anyone (The CLEAR Framework).md>)
+- [Vinh Giang: How to Explain Anything To Anyone (CLEAR_method)](<CLEAR/teaching_Vinh Giang_How to Explain Anything To Anyone (CLEAR_method).md>)
 
 자료별 출처와 확인 범위는 각 문서의 Metadata에서 확인한다.
 코스 제작에 적용할 지시서는 [02_product index](../02_product/02_product.md), 교수법 영상의 변환 규칙은 [Teaching 변환 가이드](../_vault_setup/01_md_convert/teaching_yt_md_guide.md)에서 찾는다.

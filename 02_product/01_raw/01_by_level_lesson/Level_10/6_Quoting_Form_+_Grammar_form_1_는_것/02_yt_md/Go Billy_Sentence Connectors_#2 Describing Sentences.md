@@ -12,6 +12,8 @@ Ref_No: "YT-10-6-2"
 
 ---
 
+Ji 메모: "(이)라는" "다는 것" 관련 내용 발췌
+
 ## Teaching Points
 
 ### Overview

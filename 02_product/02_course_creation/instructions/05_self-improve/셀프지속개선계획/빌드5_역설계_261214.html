@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>빌드 5: Hangul-1 맞은 자리 역설계 (2026-12-14)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true, theme:'neutral'});</script>
+<style>
+body{font-family:-apple-system,"Malgun Gothic",sans-serif;max-width:1040px;margin:24px auto;padding:0 18px;line-height:1.6;color:#222}
+h1{font-size:1.5em;margin-bottom:4px}
+h2{font-size:1.2em;border-bottom:2px solid #e8833a;padding-bottom:3px;margin-top:34px}
+h3{font-size:1.05em;margin-top:22px}
+.sub{color:#666;font-size:.9em}
+.box{background:#fff1e6;border-left:4px solid #e8833a;padding:10px 14px;margin:14px 0}
+.warn{background:#fdecea;border-left:4px solid #c0392b;padding:10px 14px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.92em}
+th,td{border:1px solid #ccc;padding:6px 8px;vertical-align:top;text-align:left}
+th{background:#f3f3f3}
+td.n{font-weight:bold;white-space:nowrap;text-align:center}
+.ok{background:#eef6ee}
+.bad{background:#fdecea}
+code{background:#f4f4f4;padding:0 3px}
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/brian/revisions/</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/self-check/</code></td></tr><tr><td><code>.claude/agent-memory/dwight/for_dwight/</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/지시서/</code></td></tr></table></div>
+
+<h1>빌드 5: Hangul-1 맞은 자리 역설계</h1>
+<div class="sub">2026-12-14 · 메인 세션 · 근거: subagent transcript 셋(dwight v1, dwight v2, Brian 수정), 당시 지시서 둘, 대사_guide_v3_초안과 v3, Brian 수정 주석의 기준·원인 태그 · 자리 셈 표: <a href="../../.claude/agent-memory/brian/revisions/Hangul-1/261214_Hangul-1_자리셈.md">261214_자리셈</a></div>
+
+<div class="box">
+<b>결론: dwight v1이 맞은 것은 "다리 문장을 쓰지 않아서"다.</b> v2와 Brian이 틀린 것은 v3 가이드가 새로 들인 기준(M1, M2, M8)이 다리 문장을 불러서다.<br>
+<b>v1에서 v2로 바뀐 것:</b> 판단의 근거가 Ji가 쓴 예(기준 편, 실례집)에서 가이드 규칙으로 옮겨 갔다.<br>
+<b>그래서 바꾼 것:</b>
+<ul style="margin:4px 0">
+<li>쓰기 전에는 Ji가 고른 결정만 읽는다. 규칙(v4 행)은 쓴 뒤 셀프 점검에서 본다.</li>
+<li>주석의 배경은 예를 먼저 댄다.</li>
+<li>"조용히 맞은" 문장을 개선 고리에 넣었다. 기준별 표와 회귀 점검이다.</li>
+</ul>
+<b>Ji 확인 남음:</b> 회귀 점검에서 #23(약·책 뜻을 말로)이 걸렸다. 원인은 대사_guide_v3 §4의 "단어 뜻"이다(아래 §4).
+</div>
+
+<p><b>한계:</b></p>
+<ul>
+<li>Ji의 손 판은 전부 v1에서 갈라져 나왔다. 그래서 "Ji가 dwight 원문을 고름" 유형(V1-13, V1-14, #19)은 v1에서만 생길 수 있었다.</li>
+<li>dwight 맞은 자리 6곳 가운데 3곳은 구조상 v1에 몰렸다.</li>
+<li>결론은 "첫 판이 무조건 좋다"가 아니라 "v1 세팅은 다리 문장 패턴을 피했다"다.</li>
+</ul>
+
+<h2>1. 세 run이 읽은 길</h2>
+<pre class="mermaid">
+flowchart LR
+  subgraph V1["dwight v1 · 12-12 18:54~19:02 · 맞은 자리 6"]
+    a1[MEMORY] --> a2["지시서 62행<br/>Brian 작성"] --> a3["대사_guide_v3_초안 전체<br/>§1 세 층·§1-1 없음"] --> a5["기준 세 편 전체"] --> a6[실례집 전체] --> a7[raw] --> a9["Write<br/>주석 44"]
+  end
+  subgraph V2["dwight v2 · 12-12 ~22:20 · 결정 자리 0, 조용히 4"]
+    b1[MEMORY] --> b0[dwight_guide 전체] --> b2["지시서 37행<br/>칸만, 테스트 틀"] --> b3["대사_guide_v3 §0~§6<br/>§1 세 층·§1-1 있음"] --> b5[기준 세 편] --> b6[실례집 전체] --> b7["humanizer 전체·raw"] --> b9["Write<br/>주석 23"]
+  end
+  subgraph BR["Brian 수정 · 12-13 12:30~13:01 · 맞은 자리 12"]
+    c1["MEMORY·brian_guide"] --> c2[대사_guide_v3] --> c3["dwight 판 둘·보고 둘"] --> c4["outline·레슨 계획"] --> c5["revision·self_check·dwight_guide"] --> c7["1-1만·실례집 1~300행"] --> c8["예측 → 수정본 둘"]
+  end
+</pre>
+
+<table>
+<tr><th></th><th>dwight v1</th><th>dwight v2</th><th>Brian 수정 v1·v2</th></tr>
+<tr><td>지시서</td><td><a href="../../.claude/agent-memory/dwight/for_dwight/261212_Hangul-1_v2_dwight_02_대사_지시서.md">Brian 작성, 62행</a>. 큰 그림, Ji 결정 셋, 기준, 쓰는 법, 보고까지 한 파일</td><td><a href="../../.claude/agent-memory/dwight/for_dwight/261212_Hangul-1_v4_dwight_03_대사_지시서.md">메인 세션 작성, 37행</a>. 칸만, 나머지는 dwight_guide. "v3를 재는 테스트"</td><td>Ji 원문 두 줄 + brian_guide 순서</td></tr>
+<tr><td>가이드</td><td><a href="../../_archive/261212_대사가이드_v3초안/대사_guide_v3_초안.md">v3_초안</a> 전체</td><td><a href="../02_course_creation/instructions/대사_guide_v3.md">v3</a> §0~§6</td><td>v3 전체</td></tr>
+<tr><td>기준 편 / 실례집</td><td>세 편 전체 / 전체</td><td>같음</td><td>1-1만 / 1~300행</td></tr>
+<tr><td>없던 것</td><td colspan="3">프로필, v4 재료, ji-script-writing(아직 없었음)</td></tr>
+<tr><td>산출물</td><td>주석 44, 영어 낱말 1,181(주석만 뺀 내 셈)</td><td>주석 23, 1,006</td><td>예측 목록 → 수정본 → 보고</td></tr>
+</table>
+<p>오염 없음: Brian 수정본은 12-13 12:54/12:59에 나왔고, Ji 첫 ji_edit은 18:48에 나왔다. dwight v3(12-13 22:10)는 FINAL 뒤 시험판이라 자리 셈 밖이다.</p>
+
+<h2>2. 맞은 자리와 틀린 자리를 가른 것</h2>
+<pre class="mermaid">
+flowchart TD
+  G0["v3_초안: §1 세 층·§1-1 없음"] --> D1["dwight v1: 다리 안 씀, 뜻을 말로 둠"]
+  D1 --> W["Ji: #14·#18·#23 dwight v1 맞음"]
+  G1["v3 새 기준<br/>M1·M2: §1 층 1·2, §1-1 1 지시어<br/>M8: §4 화면 끄고 들어도"] --> B1["Brian V1-10 Earlier, I said<br/>V1-15 same blocks · V1-18 뜻 뺌"]
+  G1 --> D2["dwight v2 With that settled<br/>already seen"]
+  B1 --> L["Ji: 지움 · 화면 카드로 · 뜻 되돌림"]
+  D2 --> L
+  L --> V4["V4-001 시험 중"]
+  R["v3 §3: 부딪히면 가이드가 앞선다"] -.막음.-> V4
+</pre>
+<table>
+<tr><th>자리</th><th>누가 무엇을</th><th>Brian이 단 기준 태그</th><th>Ji</th></tr>
+<tr><td>#14 4부 다리</td><td>dwight v1은 다리 없음. Brian V1-10 "Earlier, I said…", dwight v2 "With that settled"</td><td>§1-1 1, §1 층 1. 원인 v3 새 기준 M1, M2</td><td class="ok">화면 카드로. dwight v1 맞음</td></tr>
+<tr><td>#18 데·파·이 재등장</td><td>dwight v1은 화면만. Brian V1-15 "same blocks", dwight v2 "already seen"</td><td>§4 판별 질문. 원인 M8</td><td class="ok">말로 밝히지 않음. dwight v1 맞음</td></tr>
+<tr><td>#23 약·책 뜻</td><td>dwight v1은 말로 둠. Brian V1-18이 뺌</td><td>§4 "단어 뜻은 다시 읽지 않는다". 원인 M8</td><td class="ok">말로 되돌림. dwight v1 맞음</td></tr>
+</table>
+<p><b>Brian이 맞고 틀린 것도 같은 줄에서 갈렸다.</b></p>
+<ul>
+<li>§1-1 1을 <b>주장의 정확도</b>에 쓰면 맞았다(V1-05 정의, V1-17 영어 o 비교).</li>
+<li>outline "Ji의 선택"에 충실하면 맞았다(V1-04, V2-05, V2-09).</li>
+<li>화면이 보이는 자모 이름을 읽지 않으면 맞았다(V1-12, V2-06).</li>
+<li><b>문장을 더하거나 빼는</b> 데 쓰면 틀렸다: 다리와 다시 부르기(V1-10, V1-15), Ji가 원한 내용 빼기(V1-18, V1-19, V1-11).</li>
+<li>dwight가 보고 §8에서 스스로 걸린다고 적은 곳은 Brian의 맞은 수정으로 이어졌다(V1-14).</li>
+</ul>
+
+<h3>v1에서 v2로 무엇이 잘못됐나</h3>
+<p>dwight 주석이 판단의 근거로 무엇을 댔는지 세었다.</p>
+<table>
+<tr><th>주석이 근거로 댄 것</th><th>v1</th><th>v2</th></tr>
+<tr><td>"기준 세 편"</td><td>6</td><td>0</td></tr>
+<tr><td>기준 편 1-2 / 2-1</td><td>5 / 5</td><td>1 / 1</td></tr>
+<tr><td>실례집</td><td>2</td><td>0</td></tr>
+<tr><td>가이드 §1, §1-1(v3 새 규칙)</td><td>0(초안에 없음)</td><td>7</td></tr>
+<tr><td>outline</td><td>64</td><td>48</td></tr>
+</table>
+<ul>
+<li>두 판 모두 기준 편과 실례집을 통째로 읽었다. 그런데 v2는 그것 대신 규칙을 근거로 댔다.</li>
+<li>다리 문장은 첫 Write에서 이미 있었다. 셀프 점검에서 생긴 것이 아니다.</li>
+<li>v2가 쓴 뒤 고친 것은 명령문을 서술로 바꾸기, 단언 한정, 화면 메모 옮기기뿐이다.</li>
+<li>사고 기록은 transcript에 남지 않았다. 그래서 humanizer 전체 읽기와 테스트 틀의 영향은 가를 수 없다.</li>
+</ul>
+
+<h2>3. 바꾼 것 (Ji 2026-12-14 답 Q1~Q8)</h2>
+<pre class="mermaid">
+flowchart LR
+  subgraph NOW["전: 쓰기 전 읽는 것"]
+    n1[칸 7 피드백] --> n2["v4 시험 중 행<br/>배운 것 적기"] --> n3["가이드 규칙"] --> n4["기준 편·프로필·실례집"] --> n6[Write]
+  end
+  subgraph NEXT["뒤"]
+    x1["칸 3 고른 Ji 결정<br/>V4-001·V4-002만"] --> x2[가이드] --> x3["기준 편·프로필·실례집<br/>판단의 근거"] --> x5["Write<br/>배경은 예 먼저"] --> x6["셀프 점검<br/>v4 행·칸 7·배운 것"]
+  end
+</pre>
+<table>
+<tr><th>#</th><th>Ji 답</th><th>고친 곳</th></tr>
+<tr><td class="n">Q1</td><td>OK: V4-001을 Hangul-2 지시서 칸 3에 넣어 가이드보다 앞서게</td><td>지시서를 쓸 때 넣는다. <a href="../../.claude/agent-memory/dwight/dwight_guide.md">dwight_guide</a> §7 칸 3에 "Ji가 앞서게 한 v4 행"을 넣을 자리를 만듦</td></tr>
+<tr><td class="n">Q2</td><td>지시어만 바꾸지 말고 문장을 다시 접근</td><td><a href="../02_course_creation/instructions/대사_guide_v4_재료.md">v4 재료</a> V4-001 원리에 한 줄, "v3에서 빈 곳"에 §1-1 1과 §4 판별 질문</td></tr>
+<tr><td class="n">Q3</td><td>A/B 없이 세팅을 업데이트하고, Ji 지시 때 새 세팅으로</td><td>이 표의 나머지</td></tr>
+<tr><td class="n">Q4</td><td>조용히 맞은 데이터를 넣는다</td><td><a href="../../.claude/agent-memory/brian/grilling/판정사례표_셈.py">셈.py</a> 기준별 표, <a href="../../.claude/agent-memory/brian/brian_guide.md">brian_guide</a> B3 회귀 점검·B4, dwight_guide §4 "지킬 것"·칸 7</td></tr>
+<tr><td class="n">Q5</td><td>OK: 쓰기 전에는 고른 Ji 결정만</td><td>대사_guide_v3 §3 v4 줄, dwight_guide D1 순서, ji-script-writing §5-4</td></tr>
+<tr><td class="n">Q6</td><td>OK: 배운 것과 칸 7은 쓴 뒤</td><td>dwight_guide D1 하는 것, §4 배운 것</td></tr>
+<tr><td class="n">Q7</td><td>응: 주석 배경은 예 먼저</td><td>dwight_guide §4, <a href="../../.claude/skills/ji-script-writing/SKILL.md">ji-script-writing</a> §4</td></tr>
+<tr><td class="n">Q8</td><td>OK: beat 판별 한 줄</td><td>ji-script-writing §3</td></tr>
+</table>
+<p><b>안 뺀 것:</b> 프로필, 실례집, 기준 네 편, 셀프 점검 1회(ji-system-design §4). 다리 문장은 셀프 점검이 아니라 쓰는 순간에 생겼다.</p>
+
+<h3>"조용히 맞은" 데이터가 개선 고리에 들어가는 길</h3>
+<pre class="mermaid">
+flowchart LR
+  F["운명 표<br/>A·D 남음 / B·C·E 고침"] --> S["셈.py --lesson"]
+  S --> M[맞은 곳 지도]
+  S --> K["기준별 표<br/>인용 근거마다 남음 vs 고침"]
+  K --> P[Brian 협업 보고]
+  P --> V4a["고침 몰림 → v4 행 제안"]
+  P --> KEEP["남음 몰림 → 지킬 것<br/>칸 7·배운 것"]
+  V4a --> RG["회귀 점검<br/>판별 질문을 A·D 문장에 대 봄"]
+  RG -->|깨뜨림 없음| JI["Ji 훑기 → 시험 중"]
+  RG -->|깨뜨림| FIX[행을 다시 씀] --> RG
+</pre>
+<p><code>shortcut: Ji가 손대지 않음(A)은 Ji가 좋다고 함과 같지 않다. Ji가 다 훑지 않은 부분일 수 있다. Hangul-2 협업 보고 때 A 묶음 가운데 Ji 훑기 확인을 받은 부분과 아닌 부분을 나눠 볼지 다시 본다.</code></p>
+<p><code>shortcut: 기준별 표는 문단 주석의 인용을 그 문단 문장 모두에 준다. Hangul-2 협업 보고 때 이 표가 판단에 쓸 만한지 다시 본다.</code></p>
+
+<h2>4. 회귀 점검과 Ji에게 올릴 것</h2>
+<p>V4-001(Q2로 고친 판)의 판별 질문을 Hangul-1에서 조용히 맞은 자리와 dwight v1이 맞은 자리에 대 보았다. 판별 질문은 "이 문장을 지우면, 화면과 바로 앞 문장과 예 자체가 이미 주는 것 말고 학생이 잃는 관계(원인, 이유)가 있는가?"다.</p>
+<table>
+<tr><th>자리</th><th>Ji 결정</th><th>V4-001을 대면</th><th>결과</th></tr>
+<tr><td>#11 "Make sure you watch it"</td><td>내용은 남기고 조건문과 "I'm sure"로</td><td>설득으로 읽으면 지운다. V4-005(레슨 계획에 적힌 당부는 전할 내용)를 함께 대면 남고, 모양만 바뀐다</td><td>V4-005와 함께 대면 맞음</td></tr>
+<tr><td>#14 4부 다리</td><td>화면 카드로</td><td>지움(넘어가는 말)</td><td class="ok">맞음</td></tr>
+<tr><td>#17 5부 맺음 줄</td><td>없앰</td><td>지움(부분 끝 맺음 줄)</td><td class="ok">맞음</td></tr>
+<tr><td>#18 데·파·이 재등장</td><td>말로 밝히지 않음</td><td>지움(재등장 밝히기)</td><td class="ok">맞음</td></tr>
+<tr><td>#19 6부 다리</td><td>Ji 1차는 dwight 원문 "Syllables aren't the only thing…", FINAL은 인과 다리 "since 한글 is read one syllable block at a time"</td><td>"~도 다르다"를 인과로 바꿈</td><td class="ok">FINAL과 맞음</td></tr>
+<tr><td>#24 안내·약속 문장</td><td>없앰</td><td>지움</td><td class="ok">맞음</td></tr>
+<tr><td>V1-13 "This design also changes how syllables are counted"</td><td>dwight 원문 고름</td><td>설계가 음절 세기를 바꾼다는 인과라 남음</td><td class="ok">맞음</td></tr>
+<tr><td>V1-14 "Two vowel sounds blended together…"</td><td>dwight 원문 고름</td><td>다리가 아니라 V4-001 밖</td><td class="ok">맞음</td></tr>
+<tr><td>#23 약·책 뜻을 말로</td><td>말로 둠(FINAL도 말과 화면 둘 다)</td><td>화면이 뜻을 보이니 지움</td><td class="bad">깨뜨림</td></tr>
+</table>
+
+<div class="warn">
+<b>#23은 V4-001만의 문제가 아니다. 대사_guide_v3 §4가 원인이다.</b>
+<ul style="margin:4px 0">
+<li>§4는 "화면이 보여 주는 것(글자 생김새, 표, <b>단어 뜻</b>, 예문)은 말로 다시 읽지 않는다"라고 적고 있다. Brian V1-18이 이 줄을 대고 뜻을 뺐고, Ji가 되돌렸다.</li>
+<li>이 줄의 출처는 1-1·1-5 Ji 메모다(실례집 §10-2). 협업보고_2는 #23을 V4-004("한 레슨의 Ji 메모를 다른 레슨의 규칙으로 쓰지 않는다")로 묶었다.</li>
+<li>새 §3 줄대로면 셀프 점검에서 가이드가 v4 행보다 앞선다. 그래서 V4-001을 고쳐도 Hangul-2에서 §4가 다시 뜻을 빼게 한다.</li>
+</ul>
+<b>Ji 답(2026-12-14, Q9~Q11 전부 OK):</b>
+<ul style="margin:4px 0">
+<li>Q9: V4-001에 "예로 든 낱말의 뜻은 다시 하기가 아니다, 화면에 떠도 말로 둘 수 있다"를 넣었다. Hangul-2 지시서 칸 3에도 Ji 결정으로 넣는다(대사_guide_v3 §4 "단어 뜻"보다 앞섬). 가이드 본문은 반복이 확인되면 고친다.</li>
+<li>Q10: brian_guide B1에 "지시서 칸 3은 Brian 검토에서도 가이드보다 앞선다"를 넣었다.</li>
+<li>Q11: 과정_기록 #66을 넣었다.</li>
+</ul>
+</div>
+
+<h2>확인 못 한 것</h2>
+<ul>
+<li>dwight의 사고 기록이 transcript에 없다. 다리 문장을 쓸 때 §1을 떠올렸는지는 주석 인용으로만 추정한다.</li>
+<li>약한 후보는 Hangul-1 하나로는 가를 수 없다: 지시서 깊이, 주석 밀도, 테스트 틀, humanizer 범위.</li>
+</ul>
+</body>
+</html>

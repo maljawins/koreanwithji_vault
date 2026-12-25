@@ -15,6 +15,8 @@ Ref_No: "Amira-9-1-4"
 
 ---
 
+Ji 메모: 본 레슨의 메인 주제는 Nominalization이다 - Level 7에 배운 Modifiers의 개념을 Recap하고 가르칠 예정
+
 ## Lesson Overview
 Continuing from Part 1, where Ji explained the nuances between **~는 것** and **~기** using examples of fear and difficulty, this part expands on specific contexts where only one form is acceptable. Ji then introduces the emphatic sentence ending **~는 거다 (것이다)** and the soft opinion-marker **~는 것 같다**. The lesson concludes by transitioning into fixed grammatical patterns that utilize the **~기** nominalization, specifically focusing on "before" and "after" actions. This bridges the conceptual discussion of Part 1 with the practical, fixed expressions that Amira will practice in Part 3.
 

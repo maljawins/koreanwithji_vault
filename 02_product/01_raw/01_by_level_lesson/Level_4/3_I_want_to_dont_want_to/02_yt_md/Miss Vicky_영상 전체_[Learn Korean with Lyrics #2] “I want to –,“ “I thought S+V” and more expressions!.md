@@ -11,6 +11,8 @@ Ref_No: "YT-4-3-9"
 
 ---
 
+Ji메모: 레슨에 필요한 "I want to" 관련 내용만 발췌한다. ("줄 알다"는 4-13 주제임.)
+
 ## Teaching Points
 
 ### Overview

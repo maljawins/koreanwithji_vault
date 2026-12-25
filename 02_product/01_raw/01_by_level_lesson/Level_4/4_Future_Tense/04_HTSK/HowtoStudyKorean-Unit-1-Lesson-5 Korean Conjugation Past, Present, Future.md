@@ -1,6 +1,9 @@
 ---
 Ref_No: "HTSK-4-4-1"
 ---
+Ji 메모: 4-4 관련 내용인 Future Tense 관련 내용만 발췌한다.
+
+
 Nouns:
 동생 = younger sibling
 남동생 = younger brother

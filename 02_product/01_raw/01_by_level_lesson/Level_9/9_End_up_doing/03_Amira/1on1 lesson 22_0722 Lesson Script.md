@@ -1,6 +1,9 @@
 ---
 Ref_No: "Amira-9-9-1"
 ---
+
+Ji 메모: "~게 되다" 관련 설명 발췌
+
 **Greeting, Intro &**
 
 Hi Amira! 안녕하세요.

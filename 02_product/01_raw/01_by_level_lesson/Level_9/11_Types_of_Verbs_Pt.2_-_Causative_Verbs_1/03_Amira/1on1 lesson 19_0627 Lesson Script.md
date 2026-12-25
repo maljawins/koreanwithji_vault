@@ -1,6 +1,9 @@
 ---
 Ref_No: "Amira-9-11-1"
 ---
+
+Ji 메모: Causative verb 부분만 발췌한다.
+
 **Greeting, Intro & Assignment Check**
 
 Hi Amira! 안녕하세요. How have you been this past week?

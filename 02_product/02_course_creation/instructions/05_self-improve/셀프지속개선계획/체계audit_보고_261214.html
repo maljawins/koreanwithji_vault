@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>체계 audit 보고 (2026-12-14)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  body{font-family:"Pretendard","Malgun Gothic",sans-serif;max-width:980px;margin:32px auto;padding:0 20px;color:#222;line-height:1.65;background:#fafafa}
+  h1{font-size:26px;margin-bottom:4px} h2{margin-top:40px;border-bottom:2px solid #e8833a;padding-bottom:6px}
+  .lead{background:#fff1e6;border-left:6px solid #e8833a;padding:16px 20px;border-radius:6px;font-size:17px}
+  .kpis{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+  .kpi{flex:1;min-width:150px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 14px}
+  .kpi b{display:block;font-size:26px;color:#c0561a} .kpi span{font-size:13px;color:#555}
+  .card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:12px 0}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .tag{display:inline-block;font-size:12px;font-weight:bold;padding:2px 8px;border-radius:10px;margin-right:6px;color:#fff}
+  .must{background:#c0392b} .should{background:#e8833a} .nice{background:#7f8c8d}
+  .card ul{margin:4px 0 0 0;padding-left:20px} .card li{margin:3px 0}
+  table{border-collapse:collapse;width:100%;background:#fff;margin:10px 0} th,td{border:1px solid #ddd;padding:7px 9px;text-align:left;font-size:14px;vertical-align:top} th{background:#f3f3f3}
+  code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:13px}
+  .mermaid{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px;margin:12px 0}
+  .end{background:#eef6ee;border-left:6px solid #3c8d3c;padding:14px 18px;border-radius:6px}
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>01_inbox/261212_brian_dwight_계획.md</code></td><td><code>02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/261212_brian_dwight_계획.md</code></td></tr><tr><td><code>02_product/셀프지속개선계획</code></td><td><code>02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획</code></td></tr></table></div>
+
+
+<h1>체계 audit 보고</h1>
+<p>2026-12-14 · ji-system-design으로 점검 · Round 8 Q1 Ji 지시 · <b>파일은 하나도 바꾸지 않았습니다</b></p>
+
+<div class="lead">
+<b>결론:</b> dwight 빈틈 1~3의 뿌리는 하나입니다. <b>"agent가 읽을 기준의 위치"가 네 곳에 복사돼 있고, 배운 것이 dwight에게 돌아가는 칸이 없습니다.</b><br>
+가장 싼 해법은 새 파일이 아니라 <b>표 한 칸 + 지시서 한 칸 + 기준 지도 한 곳</b>입니다.
+</div>
+
+<h2>이 체계가 하는 일</h2>
+<ul>
+  <li>레슨마다 dwight가 쓰고, Brian이 고치고, Ji가 판정하고, 배운 것이 기준으로 돌아가 다음 레슨이 나아지는 순환.</li>
+  <li>가정한 규모: 레슨 약 200개. 레슨마다 지시서, 보고, draft 판, 협업 보고가 늘어납니다.</li>
+  <li>본 범위: CLAUDE.md, master_index, 02_course_creation(instructions, 대사_퀄리티_261208, production), 셀프지속개선계획, 01_inbox, .claude(agents, agent-memory, 두 스킬). md 116개.</li>
+</ul>
+
+<div class="kpis">
+  <div class="kpi"><b>855</b><span>백틱으로 적은 파일 경로 (클릭 안 됨, 자동 검사 안 됨)</span></div>
+  <div class="kpi"><b>330</b><span>markdown 링크</span></div>
+  <div class="kpi"><b>0</b><span>링크 수: brian_guide, dwight_guide, Brian MEMORY, decisions, 지시서</span></div>
+  <div class="kpi"><b>4곳</b><span>"기준 몇 편과 어디" 목록이 복사된 곳</span></div>
+</div>
+
+<h2>빈틈 1~3을 잡는 가장 싼 방법 (사다리로 찾음)</h2>
+
+<table>
+<tr><th>빈틈</th><th>사다리에서 멈춘 칸</th><th>해법</th></tr>
+<tr><td>1. dwight 배움에 방아쇠 없음</td><td>2. 이미 있나? → 있음. dwight는 <b>지시서</b>를 매번 읽고, Brian은 <b>협업 보고</b>를 매번 씀</td><td>v4 재료 표에 칸 하나 <b>"놓친 쪽"</b>(dwight / Brian / 둘 다). 다음 지시서에 칸 하나 <b>"지난 레슨 피드백"</b>(놓친 쪽에 dwight가 든 행 ID). dwight는 시작할 때 그 칸을 읽고 MEMORY "배운 것"에 한 줄. 새 호출, 새 파일 없음</td></tr>
+<tr><td>2. dwight_guide §3에 새 기준 없음</td><td>2. 이미 있나? → 대사_guide_v3 §3에 이미 기준 경로 목록이 있음</td><td>대사_guide_v3 §3을 <b>하나뿐인 기준 지도</b>로: 기준 네 편 링크, 프로필, 실례집(§11-4 포함), v4 재료(시험 중 행만). dwight_guide §3-1, ji-script-writing 표, ji-system-design §4는 그 지도를 가리키는 한 줄로</td></tr>
+<tr><td>3. dwight 지표가 dwight에게 안 감</td><td>4. 한 줄로 되나? → 됨</td><td>같은 "지난 레슨 피드백" 칸에 두 수: dwight 문장 생존율, Brian 수정 수(지난 레슨과 나란히)</td></tr>
+</table>
+
+<div class="mermaid">
+flowchart LR
+  subgraph NOW["지금"]
+    direction TB
+    a1["대사_guide_v3 §3<br/>기준 세 편"]:::bad
+    a2["dwight_guide §3-1<br/>기준 세 편"]:::bad
+    a3["ji-script-writing 표<br/>네 편 + 프로필"]
+    a4["ji-system-design §4<br/>네 편"]
+    a5["dwight MEMORY 배운 것<br/>(방아쇠 없음, 빔)"]:::bad
+  end
+  subgraph AFTER["고친 뒤"]
+    direction TB
+    b1["대사_guide_v3 §3<br/>= 하나뿐인 기준 지도"]:::good
+    b2["dwight_guide / 스킬 둘<br/>→ 지도 가리키는 한 줄"]
+    b3["v4 재료 '놓친 쪽' 칸"]:::good
+    b4["지시서 '지난 레슨 피드백' 칸"]:::good
+    b5["dwight 배운 것<br/>(시작할 때 한 줄)"]
+    b3 --> b4 --> b5
+  end
+  NOW -. "복사 4곳 → 1곳" .-> AFTER
+  classDef bad fill:#fdecea,stroke:#c0392b
+  classDef good fill:#fff1e6,stroke:#e8833a,stroke-width:2px
+</div>
+
+<h2>찾은 것</h2>
+
+<div class="card"><h3><span class="tag must">꼭</span>1. Brian 갱신안 G2·G3이 Ji 결정과 반대다 (<code>brian/reports/261213_Hangul-1_협업보고_1.md</code> §9)</h3><ul>
+<li>무엇: G2 머리 "dwight는 읽지 않는다", G3 "실례집 §11-4는 읽지 않는다".</li>
+<li>문제: 리셋 뒤 Round 4 Q2에서 Ji가 "dwight도 읽게 한다"로 바꿨다.</li>
+<li>고칠 안: 묶음 9번에서 G2·G3의 그 구절을 빼고 넣는다.</li>
+<li>안 고치면: 묶음 실행 때 dwight가 최고 예를 못 읽게 되고, dwight 퀄리티를 같이 올리려던 Ji 결정이 사라진다.</li></ul></div>
+
+<div class="card"><h3><span class="tag must">꼭</span>2. 프로필이 Brian 폴더 안에 있어 dwight가 못 읽는다</h3><ul>
+<li>무엇: 프로필 v0는 <code>02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/reports/261213_Ji_목소리_프로필_v0.md</code>. ji-script-writing은 아직 없는 <code>instructions/Ji_목소리_프로필.md</code>를 가리킨다.</li>
+<li>문제: dwight_guide §6이 Brian 메모리 폴더를 열지 못하게 막는다.</li>
+<li>고칠 안: 묶음 3번(Brian 새 판)을 처음부터 <code>instructions/Ji_목소리_프로필.md</code>에 쓴다(G1과 같은 자리).</li>
+<li>안 고치면: dwight는 FOCUS RULE(쓰기 직전 프로필 다시 읽기)을 지킬 수 없다.</li></ul></div>
+
+<div class="card"><h3><span class="tag must">꼭</span>3. 기준 목록이 네 곳에 복사돼 이미 어긋났다 (빈틈 2)</h3><ul>
+<li>무엇: 대사_guide_v3 §2-3·§3, dwight_guide §3-1·§3-2·§4, ji-script-writing 표, ji-system-design §4.</li>
+<li>문제: 앞 둘은 "세 편", 뒤 둘은 "네 편". 같은 사실을 여러 곳에 적어(CLAUDE.md §5 위반) 기준이 바뀔 때마다 몇 곳이 남는다.</li>
+<li>고칠 안: 위 "빈틈 2" 해법. 대사_guide_v3 §3 한 곳이 링크로 다 갖고, 나머지는 가리킨다.</li>
+<li>안 고치면: Hangul-2 dwight가 "세 편"만 읽고 Hangul-1 FINAL을 빼고 쓴다.</li></ul></div>
+
+<div class="card"><h3><span class="tag must">꼭</span>4. dwight 배움 칸이 죽은 규칙이고 지표가 dwight에게 안 간다 (빈틈 1, 3)</h3><ul>
+<li>무엇: dwight_guide §4 "배운 것은 Brian 수정본과 Ji 판정 뒤에 쌓는다". dwight MEMORY "배운 것"은 Hangul-1 뒤에도 비어 있다.</li>
+<li>문제: 그 뒤에 dwight를 부르는 자리가 없고, dwight는 Brian 폴더를 못 연다.</li>
+<li>고칠 안: 위 "빈틈 1·3" 해법. Round 7 Q2 양식에 칸 하나("놓친 쪽")를 더하므로 Ji 응이 필요하다. dwight.md(Ji 파일)는 고치지 않는다.</li>
+<li>안 고치면: 기준은 좋아져도 dwight의 버릇(최고 예 베끼기, 프로필 안 다시 읽기)은 레슨마다 그대로다.</li></ul></div>
+
+<div class="card"><h3><span class="tag should">해야</span>5. agent 입구 파일에 링크가 하나도 없다</h3><ul>
+<li>무엇: brian_guide 31개, dwight_guide 19개, Brian MEMORY 78개 경로가 전부 백틱. 전체로 백틱 855 / 링크 330.</li>
+<li>문제: Ji가 클릭해 열 수 없고, 깨진 경로를 스크립트로 잡을 수 없다. 실제로 깨진 링크 몇 개가 있다(outline_guide, outline_guide_v2, 대사_guide_v2가 옛 이름 <code>self_check_system.md</code>, <code>revision_guide.md</code>를 가리킴).</li>
+<li>고칠 안: CLAUDE.md 링크 규칙(아래) + 입구 파일만 스크립트로 링크로 바꿈(CLAUDE.md, 두 agent 정의, brian_guide, dwight_guide, 두 MEMORY, 두 스킬, instructions 가이드). 지난 보고, raw, log는 건드리지 않는다. 링크 검사 스크립트를 <code>.claude/scripts/</code>에 둔다.</li>
+<li>안 고치면: 파일을 옮길 때마다(꼭 2, 해야 7) 깨진 경로가 조용히 쌓인다.</li></ul></div>
+
+<div class="card"><h3><span class="tag should">해야</span>6. Brian 전용 index가 두 곳에 나뉘어 있다</h3><ul>
+<li>무엇: 읽는 길은 brian_guide(§2 표, 폴더 지도), 지금 상태는 MEMORY.md인데 MEMORY에도 경로 78개가 있다.</li>
+<li>문제: Brian 폴더는 raw 18, reports 11, grilling 15개로 크고, 어느 쪽이 지도인지 겹친다.</li>
+<li>고칠 안: brian_guide 폴더 지도를 링크 index 한 장으로(폴더별 무엇·언제 여나). MEMORY는 지금 상태와 그 index를 가리키는 줄만.</li>
+<li>안 고치면: Brian이 호출마다 두 파일을 다 읽고, 새 파일이 한쪽에만 들어간다.</li></ul></div>
+
+<div class="card"><h3><span class="tag should">해야</span>7. 늘 읽는 문서가 01_inbox에 있다</h3><ul>
+<li>무엇: <code>01_inbox/261212_brian_dwight_계획.md</code>를 brian_guide, decisions, dwight_guide, revision_guide_v1 등 10곳이 가리킨다. walkthru 3쌍도 inbox에 있다.</li>
+<li>문제: inbox는 지나가는 자리(01_inbox index). 늘 읽는 계획서가 거기 있으면 정리 때 사라지거나 옮겨져 10곳이 깨진다.</li>
+<li>고칠 안: 계획서와 walkthru를 <code>02_product/셀프지속개선계획/</code>로 옮기고 링크를 고친다. <code>대사_퀄리티_261208/17_셀프지속개선_계획_v1.html</code>도 같이 옮긴다(가리키는 곳 1곳).</li>
+<li>안 고치면: 같은 체계 문서가 inbox, 대사_퀄리티, 셀프지속개선계획 세 곳에 흩어진다.</li></ul></div>
+
+<div class="card"><h3><span class="tag should">해야</span>8. 닫힌 판 가이드가 instructions에 섞여 있다</h3><ul>
+<li>무엇: <code>outline_guide.md</code>(머리: 대체됨), <code>outline_guide_v2.md</code>, <code>대사_guide_v2.md</code>(production_guide_v3 27행: 닫힘).</li>
+<li>문제: agent가 instructions를 훑다 옛 판을 열 수 있고, 깨진 링크도 이 셋에서 나온다.</li>
+<li>고칠 안: <code>_archive/</code>로 옮기고 production_guide_v3 27행 링크를 고친다.</li>
+<li>안 고치면: 기준 폴더에 "쓰지 않는 기준"이 계속 쌓인다(레슨 200개면 판도 늘어남).</li></ul></div>
+
+<div class="card"><h3><span class="tag should">해야</span>9. 지도에 새 자리가 없다</h3><ul>
+<li>무엇: 코스 제작 지도(<code>02_course_creation.md</code>)와 <code>02_product.md</code>에 셀프지속개선계획 폴더, 프로필, v4 재료가 없다. master_index 최종 갱신 2026-11-12.</li>
+<li>고칠 안: 코스 제작 지도에 두 행(셀프지속개선계획, "agent가 읽는 기준 → 대사_guide_v3 §3").</li>
+<li>안 고치면: 새 세션이 체계 문서를 못 찾고 handoff에 기댄다.</li></ul></div>
+
+<div class="card"><h3><span class="tag nice">좋음</span>10. 실례집은 옮기지 않는다</h3><ul>
+<li>날짜 붙은 세션 폴더(<code>대사_퀄리티_261208/</code>)에 매 레슨 읽는 기준(15_실례집)이 있어 어색하지만, 17곳이 가리킨다. 기준 지도(꼭 3)가 링크로 바로 가리키면 옮길 값이 없다(사다리 4).</li></ul></div>
+
+<div class="card"><h3><span class="tag nice">좋음</span>11. .claude 폴더는 Obsidian에 안 보인다</h3><ul>
+<li>Obsidian은 점(.)으로 시작하는 폴더를 보여 주지 않는다(일반 동작, 이 vault 설정은 확인 안 함). Brian·dwight 파일 링크는 VS Code에서는 열리고 Obsidian에서는 안 열린다. 지금 Ji가 VS Code로 보니 그대로 둔다.</li></ul></div>
+
+<h2>CLAUDE.md 링크 규칙 안 (Ji 지시 1)</h2>
+<div class="card">
+<p>§5 "같은 사실은 한 곳에만" 바로 아래 한 줄 (지금 196줄 → 197줄):</p>
+<p><b>- 파일을 가리킬 때는 항상 링크로 쓴다.</b> 문서 안에서는 그 문서에서 본 상대 경로로 <code>[이름](경로)</code>, Ji와의 대화에서는 vault 맨 위에서 본 경로로 쓴다. 경로에 공백이 있으면 <code>[이름](&lt;경로&gt;)</code>로 감싼다. 절은 링크 뒤에 §로 붙인다. 대사 본문은 예외다.</p>
+</div>
+
+<div class="end">
+<p><b>판정:</b> 꼭 1~4부터. 넷 다 묶음 실행 전에 정해야 묶음이 dwight 셀프 개선까지 포함한다.</p>
+<p><b>줄일 수 있는 것:</b> 기준 위치 목록 4곳 → 1곳. instructions의 닫힌 판 3개. Brian index 2곳 → 1곳.</p>
+<p><b>확인 못 한 것:</b> 01_raw, _archive, 00_daily_worklog, 03_tech 이하 링크. HTML 파일 안 링크. Obsidian의 숨김 폴더 설정. "깨진 링크" 19개 중 일부는 괄호 글을 링크로 잘못 센 것이라 실제로 깨진 것은 옛 판 가이드와 Brian 초안 보고의 약 10개.</p>
+</div>
+
+<script>mermaid.initialize({startOnLoad:true,theme:"default"});</script>
+</body>
+</html>

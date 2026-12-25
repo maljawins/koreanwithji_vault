@@ -1,6 +1,8 @@
 ---
 Ref_No: "HTSK-2-10-1"
 ---
+(Ji메모: 본 자료에서는 2-10 레슨 제작에 필요한 "만" 관련 부분만 발췌한다.)
+
 Lesson 12: Korean Particles 들, 만, 에서, 부터, 까지, (으)로
 
  Introduction

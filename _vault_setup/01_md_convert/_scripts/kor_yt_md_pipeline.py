@@ -102,10 +102,10 @@ def _detect_base_dir() -> Path:
 
 BASE_DIR        = _detect_base_dir()
 SCRIPT_DIR      = Path(__file__).resolve().parent
-RAW_LESSON_BASE = BASE_DIR / "01_Raw" / "01_by_level_lesson"
-XLSX_PATH       = BASE_DIR / "01_Raw" / "00_Curriculum_and_index" / "02_yt_md_convert.xlsx"
+RAW_LESSON_BASE = BASE_DIR / "02_product" / "01_raw" / "01_by_level_lesson"
+XLSX_PATH       = BASE_DIR / "_vault_setup" / "01_md_convert" / "korean_yt_md_convert.xlsx"
 EXEMPLARY_MD    = (
-    RAW_LESSON_BASE / "Level_1" / "4_Yes_No" / "02_yt_md"
+    RAW_LESSON_BASE / "Level_1" / "3_Yes_No" / "02_yt_md"
     / "Your Korean Saem_A Full Korean Conversation Just With 네!.md"
 )
 GEN_DIR        = SCRIPT_DIR / "claude_gen"        # 로그·실패기록·manifest (숨김 폴더 아님)

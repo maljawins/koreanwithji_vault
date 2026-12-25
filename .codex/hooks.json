@@ -1,16 +1,19 @@
 {
-  "description": "Keep this vault's turn log complete and require an explicit daily-close workflow.",
   "hooks": {
     "UserPromptSubmit": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/hooks/vault_logging.py\"",
-            "commandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"& py -3 (Join-Path (git rev-parse --show-toplevel) '.codex\\hooks\\vault_logging.py')\"",
-            "timeout": 5,
-            "statusMessage": "Preparing the vault work record",
-            "additionalContextLimit": 800
+            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/vault_logging.py\" --codex",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/vault_logging.py') --codex\"",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/essence_check.py\"",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/essence_check.py')\"",
+            "timeout": 5
           }
         ]
       }
@@ -20,10 +23,28 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/hooks/vault_logging.py\"",
-            "commandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"& py -3 (Join-Path (git rev-parse --show-toplevel) '.codex\\hooks\\vault_logging.py')\"",
-            "timeout": 10,
-            "statusMessage": "Checking the vault work record"
+            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/vault_logging.py\" --codex",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/vault_logging.py') --codex\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python3 -B -I \"$(git rev-parse --show-toplevel)/.claude/scripts/lesson-link-fix.py\" detect",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B -I (Join-Path (git rev-parse --show-toplevel) '.claude/scripts/lesson-link-fix.py') detect\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "^(brian|dwight)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/essence_check.py\" SubagentStart",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/essence_check.py') SubagentStart\"",
+            "timeout": 5
           }
         ]
       }

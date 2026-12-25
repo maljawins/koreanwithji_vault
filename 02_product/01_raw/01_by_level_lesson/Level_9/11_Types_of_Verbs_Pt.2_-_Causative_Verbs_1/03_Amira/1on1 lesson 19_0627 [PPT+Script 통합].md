@@ -14,6 +14,8 @@ Ref_No: "Amira-9-11-2"
 
 ---
 
+Ji 메모: Causative verb 부분만 발췌한다.
+
 ## Lesson Overview
 This lesson marks a significant transition for Amira, moving from beginner-level Korean into intermediate concepts. The primary focus is a deep dive into the various types of Korean verbs, specifically focusing on the distinctions between transitive and intransitive verbs, the formation and usage of the passive voice, and an introduction to causative verbs. Ji emphasizes that understanding whether a verb can take an object is the foundational concept for mastering these advanced structures.
 

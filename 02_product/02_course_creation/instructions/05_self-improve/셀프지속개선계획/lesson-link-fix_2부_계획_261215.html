@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>lesson-link-fix 2부 계획 (ji-system-design, 2026-12-15)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  body{font-family:"Pretendard","Malgun Gothic",sans-serif;max-width:1000px;margin:32px auto;padding:0 20px;color:#222;line-height:1.65;background:#fafafa}
+  h1{font-size:25px;margin-bottom:4px} h2{margin-top:42px;border-bottom:2px solid #e8833a;padding-bottom:6px} h3{margin:20px 0 6px}
+  .lead{background:#fff1e6;border-left:6px solid #e8833a;padding:16px 20px;border-radius:6px;font-size:16.5px}
+  .card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:12px 0}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
+  .step{background:#fff;border:1px solid #ddd;border-top:5px solid #2c6fbb;border-radius:8px;padding:10px 12px;font-size:13.5px}
+  .step b{display:block;font-size:15px;margin-bottom:4px}
+  .step.new{border-top-color:#e8833a}
+  .tag{display:inline-block;font-size:12px;font-weight:bold;padding:2px 8px;border-radius:10px;margin-right:6px;color:#fff}
+  .must{background:#c0392b} .should{background:#e8833a} .nice{background:#7f8c8d} .done{background:#3c8d3c} .wait{background:#2c6fbb}
+  table{border-collapse:collapse;width:100%;background:#fff;margin:10px 0} th,td{border:1px solid #ddd;padding:7px 9px;text-align:left;font-size:13.5px;vertical-align:top} th{background:#f3f3f3}
+  code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:12.5px}
+  pre{background:#272822;color:#f8f8f2;padding:12px 14px;border-radius:6px;font-size:12.5px;overflow-x:auto;line-height:1.5}
+  .mermaid{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px;margin:12px 0}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .end{background:#eef6ee;border-left:6px solid #3c8d3c;padding:14px 18px;border-radius:6px}
+  .q{background:#fff;border:2px solid #2c6fbb;border-radius:8px;padding:14px 18px;margin:14px 0}
+  .small{font-size:13px;color:#555}
+  .mock{background:#fff;border:2px dashed #999;border-radius:8px;padding:14px 18px;font-size:14px}
+  ol li,ul li{margin:3px 0}
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>brian/revisions/Hangul-1</code></td><td><code>02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/self-check</code></td></tr></table></div>
+
+<h1>lesson-link-fix 2부 계획</h1>
+<p class="small">2026-12-15 · 메인 세션 · ji-system-design(§1 지도 → §2 사다리 → §3 deep module → §7 보고) · 1부(omni 테스트 맥락 기록, archive 링크)는 끝남</p>
+
+<div class="lead">
+<b>결론:</b> 지금 lesson-link-fix는 <b>깨진 곳과 사실만 나열</b>합니다. 그래서 Ji가 맥락을 직접 찾아야 합니다.<br>
+2부에서는 agent가 <b>왜 바뀌었는지 배우고, 요약과 1차 판단까지 해서</b> Ji에게 확인받게 바꿉니다.<br>
+바꾸는 파일은 <b>2개</b>입니다: SKILL.md 순서, 스크립트 맥락 찾기. 정할 것은 맨 아래 <b>질문 3개</b>입니다.
+</div>
+
+<h2>1. 이 체계가 하는 일</h2>
+<ul>
+<li><b>목적</b>: agent(메인, Brian, dwight)가 링크를 따라 <b>맞는 판</b>을 열게 합니다. 링크가 깨지면 옛 판이나 없는 파일을 찾아 헤맵니다.</li>
+<li><b>가정한 규모</b>: 레슨 약 200개, 레슨마다 링크가 걸린 파일 약 10개(지시서, 두 판, 두 보고, 예측목록, ji_edit, 완성본, FINAL, 인덱스). _archive 폴더는 지금 19개입니다.</li>
+<li><b>원칙</b>: 스크립트는 사실만 찾고(빠르고 토큰 0), 판단은 agent가 합니다. 고치는 것은 Ji의 "응" 뒤입니다(Ji 결정 2026-12-15: 조사만, 고치지 않음).</li>
+</ul>
+
+<h2>2. 전과 후</h2>
+<div class="two">
+<div class="mermaid">
+flowchart TD
+  A[Ji: 링크 조사] --> B[스크립트: 깨진 곳 + 사실]
+  B --> C[agent: 표를 그대로 옮김]
+  C --> D[Ji: 왜 깨졌는지<br>직접 찾음]
+  D --> E[Ji: 정함]
+  style D fill:#f8d7d3,stroke:#c0392b
+</div>
+<div class="mermaid">
+flowchart TD
+  A[Ji: 링크 조사] --> B[스크립트: 깨진 곳 + 사실<br>+ log 행 번호]
+  B --> C[agent: 배우기<br>왜 바뀌었나, 그때부터 지금]
+  C --> D[agent: 요약 + 1차 판단]
+  D --> E[Ji: 응 / 다르게]
+  E --> F[agent: 고른 것만 고침]
+  style C fill:#fff1e6,stroke:#e8833a
+  style D fill:#fff1e6,stroke:#e8833a
+</div>
+</div>
+<p class="small">왼쪽: 지금. 오른쪽: 2부 뒤. 주황색 두 칸이 새로 생깁니다.</p>
+
+<h2>3. 다섯 단계</h2>
+<div class="steps">
+<div class="step"><b>1 조사</b>스크립트 실행. 2초, 파일 안 바꿈.</div>
+<div class="step new"><b>2 배우기</b>짚어 준 log·worklog 항목만 읽음. archive면 그 폴더 인덱스 먼저.</div>
+<div class="step new"><b>3 요약 + 1차 판단</b>묶음마다 이유 한두 줄 + 판단 하나.</div>
+<div class="step"><b>4 Ji 확인</b>i-have-adhd + get-to-the-point. "응"이면 추천대로.</div>
+<div class="step"><b>5 고치기</b>Ji가 고른 것만, 스킬 밖에서. 다시 1로 확인.</div>
+</div>
+<div class="card">
+<b>토큰 규칙</b>: 2단계에서 읽는 것은 스크립트가 짚은 항목과 링크가 걸린 줄의 앞뒤뿐입니다. conversation_log, worklog, 파일을 통째로 읽지 않습니다.
+</div>
+
+<h2>4. 1차 판단: 질문 하나로 가른다</h2>
+<div class="card">
+<b>판별 질문: "이 링크를 따라 이 파일을 열 agent가 지금도 있는가?"</b>
+</div>
+<table>
+<tr><th>답</th><th>1차 판단</th><th>지금 vault 예</th></tr>
+<tr><td>있다, 파일도 찾았다</td><td><span class="tag should">새 경로로 바꿈</span></td><td>dwight MEMORY 32행 <code>자리셈.md</code>: dwight가 매번 읽는 메모리. 파일은 <code>brian/revisions/Hangul-1/</code>에 있고 상대 경로만 틀림</td></tr>
+<tr><td>없다(그때 기록이다)</td><td><span class="tag nice">당시 맥락으로 둠</span></td><td>Brian 초안 보고(261213) 안의 가이드 링크: 초안을 쓴 날의 기록. 지금은 아무도 따라가지 않음</td></tr>
+<tr><td>있는데 가리킬 파일이 없다</td><td><span class="tag must">링크 지움 또는 Ji 결정</span></td><td>technical-video-script가 가리키는 references 4개: 설치할 때 안 들어옴</td></tr>
+<tr><td>근거가 둘로 갈림</td><td><span class="tag wait">Ji 결정</span></td><td>판단하지 않고 두 근거를 나란히 올림</td></tr>
+</table>
+<p class="small">판단 칸 셋 가운데 하나만 고릅니다. 같은 이유로 깨진 묶음은 하나로 합칩니다(예: 같은 날 _archive로 옮긴 파일들).</p>
+
+<h2>5. Ji가 받게 될 보고 (모양 예시)</h2>
+<div class="mock">
+<b>결론: 깨진 링크 21개, 이유 5가지. 꼭 고칠 것 2개.</b>
+<ol>
+<li><span class="tag must">꼭</span><b>dwight가 매번 읽는 메모리에 깨진 링크</b> (<code>dwight/MEMORY.md:32</code>)
+ <ul>
+ <li>왜: 2026-12-14 빌드 4에서 자리셈 표를 Brian 폴더에 만들었고, dwight MEMORY에는 경로를 Brian 폴더 기준으로 적었다.</li>
+ <li>그때부터 지금: 파일은 그대로 있다. 경로 기준만 틀렸다.</li>
+ <li>1차 판단: 새 경로로 바꿈 <code>../brian/revisions/Hangul-1/261214_Hangul-1_자리셈.md</code></li>
+ <li>안 고치면: dwight가 자기 출발점 수(30.3%)의 근거를 못 연다.</li>
+ </ul></li>
+<li><span class="tag nice">하면 좋음</span><b>Brian 초안 보고 3개의 가이드 링크</b>: 당시 기록이라 둠(추천).</li>
+</ol>
+<b>Ji가 정할 것</b>: 1. 1번을 바꿀까? 의도: dwight 근거 열기. 추천: 응.
+</div>
+<p class="small">위 보고의 "왜"는 예시입니다. 실제 보고는 2단계에서 기록을 읽고 씁니다.</p>
+
+<h2>6. 계획을 짜며 찾은 것 (지도 먼저 §1)</h2>
+
+<h3><span class="tag must">꼭</span></h3>
+<ol>
+<li><b>맥락 찾기가 오늘 기록만 본다</b> (<code>lesson-link-fix.py</code> log 줄)
+ <ul>
+ <li>무엇: 스크립트는 conversation_log만 검색합니다.</li>
+ <li>문제: conversation_log는 하루 마감 때 worklog로 옮겨져서 최근 항목만 남습니다. 지금 묶음 12개 가운데 9개가 <code>log: 없음</code>입니다.</li>
+ <li>고칠 안: <code>00_daily_worklog/</code>도 검색합니다. 읽기만 하고, 항목 제목과 파일:행만 냅니다.</li>
+ <li>안 고치면: 2단계 배우기가 근거 없이 추측합니다.</li>
+ </ul></li>
+<li><b>"옮겨짐"과 "경로를 잘못 씀"을 가르지 못한다</b> (출력 <code>지금:</code> 줄)
+ <ul>
+ <li>무엇: 같은 이름이 다른 곳에 있으면 모두 "지금: 그 자리"로만 보입니다.</li>
+ <li>문제: 자리셈처럼 처음부터 경로를 잘못 쓴 경우와 omni처럼 나중에 옮긴 경우는 고치는 법이 다릅니다. 지금 묶음 대부분이 앞의 경우입니다(<code>git: 커밋 기록 없음</code>).</li>
+ <li>고칠 안: 옛 경로에 git 기록이 한 번도 없으면 <code>추정: 경로를 잘못 씀</code>, 기록이 있으면 <code>추정: 옮겨짐</code>을 붙입니다.</li>
+ <li>안 고치면: agent가 "누가 옮겼나"를 찾느라 기록을 헛되이 읽습니다.</li>
+ </ul></li>
+</ol>
+
+<h3><span class="tag should">해야</span></h3>
+<ol start="3">
+<li><b>_archive 인덱스가 19개 폴더 가운데 1개만 적고 있다</b> (<code>_archive/_archive.md</code>, 최종 갱신 2026-12-05)
+ <ul>
+ <li>무엇: 2단계는 "대상이 _archive에 있으면 그 폴더의 설명을 먼저 읽는다"입니다.</li>
+ <li>문제: 폴더 인덱스가 있는 archive 폴더는 <code>261215_omni_draft</code> 하나뿐이고, <code>_archive.md</code>에는 <code>261205_lessons정리</code>만 있습니다. 1부에서 만든 omni 폴더도 거기 없습니다.</li>
+ <li>고칠 안: 이번에는 <code>_archive.md</code>에 omni 폴더 한 줄만 더합니다(1부가 만든 차이). 나머지 17개는 다음 링크 조사 보고에서 따로 올립니다.</li>
+ <li>안 고치면: archive로 옮긴 이유를 기록에서만 찾게 되고, 오래된 폴더는 이유를 잃습니다.</li>
+ </ul></li>
+<li><b>log 검색이 이름 조각에 너무 많이 걸린다</b> (예: 묶음 8 <code>Ji_목소리_프로필</code>)
+ <ul>
+ <li>무엇: 확장자를 뺀 파일 이름으로 찾습니다.</li>
+ <li>문제: 자주 나오는 이름은 상관없는 항목까지 걸립니다.</li>
+ <li>고칠 안: 링크에 적힌 그대로(예: <code>reports/Ji_목소리_프로필.md</code>) 먼저 찾고, 없을 때만 이름으로 찾습니다.</li>
+ <li>안 고치면: 2단계에서 엉뚱한 항목을 읽어 토큰을 씁니다.</li>
+ </ul></li>
+</ol>
+
+<h3><span class="tag nice">하면 좋음</span></h3>
+<ol start="5">
+<li><b>보고 모양을 SKILL.md에 다시 쓰지 않는다</b>: §7의 네 칸(무엇/문제/고칠 안/안 고치면)은 ji-system-design §7을 가리키기만 합니다(CLAUDE.md §5 같은 사실 한 곳).</li>
+</ol>
+
+<h2>7. 바꾸는 것</h2>
+<table>
+<tr><th>파일</th><th>바꾸는 것</th><th>크기</th></tr>
+<tr><td><code>.claude/skills/lesson-link-fix/SKILL.md</code></td><td>순서를 다섯 단계로 다시 씀. 2단계는 ji-system-design §1, 3단계는 §7을 가리킴. 판별 질문 하나. 토큰 규칙.</td><td>40줄 → 50줄 안팎</td></tr>
+<tr><td><code>.claude/scripts/lesson-link-fix.py</code></td><td>찾은 것 1·2·4. log 줄에 행 번호, worklog 검색, 추정 한 칸, archive 폴더 인덱스 줄. 출력을 utf-8로 고정(<code>python -I</code>는 인코딩 환경변수를 무시해서, 파일로 받으면 한글이 cp949로 저장됨).</td><td>83줄 → 100줄 안팎</td></tr>
+<tr><td><code>_archive/_archive.md</code></td><td>omni 폴더 한 줄(찾은 것 3, 질문 2에서 "응"일 때만)</td><td>1줄</td></tr>
+</table>
+<h3>스크립트 출력, 전과 후</h3>
+<div class="two">
+<pre>[묶음 9] .../dwight/brian/revisions/
+         Hangul-1/261214_Hangul-1_자리셈.md
+  지금: .claude/agent-memory/brian/
+        revisions/Hangul-1/261214_Hangul-1_자리셈.md
+  git: 커밋 기록 없음
+  log: 없음
+  깨진 곳(1): dwight/MEMORY.md:32</pre>
+<pre>[묶음 9] .../dwight/brian/revisions/
+         Hangul-1/261214_Hangul-1_자리셈.md
+  지금: .claude/agent-memory/brian/
+        revisions/Hangul-1/261214_Hangul-1_자리셈.md
+  추정: 경로를 잘못 씀 (옛 경로 git 기록 0)
+  git: 커밋 기록 없음
+  log: 없음
+  worklog: 261214_log.md:L88 빌드 4 자리셈
+  깨진 곳(1): dwight/MEMORY.md:32</pre>
+</div>
+<p class="small">오른쪽 worklog 줄은 모양 예시입니다. 행 번호는 실행 결과로 채웁니다.</p>
+
+<h2>8. 확인</h2>
+<ol>
+<li>스크립트 실행 전후 <code>git status</code>가 같음(읽기 전용).</li>
+<li>지금 vault로 다섯 단계를 한 번 돌려 실제 보고를 Ji에게 올림. <code>log: 없음</code> 묶음이 몇 개 줄었는지 숫자로 보임(지금 9/12).</li>
+<li>추정 칸: 자리셈은 "경로를 잘못 씀", omni 같은 옮김은 "옮겨짐"으로 나오는지.</li>
+<li><code>link_check.py</code>로 SKILL.md 링크 확인.</li>
+</ol>
+
+<h2>9. Ji가 정할 것</h2>
+<div class="q">
+<b>1. 이 계획대로 SKILL.md와 스크립트를 바꿀까요?</b><br>
+의도: 2부는 이 두 파일만 바꿉니다. 찾은 것 1·2·4(worklog 검색, 추정 칸, 링크 그대로 먼저)를 스크립트에 넣습니다.<br>
+추천: <b>응</b>.
+</div>
+<div class="q">
+<b>2. _archive.md에 omni 폴더 한 줄을 지금 더할까요?</b><br>
+의도: 1부에서 만든 폴더가 archive 지도에 없습니다(찾은 것 3). 나머지 17개 폴더는 이번 범위가 아닙니다.<br>
+추천: <b>응, 한 줄만</b>. 나머지는 2부를 처음 돌린 보고에서 따로 올립니다.
+</div>
+<div class="q">
+<b>3. 1차 판단을 판별 질문 하나("이 링크를 따라 열 agent가 지금도 있는가?")로 가를까요?</b><br>
+의도: 갈래마다 규칙을 늘리지 않고 질문 하나로 가릅니다(CLAUDE.md §6-1). 갈리면 판단하지 않고 Ji에게 올립니다.<br>
+추천: <b>응</b>.
+</div>
+
+<div class="end">
+<b>판정:</b> 계획대로 가도 됩니다. 꼭 1(worklog 검색)부터 하세요. 이것이 없으면 "배우기"가 근거 없이 추측합니다.<br>
+<b>줄일 수 있는 것:</b> 0. 새 파일을 만들지 않고 있는 두 파일만 바꿉니다.<br>
+<b>확인 못 한 것:</b> worklog가 링크 이름을 얼마나 담고 있는지는 아직 세지 않았습니다(2부 확인 2에서 숫자로 보임). technical-video-script references 4개가 원래 패키지에 있었는지는 확인하지 않았습니다.
+</div>
+
+<script>mermaid.initialize({startOnLoad:true, theme:"default"});</script>
+</body>
+</html>

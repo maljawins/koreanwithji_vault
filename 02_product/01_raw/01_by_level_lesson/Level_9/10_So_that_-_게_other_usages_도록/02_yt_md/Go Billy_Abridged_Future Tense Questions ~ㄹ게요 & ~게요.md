@@ -12,6 +12,8 @@ Ref_No: "YT-9-10-1"
 
 ---
 
+Ji 메모: "~(을)ㄹ게요"가 아닌 "~게" ending에 대한 내용 발췌. (e.g."공부는 언제 하게?")
+
 ## Teaching Points
 
 ### Overview

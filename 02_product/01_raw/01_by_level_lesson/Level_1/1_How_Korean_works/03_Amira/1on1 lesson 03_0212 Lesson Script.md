@@ -13,91 +13,15 @@ Looking at the lesson notes you sent me, it seems like you're getting really fam
 
 1. **Compound 받침**
    This is the final part of learning Hangul. After this, you'll be done with Hangul!
+
+(Ji 메모: 이 레슨에서 compound 받침 부분 삭제 조치함.)
+
 2. **Strategy to Build Your Language Core**
    Now that we've covered Hangul, I'll show you how we’re going to go about building your Korean language core and why this method works.
 3. **How Korean Works as a Language**
    When learning a new language, the first thing people usually learn is basic phrases like "hello," "bye," and "thank you." But before that, we need to understand how Korean functions as a language. Having a clear picture of this will make everything easier.
 
 As you know, our main goal is to build your **language core**—the ability to form sentences in Korean. And to form sentences, you need to know grammar. But before diving into specific grammar rules, you first need to understand where, and how grammar applies in Korean.
-
-**Compound 받침 인트로**
-
-There are **11 compound 받침**, but don't worry—they're easier than they look.
-
-ㄳ ㄵ ㄶ ㄺ ㄽ ㄾ ㅀ ㅄ ㄻ ㄼ ㄿ
-
-First, you can ignore **ㄽ** because it’s only used in old Korean. I can't even think of any that has this 받침, so you can forget about it. That leaves us with **10 compound 받침**:
-
-ㄳ ㄵ ㄶ ㄼ ㄾ ㅀ ㅄ ㄺ ㄻ ㄿ
-
-I’ll make something clear. These only appear in **받침** positions, meaning you’ll never see them at the beginning of a syllable.
-
-**Dominant letter of compound 받침**
-
-Every compound 받침 has one **dominant letter**.
-
-Except for **ㄺ, ㄻ, and ㄿ**, the **first letter** is the dominant one. And when there’s only one syllable, you only pronounce the dominant letter.
-
-Here are some examples:
-
-ㄳ - ‘넋’의 발음은 ‘넉’이다.
-ㄵ - ‘앉’의 발음은 ‘안’이다.
-ㄶ - ‘않’의 발음도 ‘안’이다.
-ㄼ - ‘넓’의 발음은 ‘널’이다.
-ㄾ - ‘핥’의 발음은 ‘할’이다.
-ㅀ - ‘잃’의 발음은 ‘일’이다.
-ㅄ - ‘값’의 발음은 ‘갑’이다.
-
-For **ㄺ, ㄻ, and ㄿ**, the **second letter** is dominant:
-
-ㄺ - ‘읽’의 발음은 ‘익’이다.
-ㄻ – ‘삶’의 발음은 ‘삼’이다.
-ㄿ – ‘읊’의 발음은 ‘읍’이다. 기억하는가? ㅍ 받침은 ㅂ 받침 소리가 난다는 것을?
-
-**Consonant assimilation of compound 받침**
-
-When these 받침 are followed by other consonants, the same consonant assimilation rules apply.
-
-The only difference is that, no matter which letter is dominant, **all compound 받침 act as either amplifiers or aspirators**
-
-1. **When followed by ‘ㅇ’ silent letter**
-
-Let’s first look at the easiest rule. If the next syllable starts with ‘ㅇ’, the second letter in the compound 받침 moves to the next syllable.
-
-넋이 > 넉시
-앉아 > 안자
-않아 > 아나 – Remember? ㅎ goes silent when followed by ‘ㅇ’ So, this is 아나
-넓어 > 널버
-핥아 > 할타
-잃어 > 이러 – Again, ‘ㅎ’ followed by ‘ㅇ’ turns silent
-값이 > 갑시
-
-1. **When followed by non-silent consonants**
-
-When followed by other consonants, all you need to do is just apply the usual consonant assimilation rules to the dominant letter. However, compound 받침 always act as either amplifiers or aspirators.
-
-넋만 > 넉만 > 넝만
- - The dominant letter here is ㄱ. And remember ‘ㄱ’ 받침 met with nasal consonant becomes ‘ㅇ’ NG sound? So this is pronounced 넝만.
-
-앉다 > 안따 – In this case, the dominant letter of ㄵ 받침 is ㄴ. But although ㄴ by itself, is not an amplifier 받침, ㄵ compound 받침 amplifies the 다 sound to 따. So, this is pronounced 앉따
-않고 > 안코 – Remember ‘ㅎ’ 흐 sound? The ㅎ in ㄶ aspirates 고 to 코
-넓다 > 널따 – Again ㄹ is the dominant letter but it amplifies the 다 to 따
-넓혀 > 널펴
- - ㅂ sound combined with the aspirator ‘ㅎ’ in the following consonant, makes a ㅍ sound. So this is pronounced 널펴
-핥다 > 할따 – Again, 다 is amplified to 따
-잃지 > 일치 – Now again, ‘ㅎ’ in ㅀ aspirates 지 to 치 So this is 일치
-값도 > 갑또 – ‘도’ is amplified to 또
-값만 > 갑만 > 감만 – Remember when ㅂ 받침 is followed by ‘ㅁ sound becomes naturally turns into ㅁ? So this is 감만
-읽는 > 익는 > 잉는 – Here, the dominant letter ‘ㄱ’ is followed by this ‘ㄴ’ sound, a nasal consonant, so this is 잉는.
-
-Now the dominant letter of these compound 받침 is the second letter
-읽다 > 익따 – So, this is 익따
-삶다 > 삼따 – The dominant letter is ‘ㅁ’ but again ‘다’가 ‘따’로 amplify 된다.
-읊다 > 읍따 – ‘ㅍ’ is the dominant letter and ㅍ in 받침 position turns into ㅂ sound. So, this is 읍따
-On a sidenote, this is the only word that has ㄿ 받침.
-
-The only exception is 닭. The ㄹ sound is completely silent. So this is pronounced 다기 not 달기.
-And this is pronounced 다카나 not 달카나
 
 **Strategy to build the Korean language core**
 

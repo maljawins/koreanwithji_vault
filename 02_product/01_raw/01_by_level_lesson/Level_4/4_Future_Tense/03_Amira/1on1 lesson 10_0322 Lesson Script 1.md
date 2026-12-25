@@ -1,6 +1,11 @@
 ---
 Ref_No: "Amira-4-4-1"
 ---
+
+Ji 메모: 4-4 레슨에 필요한 Future tense 관련 내용만 발췌한다. - 나머지 내용은 삭제조치_1104
+ > 이 자료는 1:1 레슨을 준비할 당시에 미완성한 Lesson_script.
+
+
 한국어의 Future tense는 여러가지가 있다. 미래라는 것 자체가 본질적으로 불확실성이라는 성격을 내포하고 있기 때문에 상황에 따라 쓰는 말도 달라지기 때문이다. 그렇기 때문에 상황에 따라서 쓰이는 ending들도 여러가지가 있고 and the same ending can mean something different depending on the context.
 
 이것은 영어도 마찬가지이다. 영어의 예를 들자면,
@@ -45,15 +50,3 @@ The second future tense ending we’re going to learn is 겠다 ending.
 
 First of all, you have to think of 겠다 like a verb and conjugate it with 겠어, 겠어요, 겠습니다.
 
-This ending is more commonly used
-
-도
-
-정확하게
-
-Noun that 도 comes after will be what it’s exactly referring to
-
-In English, I also study could mean
-
-1. I, too study (He studies, She studies and I, too study)
-2. Study is something that I do in addition to other activities

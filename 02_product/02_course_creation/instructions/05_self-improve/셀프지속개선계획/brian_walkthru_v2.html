@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian walkthrough v2: brian_guide 개편 뒤</title>
+<style>
+  :root {
+    --ink: #1f2430; --muted: #6b7280; --line: #d9dde5; --bg: #f6f7f9; --card: #ffffff;
+    --ok: #2f855a; --ok-bg: #e8f5ee;
+    --block: #c53030; --block-bg: #fdecec;
+    --mid: #c05621; --mid-bg: #fdf0e6;
+    --weak: #b7791f; --weak-bg: #fdf6e3;
+    --small: #4a5568; --small-bg: #edf0f4;
+    --open: #2b6cb0; --open-bg: #e8f0fa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+         line-height: 1.55; font-size: 15px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 24px 64px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  .sub { color: var(--muted); font-size: 13px; }
+  code { font-family: Consolas, "D2Coding", monospace; font-size: 12.5px; background: #eef0f4; padding: 1px 5px; border-radius: 4px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .verdict { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+  .verdict .card { border-left: 5px solid var(--line); }
+  .verdict .ok { border-left-color: var(--ok); } .verdict .mid { border-left-color: var(--mid); } .verdict .small { border-left-color: var(--small); }
+  .verdict b { display: block; margin-bottom: 4px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .p-ok { background: var(--ok-bg); color: var(--ok); } .p-mid { background: var(--mid-bg); color: var(--mid); }
+  .p-weak { background: var(--weak-bg); color: var(--weak); } .p-small { background: var(--small-bg); color: var(--small); }
+  .p-open { background: var(--open-bg); color: var(--open); }
+  .map { overflow-x: auto; }
+  .map svg { display: block; min-width: 900px; width: 100%; height: auto; }
+  .map text { font-family: inherit; }
+  .flow { position: relative; margin-left: 18px; }
+  .flow::before { content: ""; position: absolute; left: 15px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .phase { margin: 18px 0 6px 44px; font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
+  .step { position: relative; display: grid; grid-template-columns: 32px 1fr; gap: 12px; margin: 8px 0; }
+  .dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: #fff; z-index: 1; }
+  .d-ok { background: var(--ok); } .d-mid { background: var(--mid); } .d-weak { background: var(--weak); } .d-small { background: var(--small); } .d-open { background: var(--open); }
+  .step .card { padding: 12px 14px; }
+  .step .top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .step .title { font-weight: 700; }
+  .step .reads { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .step .brk { margin-top: 8px; padding: 8px 10px; border-radius: 6px; font-size: 13.5px; }
+  .b-mid { background: var(--mid-bg); } .b-small { background: var(--small-bg); } .b-open { background: var(--open-bg); } .b-ok { background: var(--ok-bg); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f0f2f6; font-size: 12.5px; color: var(--muted); }
+  tr:last-child td { border-bottom: none; }
+  td.k { font-weight: 800; font-size: 16px; width: 38px; text-align: center; }
+  .note { border-left: 5px solid var(--ok); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 12.5px; }
+  @media (max-width: 760px) { .verdict { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/brian/revisions/</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/self-check/</code></td></tr><tr><td><code>01_inbox/brian_walkthru_v2.md</code></td><td><code>02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/brian_walkthru_v2.md</code></td></tr></table></div>
+
+<div class="wrap">
+
+<h1>Brian walkthrough v2: brian_guide 개편 뒤</h1>
+<div class="sub">2026-12-12 메인 세션. 원본은 <code>01_inbox/brian_walkthru_v2.md</code>, 이 파일은 그것을 보기 좋게 옮긴 판이다. 시점: dwight 개편(질문 1)과 계획서 반영(질문 2) 전. 가정한 부르기: 최소 프롬프트 "Hangul-1 dwight판 수정을 맡긴다".</div>
+
+<div class="verdict">
+  <div class="card ok"><b>막는 끊김 없음</b>brian.md 시작 2 → brian_guide 한 문서로 수정 일을 끝까지 간다. v1 끊김 A·B·E·F·H·I 풀림.</div>
+  <div class="card mid"><b>남은 것: dwight 쪽 구조</b>J dwight의 공통 읽기 체계가 흩어짐, K <code>dwight.md</code> 이름이 둘. 질문 1이 맡는다.</div>
+  <div class="card small"><b>남은 것: 기록</b>L 계획서 §3에 오늘 결정 없음(질문 2). C·D는 무해하거나 Brian 갱신 몫.</div>
+</div>
+
+<div class="legend">
+  <span class="pill p-ok">닿음 / 풀림</span>
+  <span class="pill p-mid">중간</span>
+  <span class="pill p-small">작음</span>
+  <span class="pill p-open">열림(이번에 Brian이 정할 몫)</span>
+</div>
+
+<h2>1. 지금 Brian이 따라가는 길</h2>
+<div class="card map">
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="brian_guide 중심 파일 지도">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a93a3"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker>
+  </defs>
+
+  <!-- edges -->
+  <path d="M170,250 C195,250 190,145 218,145" fill="none" stroke="#8a93a3" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M170,265 C195,265 190,325 218,325" fill="none" stroke="#2f855a" stroke-width="2.2" marker-end="url(#ag)"/>
+  <path d="M300,170 L300,293" fill="none" stroke="#8a93a3" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#a)"/>
+  <g fill="none" stroke="#2f855a" stroke-width="1.8">
+    <path d="M390,315 C430,315 425,65 468,65" marker-end="url(#ag)"/>
+    <path d="M390,320 C430,320 425,170 468,170" marker-end="url(#ag)"/>
+    <path d="M390,325 C430,325 425,265 468,265" marker-end="url(#ag)"/>
+    <path d="M390,335 C430,335 425,350 468,350" marker-end="url(#ag)"/>
+    <path d="M390,345 C430,345 425,450 468,450" marker-end="url(#ag)"/>
+  </g>
+  <path d="M680,170 C705,170 705,100 728,100" fill="none" stroke="#4a5568" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+  <g font-size="11" fill="#6b7280">
+    <text x="176" y="190">시작 1</text>
+    <text x="176" y="305" fill="#2f855a" font-weight="700">시작 2</text>
+    <text x="306" y="235">지금 상태 첫 줄</text>
+    <text x="404" y="60">§1</text>
+    <text x="404" y="190">§2</text>
+    <text x="404" y="262">§3-4 2</text>
+    <text x="404" y="345">§3-4 3</text>
+    <text x="404" y="430">§3-4 5~7, §4</text>
+  </g>
+
+  <!-- nodes -->
+  <g font-size="13">
+    <rect x="20" y="232" width="150" height="50" rx="8" fill="#e8f0fa" stroke="#2b6cb0" stroke-width="1.5"/>
+    <text x="95" y="253" text-anchor="middle" font-weight="700">brian.md</text>
+    <text x="95" y="271" text-anchor="middle" font-size="11" fill="#6b7280">부를 때 자동으로 실림</text>
+
+    <rect x="220" y="120" width="170" height="50" rx="8" fill="#ffffff" stroke="#8a93a3" stroke-width="1.5"/>
+    <text x="305" y="141" text-anchor="middle" font-weight="700">Brian MEMORY</text>
+    <text x="305" y="159" text-anchor="middle" font-size="11" fill="#6b7280">상태, 색인 (낡은 줄 D)</text>
+
+    <rect x="220" y="295" width="170" height="64" rx="10" fill="#e8f5ee" stroke="#2f855a" stroke-width="2.5"/>
+    <text x="305" y="320" text-anchor="middle" font-weight="800" font-size="14">brian_guide.md</text>
+    <text x="305" y="340" text-anchor="middle" font-size="11" fill="#2f855a">SSOT: 읽는 것, 읽는 법, 쓰는 곳</text>
+
+    <rect x="470" y="20" width="210" height="90" rx="8" fill="#e8f5ee" stroke="#2f855a" stroke-width="1.5"/>
+    <text x="480" y="40" font-weight="700">맥락</text>
+    <text x="480" y="60" font-size="12">CLAUDE.md</text>
+    <text x="480" y="78" font-size="12">production_guide_v3 전체</text>
+    <text x="480" y="96" font-size="12">계획서, glossary</text>
+
+    <rect x="470" y="125" width="210" height="90" rx="8" fill="#fdf0e6" stroke="#c05621" stroke-width="1.5"/>
+    <text x="480" y="145" font-weight="700">dwight가 일하는 방식</text>
+    <text x="480" y="165" font-size="12">agents/dwight.md (정의)</text>
+    <text x="480" y="183" font-size="12">dwight MEMORY "맥락"</text>
+    <text x="480" y="201" font-size="12">지시서 §1~§5</text>
+    <text x="670" y="145" text-anchor="end" font-size="11" fill="#c05621" font-weight="700">J 흩어짐</text>
+
+    <rect x="470" y="230" width="210" height="70" rx="8" fill="#e8f5ee" stroke="#2f855a" stroke-width="1.5"/>
+    <text x="480" y="250" font-weight="700">입력</text>
+    <text x="480" y="270" font-size="12">dwight판 (읽기만)</text>
+    <text x="480" y="288" font-size="12">dwight 보고 (§5, §7)</text>
+
+    <rect x="470" y="315" width="210" height="70" rx="8" fill="#e8f5ee" stroke="#2f855a" stroke-width="1.5"/>
+    <text x="480" y="335" font-weight="700">이해도</text>
+    <text x="480" y="355" font-size="12">baseline, decisions</text>
+    <text x="480" y="373" font-size="12">판정 데이터, 빗나간 방향</text>
+
+    <rect x="470" y="400" width="210" height="100" rx="8" fill="#e8f5ee" stroke="#2f855a" stroke-width="1.5"/>
+    <text x="480" y="420" font-weight="700">쓰는 곳</text>
+    <text x="480" y="440" font-size="12">revisions/Hangul-1/ (예측)</text>
+    <text x="480" y="458" font-size="12">Hangul-1_draft_v3_brian_01.md</text>
+    <text x="480" y="476" font-size="12">두 v1 가이드 (승인 명시)</text>
+    <text x="480" y="494" font-size="12" fill="#6b7280">가이드 개선 안 → 보고</text>
+
+    <rect x="730" y="75" width="155" height="50" rx="8" fill="#edf0f4" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="807" y="96" text-anchor="middle" font-weight="700" font-size="12">dwight/dwight.md</text>
+    <text x="807" y="114" text-anchor="middle" font-size="11" fill="#4a5568">K 정의와 이름 겹침</text>
+
+    <rect x="730" y="20" width="155" height="44" rx="8" fill="#edf0f4" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="807" y="38" text-anchor="middle" font-weight="700" font-size="12">계획서 §3</text>
+    <text x="807" y="55" text-anchor="middle" font-size="11" fill="#4a5568">L 오늘 결정 없음</text>
+  </g>
+</svg>
+</div>
+
+<h2>2. 단계별 흐름 (15단계)</h2>
+<div class="flow">
+  <div class="phase">시작</div>
+  <div class="step"><div class="dot d-ok">1</div><div class="card"><div class="top"><span class="title">brian.md 시작 1: MEMORY 읽기</span><span class="pill p-ok">닿음</span></div></div></div>
+  <div class="step"><div class="dot d-ok">2</div><div class="card"><div class="top"><span class="title">brian.md 시작 2: brian_guide 끝까지</span><span class="pill p-ok">닿음 (A 풀림)</span></div><div class="reads">MEMORY "지금 상태" 첫 줄도 같은 곳을 가리킴</div></div></div>
+  <div class="step"><div class="dot d-ok">3</div><div class="card"><div class="top"><span class="title">guide §0, §1 맥락</span><span class="pill p-ok">닿음</span></div><div class="reads">CLAUDE.md, production_guide_v3 전체, 계획서, glossary. 문서마다 읽는 법</div></div></div>
+  <div class="step"><div class="dot d-mid">4</div><div class="card"><div class="top"><span class="title">guide §2 역할과 dwight가 일하는 방식</span><span class="pill p-mid">J 중간</span></div><div class="reads">역할 넷: 지시서, 수정과 셀프 검토, dwight판 평가와 가이드 개선, 판정 뒤</div><div class="brk b-mid">dwight의 레슨 공통 읽기 체계가 dwight MEMORY "맥락"과 지시서 §1~§5에 흩어져 있어, Brian이 dwight의 길을 세 곳을 맞춰 읽어야 한다.</div></div></div>
+
+  <div class="phase">기준과 메모리</div>
+  <div class="step"><div class="dot d-ok">5</div><div class="card"><div class="top"><span class="title">guide §3-1 공통</span><span class="pill p-ok">닿음</span></div><div class="reads">MEMORY, guide, production_guide_v3, 레슨 계획 머리와 Hangul-1 항목</div></div></div>
+  <div class="step"><div class="dot d-ok">6</div><div class="card"><div class="top"><span class="title">guide §3-2 대사 기준: dwight와 같은 문서</span><span class="pill p-ok">닿음</span></div><div class="reads">Hangul-1 지시서 §2 입력, §3 기준을 dwight가 읽은 그대로</div></div></div>
+  <div class="step"><div class="dot d-small">7</div><div class="card"><div class="top"><span class="title">guide §3-4 1 메모리 갱신</span><span class="pill p-small">D 작음</span></div><div class="brk b-small">낡은 줄이 그대로: decisions 옛 이름, D-261212-2 빈 결과, MEMORY revisions 줄·"맥락 결과 대기"·"다음" 줄. Brian 갱신 몫이고 guide가 앞선다.</div></div></div>
+
+  <div class="phase">입력과 이해도</div>
+  <div class="step"><div class="dot d-ok">8</div><div class="card"><div class="top"><span class="title">guide §3-4 2 입력</span><span class="pill p-ok">닿음 (E 풀림)</span></div><div class="reads">dwight판, dwight 보고 <code>dwight/reports/261212_Hangul-1_v2_dwight_02_보고.md</code> §5·§7 항목마다</div></div></div>
+  <div class="step"><div class="dot d-ok">9</div><div class="card"><div class="top"><span class="title">guide §3-4 3, 4 이해도와 ji_intention</span><span class="pill p-ok">닿음</span></div></div></div>
+
+  <div class="phase">수정과 두 v1</div>
+  <div class="step"><div class="dot d-open">10</div><div class="card"><div class="top"><span class="title">guide §3-4 5 예측 목록 <code>revisions/Hangul-1/</code></span><span class="pill p-open">열림 (정상)</span></div><div class="brk b-open">폴더는 Brian이 만든다. 모양은 self_check_system_v1을 쓰며 정한다.</div></div></div>
+  <div class="step"><div class="dot d-ok">11</div><div class="card"><div class="top"><span class="title">guide §3-4 6 수정본</span><span class="pill p-ok">닿음 (G 적힘)</span></div><div class="reads"><code>Hangul-1_draft_v3_brian_01.md</code>, 고친 곳마다 수정 의도 주석</div></div></div>
+  <div class="step"><div class="dot d-ok">12</div><div class="card"><div class="top"><span class="title">guide §3-4 7 두 v1 덮어쓰기</span><span class="pill p-ok">닿음 (H 풀림)</span></div><div class="reads">승인, 재료, 범위가 한 자리에. grilling R4 Q5 "보류"(C)는 남았지만 무해</div></div></div>
+  <div class="step"><div class="dot d-ok">13</div><div class="card"><div class="top"><span class="title">guide §3-4 8 가이드 개선 안</span><span class="pill p-ok">닿음</span></div><div class="reads">같은 기준으로 dwight판 평가 → dwight가 쓸 가이드를 고칠 안을 보고에(Ji 2026-12-12)</div></div></div>
+
+  <div class="phase">마무리</div>
+  <div class="step"><div class="dot d-ok">14</div><div class="card"><div class="top"><span class="title">guide §3-4 9, 10 셀프 검토와 보고</span><span class="pill p-ok">닿음 (I 풀림)</span></div></div></div>
+  <div class="step"><div class="dot d-ok">15</div><div class="card"><div class="top"><span class="title">guide §5 열지 않는 것</span><span class="pill p-ok">닿음</span></div></div></div>
+</div>
+
+<h2>3. v1 끊김이 어떻게 됐나</h2>
+<table>
+  <tr><th></th><th>무엇</th><th>지금</th></tr>
+  <tr><td class="k">E</td><td>Dwight 보고를 아무 데도 안 가리킴</td><td><span class="pill p-ok">풀림</span> guide §3-4 2, dwight index 행</td></tr>
+  <tr><td class="k">H</td><td>instructions 쓰기 승인이 시작 경로에 없음</td><td><span class="pill p-ok">풀림</span> guide §3-4 7</td></tr>
+  <tr><td class="k">B</td><td>MEMORY "다음"에 단계 3 순서와 두 v1 없음</td><td><span class="pill p-ok">풀림</span> 순서는 guide §3-4</td></tr>
+  <tr><td class="k">A</td><td>brian.md "다음 할 일" 절 이름</td><td><span class="pill p-ok">풀림</span> brian.md 시작 2</td></tr>
+  <tr><td class="k">F</td><td>dwight index revisions 자리, ji_intention 표시</td><td><span class="pill p-ok">풀림</span> 목록은 guide §3-3</td></tr>
+  <tr><td class="k">I</td><td>Brian 보고 틀 없음</td><td><span class="pill p-ok">풀림</span> guide §3-4 10</td></tr>
+  <tr><td class="k">G</td><td>production_guide 파일 이름 규칙</td><td><span class="pill p-ok">적힘</span> guide §4</td></tr>
+  <tr><td class="k">C</td><td>grilling 기록 R4 Q5 "보류"</td><td><span class="pill p-small">남음, 무해</span></td></tr>
+  <tr><td class="k">D</td><td>decisions 옛 이름 등 낡은 줄</td><td><span class="pill p-small">남음, Brian 갱신 몫</span></td></tr>
+</table>
+
+<h2>4. 새로 보인 것</h2>
+<table>
+  <tr><th></th><th>무엇</th><th>크기</th><th>풀리는 곳</th></tr>
+  <tr><td class="k" style="color:var(--mid)">J</td><td>dwight의 레슨 공통 읽기 체계가 dwight MEMORY "맥락"과 지시서 §1~§5에 흩어짐</td><td><span class="pill p-mid">중간</span></td><td>질문 1: dwight_guide.md</td></tr>
+  <tr><td class="k">K</td><td><code>dwight.md</code>가 둘: 정의와 Brian용 index. index 내용은 brian_guide와 겹침</td><td><span class="pill p-small">작음</span></td><td>질문 1: index를 brian_guide로 합침</td></tr>
+  <tr><td class="k">L</td><td>계획서 §3에 오늘 Ji 결정이 없음</td><td><span class="pill p-small">작음</span></td><td>질문 2: 계획서에 반영</td></tr>
+  <tr><td class="k">M</td><td>brian.md "메모리에 쌓는 것" 표와 guide §4 트리가 Brian 폴더를 둘 다 적음(목적이 달라 지금은 둠)</td><td><span class="pill p-small">작음</span></td><td>어긋나기 시작하면 표를 트리 포인터로</td></tr>
+</table>
+
+<h2>5. 결론</h2>
+<div class="card note">Brian은 최소 프롬프트로 brian.md → brian_guide 한 문서를 따라 수정 일을 끝까지 할 수 있다. 막는 끊김은 없다. 남은 것은 dwight 쪽 구조(J, K)와 계획서(L)이고, 질문 1·2가 맡는다.</div>
+
+<footer>열지 않은 것: <code>instructions/revision_guide_v1.md</code>, <code>self_check_system_v1.md</code>(세션 지시), <code>_archive/</code>. 내용의 정본은 <code>brian_walkthru_v2.md</code>다. 둘이 다르면 md를 따른다.</footer>
+
+</div>
+</body>
+</html>

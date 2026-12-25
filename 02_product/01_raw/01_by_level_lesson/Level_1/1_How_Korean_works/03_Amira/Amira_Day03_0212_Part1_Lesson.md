@@ -20,27 +20,14 @@ Ref_No: "Amira-1-1-3"
 
 This recording marks the transition from foundational Hangul mechanics to the structural logic of the Korean language. Ji begins by concluding the final chapter of phonetics: compound batchim (받침). He simplifies these complex-looking double consonants by teaching Amira to identify the "dominant letter" in each pair, which dictates the pronunciation in isolation or before other consonants. Amira notes that once the dominant letter is identified, the assimilation rules she learned in previous sessions apply consistently, making the concept less daunting than it initially appeared.
 
+(Ji 메모: 이 레슨에서 compound 받침 부분 삭제 조치함.)
+
 The second half of the lesson shifts to a high-level overview of how Korean functions as a language. Ji introduces a strategic roadmap for building a "language core," emphasizing a holistic approach over rote memorization of phrases. He explains the fundamental differences between English and Korean, specifically focusing on the high-context nature of Korean where subjects and objects are frequently dropped. Ji introduces the "STLOHV" framework (Subject, Time, Location, Object, How, Verb) to help Amira visualize sentence structure and the role of particles.
 
 Throughout the session, Ji's teaching style is encouraging and conceptual. He uses visual aids and real-world analogies—like solving a math equation or assembling a puzzle—to explain why direct translation from English is a "wrong approach." Amira remains engaged, asking clarifying questions about typing speed and the flexibility of word order. By the end of the recording, she has completed her study of the alphabet and is prepared to begin constructing full sentences.
 
 ## Teaching Points
 
-### Compound Batchim (받침)
-Ji explains that compound batchim consist of two different consonants at the bottom of a syllable. While there are 11 possible combinations, one (ㄹㅅ) is only used in Old Korean and can be ignored.
-*   **Dominant Letter Rule:** In most pairs, the first letter is dominant. In three specific pairs (ㄹㄱ, ㄹㅁ, ㄹㅍ), the second letter is dominant.
-*   **Pronunciation in Isolation:** Only the dominant sound is pronounced.
-    *   **넋** (spirit): dominant is ㄱ → pronounced [넉].
-    *   **앉다** (to sit): dominant is ㄴ → pronounced [안].
-    *   **읽다** (to read): dominant is ㄱ → pronounced [익].
-    *   **삶** (life): dominant is ㅁ → pronounced [삼].
-    *   **읊다** (to recite): dominant is ㅍ (which becomes ㅂ) → pronounced [읍].
-*   **Followed by Silent Consonant (ㅇ):** The second letter of the batchim moves over to the next syllable.
-    *   **넋이** → [넉시]
-    *   **앉아** → [안자]
-    *   **읽어** → [일거]
-*   **Followed by Non-Silent Consonants:** The dominant letter interacts with the following consonant using standard assimilation rules (amplification, aspiration, or nasalization).
-    *   **Exception:** **닭** (chicken). Usually pronounced [닥], but when followed by a particle like **이**, it becomes **다기** [da-gi] rather than the expected [달기].
 
 ### The "STLOHV" Framework
 Ji introduces an acronym to help organize Korean sentence components:
@@ -77,59 +64,7 @@ Ji introduces an acronym to help organize Korean sentence components:
 
 > **Note:** Transcript reconstructed from this Zoom recording via local Whisper (large-v3) with VAD; speakers separated by context. May contain minor recognition or attribution errors.
 
-**Ji:** Right. So to recap, you learned we covered the 받침 rules and consonant assimilations, and we covered amplifiers, amplifier consonants, nasal consonants, and this ㅎ, this aspirating sound, and something quirky, you know? And this compound 받침 is the final part of learning 한글, right? Is that what the third video was on? Or this is something separate? If you remember.
-
-**Amira:** Yeah, yeah, the third video, yeah.
-
-**Ji:** Okay, yeah. Have you watched that video also?
-
-**Amira:** Yeah, I watched it, yeah.
-
-**Ji:** All right. Okay, yeah. So we're gonna, you know, quickly cover compound 받침, right? It's not, you know, really that hard. And then after that, you know, we're gonna dive into the language, you know? We're gonna go beyond the alphabet and, you know, look at the language itself, and we're gonna cover how we're gonna go about learning the language. And when typically when learning a new language, the first thing people usually learn is the basic phrases like, you know, hello, bye, and thank you, right? But before that, because Korean is such a different language from English, we're gonna have to understand how Korean works as a language as a whole. Because, you know, having a clear picture of how Korean works will make everything easier for you in the long run. Does that make sense?
-
-**Amira:** Yeah, that will help.
-
-**Ji:** Yeah. So, and as you know, our main goal is to, you know, build your language core. So the ability to form sentences in Korean and to form sentences, you need to know grammar. But before diving into like, you know, specific grammar rules, I want you to like, you know, develop an understanding where, you know, about how and where grammar applies in sentences. Does that make sense to you?
-
-**Amira:** Yeah.
-
-**Ji:** Okay. All right. So we're gonna start off with compound 받침. Compound 받침. As you know, they're easier than they look. And first, we're gonna get rid of this guy right here because it's only used in Old Korean. And I can't even think of any word that has this 받침. So you can just forget about this one. Okay?
-
-**Amira:** Okay.
-
-**Ji:** And yeah, and that leaves us with these 10 compound 받침. And let me make something clear before we move on. These compound consonants, they only appear in the 받침 positions, like the bottom positions. So, which means you're never going to see them at the beginning of a syllable. Right? They're only for 받침. Okay? So, every compound 받침 has one dominant letter. And except for these three, the first letter is the dominant letter. So, when there's only one syllable, you only pronounce the dominant letter. I'll go over some examples here now. So, this is pronounced 넉. Without the ㅅ sound, it's just 넉. Right? And this is 안. This is also 안 because ㄴ is the dominant letter. This is 안. This one is 널. Again, the first letter is the dominant letter. So, this is 널. I'm sorry about this.
-
-**Amira:** That's okay.
-
-**Ji:** Yeah. So, this is 할. All right. Yeah. So, this is 일. Because dominant letter is ㄹ sound. Yeah. Yeah. And these three, the dominant letter is the second letter. So, this is 익. Some Koreans say 닑. Notice how there's a little, you know, a slight touch of ㄹ sound there. Yeah. I personally pronounce it this way. But, you know, according to the official pronunciation guide by the Korean Institute of Language, whatever, you know, the government, this is 익. And a lot of Koreans say 익 instead of just 닑, which is harder for you to say, I imagine. Right? So, this is 삶. Yeah. Okay. This is 읍. Or 읊. But, you know. 읍. So, this is 읍. And the second letter is the dominant sound. And this is 읍. Remember how this ㅍ sound, when it's at the 받침 it turns into a ㅂ sound?
-
-**Amira:** Yeah, I remember.
-
-**Ji:** 읍. So, this is 읍. And on a side note, this word is the only word in the entire Korean language that has this ㄹㅍ. So this is extremely rare as well. Yeah, this is 읊다, which means to recite. So this is the only word that has this 받침. ㄹ, ㅍ 받침. You know, just a little something I wanted you to know. And consonant assimilation with compound 받침 is really easy, you know, because it basically follows the same rules as regular 받침s, but you apply the same rules with the dominant letter, basically, right? I'm talking about when it's followed by another consonant. Yeah. Yeah. So, and the only difference you need to know is that when followed by a non-silent consonant, other than the silent one, yeah, every compound 받침 is either an amplifier or an aspirator. I'm going to show you what I mean by this in our examples. But first, we're gonna look at the easiest rule when it's followed by the silent consonant. Second letter moves over to the next syllable. Okay. So, this is 넋이. Because ㅅ moves over to the silent letter, right? So, this is 넋이. This is 앉아. 안, 자, 앉아. This is 않아. 않아. Because, remember, this ㅎ followed by the silent letter just turns silent?
-
-**Amira:** Yeah.
-
-**Ji:** So, this is 않아. 않아. It's not 안하. And this is 넓어. Again, ㅂ moves over. It moves over to the second syllable. 넓어. And this is 핥아. 핥아. Again, ㅎ is cancelled because it turns silent. So, this is 잃어. 잃어. Same thing happens here. 값이. 값이. And this is 읽어. 읽어. 읽어. 삶은. 삶은. Same thing. Same thing again. 읊어. 읊어. Pretty straightforward. No quirk. You know, nothing too difficult there. And when it's followed by non-silent consonants, again, same thing happens. Same consonant assimilation rule applies with the dominant letter. So, here's some examples. You know, basically, all you need to know. All you need to do is just figure out which is the dominant letter and apply the same rule, right?
-
-**Amira:** Yeah.
-
-**Ji:** So, this is 넋만. But this amplifier 받침 followed by nasal consonant turned into ㄴ sound. So, it's 넝만. As opposed to 넋만, it's 넝만. 넝만. 넝만. 넝만. Yeah.
-
-**Amira:** I noticed when I was practicing, the rules are the same. It's just remembering, like you said, which letter is first. But once I remember what letter is first, it's the same rules kind of thing, which is easier than I thought. So, that's good.
-
-**Ji:** Right, right. You know, the only difference between the way I taught you the 받침 rules and the lady in the video is that I categorized different 받침s for you to understand the sounds in a more logical sense, right? I taught you the aspirators, amplifiers, you know, all that. But you know, she just went in an alphabetical order. But you know, basically the same thing, right? Yeah. So, same thing happens here. 넋만. 넝만. 넝만. And in this case, even though the dominant letter is this ㄴ sound, which is the dominant letter, it's ㄴ. ㄴ. ㄴ. Which is a nasal consonant, it still amplifies the next syllable. That is the only difference between compound 받침 and regular 받침. So, instead of 앉다, it's 앉따. Hear the difference? It's 앉따.
-
-**Amira:** Yeah.
-
-**Ji:** Right. And ㅎ aspirates ㄷ. So, it's 않다. It's 않다. It's 않다. Because ㅎ moves over to the next syllable, making ㅌ sound, right? So, it's 않다. 않다. And again, even though this ㄹ sound is nasal sound, it still amplifies the next syllable, making it 넓다. 넓다. Instead of 널다. 넓다. Some people pronounce this 널따. 널따. 널따. Here, it's like ㄷ in there. 널따. Like that. But, you know, that's just, you know, that's just harder for you. So, you can just say 넓다. 넓다. Yeah. Yeah. And when you say it fast, it doesn't, you know, you can't really hear the difference. So, it's 넓다. Right. And when ㅎ is placed at the second syllable and is met with ㄷ sound, it makes a ㅌ sound. It gets aspirated. So, it's 핥다. 핥다. Same thing, amplifying, you know, 핥다. Instead of 핥다. It's 핥다. Again, we have this guy, this hat guy, you know. Aspirating ㅈ sound, ㅈ. So, it becomes 일치. 일치. Aspiration. And this is 값도. 값또. Again, amplified. But either way, you know, the dominant letter is ㅂ sound, which is an amplifier in and of itself. So, it's 값또. Not 값도. It's 값또. Same thing happens, you know, 값만. 값만 becomes 감만, 감만, 감만, 감만, 감만. 감만. Same thing, 읽는. 잉는. 잉는. 잉는. 잉는. 잉는. In this case, ㄱ is the dominant letter. And this compound 받침 amplifies the next syllable. So, it's 읽다. 읽따. Same thing, amplified. So, it's not 삼다. It's 삼따. 삼따. 읊. 읊따. Or you could say 읊다. 읊다. But, you know, the second one is harder for you to say, to pronounce. So, it's 읊따. 읊따. 읊따. And there's one exception to this rule with this word, which means chicken. Right? This is pronounced 닭, when there's only one syllable. It's 닭. But, when there's a silent letter followed by 닭, it becomes 다기, not 달기. So, this ㄹ sound, ㄹ sound, gets cancelled for some reason. Okay. Right?
-
-**Amira:** Yeah.
-
-**Ji:** So, this is probably the only exception in the compound 받침. So, it's 다기. 다기. Same thing happens here with 하나, which is an aspirating sound. So, it's not 닭하나. It's 다카나. 다카나. One chicken. 하나 means one. So, 닭하나. Any questions so far?
-
-**Amira:** Not yet. That makes sense.
-
-**Ji:** All right. All right. Okay. Now, you've learned everything about 한글 and pronunciation rules. Yeah. You're finally done. Good work. You know, thank you for, you know, your effort and the, you know, and your hard work. Right? So, now it's time to move beyond the alphabet and start learning the language. You see. I told you that, you know, just, you know, we're not going to start off by just learning hello, goodbye, thank you. But we're actually going to learn how the language works and how to go about building your language core. So, and, you know, the problem with just, you know, kind of like memorizing these basic phrases like hello, thank you, goodbye is that it's not, there's practically no difference between just using a translator. You could just, you know, go on Google and type in hello and then it'll, you know, spit out something there. And it's going to be usually right in most cases. But you won't know the science behind the hello and thank you and, you know, everything behind it. So, you know, simply remember. You know, simply memorizing these phrases won't really help you much. So, and today, today, later in our lesson today, you're going to see, you're going to clearly see why that's the case. So, now, one of the most common mistakes when, that people make is first thinking, thinking of something in English. And then trying to translate into Korean, either with, you know, with a translator or mentally. And this approach is very problematic, especially for Korean, for three reasons. Because this approach might work when you're learning something like Spanish, Italian, Portuguese, which is in the same language, linguistic family as English. You know, Latin-based language. But Korean is completely different. So, you know, I told you Korean is a totally different language. And not just in word order, but the way the language functions as a whole is just completely different. So, once you develop this type of like, you know, translating habit, it's really going to cost you in the long run. Because one, you will never be able to speak naturally. Because it's going to be like solving a math equation in your head like constantly. And two, yeah, once a habit is formed, it's really hard to break it. So, it's just better to prevent that from happening right from the start, right? And even if you do somehow manage to translate things really fast, like through practice or something, word-for-word translations do not make sense in Korean, oftentimes. Because there's, there are words in Korean that just do not exist. Just do not exist in English and vice versa. And third reason is, I think I told you this before, Korean is very hot. It's very contextual. And even like Koreans have to ask each other what they meant sometimes. So, I'll show you an example, you know. Do you, by any chance, do you know this phrase? Have you heard it anywhere?
+**Ji:** Now, you've learned everything about 한글 and pronunciation rules. Yeah. You're finally done. Good work. You know, thank you for, you know, your effort and the, you know, and your hard work. Right? So, now it's time to move beyond the alphabet and start learning the language. You see. I told you that, you know, just, you know, we're not going to start off by just learning hello, goodbye, thank you. But we're actually going to learn how the language works and how to go about building your language core. So, and, you know, the problem with just, you know, kind of like memorizing these basic phrases like hello, thank you, goodbye is that it's not, there's practically no difference between just using a translator. You could just, you know, go on Google and type in hello and then it'll, you know, spit out something there. And it's going to be usually right in most cases. But you won't know the science behind the hello and thank you and, you know, everything behind it. So, you know, simply remember. You know, simply memorizing these phrases won't really help you much. So, and today, today, later in our lesson today, you're going to see, you're going to clearly see why that's the case. So, now, one of the most common mistakes when, that people make is first thinking, thinking of something in English. And then trying to translate into Korean, either with, you know, with a translator or mentally. And this approach is very problematic, especially for Korean, for three reasons. Because this approach might work when you're learning something like Spanish, Italian, Portuguese, which is in the same language, linguistic family as English. You know, Latin-based language. But Korean is completely different. So, you know, I told you Korean is a totally different language. And not just in word order, but the way the language functions as a whole is just completely different. So, once you develop this type of like, you know, translating habit, it's really going to cost you in the long run. Because one, you will never be able to speak naturally. Because it's going to be like solving a math equation in your head like constantly. And two, yeah, once a habit is formed, it's really hard to break it. So, it's just better to prevent that from happening right from the start, right? And even if you do somehow manage to translate things really fast, like through practice or something, word-for-word translations do not make sense in Korean, oftentimes. Because there's, there are words in Korean that just do not exist. Just do not exist in English and vice versa. And third reason is, I think I told you this before, Korean is very hot. It's very contextual. And even like Koreans have to ask each other what they meant sometimes. So, I'll show you an example, you know. Do you, by any chance, do you know this phrase? Have you heard it anywhere?
 
 **Amira:** Yeah, 사랑해, right?
 

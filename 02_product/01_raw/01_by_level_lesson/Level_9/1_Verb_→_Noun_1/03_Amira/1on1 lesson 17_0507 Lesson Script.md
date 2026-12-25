@@ -1,6 +1,9 @@
 ---
 Ref_No: "Amira-9-1-1"
 ---
+
+Ji 메모: 본 레슨의 메인 주제는 Nominalization이다 - Level 7에 배운 Modifiers의 개념을 Recap하고 가르칠 예정
+
 Introduction
 
 Hi Amira, how are you?

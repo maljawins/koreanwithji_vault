@@ -14,6 +14,8 @@ Ref_No: "Amira-9-9-2"
 
 ---
 
+Ji 메모: "~게 되다" 관련 설명 발췌
+
 ## Lesson Overview
 
 This lesson focuses on refining advanced grammar structures and expanding the student's ability to express inferences, capabilities, and causal relationships. The session begins with detailed feedback on previous assignments, addressing specific spelling errors and clarifying the nuances of indirect questions (~는지) and intention-based reasons (~ㄹ/을 테니까).

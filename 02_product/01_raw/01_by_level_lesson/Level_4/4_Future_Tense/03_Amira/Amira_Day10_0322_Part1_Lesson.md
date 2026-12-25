@@ -16,6 +16,8 @@ Ref_No: "Amira-4-4-4"
 
 ---
 
+Ji 메모: 4-4 레슨에 필요한 Future tense 관련 내용만 발췌한다.
+
 ## Lesson Overview
 
 **⚠ Recording started mid-lesson** — the opening was not captured on this recording.

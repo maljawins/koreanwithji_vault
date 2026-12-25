@@ -1,6 +1,9 @@
 ---
 Ref_No: "Amira-9-3-1"
 ---
+
+Ji 메모: "~기 전" "~은/ㄴ 후" 관련 내용을 발췌한다.
+
 Introduction
 
 Hi Amira, how are you?

@@ -2,7 +2,7 @@
 
 vault 전체의 시작 지도다. 요청에 맞는 메인 폴더의 index를 열고, 거기서 필요한 문서만 찾는다.
 
-최종 갱신: 2026-10-22
+최종 갱신: 2026-11-12
 
 ## 메인 폴더
 
@@ -16,13 +16,13 @@ vault 전체의 시작 지도다. 요청에 맞는 메인 폴더의 index를 열
 | 지침·메모리·Skill·Agent·AI 영상에 관한 참고자료 | [03_tech/03_tech.md](03_tech/03_tech.md) |
 | 퍼널·카피·가격·마케팅 채널 | [04_marketing/04_marketing.md](04_marketing/04_marketing.md) |
 | 4MAT·CLEAR 교수법 참고자료 | [05_teaching/05_teaching.md](05_teaching/05_teaching.md) |
-| 이전 계획·산출물·audit 보관 자료 찾기 | [_archive/_archive.md](_archive/_archive.md) |
+| 이전 보관 자료의 vault 외부 이관 안내 | [_archive/_archive.md](_archive/_archive.md) |
 
 ## 공통 기준과 기록
 
-- 에이전트 행동 규칙·공통 응답 원칙·업무 기억의 관리 기준: [AGENTS.md](AGENTS.md).
+- 에이전트 행동 규칙·공통 응답 원칙·업무 기억의 관리 기준: [CLAUDE.md](CLAUDE.md).
 - 실시간 작업 기록과 날짜별 기록의 사용법: [01_inbox index](01_inbox/01_inbox.md)와 [00_daily_worklog index](00_daily_worklog/00_daily_worklog.md).
-- 이전 Claude Code 지침: [CLAUDE.md](CLAUDE.md). 현재 규칙서는 AGENTS.md다.
+- Codex는 [AGENTS.md](AGENTS.md)에서 시작해 공통 규칙서와 이 vault의 스킬·에이전트·기록에 연결한다.
 
 ## 지도 관리
 

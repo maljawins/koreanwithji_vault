@@ -16,6 +16,8 @@ Ref_No: "Amira-9-9-4"
 
 ---
 
+Ji 메모: "~게 되다" 관련 설명 발췌
+
 ## Lesson Overview
 
 This recording is the second part of Amira's 22nd Korean lesson with Ji, continuing directly from the discussion on the "so that" connector ~게. The session focuses on the functional applications of ~게, specifically its role in causative constructions and expressing natural outcomes. Ji explains how ~게 serves as a prerequisite for understanding causative verbs, moving from simple purpose clauses to complex structures involving making or letting someone perform an action.

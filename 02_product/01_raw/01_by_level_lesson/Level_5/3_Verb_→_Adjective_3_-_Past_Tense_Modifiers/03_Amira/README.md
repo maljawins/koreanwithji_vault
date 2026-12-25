@@ -1,0 +1,1 @@
+Past tense Modifier에 관련된 내용 발췌한다.

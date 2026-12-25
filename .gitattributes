@@ -1,0 +1,4 @@
+# md 파일은 줄 끝을 LF로 둔다. Obsidian이 LF로 쓰고, git이 되살릴 때 CRLF로 바꾸지 않게 한다(Ji 2026-12-23, 링크 규칙 3단계).
+*.md text eol=lf
+# 01_raw는 읽기 전용(CLAUDE.md Hard Stop 3)이라 이 규칙에서 빼고 지금 동작 그대로 둔다.
+02_product/01_raw/** !text !eol

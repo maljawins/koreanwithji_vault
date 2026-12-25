@@ -16,6 +16,8 @@ Ref_No: "Amira-9-10-3"
 
 ---
 
+Ji 메모: "~게"와 "~도록" 관련 내용 발췌
+
 ## Lesson Overview
 
 This recording captures the first part of Amira's 22nd Korean lesson with Ji. The session begins with a detailed review of Amira's previous assignments, where Ji provides feedback on spelling and clarifies advanced grammar points encountered in self-study materials. Ji emphasizes the nuances of indirect questions using ~는지 and the specific usage of the intention-based causal connector ~ㄹ/을 테니까, correcting common misconceptions about its formation.

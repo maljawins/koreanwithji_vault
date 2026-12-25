@@ -1,0 +1,76 @@
+# Hangul-6 outline 1차 v6
+
+레슨: Hangul-6 Spacing & Special Rules: 띄어쓰기 & 사이시옷
+상태: v6, Ji 확인 전 (2026-12-04). v5(Ji 확인 2026-12-04)에 Ji가 outline 2차 v1을 보고 정한 것 가운데 1차에 걸리는 것을 반영했다. 판마다 바뀐 것은 같은 폴더의 `Hangul-6_outline1_vNtovN+1_수정기록.md`.
+표시: (Agent)는 레슨 계획에 없고 outline Agent가 더한 것이다. (Ji vN 피드백)은 그 판을 보고 Ji가 정한 것이다. (Ji 2차 v1 피드백)은 Ji가 outline 2차 v1을 보고 정한 것이다. 표시가 없는 항목은 레슨 계획 Hangul-6 항목(Ji 확인 2026-12-03)에서 왔다.
+언어: 이 레슨의 1차는 outline 언어 결정(2026-12-04, 1차는 한국어) 전에 영어 서술로 시작해 그대로 둔다.
+
+---
+
+## 1. 레슨 핵심
+
+The student understands that where a space goes can change what Korean means, which is why Korean puts a space between words. The student then sees that when two words fuse into one new word the space disappears, and that sometimes a ㅅ is tucked in between: 사이시옷. The whole 사이시옷 half is framed by one idea (Ji 2차 v1 피드백): 사이시옷 is a way to understand why a word the student meets has or lacks the ㅅ, split it into its two parts and pronounce it correctly, not a tool for making new words. The student recognizes its sounds as sound changes already learned in Hangul-4 and Hangul-5. Before the rules and again at the end, the student is told not to fixate on memorizing spacing or 사이시옷 rules: even native Koreans aren't sure of them, the patterns come naturally with learning, and getting the meaning across matters more than "correct" spacing.
+
+## 2. 넣을 것
+
+**띄어쓰기**
+- Spaces came late: none for centuries after Hangul was created, first used in a Korean primer by a Scottish missionary (John Ross, 1877), spread by the first Korean-language newspaper (1896), made official in 1933. Kept brief. This comes first, and the meaning example follows it (Ji 2차 v1 피드백).
+- Spacing can change meaning, shown with one noun phrase only (Ji v1·v3 피드백). This is the only reason given for why spacing matters; it is enough (Ji v4 피드백). The words come first, so the student can follow the split (Ji v4 피드백):
+  1. 해장국: 해장 means relieving a hangover, 국 means soup, so 해장국 is the soup Koreans eat to cure a hangover.
+  2. 뼈해장국: 뼈 means bone. With a photo of 뼈해장국 on screen, it is explained as a kind of 해장국 made with pork bones.
+  3. The split: a restaurant sign with no spaces, 할머니뼈해장국, is shown first. Then the two readings: 할머니 뼈해장국 is grandma's 뼈해장국, the soup grandma makes. 할머니뼈 해장국 is 해장국 made from grandma's bones. The student only needs the meanings of 할머니, 뼈 and 해장국 to follow this (Ji 2차 v1 피드백).
+- Disclaimer before the rules (Ji v1·v2 피드백): right before the first rule, the student is told not to fixate on memorizing spacing rules.
+  - Even Koreans don't know these rules well. 이상규, a former head of the National Institute of the Korean Language, said that honestly he isn't confident about spacing when he writes. Ji, a native speaker, has felt the same.
+  - As the student goes on learning Korean from Level 1, they will pick up where spaces go as a pattern, instinctively.
+  - Getting the meaning across matters more than "correct" spacing.
+- The basic rule: a space between every word. Particles are not mentioned (Ji v3 피드백).
+- Compound words: when two words become one new word, they are written together with no space (뼈 + 해장국 → 뼈해장국, 눈 + 물 → 눈물). (Agent: the bridge from 띄어쓰기 to 사이시옷.)
+
+**사이시옷**
+- What it is, and the frame for everything after it: 사이 means "between", 시옷 is the name of ㅅ. When two words fuse into one, a ㅅ can appear as the 받침 of the first word (김칫국, 찻집, 고춧가루). From the start, the student is told what this knowledge is for: not making words, but understanding and reading the words they meet (Ji 2차 v1 피드백).
+- Why the ㅅ is there: when the two words joined, the first consonant of the second word came out tense, and the ㅅ is written to mark that sound. The student already has this sound change: Hangul-4 previews it as the 받침 tension that turns the next consonant tense, and Hangul-5 teaches it as consonant assimilation (찻집 → 차찝). (Agent: the link to Hangul-4. Ji 2차 v1 피드백: Hangul-5 too.)
+- Why 뼈해장국 is not 뼛해장국 (Ji 2차 v1 피드백): 뼈 + 해장국 does not change in sound, because ㅎ has no tense consonant. With no sound change to mark, there is no ㅅ. The same 뼈 takes the ㅅ when the next sound turns tense (뼛조각 → 뼈쪼각). (Agent: the contrast example.)
+- The ㄴ sounds, as a recap of Hangul-5: before ㄴ or ㅁ, the ㅅ comes out as ㄴ (빗물 → 빈물, the nasal change). Before an 이 sound, it comes out as a double ㄴ (깻잎 → 깬닙, ㄴ insertion plus the nasal change).
+- When it is written: the first word ends in a vowel, at least one of the two words is native Korean, neither is a foreign loanword, and the next sound turns tense or gains an ㄴ. This is framed as why some compounds have the ㅅ and others don't, not as a checklist the student runs.
+  - Native Korean or Sino-Korean: the only way to tell is to look the word up in a dictionary. If Chinese characters show up next to it, it is Sino-Korean; if not, it is native Korean (Ji 2차 v1 피드백).
+  - Exceptions: no ㅅ with a loanword (피자집). Two Sino-Korean words that do take it: 숫자, 횟수 (Ji 2차 v1 피드백).
+  - 새집 (Ji 2차 v1 피드백): 새 and 집 are both native Korean and 새 ends in a vowel, yet the word is 새집, not 샛집. It closes this part and shows why the conditions are for reading, not making: the ㅅ appears only in words that already exist.
+  - Decode example: 나뭇잎 → 나무 + 잎, read 나문닙.
+
+**Closure: Ji의 당부를 다시 짚는다** (Ji v1·v2 피드백)
+- After recapping both halves, the student hears the disclaimer once more, now covering 사이시옷 as well: no need to fixate on memorizing the spacing or 사이시옷 rules, the patterns come with learning, and meaning matters more than "correct" spelling.
+
+## 3. 뺄 것과 행선지
+
+- A second reason for spacing: Hangul letters carry sound, not meaning, so spaces keep words apart. → Not covered. The meaning example is enough (Ji v4 피드백).
+- Comparing Korean with Chinese and Japanese, which don't use spaces (raw YT-Hangul-6-3). → Not covered (Ji v4 피드백).
+- Particles and the rule that they attach to the word before them. → 1-1, where particles are mentioned for the first time (Ji v3 피드백).
+- Sentence examples whose split needs particles (아버지가 방에 들어가신다 / 아버지 가방에 들어가신다). → Not covered (Ji v3 피드백).
+- Spacing rules that need grammar the student hasn't met. → The lesson where that grammar or word is learned. These destinations stay in this outline only; no rows are added to the lesson plan (Ji v1 피드백). The disclaimer and closure cover them.
+  - 이다 attached to the noun → 1-5 (A is B - To be 이다)
+  - number and counter (2시 10분) → Numbers-4 (How to count), Numbers-5 (Dates & Time)
+  - 하다 verbs (공부하다 / 공부를 하다), 갈 거예요, auxiliary verbs (먹어 보다), name and title (현우 씨), proper nouns, 한번 / 한 번 → no lesson clearly matches by Title.
+- The "nobody cares about spacing" wording and the AI spacing checkers (raw YT-Hangul-6-1). → Not covered. Ji's disclaimer carries the same direction in Ji's own terms.
+- 사이시옷 as a possessive, an apostrophe s, or a "squished version of 의". → Not covered (Ji, lesson plan).
+- Tense sounds in compounds where the first word ends in a consonant, so no ㅅ can be written (물고기 → 물꼬기, 해장국 → 해장꾹), and tense sounds after ㄹ (실수 → 실쑤). → Hangul-5. Not mentioned here: unrelated to 사이시옷 (Ji 2차 v1 피드백).
+- The other Sino-Korean exceptions (셋방, and the old words 곳간, 찻간, 툇간). → Not covered (Ji 2차 v1 피드백).
+- Another meaning of 샛집. → Not considered (Ji 2차 v1 피드백).
+- The allowed [ㄷ] pronunciation (냇가 [낻까]) as a separate standard. → Not covered. Only the tension mechanism is used.
+- The step-by-step derivation of the double ㄴ and the dispute around it (표준 발음법 제30항 해설). → Not covered. ㄴ insertion itself is recapped from Hangul-5.
+- Historical spellings and the Ross romanization system. → Not covered.
+
+## 4. 학생 위치의 판단거리 (Ji가 정할 것)
+
+없음.
+
+## 5. 부분 구성
+
+1. **When spaces arrived.** A short history. It opens the lesson and raises the question the next part answers.
+2. **Same letters, different meaning.** 해장국, then 뼈해장국 (with a photo), then the sign 할머니뼈해장국 and its two readings. The student feels why spacing matters before hearing any rule.
+3. **Disclaimer.** Before any rule: don't fixate on memorizing the rules; even Koreans aren't sure; patterns come naturally; meaning over "correct" spacing.
+4. **The basic rule.** A space between every word.
+5. **Compound words.** Two words become one, no space. This raises the question of what happens at the join.
+6. **사이시옷: what it is, what it is for, and why the ㅅ is there.** The frame (read, don't make) comes first. The ㅅ marks the tense sound, a sound change from Hangul-4 and Hangul-5, so 뼈해장국 has none.
+7. **How to read it.** Tense sound, ㄴ before ㄴ and ㅁ, double ㄴ before 이 (recap of Hangul-5).
+8. **When it is written.** The conditions, how to tell native Korean from Sino-Korean, the exceptions, and 새집, all as recognition, not production. Ends with splitting a word the student meets.
+9. **Closure.** Recap of both halves, then the disclaimer once more, extended to 사이시옷.

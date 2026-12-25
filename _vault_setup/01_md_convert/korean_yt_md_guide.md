@@ -1,7 +1,7 @@
 # korean_yt_md_guide.md
 
 > Korean 트랙 전용 규칙서. 이 파일 하나만 읽고도 한국어 강의 영상 변환 작업이 가능하도록 작성됨.
-> AI·코딩·개발 등 tech 영상 변환은 이 파일이 아니라 `tech_yt_md_guide.md`를 따른다.
+> AI·코딩·개발 등 tech 영상 변환은 이 파일이 아니라 [tech_yt_md_guide.md](tech_yt_md_guide.md)를 따른다.
 > 두 트랙은 **스크립트까지 완전히 분리**되어 있다. 서로 참조하지 않고 코드도 공유하지 않는다.
 > 최종 갱신: 2026-08-30
 
@@ -9,7 +9,7 @@
 
 ## 1. 프로젝트
 
-`korean_yt_md_convert.xlsx`에 나열된 YouTube 영상을 시청·이해해서 .md 파일로 변환하는 작업.
+[korean_yt_md_convert.xlsx](korean_yt_md_convert.xlsx)에 나열된 YouTube 영상을 시청·이해해서 .md 파일로 변환하는 작업.
 
 **변환된 .md의 목적**
 한국어 학습 관련 영상을 레슨별 강의 Draft의 원료로 쓴다. `01_inbox\`에 떨어지면 Ji가 검토한 뒤 해당 레슨 폴더(`02_course_creation\01_raw\01_by_level_lesson\Level_{n}\{레슨}_*\02_yt_md\`)로 직접 옮긴다. 이후 OUTLINE → DRAFT 작성의 근거 자료가 된다.
@@ -27,7 +27,7 @@ xlsx 9개 행 전부 `O`(변환 완료). 기존 결과물은 이미 각 레슨 �
 | 항목 | Korean 트랙 (이 문서) | Tech 트랙 |
 |---|---|---|
 | 스크립트 | `kor_yt_md_pipeline.py` | `tech_yt_md_pipeline.py` |
-| 입력 xlsx | `korean_yt_md_convert.xlsx` | `tech_yt_md_convert.xlsx` |
+| 입력 xlsx | [korean_yt_md_convert.xlsx](korean_yt_md_convert.xlsx) | [tech_yt_md_convert.xlsx](tech_yt_md_convert.xlsx) |
 | 파일명 접두어 | `kor_` | `tech_` |
 | 결과물 소비자 | Ji + Claude (강의 Draft 원료) | Claude (vault 운영·코드 작성) |
 | 영상 다운로드 화질 | 480p | 1080p |
@@ -302,7 +302,7 @@ C:\vault\Koreanwithji_vault\01_inbox\convert_fail\
 
 `kor_yt_md_pipeline.py` 안에 korean 전용 프롬프트를 둔다. 내용:
 
-- 본 `korean_yt_md_guide.md`의 작성 규칙 전체 (섹션 5, 6, 7, 8, 10)
+- 본 [korean_yt_md_guide.md](korean_yt_md_guide.md)의 작성 규칙 전체 (섹션 5, 6, 7, 8, 10)
 - korean exemplary output 전문 (아래 섹션 15 참고)
 
 tech 프롬프트를 이 스크립트에 넣지 않는다. 두 스크립트는 프롬프트를 공유하지 않는다.
@@ -416,5 +416,5 @@ python kor_yt_md_pipeline.py --turbo      # Whisper large-v3-turbo (속도 우�
 | 출력 | `01_inbox\` |
 | 검증 실패 보관 | `01_inbox\convert_fail\` |
 | 로그·재개 manifest | `_vault_setup\01_md_convert\_scripts\claude_gen\` |
-| Korean exemplary output | `02_course_creation\01_raw\01_by_level_lesson\Level_1\4_Yes_No\02_yt_md\Your Korean Saem_A Full Korean Conversation Just With 네!.md` |
+| Korean exemplary output | `02_product\01_raw\01_by_level_lesson\Level_1\3_Yes_No\02_yt_md\Your Korean Saem_A Full Korean Conversation Just With 네!.md` |
 | Ji가 분류해 넣을 최종 위치 | `02_course_creation\01_raw\01_by_level_lesson\Level_{n}\{레슨}_*\02_yt_md\` |

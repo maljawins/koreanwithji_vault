@@ -16,6 +16,8 @@ Ref_No: "Amira-9-11-4"
 
 ---
 
+Ji 메모: Causative verb 부분만 발췌한다.
+
 ## Lesson Overview
 
 This recording constitutes the second part of Amira's Day 19 lesson with Ji. The session focuses heavily on advanced verb structures, specifically transitioning from the core concept of transitivity into passive voice, causative verbs, and compound verbs. Ji's teaching approach is conceptual and linguistic; he explains the logic behind why certain verbs can or cannot be transformed (e.g., why intransitive verbs cannot have a passive form) before showing the morphological patterns. He emphasizes that while patterns exist, Korean learners should treat these transformations as distinct vocabulary words to be learned individually due to numerous exceptions.

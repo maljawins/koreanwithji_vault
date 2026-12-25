@@ -16,6 +16,8 @@ Ref_No: "Amira-9-1-3"
 
 ---
 
+Ji 메모: 본 레슨의 메인 주제는 Nominalization이다 - Level 7에 배운 Modifiers의 개념을 Recap하고 가르칠 예정
+
 ## Lesson Overview
 This session marks the 17th meeting between Ji and Amira, focusing on the complex mechanics of changing Korean verbs into other parts of speech. Part 1 begins with an introduction to **modifiers**—turning verbs into adjectives to describe nouns (e.g., "the studying person"). Ji explains the present tense rules for both descriptive and action verbs, including several irregular patterns. The lesson then transitions into **nominalization**, specifically comparing the three ways to turn a verb into a noun (~음/ㅁ, ~는 것, and ~기). Ji provides a detailed breakdown of the subtle nuances between these forms, helping Amira understand how to choose between a general concept (~는 것) and a specific task (~기). This part concludes with a discussion on how these forms change meaning in sentences involving emotions like fear or difficulty.
 

@@ -3,7 +3,7 @@
 > 최종 수정일: 2026-09-15
 > 강사: Ji (Koreanwithji)
 > 이 문서의 용도: **Ji의 한국어 온라인 교육 사업 전체 운영 로드맵의 단일 출처.** Agent가 "지금 무엇을 먼저 해야 하는가"를 판단하는 근거.
-> 브랜드 정의는 [`01_brand.md`](01_brand.md), 퍼널과 가격은 [`04_marketing/marketing_plan.md`](../04_marketing/marketing_plan.md), 코스 제작 실행은 [`02_product/02_course_creation/02_course_creation.md`](../02_product/02_course_creation/02_course_creation.md)를 본다. 여기서 재설명하지 않는다.
+> 브랜드 정의는 [01_brand.md](01_brand.md), 퍼널과 가격은 [04_marketing/marketing_plan.md](../04_marketing/marketing_plan.md), 코스 제작 실행은 [02_product/02_course_creation/02_course_creation.md](../02_product/02_course_creation/02_course_creation.md)를 본다. 여기서 재설명하지 않는다.
 
 ---
 
@@ -13,7 +13,7 @@
 |---|---|---|
 | v4 | 2026-05-28 | 초안 작성, Phase 1~4 구조 확정 |
 | v5 | 2026-05-30 | Phase 1 Draft 작성 도구를 Obsidian LLM Wiki로 변경. LangChain RAG는 Skool Bot 단계로 이동 |
-| v6 | 2026-09-02 | Vault를 처음부터 재구성. 문서별 역할을 나눠 중복 제거: 브랜드는 [`01_brand.md`](01_brand.md), 퍼널·가격은 [`marketing_plan.md`](../04_marketing/marketing_plan.md), 코스 제작 실행은 [`02_course_creation.md`](../02_product/02_course_creation/02_course_creation.md), 코스 제작 전용 기술은 [`course_tech_stack.md`](../02_product/02_course_creation/course_tech_stack.md)로 분리. eBook을 독립 Phase 2로 승격하고 이후 Phase 번호를 한 칸씩 밀었다 |
+| v6 | 2026-09-02 | Vault를 처음부터 재구성. 문서별 역할을 나눠 중복 제거: 브랜드는 [01_brand.md](01_brand.md), 퍼널·가격은 [marketing_plan.md](../04_marketing/marketing_plan.md), 코스 제작 실행은 [02_course_creation.md](../02_product/02_course_creation/02_course_creation.md), 코스 제작 전용 기술은 [course_tech_stack.md](../02_product/02_course_creation/course_tech_stack.md)로 분리. eBook을 독립 Phase 2로 승격하고 이후 Phase 번호를 한 칸씩 밀었다 |
 
 ---
 
@@ -32,9 +32,9 @@
 
 ### 1-2. 코스 자산 현황 (2026-09-03 기준)
 - **커리큘럼 확정 완료**: 16개 레벨(VSL, Intro, Hangul, Numbers, Level 1~12), 레슨 폴더 196개
-- **Raw 자료 주입 완료**: `02_product/01_raw` 하위 .md 1,747개
+- **Raw 자료 주입 완료**: [02_product/01_raw](../02_product/01_raw/) 하위 .md 1,747개
 - **Ji 직접 작성 Draft**: `01_Ji_draft` 트랙에 97개. 완성도는 레슨마다 다르다
-- 레슨별 상세 현황은 [`02_product/01_raw/01_raw.md`](../02_product/01_raw/01_raw.md)와 `02_course_creation/00_curriculum_and_index`의 index xlsx가 단일 출처
+- 레슨별 상세 현황은 [02_product/01_raw/01_raw.md](../02_product/01_raw/01_raw.md)와 [02_course_creation/00_curriculum_and_index](../02_product/02_course_creation/00_curriculum_and_index/)의 index xlsx가 단일 출처
 
 ---
 
@@ -43,14 +43,14 @@
 ### Phase 1: 코스 완성 (최우선, 현재 단계)
 **왜 가장 먼저인가**: 완성된 강의 콘텐츠가 모든 콘텐츠 Repurposing의 축이다. 숏폼, 롱폼, 블로그, eBook, 뉴스레터, 카피가 전부 강의에서 파생된다. 이게 없으면 마케팅도 못 하고 사이트도 비어 있다.
 
-**실행 계획 단일 출처**: [`02_product/02_course_creation/02_course_creation.md`](../02_product/02_course_creation/02_course_creation.md)
+**실행 계획 단일 출처**: [02_product/02_course_creation/02_course_creation.md](../02_product/02_course_creation/02_course_creation.md)
 
-**필요 기술 단일 출처**: [`02_product/02_course_creation/course_tech_stack.md`](../02_product/02_course_creation/course_tech_stack.md)
+**필요 기술 단일 출처**: [02_product/02_course_creation/course_tech_stack.md](../02_product/02_course_creation/course_tech_stack.md)
 
 ---
 
 ### Phase 2: eBook 제작
-- 완성된 강의 대본을 Claude로 eBook 재구성
+- 완성된 강의 대본을 AI Agent를 활용하여 eBook 재구성
 - 권당 분리 출시($12~15), 번들 할인
 - 강의 플랫폼의 Digital Downloads로 판매. 코스 유료 구매를 유도하는 미끼상품.
 - 작업 폴더는 Phase 2 진입 시점에 만든다. 지금은 만들지 않는다
@@ -71,7 +71,7 @@
 ---
 
 ### Phase 4: 마케팅 본격화
-**상세 계획 단일 출처**: [`04_marketing/marketing_plan.md`](../04_marketing/marketing_plan.md)
+**상세 계획 단일 출처**: [04_marketing/marketing_plan.md](../04_marketing/marketing_plan.md)
 
 - **4-1. 소셜미디어 재활성**: 완성된 강의 스크립트 기반 콘텐츠 무한 생산. 영상 편집 자동화 필수. YouTube 롱폼용 Agent(SEO Title/Description + Thumbnail). TikTok/Meta/YouTube API로 스케줄링 자동화. Build in Public 콘텐츠는 유료강의 Teaser 역할
 - **4-2. Skool community 개설**: 무료 공개분 선정(기본은 Intro + Hangul + Numbers, Level 1 일부는 검토 중). Skool API + RAG Agent 연결(24/7 답변 Bot). Obsidian Wiki가 base data
@@ -94,8 +94,8 @@
 
 ## 3. 사업 전체 기술 스택
 
-> 코스 제작 전용 스택(Obsidian LLM Wiki, 영상 제작 자동화)은 여기 없다. [`02_course_creation/course_tech_stack.md`](../02_product/02_course_creation/course_tech_stack.md)가 단일 출처다.
-> tech 자체를 공부하거나 참고 문서를 찾을 때는 [`03_tech/03_tech.md`](../03_tech/03_tech.md)를 본다.
+> 코스 제작 전용 스택(Obsidian LLM Wiki, 영상 제작 자동화)은 여기 없다. [02_course_creation/course_tech_stack.md](../02_product/02_course_creation/course_tech_stack.md)가 단일 출처다.
+> tech 자체를 공부하거나 참고 문서를 찾을 때는 [03_tech/03_tech.md](../03_tech/03_tech.md)를 본다.
 
 ### 3-1. 채널별 도구
 
@@ -107,8 +107,8 @@
 | 결제 | 강의 플랫폼 자체 결제 시스템 사용 (koreanwithji.com에 결제 embed) | 확정 방향 | 강의 플랫폼이 처리, 사이트에 embed |
 | 이메일 마케팅 | 미정 | TBD | ConvertKit / MailerLite / Beehiiv / Loops 비교 필요 |
 | Instagram 자동응답 | Manychat | 유력 | 댓글에서 DM으로 자동화 |
-| 강의 Draft 작성 | Obsidian LLM Wiki | 확정 | 상세는 [`course_tech_stack.md`](../02_product/02_course_creation/course_tech_stack.md) |
-| 영상 합성 자동화 | HeyGen + 모션 그래픽 도구 + Replicate | 확정 방향 | 도구 후보와 미정 항목은 [`course_tech_stack.md`](../02_product/02_course_creation/course_tech_stack.md) |
+| 강의 Draft 작성 | Obsidian LLM Wiki | 확정 | 상세는 [course_tech_stack.md](../02_product/02_course_creation/course_tech_stack.md) |
+| 영상 합성 자동화 | HeyGen + 모션 그래픽 도구 + Replicate | 확정 방향 | 도구 후보와 미정 항목은 [course_tech_stack.md](../02_product/02_course_creation/course_tech_stack.md) |
 | Skool AI Bot | LLM API + LangChain RAG | 확정 방향 | Phase 4 진입 시. Obsidian Wiki가 base data |
 | 도메인 | Cloudflare | 확정 | koreanwithji.com |
 | 분석 | Google Analytics | 확정 방향 | 무료 |
@@ -119,7 +119,7 @@
 후보는 아래를 **모두** 만족해야 한다.
 
 1. **Multimodal 프롬프트 지원**: 손그림 UI 스케치 첨부 가능
-2. **Vibe coding 지원**: Codex 등 AI 코딩 에이전트와 호환
+2. **Vibe coding 지원**: Claude Code 등 AI 코딩 에이전트와 호환
 3. **Drag & Drop 빌더 동시 지원**: vibe coding 결과를 시각적으로 후처리
 4. **외부 결제 위젯 embedding 지원**: 강의 결제와 Digital Downloads 위젯 삽입
 5. **Hidden 페이지 지원**: 메뉴 노출 없이 URL 직접 접근 가능한 광고용 랜딩
@@ -127,7 +127,7 @@
 7. **반응형 UI 지원**: 모바일용 UI 지원이 되어야 함.
 8. **챗봇 지원**: Site Navigation, 환불 등 지원하는 Agent Chatbot 기능이 있어야 함.
 
-**후보군**: Webflow + Webflow AI / Framer + Framer AI / WordPress + Codex + Bricks·Elementor / Lovable·v0·Bolt
+**후보군**: Webflow + Webflow AI / Framer + Framer AI / WordPress + Claude Code + Bricks·Elementor / Lovable·v0·Bolt
 
 ---
 
@@ -135,7 +135,7 @@
 
 | Agent | 역할 | Phase | 도구 |
 |---|---|---|---|
-| 강의 Draft 생성 | Obsidian Wiki 기반 레슨별 Draft 작성 | Phase 1 (핵심) | Obsidian + Codex |
+| 강의 Draft 생성 | Obsidian Wiki 기반 레슨별 Draft 작성 | Phase 1 (핵심) | Obsidian + Claude Code |
 | 영상 합성 자동화 | 한글 모션 그래픽 + voiceover | Phase 1 (핵심) | HeyGen + Remotion(or HeyFrames) + Replicate + Python |
 | eBook 생성 | 완성 스크립트를 eBook으로 재구성 | Phase 2 | Obsidian Wiki 기반 |
 | 콘텐츠 Repurposing | 강의를 숏폼·롱폼·블로그 멀티포맷으로 | Phase 4 | Obsidian Wiki, LangChain |
@@ -174,7 +174,7 @@ Ji 컨펌 후 Skool 포럼에 자동 답글
 Python이나 AI 학습 플랜을 짤 때 이 순서를 기준으로 삼는다.
 
 1. **Phase 1(코스 완성)에 직접 쓰이는 능력 = 최우선**
-   - Obsidian Wiki 운영, Claude API와 Structured output, Remotion, TTS, 배치 처리, HeyGen API
+   - Obsidian Wiki 운영, LLM의 API(Open AI, Claude 등)와 Structured output, Remotion, TTS, 배치 처리, HeyGen API
    - Context Engineering, Harness Engineering
    - **LangChain은 Phase 1에 불필요. Phase 4 시점에 배운다**
 2. **Phase 4(마케팅)에 쓰이는 능력 = 그 다음**
@@ -182,7 +182,7 @@ Python이나 AI 학습 플랜을 짤 때 이 순서를 기준으로 삼는다.
 
 ### 5-2. 구체적으로 배워야 하는 것
 - Obsidian + LLM Wiki 설정 및 운영 (Phase 1 핵심)
-- Codex 심화: AGENTS.md, Skills, MCP, Agent 설계 (참고자료는 `03_tech/`)
+- Claude Code 심화: CLAUDE.md, Skills, Hooks, MCP, Agent 설계 (참고자료는 [03_tech/](../03_tech/))
 - Remotion 사용법 (영상 모션 그래픽)
 - HeyGen API 또는 UI
 - Manychat, TikTok/Meta/YouTube API (Phase 4)
@@ -206,7 +206,7 @@ Python이나 AI 학습 플랜을 짤 때 이 순서를 기준으로 삼는다.
 8. Manychat 키워드 설계
 9. SEO와 AEO 콘텐츠 전략
 
-> 코스 제작 과정 내부의 결정 사항(생성 방식, 영상 도구 등)은 여기 없다. [`02_course_creation.md`](../02_product/02_course_creation/02_course_creation.md)가 관리한다.
+> 코스 제작 과정 내부의 결정 사항(생성 방식, 영상 도구 등)은 여기 없다. [02_course_creation.md](../02_product/02_course_creation/02_course_creation.md)가 관리한다.
 
 ---
 
@@ -220,6 +220,6 @@ Python이나 AI 학습 플랜을 짤 때 이 순서를 기준으로 삼는다.
 6. **Draft 작성 도구는 Obsidian LLM Wiki**: LangChain 학습 곡선 없이 착수 가능하고 품질도 더 높다 (종합력 + brand voice 일관성).
 7. **LangChain은 Phase 4에서 배운다**: Skool Bot의 실시간 vector search에 필요하다.
 8. **메인 사이트는 §3-2의 6요건을 충족하는 빌더로**.
-9. **영상 모션 그래픽은 Remotion으로**: MoviePy, Pillow, CV2 학습은 불필요. Python은 API 호출과 배치 오케스트레이션만 담당한다.
+9. **영상 모션 그래픽은 HyperFrames와 Remotion으로**: MoviePy, Pillow, CV2 학습은 불필요. Python은 API 호출과 배치 오케스트레이션만 담당한다.
 10. **Human-in-the-loop 유지**: AI Bot 답변은 Ji 컨펌 후 발신한다 (브랜드 톤 보호).
 11. **Build in public**: Phase 1 진행 자체를 콘텐츠화하면 Phase 3~4 진입 시 청중이 이미 워밍업돼 있다.

@@ -11,6 +11,8 @@ Ref_No: "YT-4-4-5"
 
 ---
 
+Ji메모: 레슨에 필요한 Future tense conjugation (irregular 포함) 방법만 발췌한다. Present와 Past tense는 이미 레벨 1에서 다뤘다.
+
 ## Teaching Points
 
 ### Overview

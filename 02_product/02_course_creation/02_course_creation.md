@@ -1,24 +1,30 @@
 # 코스 제작 지도
 
-## 공통 기준
-- Ji의 역할과 대화 방식: [AGENTS.md](../../AGENTS.md)
-- 브랜드와 학생에게 말하는 톤: [브랜드 정의서](../../_about/01_brand.md)
+## 자료 위치
 
-## 요청별로 열 문서
-- 자료를 찾거나 설명 근거를 확인할 때: [자료 확인](instructions/01_자료확인.md)
-- 이미 배운 것과 이번 범위를 확인할 때: [학습 범위](instructions/02_학습범위.md)
-- 소주제와 설명 순서를 잡을 때: [OUTLINE](instructions/03_OUTLINE.md)
-- 실제 발화할 대사를 작성·수정할 때: [대사](instructions/04_대사.md)
-- 대사에 맞는 장면을 기획할 때: [BEATS](instructions/05_BEATS.md)
+| 찾는 자료 | 위치 |
+|---|---|
+| 레슨 번호·제목 | [Curriculum Map V8](<00_curriculum_and_index/Korean Course Curriculum Map_V8.xlsx>) |
+| 출처별 자료 매핑·Ref_No | [출처 인덱스](00_curriculum_and_index/) |
+| 레슨별 원본 자료와 출처 트랙 | [원본 자료 안내](../01_raw/01_raw.md) |
+| Ji가 샘플로 작성한 레슨 아웃라인 `outline_ji` | [production/](production/) 레슨 폴더의 `outline/outline_ji/`
+| golden sample 2-2의 완전 초안 1개. 1-1, 1-2, 2-1은 [production/](production/) 레슨 폴더의 판(1-1 FINAL, 1-2 v9_ji_03, 2-1 draft_ji_01)이 기준이다(Ji 2026-12-04) | [examples](examples/) |
+| 레슨 제작 단계·산출물 저장 위치 | [production guide v3](instructions/production_guide_v3.md) |
+| step별 가이드 | 아래 "레슨 제작 가이드" |
+| Ji의 의도를 추측할 근거 (레슨 제작) | [ji_intention](instructions/05_self-improve/ji_intention.md). 사건별 근거는 [근거표](instructions/05_self-improve/ji_intention_근거표.md) |
+| Ji가 만든 한국어 용어·작업 용어 | [glossary](glossary.md) |
+| 브랜드·교육 철학 | [브랜드 정의서](../../_about/01_brand.md) |
+| 영상·음성 제작 도구 | [제작 도구 문서](course_tech_stack.md) |
+| agent(dwight, Brian, 메인 세션)가 레슨마다 읽는 대사 기준: 실례집, Ji 목소리 프로필, 대사_guide v4 재료. 어느 기준을 어떻게 읽는지는 대사_guide_v3 §3 | [instructions](instructions/) |
+| 가이드를 쓸 때만 여는 재료: 대사_guide v3 재료(13), outline_guide v3 재료(14), revision_guide·self_check_system 재료 | [instructions/05_self-improve/재료](instructions/05_self-improve/재료/) |
+| 대사 퀄리티 세션(2026-12-08~)의 이해 단계 노트와 diff(실례집이 출처로 가리킴) | [instructions/05_self-improve/재료/이해과정_노트](instructions/05_self-improve/재료/이해과정_노트/) |
+| 셀프 지속개선 체계 설계(grilling, 계획, audit, walkthru, 참고 자료) | [셀프지속개선계획](instructions/05_self-improve/셀프지속개선계획/) |
+| 옮기거나 이름을 바꾸거나 지운 파일의 옛 경로와 새 경로(2026-12-23부터 한 곳) | [이름_장부.md](../../_vault_setup/이름_장부.md) |
 
-## 자료와 결과물
-- 커리큘럼과 출처별 자료 목록: `00_curriculum_and_index/`
-- 원본 자료: `../01_raw/`
-- Ji가 지정한 대사 샘플: `examples/`
-- 새 레슨의 OUTLINE·대사·장면 설계: `lessons/`
-- 기존 발췌: `01_lesson_spec/02_topic_raw/`
-- 기존 출처 비교와 Ji 피드백: `01_lesson_spec/03_topic_shaped/`
-- 기존 자료 선택·Ji 의견: `01_lesson_spec/01_range_set/range_set_review.xlsx`
-- 이전 제작 이력: `01_lesson_spec/lesson_spec_tracking.xlsx`
-- 영상 제작 도구를 검토할 때: [도구 문서](course_tech_stack.md)
-- 이전 지시서와 결과물: `../../_archive/course제작_streamline/`
+문법 표기는 확정 후 이 지도에서 연결한다.
+
+## 레슨 제작 가이드
+
+가이드 목록, 맡는 일, 상태는 [production_guide_v3 §0](instructions/production_guide_v3.md)에 있다.
+
+작성 전 가이드를 쓰는 세션의 재료와 정할 것은 그 가이드 파일의 맥락 절에 있다. 작업 구조를 바꾼 경위는 [과정_기록.md](instructions/05_self-improve/과정_기록.md)에 있다.

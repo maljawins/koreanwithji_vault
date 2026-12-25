@@ -1,6 +1,10 @@
 ---
 Ref_No: "HTSK-11-1-1"
 ---
+
+Ji 메모: 본 레슨의 주제는 "더라면" & "더라도". 즉, Hypothetical Past를 나타내는 Form임.
+ - "(으)면", 그리고 "다면"의 내용과 이어 "더라면"까지의 설명의 flow를 중점적으로 focus하여 발췌
+
 Lesson 43: When/if: ~(으)면, ~ㄴ/는다면
 
 Introduction

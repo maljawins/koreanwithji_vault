@@ -1,6 +1,10 @@
 ---
 Ref_No: "HTSK-9-11-2"
 ---
+
+Ji메모: 본 레슨에서 "아/어지다" 형태의 동사를 Causative로 만들려면 "뜨리다"로 만든다라는 내용을 다룰 것.
+ - "~아/어지다 vs. ~아/어뜨리다" 관련 내용 발췌.
+
 Lesson 105: Small Grammar Points!
 
 Introduction

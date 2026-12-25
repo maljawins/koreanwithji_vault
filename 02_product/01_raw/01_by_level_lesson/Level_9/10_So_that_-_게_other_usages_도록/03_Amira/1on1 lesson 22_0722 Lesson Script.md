@@ -1,6 +1,9 @@
 ---
 Ref_No: "Amira-9-10-1"
 ---
+
+Ji 메모: "~게"와 "~도록" 관련 내용 발췌
+
 **Greeting, Intro &**
 
 Hi Amira! 안녕하세요.

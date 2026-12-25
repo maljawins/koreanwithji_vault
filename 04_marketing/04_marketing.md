@@ -10,7 +10,7 @@
 
 이 폴더는 나중에 **`03_tech`와 같은 구조**가 된다. 즉 마케팅 관련 참고 자료(카피라이팅, 퍼널 설계, 광고, SEO·AEO, 소셜 전략 등)를 주제별 하위 폴더로 정리해 보관하고, 이 index가 그 서가의 지도가 된다.
 
-지금은 자료가 없고 실행 계획 문서 하나뿐이다. 자료가 들어오기 시작하면 [`03_tech.md`](../03_tech/03_tech.md)처럼 "이럴 때 여기서 찾는다" 표와 문서별 한 줄 요약 표를 추가한다.
+지금은 자료가 없고 실행 계획 문서 하나뿐이다. 자료가 들어오기 시작하면 [03_tech.md](../03_tech/03_tech.md)처럼 "이럴 때 여기서 찾는다" 표와 문서별 한 줄 요약 표를 추가한다.
 
 ---
 
@@ -39,17 +39,17 @@
 
 | 궁금한 것 | 여기가 아니라 |
 |---|---|
-| 브랜드 톤, 슬로건, ICP, Origin Story | [`_about/01_brand.md`](../_about/01_brand.md) |
-| Phase 순서, 언제 마케팅을 시작하는지 | [`_about/Koreanwithji_기획서_v6_260902.md`](../_about/Koreanwithji_기획서_v6_260902.md) |
+| 브랜드 톤, 슬로건, ICP, Origin Story | [_about/01_brand.md](../_about/01_brand.md) |
+| Phase 순서, 언제 마케팅을 시작하는지 | [_about/Koreanwithji_기획서_v6_260902.md](../_about/Koreanwithji_기획서_v6_260902.md) |
 | 마케팅에 쓸 도구(이메일 툴, Manychat, 소셜 API) | 기획서 v6 §3 채널별 도구 |
 | 마케팅 Agent 설계 (Repurposing, Skool Bot 등) | 기획서 v6 §4 |
 
-**가격만은 반대 방향이다.** 기획서 v6와 [`01_brand.md`](../_about/01_brand.md)는 가격 원칙과 미결 상태만 적고, 실제 숫자와 플랜 구조는 [`marketing_plan.md`](marketing_plan.md) §3을 가리킨다.
+**가격만은 반대 방향이다.** 기획서 v6와 [01_brand.md](../_about/01_brand.md)는 가격 원칙과 미결 상태만 적고, 실제 숫자와 플랜 구조는 [marketing_plan.md §3](<marketing_plan.md#3. 비즈니스 모델>)을 가리킨다.
 
 ---
 
 ## 작업 시작 전 확인할 것
 
-- 카피를 쓰기 전에 [`_about/01_brand.md`](../_about/01_brand.md) §8(Draft와 카피 작성 시 지켜야 할 것)을 먼저 읽는다. 톤이 어긋나면 퍼널이 아무리 잘 짜여도 소용없다.
-- 콘텐츠 소재는 완성된 강의에서 나온다. 마케팅 콘텐츠 기획은 `02_product/02_course_creation`의 진행 상황과 함께 본다.
-- [`marketing_plan.md`](marketing_plan.md)의 절 번호는 §1부터 시작하도록 정리됐다 (2026-09-03).
+- 카피를 쓰기 전에 [_about/01_brand.md §8](<../_about/01_brand.md#8. Brand Tone (학생에게 말할 때의 대본 톤)>)(Draft와 카피 작성 시 지켜야 할 것)을 먼저 읽는다. 톤이 어긋나면 퍼널이 아무리 잘 짜여도 소용없다.
+- 콘텐츠 소재는 완성된 강의에서 나온다. 마케팅 콘텐츠 기획은 [02_product/02_course_creation](../02_product/02_course_creation/)의 진행 상황과 함께 본다.
+- [marketing_plan.md](marketing_plan.md)의 절 번호는 §1부터 시작하도록 정리됐다 (2026-09-03).

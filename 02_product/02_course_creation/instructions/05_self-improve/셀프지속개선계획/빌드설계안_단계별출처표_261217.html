@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>빌드 설계안: 가·나·다 단계별 출처 표 (2026-12-17)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  body{font-family:"Pretendard","Malgun Gothic",sans-serif;max-width:1080px;margin:32px auto;padding:0 20px;color:#222;line-height:1.65;background:#fafafa}
+  h1{font-size:25px;margin-bottom:4px} h2{margin-top:44px;border-bottom:2px solid #e8833a;padding-bottom:6px} h3{margin:22px 0 6px}
+  .lead{background:#fff1e6;border-left:6px solid #e8833a;padding:16px 20px;border-radius:6px;font-size:16px}
+  .card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 18px;margin:12px 0}
+  .tag{display:inline-block;font-size:12px;font-weight:bold;padding:2px 8px;border-radius:10px;margin-right:6px;color:#fff}
+  .must{background:#c0392b} .should{background:#e8833a} .nice{background:#7f8c8d} .ok{background:#3c8d3c} .wait{background:#2c6fbb}
+  table{border-collapse:collapse;width:100%;background:#fff;margin:10px 0} th,td{border:1px solid #ddd;padding:7px 9px;text-align:left;font-size:13.5px;vertical-align:top} th{background:#f3f3f3}
+  td.c{text-align:center;font-weight:bold}
+  code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:12.5px}
+  .mermaid{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px;margin:12px 0}
+  .diag{background:#fff;border:2px solid #2c6fbb;border-radius:10px;padding:6px 16px 12px;margin:18px 0}
+  .diag h3{color:#2c6fbb}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;margin:6px 0}
+  .legend span{padding:2px 10px;border-radius:10px;border:1px solid}
+  .lg-new{background:#fff1e6;border-color:#e8833a} .lg-ji{background:#fff8e6;border-color:#c99a1c} .lg-ag{background:#eef2fb;border-color:#2c6fbb} .lg-data{background:#eef6ee;border-color:#3c8d3c} .lg-lock{background:#f8d7d3;border-color:#c0392b}
+  .q{background:#fff;border:2px solid #2c6fbb;border-radius:8px;padding:12px 18px;margin:12px 0}
+  .end{background:#eef6ee;border-left:6px solid #3c8d3c;padding:14px 18px;border-radius:6px}
+  .small{font-size:13px;color:#555}
+  ul{margin:4px 0} li{margin:2px 0}
+</style>
+</head>
+<body>
+<div class="path-note" style="border:1px solid #c9a227;background:#fff8e1;padding:10px 14px;margin:0 0 18px;font-size:13px;line-height:1.5"><b>경로 안내 (2026-12-22)</b>: 이 보고는 쓴 때의 경로로 적혀 있다. 본문은 그대로 두고, 그 뒤 옮겨진 경로만 아래에 적는다. 근거: _archive/261214_세션기록정리/옮김표.md, _archive/261221_harness정리/옮김표.md. {레슨}은 그 레슨 폴더다.<table style="border-collapse:collapse;margin-top:6px"><tr><th style="text-align:left;padding-right:16px">옛 경로</th><th style="text-align:left">지금 경로</th></tr><tr><td><code>.claude/agent-memory/feedback/feedback_brian/{L}/{YYMMDD}_{L}_출처표.md</code></td><td><code>02_product/02_course_creation/production/02_Hangul/{레슨}/self-check/{YYMMDD}_{L}_출처표.md</code></td></tr></table></div>
+
+<h1>빌드 설계안: 가·나·다 단계별 출처 표</h1>
+<p class="small">2026-12-17 · 메인 세션 · ji-system-design §1 지도 먼저, §7 보고 · 아직 아무 문서도 고치지 않은 설계안입니다 · 출처: conversation_log 2026-12-16 11:09~16:16 항목, Ji 손그림(가·나·다 단계와 개선·피드백), production_guide_v3 step 3과 §5, brian_guide B1~B4, dwight_guide §4·§7, <../<../_archive/261223_스킬정리/dot_claude/hooks/ji_edit_guard.py>></p>
+
+<div class="lead">
+<b>이 체계가 하는 일</b><br>
+Ji가 FINAL에 이르기까지 고르고 고친 것을 <b>가·나·다 세 단계 모두에서</b> 문장 단위로 잽니다. 그 결과를 dwight와 Brian에게 돌려줘서, 다음 레슨에서 Ji가 손댈 곳이 줄어들게 합니다.<br>
+지금 체계는 첫 ji_edit 한 점만 재요. 그래서 그 뒤에 메인 세션과 Ji가 고친 것은 데이터로 남지 않아요.<br>
+<b>가정한 규모</b>: 레슨 약 200개. 레슨마다 늘어나는 파일은 ji_session 판 N개와 출처 표 1개입니다.
+</div>
+
+<!-- ===================== 도표 ===================== -->
+<h2>0. 빌드 체계 도표</h2>
+<div class="legend">
+  <span class="lg-ag">agent가 쓰는 것</span>
+  <span class="lg-ji">Ji가 쓰거나 정하는 것</span>
+  <span class="lg-data">데이터와 셈</span>
+  <span class="lg-new">이번 빌드로 새로 생기거나 바뀌는 것</span>
+  <span class="lg-lock">hook이 고정하는 파일(agent가 고치지 못함)</span>
+</div>
+
+<div class="diag">
+<h3>도표 1. 전체 사이클 (레슨 한 바퀴와 다음 레슨)</h3>
+<div class="mermaid">
+flowchart LR
+  IN["메인 세션<br/>지시서<br/>칸 7 = 지난 레슨 피드백"] --> D1["D1 dwight판"]
+  D1 --> B1["B1 Brian판<br/>예측 목록, 보고 11"]
+  B1 --> GA["가단계<br/>Ji ji_edit"]
+  GA --> NA["나단계<br/>ji_session_1 ... N"]
+  NA --> DA["다단계<br/>FINAL<br/>Ji 확정"]
+  DA --> SRC["출처표.py<br/>가·나·다 전부 셈"]
+  SRC --> B2P["B2 판정 안<br/>FINAL 기준"]
+  B2P --> JI["Ji 확인"]
+  JI --> B4["B4 셈<br/>판정사례표, 레슨지표표"]
+  B4 --> B3["B3 협업 보고<br/>dwight 몫, v4 재료 제안"]
+  B3 --> NEXT["다음 레슨 지시서<br/>칸 7에 링크"]
+  NEXT -.-> IN
+  B3 -.-> G["v4 재료 시험 중 행<br/>프로필, 실례집 후보"]
+  G -.-> D1
+  G -.-> B1
+  style IN fill:#eef2fb,stroke:#2c6fbb
+  style D1 fill:#eef2fb,stroke:#2c6fbb
+  style B1 fill:#eef2fb,stroke:#2c6fbb
+  style GA fill:#f8d7d3,stroke:#c0392b
+  style NA fill:#f8d7d3,stroke:#c0392b
+  style DA fill:#fff8e6,stroke:#c99a1c
+  style JI fill:#fff8e6,stroke:#c99a1c
+  style SRC fill:#fff1e6,stroke:#e8833a,stroke-width:3px
+  style B2P fill:#fff1e6,stroke:#e8833a,stroke-width:3px
+  style B4 fill:#eef6ee,stroke:#3c8d3c
+  style B3 fill:#eef6ee,stroke:#3c8d3c
+  style NEXT fill:#eef2fb,stroke:#2c6fbb
+  style G fill:#eef6ee,stroke:#3c8d3c
+</div>
+<p class="small">바뀌는 곳은 두 군데(주황 굵은 테두리)입니다. (1) FINAL 뒤에 출처표.py가 생겨요. (2) B2 판정 안이 FINAL 앞에서 FINAL 뒤로 옮겨 가요. 나머지 고리(B4, B3, 칸 7)는 이미 있는 그대로 쓰고, 받는 데이터만 넓어집니다.</p>
+</div>
+
+<div class="diag">
+<h3>도표 2. FINAL 작성까지 (가·나·다 단계와 판 파일)</h3>
+<div class="mermaid">
+flowchart TD
+  subgraph AG["agent판"]
+    DW["dwight판<br/>L_draft_vN_dwight.md"]
+    BR["Brian판<br/>L_draft_vN_brian.md"]
+    DW --> BR
+  end
+  subgraph S1["가단계: agent판에서 ji_edit"]
+    CP1["메인 세션이 Brian판을 복사"] --> JE["L_draft_vN_ji_edit.md<br/>Ji가 고침<br/>[고정]"]
+  end
+  subgraph S2["나단계: ji_edit에서 ji_session_N"]
+    JS1["ji_session_1<br/>쓴 이: Brian 완성본<br/>Hangul-2는 메인 세션<br/>[고정]"]
+    JS2["ji_session_2<br/>쓴 이: Ji<br/>마지막 판을 다음 번호로 복사해 고침<br/>[고정]"]
+    JSN["ji_session_N<br/>쓴 이는 파일 머리 한 줄"]
+    JS1 --> JS2 --> JSN
+  end
+  subgraph S3["다단계: 마지막 ji_session에서 FINAL"]
+    FI["L_draft_FINAL.md<br/>Ji 확정, 메인 세션 저장"]
+  end
+  BR --> CP1
+  JE --> JS1
+  JSN --> FI
+  style DW fill:#eef2fb,stroke:#2c6fbb
+  style BR fill:#eef2fb,stroke:#2c6fbb
+  style CP1 fill:#eef2fb,stroke:#2c6fbb
+  style JE fill:#f8d7d3,stroke:#c0392b
+  style JS1 fill:#f8d7d3,stroke:#c0392b
+  style JS2 fill:#f8d7d3,stroke:#c0392b
+  style JSN fill:#f8d7d3,stroke:#c0392b
+  style FI fill:#fff8e6,stroke:#c99a1c
+</div>
+<table>
+<tr><th>단계</th><th>들어가는 판 → 나오는 판</th><th>쓴 이</th><th>고정 방법</th></tr>
+<tr><td class="c">가</td><td>Brian판(바탕 dwight판) → <code>_ji_edit.md</code></td><td>Ji</td><td>지금 hook이 이미 막아요(2026-12-16)</td></tr>
+<tr><td class="c">나</td><td><code>_ji_edit.md</code> → <code>_ji_session_1.md</code> … <code>_ji_session_N.md</code></td><td>판마다 다름(Brian, 메인 세션, Ji). 메인 세션 판도 나단계 데이터(Ji 2026-12-16 질문 4)</td><td>hook을 넓혀요. agent는 있는 ji_session을 못 고치고 다음 번호만 만들어요</td></tr>
+<tr><td class="c">다</td><td>마지막 ji_session → <code>_FINAL.md</code></td><td>Ji 확정, 메인 세션 저장</td><td>판 규칙(보여 준 판은 고치지 않음, production_guide_v3 §5)</td></tr>
+</table>
+<p class="small">판을 고정하는 이유: 단계를 재려면 판마다 그때의 파일이 남아 있어야 해요. Hangul-2는 agent가 읽은 뒤 Ji가 ji_edit 4줄과 완성본 1줄을 고쳐서, 원래 판을 대화 기록에서 되살려야 했습니다.</p>
+</div>
+
+<div class="diag">
+<h3>도표 3. FINAL 이후 셀프 개선 체계 (데이터가 누구에게 가나)</h3>
+<div class="mermaid">
+flowchart LR
+  DATA["판 파일<br/>dwight판, Brian판, ji_edit,<br/>ji_session_1..N, FINAL"] --> SRC["출처표.py<br/>feedback_brian/L/YYMMDD_L_출처표.md"]
+  SRC --> T1["1절 단계 요약<br/>쓴 이 x 단계<br/>유지 / 고침 / 빠짐"]
+  SRC --> T2["2절 FINAL 출처<br/>네 갈래 + 판마다<br/>다음 단계 그대로 비율"]
+  SRC --> T3["3절 문장 경로 표<br/>원문 / 가 / 나 / 다 / FINAL"]
+  SRC --> T4["4절 고친 짝<br/>단계마다 전 → 후"]
+  T3 --> B2P["B2 판정 안<br/>운명 A~F, 자리, 의도<br/>Agent 몫 / Ji 몫"]
+  T4 --> B2P
+  B2P --> JI["Ji 확인<br/>Ji 확인 필요 줄"]
+  JI --> B4["B4 셈<br/>판정사례표.csv<br/>레슨지표표.csv"]
+  T1 --> B4
+  T2 --> B4
+  B4 --> BM["Brian MEMORY<br/>Brian 수만"]
+  B4 --> GA["다음 B2 가름<br/>맞음 예상 / Ji 확인 필요"]
+  B4 --> B3["B3 협업 보고"]
+  T1 --> B3
+  T3 --> B3
+  T4 --> B3
+  B3 --> DWM["dwight 몫 절<br/>dwight 행, 지표, 지킬 것"]
+  DWM --> K7["다음 지시서 칸 7<br/>링크만"]
+  K7 --> DL["dwight MEMORY<br/>배운 것"]
+  B3 --> V4["v4 재료 제안 행<br/>Ji 응이면 시험 중"]
+  V4 --> SC["다음 레슨<br/>dwight, Brian 셀프 점검"]
+  B3 --> PR["프로필, 실례집 11-4 후보<br/>Ji 응 뒤 고침"]
+  style SRC fill:#fff1e6,stroke:#e8833a,stroke-width:3px
+  style T1 fill:#fff1e6,stroke:#e8833a
+  style T2 fill:#fff1e6,stroke:#e8833a
+  style T3 fill:#fff1e6,stroke:#e8833a
+  style T4 fill:#fff1e6,stroke:#e8833a
+  style B2P fill:#fff1e6,stroke:#e8833a,stroke-width:3px
+  style JI fill:#fff8e6,stroke:#c99a1c
+  style B4 fill:#eef6ee,stroke:#3c8d3c
+  style B3 fill:#eef6ee,stroke:#3c8d3c
+  style DWM fill:#eef6ee,stroke:#3c8d3c
+  style V4 fill:#eef6ee,stroke:#3c8d3c
+  style PR fill:#eef6ee,stroke:#3c8d3c
+  style GA fill:#eef6ee,stroke:#3c8d3c
+  style BM fill:#eef2fb,stroke:#2c6fbb
+  style K7 fill:#eef2fb,stroke:#2c6fbb
+  style DL fill:#eef2fb,stroke:#2c6fbb
+  style SC fill:#eef2fb,stroke:#2c6fbb
+</div>
+<table>
+<tr><th>받는 이</th><th>무엇을 배우나</th><th>어디서 오나</th></tr>
+<tr><td>dwight</td><td>어느 단계에서 자기 문장이 걸러졌는지(가단계에서 가장 많음), Ji가 어떻게 고쳤는지, 손대지 않은 문장이 몰린 기준(지킬 것)</td><td>출처 표 1·3·4절의 dwight 행 → 협업 보고 "dwight 몫" → 지시서 칸 7 → MEMORY "배운 것"</td></tr>
+<tr><td>Brian</td><td>자기 판이 다음 단계에서 그대로 쓰인 비율(목표: Ji가 "그대로" 쓰는 완성본), 예측이 맞았는지, 범주별 적중률</td><td>출처 표 2절과 판정 안 → B4 셈 → MEMORY, 다음 B2 가름</td></tr>
+<tr><td>둘 다</td><td>여러 레슨에서 되풀이된 원리</td><td>B3 → v4 재료 시험 중 행 → 다음 셀프 점검</td></tr>
+</table>
+</div>
+
+<!-- ===================== 결정 ===================== -->
+<h2>1. Ji가 이미 정한 것 (다시 묻지 않음)</h2>
+<table>
+<tr><th>#</th><th>결정</th><th>언제</th></tr>
+<tr><td>1</td><td>판정 기준은 첫 ji_edit이 아니라 FINAL. ji_edit에서 FINAL까지 문장이 어떻게 왔는지 추적한다</td><td>2026-12-16 질문 1</td></tr>
+<tr><td>2</td><td>Ji는 dwight, Brian, 메인 세션 문장을 그대로 고르거나, 골라서 고치거나, 직접 쓴다. 누가 쓴 문장이든 추적한다</td><td>2026-12-16</td></tr>
+<tr><td>3</td><td>Brian의 목표는 Ji가 "그대로" 쓰는 완성본이다. 완성본은 결국 Ji가 정한다</td><td>2026-12-16 Q2</td></tr>
+<tr><td>4</td><td>가·나·다 단계마다 dwight와 Brian 문장의 변화를 전부 데이터로 쓴다(지금은 다단계 근처만 잼)</td><td>2026-12-16 손그림</td></tr>
+<tr><td>5</td><td>메인 세션이 쓴 판도 나단계 데이터다</td><td>2026-12-16 질문 4</td></tr>
+<tr><td>6</td><td>"완성" 대신 <code>ji_session_N</code>. 판 고정을 ji_session까지 넓힌다</td><td>2026-12-16 손그림, 질문 1</td></tr>
+<tr><td>7</td><td>출처 표 양식(아래 3절)</td><td>2026-12-16 질문 2</td></tr>
+<tr><td>8</td><td>단계 이름은 가·나·다. A·B·C는 쓰지 않는다(운명 A~F와 겹침)</td><td>2026-12-16 질문 3</td></tr>
+<tr><td>9</td><td>B2 판정 안을 FINAL 뒤로 옮긴다</td><td>2026-12-16 앞선 질문 3</td></tr>
+<tr><td>10</td><td>agent는 ji_edit을 덮어쓰지 않는다. 문서 규칙은 더하지 않고 hook으로만 막는다</td><td>2026-12-16, hook은 이미 있음</td></tr>
+</table>
+
+<!-- ===================== 셈 ===================== -->
+<h2>2. 단계마다 어떻게 재나</h2>
+<div class="card">
+<ul>
+<li>dwight판 문장과 Brian이 새로 쓴 문장 하나하나를 다음 판까지 따라갑니다.</li>
+<li>판정은 셋이에요: 비슷한 정도 0.95 이상이면 <b>유지</b>, 0.6 이상이면 <b>고침</b>, 그 아래면 <b>빠짐</b>. 앞 단계에서 이미 빠진 문장은 "-"로 적어요.</li>
+<li>문장 나눔은 이미 있는 <code>판정사례표_셈.py</code>의 <code>sentences()</code>와 <code>norm()</code>을 그대로 씁니다. 비교는 Python 표준 difflib을 써요.</li>
+<li><code>shortcut: 0.95와 0.6은 추정 문턱, Hangul-3 뒤 다시 봄</code> (Ji OK)</li>
+</ul>
+</div>
+
+<h3>Hangul-2 시험 결과 (scratchpad, 2026-12-16)</h3>
+<table>
+<tr><th></th><th>가단계 (Ji ji_edit)</th><th>나-1 (ji_session_1, 메인 세션)</th><th>나-2 (ji_session_2, Ji)</th><th>다단계 (FINAL)</th></tr>
+<tr><td><b>dwight 74문장</b></td><td>유지 19 / 고침 23 / 빠짐 32</td><td>유지 31 / 고침 8 / 빠짐 3</td><td>유지 27 / 고침 10 / 빠짐 2</td><td>유지 37</td></tr>
+<tr><td><b>Brian 새 문장 9</b></td><td>고침 1 / 빠짐 8</td><td>고침 1</td><td>유지 1</td><td>유지 1</td></tr>
+</table>
+<p class="small">자체 확인: 각 단계의 유지 + 고침 + 빠짐 = 앞 단계에서 남은 문장 수(74 → 42 → 39 → 37). 맞음.</p>
+<table>
+<tr><th>FINAL 69문장의 출처</th><th>수</th></tr>
+<tr><td>dwight 문장 그대로</td><td>13</td></tr>
+<tr><td>dwight 문장을 Ji가 골라 고침</td><td>13</td></tr>
+<tr><td>메인 세션 문장 그대로</td><td>7</td></tr>
+<tr><td>메인 세션이 Ji 문장을 다듬음</td><td>12</td></tr>
+<tr><td>메인 세션 문장을 Ji가 골라 고침</td><td>12</td></tr>
+<tr><td>Ji 자신의 문장</td><td>12</td></tr>
+<tr><td><b>합</b></td><td><b>69</b> (FINAL 문장 수와 같음)</td></tr>
+</table>
+<p class="small">읽는 법: dwight 문장이 가장 많이 걸러진 곳은 가단계예요. 나단계에서도 18곳이 더 고쳐졌는데(메인 세션 8, Ji 10), 지금 체계는 이걸 하나도 재지 않아요.</p>
+
+<!-- ===================== 양식 ===================== -->
+<h2>3. 출처 표 양식 (Ji OK 2026-12-16)</h2>
+<p>스크립트: <code>02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/출처표.py</code> · 출력: <code>.claude/agent-memory/feedback/feedback_brian/{L}/{YYMMDD}_{L}_출처표.md</code></p>
+<table>
+<tr><th>절</th><th>내용</th><th>누구의 피드백</th></tr>
+<tr><td>0. 머리</td><td>판 목록(단계, 파일, 쓴 이), 문턱과 <code>shortcut:</code>, 실행한 명령</td><td></td></tr>
+<tr><td>1. 단계 요약</td><td>쓴 이 x 단계: 유지 / 고침 / 빠짐</td><td>dwight, Brian</td></tr>
+<tr><td>2. FINAL 출처</td><td>FINAL 문장마다 출처(누가 지금 모양을 처음 썼나) x 바탕(누구 문장에서 왔나)의 네 갈래. 판마다 "다음 단계에서 그대로 쓰인 비율"(Brian 목표 지표)</td><td>Brian</td></tr>
+<tr><td>3. 문장 경로 표</td><td>dwight·Brian 문장 한 줄마다: 원문 / 가 / 나-1 … / 다 / FINAL 문장</td><td>dwight, Brian</td></tr>
+<tr><td>4. 고친 짝</td><td>단계마다 "전 → 후" 짝을 쓴 이별로 묶음</td><td>dwight, Brian</td></tr>
+<tr><td>자체 확인</td><td>단계마다 유지 + 고침 + 빠짐 + "-" = 그 판 문장 수. FINAL 갈래 합 = FINAL 문장 수. 어긋나면 멈춤</td><td></td></tr>
+</table>
+<p><code>--write</code>를 붙이면 레슨지표표에 단계별 유지율과 FINAL 출처 비율 칸을 써요.</p>
+
+<!-- ===================== 바뀌는 문서 ===================== -->
+<h2>4. 빌드가 닿는 곳 (ji-system-design §7)</h2>
+<p class="small">지도 범위: production_guide_v3 step 3·§5, brian_guide B1~B4, dwight_guide §3·§4·§7, ji_edit_guard.py, 레슨 폴더 인덱스. 각 항목의 고칠 안은 Ji가 이미 정한 결정(1절)을 문서에 옮기는 것이에요. 새 결정이 필요한 것은 5절 질문으로 따로 뺐어요.</p>
+
+<h3><span class="tag must">꼭</span></h3>
+<div class="card">
+<b>1. 판정 기준이 세 곳에 "첫 ji_edit만"으로 남아 있다</b> (<code>brian_guide.md:100</code>, <code>brian_guide.md:127</code>, <code>production_guide_v3.md</code> step 3 ji_edit 사본 줄)
+<ul>
+<li>무엇: B2 "판정은 첫 ji_edit(Ji 손 그대로)로만", B3 "적중률 셈은 첫 ji_edit만", step 3 "판정은 첫 ji_edit로만 센다(Round 14 Q1)".</li>
+<li>문제: Ji 결정 1(2026-12-16, FINAL 기준)이 Round 14 Q1을 바꿨는데 문서는 옛 결정을 적고 있어요.</li>
+<li>고칠 안: 세 줄을 "판정은 FINAL 기준, 가·나·다 단계는 출처 표로 잰다(Ji 2026-12-16)"로 바꿔요. Round 14 Q1은 경위로 남겨요.</li>
+<li>안 고치면: Brian이 Hangul-2를 옛 기준으로 판정해요. 그러면 나단계에서 고친 18곳이 데이터에서 빠져요.</li>
+</ul>
+</div>
+<div class="card">
+<b>2. 완성본 이름이 <code>_ji_edit_완성</code>으로 남아 있고, hook이 그 이름을 일부러 빼고 있다</b> (<code>brian_guide.md:117</code>, <code>production_guide_v3.md</code> step 3, <code>revision_guide_v1.md:46</code>·<code>:49</code>, <code>dwight_guide.md:65</code>, <code><../<../_archive/261223_스킬정리/dot_claude/hooks/ji_edit_guard.py>></code>)
+<ul>
+<li>무엇: B2 완성본 파일 이름과 step 3의 같은 줄. hook 패턴은 <code>_ji_edit(_숫자)?.md</code>만 막고 <code>_ji_edit_완성</code>은 뺐어요.</li>
+<li>문제: Ji 결정 6(ji_session_N, 판 고정)과 달라요.</li>
+<li>고칠 안: 네 문서(brian_guide, production_guide_v3, revision_guide_v1의 "ji_edit 완성본", dwight_guide 머리 입력 줄 목록의 "완성본")의 이름을 <code>{L}_draft_vN_ji_session_N.md</code>로 바꾸고 "쓴 이는 파일 머리 한 줄"을 더해요. hook 패턴에 <code>_ji_session_숫자.md</code>를 더해요(새로 만들기는 되고, 고치기와 덮어쓰기는 막음). Hangul-2 두 파일 이름을 바꾸고 링크를 고친 뒤 link_check로 확인해요.</li>
+<li>안 고치면: 나단계 판을 agent가 고칠 수 있어서, Hangul-2처럼 원래 판을 되살려야 하는 일이 또 생겨요.</li>
+</ul>
+</div>
+<div class="card">
+<b>3. 카드 순서가 "판정 안 → FINAL"로 적혀 있다</b> (<code>brian_guide.md:45</code>, <code>:119</code>, <code>:137</code>, <code>production_guide_v3.md</code> step 3 흐름 줄)
+<ul>
+<li>무엇: 흐름 줄 "B1 → ji_edit → B2 → B4 → FINAL → B3", B2 다음 작업, B4 언제.</li>
+<li>문제: Ji 결정 9(판정 안을 FINAL 뒤로)와 순서가 달라요. 그리고 B2 한 카드에 FINAL 앞의 일(완성본)과 FINAL 뒤의 일(판정 안)이 같이 있어요.</li>
+<li>고칠 안: B2를 둘로 나눠요. <b>B2-1 완성본</b>은 나단계 ji_session_1이고 FINAL 앞이에요. <b>B2-2 판정 안</b>은 FINAL 뒤예요. 흐름은 D1 → B1 → 가단계 → B2-1 → 나단계 → FINAL → 출처표.py → B2-2 → Ji 확인 → B4 → B3 → 칸 7이 돼요. B4 "언제"와 각 카드의 "다음 작업"도 이 순서로 맞춰요.</li>
+<li>안 고치면: Brian이 FINAL 전에 판정 안을 써서 결정 9가 지켜지지 않아요.</li>
+</ul>
+</div>
+
+<h3><span class="tag should">해야</span></h3>
+<div class="card">
+<b>4. 출처 표 3절과 판정 안의 운명 표가 같은 일을 두 번 한다</b> (<code>brian_guide.md:101-112</code>)
+<ul>
+<li>무엇: 운명 표는 dwight 문장마다 difflib으로 짝을 지어요(0.9). 출처 표 3절도 dwight 문장마다 difflib으로 경로를 따라가요(0.95와 0.6).</li>
+<li>문제: 표 두 개가 같은 줄(dwight 문장 하나)을 문턱만 다르게 두 번 짝지어요. 그래서 두 표의 결론이 어긋날 수 있어요(사다리 2 "이미 있나").</li>
+<li>고칠 안: 출처표.py가 3절에 "운명 후보" 칸(A~E)을 같이 찍어요. Brian은 B2-2에서 그 칸을 받아 F(Ji 몫), 자리, 의도만 판단해서 더해요. 문턱은 하나로 맞춰요. 질문 1로 올려요.</li>
+<li>안 고치면: 같은 문장이 운명 표에서는 "유지", 출처 표에서는 "고침"으로 갈려요. 그러면 Brian과 dwight가 어느 쪽을 배워야 할지 헷갈려요.</li>
+</ul>
+</div>
+<div class="card">
+<b>5. 레슨지표표에 단계 칸이 없다</b> (<code>grilling/레슨지표표.csv</code>, <code>brian_guide.md:143</code>)
+<ul>
+<li>무엇: 지금 칸은 첫 ji_edit 기준 생존율과 적중률뿐이에요.</li>
+<li>문제: 결정 3(Brian 목표 = 그대로 쓰이는 완성본)과 결정 4(단계마다 데이터)를 잴 칸이 없어요.</li>
+<li>고칠 안: 칸 세 가지를 더해요. dwight·Brian 단계별 유지율(가, 나, 다), FINAL 출처 네 갈래 비율, ji_session 판 수. 기존 "Ji 수정 회차" 칸은 ji_session 판 수로 갈음할 수 있는지 확인한 뒤 정해요. 셈.py <code>--lesson</code>과 출처표.py <code>--write</code>가 같은 행을 쓰게 해요.</li>
+<li>안 고치면: 레슨이 지나도 Brian 목표 지표가 쌓이지 않아요. 그러면 ji-system-design §8(지표가 안 움직이면 멈춤)을 판단할 수 없어요.</li>
+</ul>
+</div>
+<div class="card">
+<b>6. dwight "배운 것"의 Ji 판정 출처가 협업 보고 한 곳만 가리킨다</b> (<code>dwight_guide.md:81-86</code>, <code>brian_guide.md:127</code>)
+<ul>
+<li>무엇: dwight는 협업 보고 "dwight 몫"에서 Ji 판정을 배워요.</li>
+<li>문제: "dwight 몫"에는 가단계 결과(운명 D)와 판정 안 뒤의 선택 목록만 들어가요. 나단계에서 어떻게 걸러졌는지는 안 들어가요.</li>
+<li>고칠 안: B3 "dwight 몫" 절이 출처 표 1·3·4절의 dwight 행을 링크로 가리키게 해요. dwight_guide는 읽는 길을 늘리지 않고 그대로 둬요(칸 7 → 협업 보고 → 링크).</li>
+<li>안 고치면: dwight는 가단계에서 걸러진 것만 배워요. 나단계에서 Ji가 다시 고친 패턴은 놓쳐요.</li>
+</ul>
+</div>
+
+<h3><span class="tag nice">하면 좋음</span></h3>
+<div class="card">
+<b>7. 레슨 폴더 인덱스 행의 "완성" 이름</b> (<code>production/02_Hangul/2_Consonants/2_Consonants.md</code>)
+<ul>
+<li>무엇: 완성, 완성_2 행.</li>
+<li>문제: 이름을 바꾸면 행이 옛 이름을 가리켜요.</li>
+<li>고칠 안: 2번 이름 바꾸기와 같이 고쳐요. 레슨 폴더 안이라 CLAUDE.md §1-1 3 범위예요.</li>
+<li>안 고치면: 깨진 링크가 생겨요(link_check가 잡아요).</li>
+</ul>
+</div>
+
+<!-- ===================== 순서 ===================== -->
+<h2>5. 빌드 순서</h2>
+<table>
+<tr><th>#</th><th>할 일</th><th>확인</th></tr>
+<tr><td>1</td><td>출처표.py를 만들어 Hangul-2로 돌려요. ji_edit과 ji_session_1은 되살린 원래 판을 넣어요</td><td>자체 확인 통과. 시험 결과(2절)와 같은 수가 나오는지</td></tr>
+<tr><td>2</td><td>Hangul-2 이름 바꾸기(완성 → ji_session_1, 완성_2 → ji_session_2)와 링크 수정</td><td>link_check 깨진 0</td></tr>
+<tr><td>3</td><td>hook을 ji_session까지 넓혀요</td><td>만들기 허용, 고치기·덮어쓰기·지우기 막음. 경로는 C:/ 형식으로 시험해요</td></tr>
+<tr><td>4</td><td>문서 반영: 꼭 1~3, 해야 4~6(질문 답에 따라)</td><td>같은 사실이 두 곳에 다르게 남지 않았는지 grep으로 확인</td></tr>
+<tr><td>5</td><td>Hangul-2로 한 바퀴: B2-2 판정 안 → Ji 확인 → B4 → B3 협업 보고</td><td>협업 보고 "dwight 몫"이 출처 표를 가리킴</td></tr>
+<tr><td>6</td><td>Hangul-3 지시서 칸 7에 협업 보고와 출처 표를 이어요</td><td>dwight가 칸 7만으로 닿는지</td></tr>
+</table>
+
+<!-- ===================== 질문 ===================== -->
+<h2>6. Ji에게 올리는 질문</h2>
+<div class="q">
+<b>질문 1. 운명 표를 출처 표 3절에 합칠까요?</b>
+<ul>
+<li>의도: 같은 dwight 문장을 두 표가 다른 문턱으로 두 번 짝지으면 결론이 어긋나요(4절 해야 4).</li>
+<li>추천: 합쳐요. 출처표.py가 운명 후보 A~E를 찍고, Brian은 F(Ji 몫), 자리, 의도만 판단해요. 문턱은 출처 표 기준(0.95 유지)으로 하나만 써요.</li>
+</ul>
+</div>
+<div class="q">
+<b>질문 2. 나단계 ji_session_1은 누가 쓰나요?</b>
+<ul>
+<li>의도: 지금 B2는 Brian이 완성본을 써요. Hangul-2는 메인 세션이 대신 썼어요. 누가 쓰는지에 따라 2절 "판마다 그대로 쓰인 비율"을 누구의 지표로 볼지가 달라져요.</li>
+<li>추천: 원래대로 Brian이 써요(B2-1). 그래야 "Ji가 그대로 쓰는 완성본" 목표를 Brian의 수로 잴 수 있어요. 메인 세션이 쓰는 판도 지금처럼 나단계 데이터로 남겨요. 쓴 이는 파일 머리에 적어요.</li>
+</ul>
+</div>
+
+<div class="end">
+<b>판정:</b> 설계는 Ji 결정과 맞아요. 꼭 1~3을 먼저 고쳐야 Hangul-2 판정을 FINAL 기준으로 돌릴 수 있어요.<br>
+<b>줄일 수 있는 것:</b> 표 1개(질문 1에서 합치면 운명 표의 짝짓기가 출처 표로 들어가요). 새로 생기는 것은 스크립트 1개와 레슨마다 출처 표 1개예요.<br>
+<b>확인 못 한 것:</b> Hangul-1에 출처 표를 거꾸로 적용할지(판 파일이 그때 모양으로 남아 있는지 안 봤어요). 레슨지표표의 "Ji 수정 회차" 칸을 ji_session 판 수로 갈음해도 되는지.
+</div>
+
+</body>
+</html>

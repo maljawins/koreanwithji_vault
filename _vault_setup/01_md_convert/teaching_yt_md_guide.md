@@ -8,7 +8,7 @@
 
 ## 1. 목적과 경계
 
-`teaching_yt_md_convert.xlsx`에서 Ji가 고른 영상을 보고, **학습자가 이해하도록 설명하는 방법**을 `.md`로 정리한다. 완성된 문서는 `05_teaching/`에서 찾아 쓸 교수법 자료가 된다.
+[teaching_yt_md_convert.xlsx](teaching_yt_md_convert.xlsx)에서 Ji가 고른 영상을 보고, **학습자가 이해하도록 설명하는 방법**을 `.md`로 정리한다. 완성된 문서는 [05_teaching/](../../05_teaching/)에서 찾아 쓸 교수법 자료가 된다.
 
 이 자료의 쓰임은 두 단계다.
 
@@ -21,7 +21,7 @@ Teaching 영상은 **설명 방식의 근거**다. 한국어 문법, 표현의 �
 
 ## 2. 입력과 상태
 
-정본 목록: `_vault_setup/01_md_convert/teaching_yt_md_convert.xlsx`
+정본 목록: [_vault_setup/01_md_convert/teaching_yt_md_convert.xlsx](teaching_yt_md_convert.xlsx)
 
 | 컬럼 | 사용법 |
 |---|---|
@@ -41,9 +41,9 @@ Teaching 영상은 **설명 방식의 근거**다. 한국어 문법, 표현의 �
 변환 결과는 Ji의 검토 전까지 다음 대기소에 둔다.
 
 - 검증 통과 예정 경로: `_vault_setup/01_md_convert/result_check/convert_O/`
-- 검증 실패 예정 경로: `_vault_setup/01_md_convert/result_check/convert_F/`
+- 검증 실패 예정 경로: [_vault_setup/01_md_convert/result_check/convert_F/](result_check/convert_F/)
 
-**2026-10-20 확인 결과, 두 대기소는 실제 폴더가 없다.** 이후 변환을 시작하기 전에 경로를 다시 확인하고, 필요한 폴더 생성 범위를 Ji에게 먼저 제시한다. 검증 실패 파일도 삭제하지 않고 보관해 Ji가 확인할 수 있게 한다. Ji가 검수한 파일만 목록의 `저장위치`에 따라 `05_teaching/`으로 옮긴다. 자동으로 최종 위치에 넣지 않는다.
+**2026-10-20 확인 결과, 두 대기소는 실제 폴더가 없다.** 이후 변환을 시작하기 전에 경로를 다시 확인하고, 필요한 폴더 생성 범위를 Ji에게 먼저 제시한다. 검증 실패 파일도 삭제하지 않고 보관해 Ji가 확인할 수 있게 한다. Ji가 검수한 파일만 목록의 `저장위치`에 따라 [05_teaching/](../../05_teaching/)으로 옮긴다. 자동으로 최종 위치에 넣지 않는다.
 
 파일명: `teaching_[채널]_[영상제목]_[변환일].md`. 변환일은 실행일의 `YYMMDD`이며 업로드 날짜와 구분한다. Windows 금지문자 `\ / : * ? " < > |`는 공백으로 바꾸고, 연속 공백을 합친다. 파일명이 길면 제목 부분을 줄이되 채널·변환일은 보존한다.
 
