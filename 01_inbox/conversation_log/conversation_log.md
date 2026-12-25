@@ -1496,3 +1496,11 @@
 - 이행: diff --칸 "새 모양 아님" → 계획 번호 060aab5dcb(파일 4, 118곳: v1 15, v2 3, v3 36, v4 36) → run, 백업 scratchpad/batch118_backup_261225.zip, 자체 확인 7가지 통과. 뒤 조사: 새 모양 아님 0, 깨진 0, 앵커 0. 백업과 비교: 4개 파일 모두 링크 대상 글자 말고 같음. 도구(scratchpad/tool13): 시험 "조사 뒤 바뀐 파일은 쓰지 않음" 먼저 넣어 실패 확인 → SEEN(조사 때 글) 기억, run 백업 전 비교·멈춤, 도구가 쓴 뒤 기준 갱신 → self-test 통과. diff scratchpad/tool14_diff.txt(45줄). link-fix-system html: 118곳·고침 기록, 질문 칸은 설치 질문 하나. 진행현황 html 맞춤.
 - 특이사항: record 시험이 처음엔 걸림(도구 자신이 쓴 장부를 남의 수정으로 봄) → 쓴 뒤 기준 갱신으로 해결. pyflakes 'names' 경고는 설치본에 원래 있던 것이라 둠. 설치는 Ji 응 뒤.
 <!-- claude-turn:5a1542c4-261225203526 -->
+
+## 2026-12-25 21:10 run 다시 보기 설치, obsidian-cli _archive로, 12단계 마무리, GitHub push
+- Ji가 시킨 것: OK 설치해줘. 그 후 1. obsidian-cli 스킬 _archive로 이동(네가 이동) 2. 12단계 남은 순서 진행 3. github 푸시(branch 링크통일_261225). 여기까지 하고 link-fix-system html 갱신·보고. 4. 스킬 이름 lesson-link-fix → vault-link-fix는 Ji가 직접 바꾸고 링크 시험 예정.
+- 이해한 것: 0~3을 다 하고 html과 보고. 4는 Ji 몫이라 바꿀 때 알아야 할 자리만 알린다.
+- 이행: tool14 diff가 그대로인지 확인 뒤 lesson-link-fix.py 설치, self-test 통과(백업 scratchpad/llf_before_14.py). obsidian-cli 두 사본을 move로 _archive/261225_스킬정리/dot_claude·dot_agents/skills/obsidian-cli(계획 c33445cbbc 링크 4곳, 76c1ab6756 링크 2곳, 장부 355·356행, 자체 확인 통과), _archive.md 34행. 12단계: production_guide_v3 166행(값 하나에 링크 하나·꺾쇠 예 → link 명령 글자), lesson-link-fix SKILL 5단계(조사 뒤 바뀐 파일이면 멈춤, 깨진 링크 수·같은 대상 확인). 살아 있는 지침 재검색: 옛 예는 옛 grilling 기록 2곳뿐(둠). 조사: 깨진 0, 앵커 0, 새 모양 아님 0, CRLF 0, link_check 0, 남은 실패는 Hangul-5 멈춘 작업 §N 7·인덱스 1. html 둘 갱신(11·12 끝, 13 일부, 질문 칸 없음). git: branch 링크통일_261225, 커밋 0836c806(12,389개, mp4 12개 뺌), push 성공.
+- 특이사항: 링크 고침 diff를 run 전에 Ji에게 따로 보이지 않음(Ji가 이동을 직접 지시하고 푸시까지 한 뒤 보고하라고 함, 고침은 옮긴 스킬을 가리키던 링크 6곳뿐). 4번 이름 바꾸기 때 VS Code가 못 고치는 것: SKILL frontmatter name, .agents 사본 폴더, 글자로 적힌 lesson-link-fix, 장부 record.
+<!-- claude-turn:5a1542c4-261225205228 -->
+<!-- claude-turn:5a1542c4-261225205309 -->
