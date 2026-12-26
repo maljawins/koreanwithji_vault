@@ -60,7 +60,7 @@ flowchart LR
 ## 5. 항목 2: 작성log
 
 - **정해진 것**(Round 9 Q1~Q4): draft 맨 위 frontmatter가 원본이고 [작성log.xlsx](../02_course_creation/작성log.xlsx)는 그것을 모은 표다. frontmatter로 xlsx를 채우는 스크립트를 만든다. 점수와 토큰소모율은 Ji가 xlsx에만 넣는다.
-- **만드는 방법**: Ji가 따로 지시한다(Ji 2026-12-26).
+- **만드는 방법**(Ji 2026-12-26): [quality-cost-tracking](../../.claude/skills/quality-cost-tracking/SKILL.md) 스킬. draft나 conti를 쓰면 Ji가 말하지 않아도 같이 열리고, 실제 토큰 기록에서 세어 머리 칸과 시트를 채운다. 작업 하나는 그 지시의 답이 끝날 때까지다. 금액은 작성log.xlsx의 `token단가` 시트로 계산한다. turn 끝 hook이 마지막 답까지 더해 확정한다. 옛 행도 같은 기준으로 다시 세어 넣었다.
 
 ## 6. 항목 3: spector
 

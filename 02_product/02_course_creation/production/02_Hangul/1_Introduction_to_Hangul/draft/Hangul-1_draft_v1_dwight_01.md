@@ -6,8 +6,8 @@ effort: high
 모델: opus 5.5
 시작시간: 00:33:40
 완료시간: 00:39:47
-토큰소모량: 4704581
-토큰소모금액: 2.444
+토큰소모량: 4923629
+토큰소모금액: 3.4291
 입력:
   - "[Hangul-1_outline_v2.md (Ji 확인 2026-12-09)](../outline/Hangul-1_outline_v2.md)"
   - "[lesson_plan_input.md Hangul-1 항목](../../../lesson_plan_input.md)"

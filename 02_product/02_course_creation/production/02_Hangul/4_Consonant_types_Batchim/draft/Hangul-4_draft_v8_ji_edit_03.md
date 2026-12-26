@@ -10,7 +10,7 @@ effort: high
 토큰소모금액: 0.8443
 입력:
   - "[Hangul-4_draft_v7_ji_03.md (걸리는 곳만 고침)](Hangul-4_draft_v7_ji_03.md)"
-메모: "누가: 메인 세션(Claude Opus), Ji 요청 / v7_ji_03에서 걸리는 곳만 고침. FINAL의 바탕"
+메모: "누가: 메인 세션(Claude Opus), Ji 요청 / v7_ji_03에서 걸리는 곳만 고침. FINAL의 바탕 [자동 요약 1번의 토큰은 빠짐]"
 ---
 <!--
 Hangul-4 Consonant types & 받침: 대사 나단계 판 (영어 대사 + 화면 메모)

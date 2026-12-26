@@ -3,15 +3,15 @@
 작성담당: subagent
 환경: claude
 effort: medium
-모델: sonnet 5.5
+모델: sonnet 5.5, opus 5.5
 시작시간: 22:17:01
 완료시간: 23:52:53
-토큰소모량: 3400867
-토큰소모금액: 2.0946
+토큰소모량: 3870213
+토큰소모금액: 4.3315
 입력:
   - "[261212_Hangul-1_v4_dwight_03_대사_지시서.md](../지시서/261212_Hangul-1_v4_dwight_03_대사_지시서.md)"
   - "[Hangul-1_outline_v2.md](../outline/Hangul-1_outline_v2.md)"
-메모: "누가: dwight(subagent) / 지시서 261212_Hangul-1_v2_대사_지시서. dwight v1을 보지 않고 처음부터 다시 씀. v5_brian_02(Brian 수정본)의 원본 / 작성log: 사용량 한도로 중간에 끊겼다가 23:52에 이어서 끝냄. 소요시간은 끊긴 시간 포함."
+메모: "누가: dwight(subagent) / 지시서 261212_Hangul-1_v2_대사_지시서. dwight v1을 보지 않고 처음부터 다시 씀. v5_brian_02(Brian 수정본)의 원본 / 작성log: 사용량 한도로 중간에 끊겼다가 23:52에 이어서 끝냄. 소요시간은 끊긴 시간을 뺌."
 ---
 <!--
 문서 표기 안내

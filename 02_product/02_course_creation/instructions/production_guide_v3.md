@@ -82,6 +82,7 @@ step마다 여섯 줄이다. 목적과 판별 질문 두 줄은 가이드가 생
 - 누가와 흐름: 메인 세션 지시서 → Dwight판 → Brian 검토와 Brian판 → 가단계: Ji의 ji판 → 나단계: Ji와 메인 세션이 만든 ji_edit판 → 다단계: Ji 확정, FINAL. FINAL 뒤 셀프 체크와 셀프 개선(출처표, 판정, 지표)은 spector로 새로 기획하고, 그 전까지 하지 않는다(Ji 2026-12-24). 일마다 여는 것과 쓰는 것(작업 카드)은 Dwight는 [dwight_guide §3](<../../../.claude/agent-memory/dwight/dwight_guide.md#3. 읽는 것과 읽는 법>) D1, Brian은 [brian_guide §3](<../../../.claude/agent-memory/brian/brian_guide.md#3. 작업 카드>)에 있다. Dwight와 Brian은 Ji가 메인 세션에서 부른다. FINAL 뒤 step 4 conti는 메인 세션이 한다.
 - Codex와 Claude Code의 Brian·Dwight는 이 흐름에서 같은 역할을 맡는다. 역할마다 지침·메모리·피드백을 함께 쓰고, frontmatter의 환경·모델 칸과 입력 링크로 어떤 환경의 판을 썼는지 남긴다(§5).
 - 메인 세션 몫:
+  - 비용 기록: 판(Dwight판, Brian판, ji판, ji_edit판, FINAL)이 저장될 때마다 바로 [quality-cost-tracking](../../../.claude/skills/quality-cost-tracking/SKILL.md) 스킬의 `record`를 돌린다. subagent가 쓴 판도 부른 세션이 돌린다(Ji 2026-12-26).
   - 지시서: [dwight_guide §7](<../../../.claude/agent-memory/dwight/dwight_guide.md#7. 지시서 칸 (메인 세션이 레슨마다 채운다, Ji 2026-12-12)>)대로 쓴다.
   - dwight와 Brian은 보고를 그 레슨 폴더 `feedback/`에 같은 형식으로 직접 쓴다(Ji 2026-12-15, 자리는 2026-12-21 레슨 폴더로)([dwight_guide §5](<../../../.claude/agent-memory/dwight/dwight_guide.md#5. 보고 (dwight와 Brian이 같은 파일 형식으로 쓴다, 대사퀄리티 지속개선 grilling Round 15 Q2, Ji 2026-12-14)>), Ji 2026-12-14). 메인 세션은 그 답을 Ji에게 전한다.
   - ji판 사본(가단계): Ji가 고를 Brian판을 복사해 다음 판 번호의 `{L}_draft_v{N}_ji_{NN}.md`로 저장한다. frontmatter 입력에 바로 그 Brian판을 링크한다. Ji가 직접 고치는 사본 표시는 `ji`다.
@@ -97,7 +98,7 @@ step마다 여섯 줄이다. 목적과 판별 질문 두 줄은 가이드가 생
 - 판별 질문(잠정): 영상을 만드는 쪽이 이 conti만 보고 무엇을 언제 띄울지 되묻지 않아도 되는가? 화면과 대사가 같은 것을 두 번 말하지 않는가?
 - 누가: Agent → 셀프 검토 → Ji 확인. Ji가 확인한 판이 최종 conti다.
 - 입력: 확정된 draft와 그 안의 화면 메모, outline의 Ji가 고른 화면 재료
-- 산출물: `conti/`의 conti 판. 작성자 표시와 판 번호는 §5.
+- 산출물: `conti/`의 conti 판. 작성자 표시와 판 번호는 §5. 판이 저장될 때마다 바로 [quality-cost-tracking](../../../.claude/skills/quality-cost-tracking/SKILL.md) 스킬의 `record`를 돌린다(Ji 2026-12-26).
 - 가이드: display_guide
 
 ---
@@ -141,7 +142,7 @@ Ji 확인에서 피드백이나 ji판이 나오면 revision_guide를 따른다. 
 
 **판**
 - 판은 Ji에게 보여 준 한 번이다. 보여 준 판은 고치지 않고 다음 번호로 간다.
-- 번호는 outline, draft, conti에서 각각 매긴다. draft는 판 번호 v{N}을 누가 썼든 레슨 안에서 1씩 올리고, 담당마다 순번 {NN}을 따로 매긴다. 환경·모델을 바꿔도 이름은 같은 규칙이고, 환경·모델은 frontmatter에 적는다. FINAL은 Ji가 확정한 마지막 판의 사본이다.
+- 번호는 outline, draft, conti에서 각각 매긴다. draft와 conti는 판 번호 v{N}을 누가 썼든 레슨 안에서 1씩 올리고, 담당마다 순번 {NN}을 따로 매긴다. 환경·모델을 바꿔도 이름은 같은 규칙이고, 환경·모델은 frontmatter에 적는다. FINAL은 Ji가 확정한 마지막 판의 사본이다.
 - outline은 레슨마다 파일 하나다. 모양은 outline_guide_v3 §5가 정한다.
 - 다음 판은 `{L}_{산출물}_vNtovN+1_수정기록.md`를 거쳐 만든다. outline의 다음 판은 Ji가 그 outline 판을 보고 준 피드백으로 만든다. 예외는 §4의 draft ji판이 논리를 바꾼 경우다.
 - Ji가 직접 고치는 ji판과 메인 세션과 함께 만든 ji_edit판은 draft에만 있다.
@@ -151,7 +152,8 @@ Ji 확인에서 피드백이나 ji판이 나오면 revision_guide를 따른다. 
 | 산출물 | 이름 |
 |---|---|
 | draft | `{L}_draft_v{N}_{담당}_{NN}.md`, 확정본 `{L}_draft_FINAL.md` |
-| outline, conti | `{L}_outline_v{N}.md`, `{L}_conti_v{N}.md` |
+| conti | `{L}_conti_v{N}_{담당}_{NN}.md`. 담당은 잠정으로 `display`다. 정확한 이름은 display_guide를 만들 때 정한다(Ji 2026-12-26) |
+| outline | `{L}_outline_v{N}.md` |
 | 수정기록 | `수정기록/{L}_{산출물}_vNtovN+1_수정기록.md`. ji판에서 Ji가 바꾼 대사를 모은 것은 `{L}_draft_v{N}_to_ji_{NN}_수정기록.md`(예: 1-2, harness 파일정리 grilling Round 15 Q1) |
 | Ji가 직접 쓴 outline | `outline/outline_ji/{L}_outline_ji.md` |
 | 옛 작업물(production 체계 전) | `outline/old-outline/{L}_old-outline_{NN}.md`, `draft/old-draft/{L}_old-draft_{NN}.md`. 옛 conti도 old-draft다(화면 지시가 완성되지 않았다). 새 결과물은 v1부터 센다(Ji 2026-12-22) |
@@ -161,7 +163,7 @@ Ji 확인에서 피드백이나 ji판이 나오면 revision_guide를 따른다. 
 담당: `dwight`(Dwight판), `brian`(Brian판), `ji`(Ji가 혼자 고친 사본, 가단계 ji판), `ji_edit`(Ji와 메인 세션이 이어 고친 판, 나단계 `ji_edit`판). 뜻은 [glossary §2](<../glossary.md#2. 작업 용어>). 예: [Hangul-4_draft_v1_dwight_01.md](../production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_v1_dwight_01.md) → [v2_brian_01](../production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_v2_brian_01.md) → [v3_ji_01](../production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_v3_ji_01.md) → [v4_ji_edit_01](../production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_v4_ji_edit_01.md) → ... → [FINAL](../production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md). 옛 이름과 지금 이름의 대응은 [이름_장부.md](../../../_vault_setup/이름_장부.md).
 
 **frontmatter** (Ji 2026-12-22, harness 파일정리 grilling Round 7·9): 레슨 산출물 맨 위 YAML. 원본은 frontmatter이고 [작성log.xlsx](../작성log.xlsx)는 그것을 모은 표다.
-- draft: 작성log 칸(날짜, 작성담당, 환경, effort, 모델, 시작시간, 완료시간, 토큰소모량, 토큰소모금액), 입력, 메모. Ji가 넣는 칸(점수, 토큰소모율)은 작성log.xlsx에만 둔다. 환경은 agent가 claude/codex로 적고, omni는 Ji가 말할 때 적는다.
+- draft, conti: 작성log 칸(날짜, 작성담당, 환경, effort, 모델, 시작시간, 완료시간, 토큰소모량, 토큰소모금액), 입력, 메모. 작성log 칸은 손으로 적지 않고 [quality-cost-tracking](../../../.claude/skills/quality-cost-tracking/SKILL.md) 스킬이 채운다(칸마다의 뜻도 그 스킬에 있다). Ji가 넣는 칸(점수, 토큰소모율)은 작성log.xlsx에만 둔다. 환경은 agent가 claude/codex로 적고, omni는 Ji가 말할 때 적는다.
 - 그 밖의 산출물(outline, 지시서, 보고, 예측, 출처표, 협업보고 등): 입력만.
 - 입력은 그 파일이 나온 파일들의 링크 목록이다(계보). 출처표.py와 링크 사슬이 이것을 따라간다. 링크 글자는 lesson-link-fix `link` 명령이 내준 글자를 쓴다([CLAUDE.md §5](<../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)). 예: `- "[Hangul-1_draft_v12_ji_03.md (Ji 3차)](Hangul-1_draft_v12_ji_03.md)"`. 판을 복사하면 입력을 실제로 복사한 파일의 링크로 고친다. 확인 못 한 입력은 "확인 못 함"으로 적는다.
 
@@ -183,7 +185,7 @@ production/
       ├─ 지시서/      {YYMMDD}_{L}_v1_dwight_01_대사_지시서.md   메인 세션이 씀
       ├─ feedback/    {YYMMDD}_{L}_v1_dwight_01_보고.md, {YYMMDD}_{L}_v2_brian_01_보고.md   dwight·Brian 보고
       ├─ self-check/  셀프 체크 자료. 폴더 체계는 spector 기획에서 정한다(Ji 2026-12-24)
-      └─ conti/       {L}_conti_v1.md ...
+      └─ conti/       {L}_conti_v1_display_01.md ...
 ```
 - 1-2의 레슨 제목은 "Showing Respect"로 바뀌었고, raw·production 폴더 이름은 모두 `2_Showing_Respect`다(2026-12-05 통일). worklog, conversation_log, 옛 문서에 남은 옛 이름 "Intro to Politeness Level"(`2_Intro_to_Politeness_Level`)은 같은 레슨이다.
 - Hangul-6의 옛 산출물(옛 두 폴더 구조 포함)은 2026-12-08 [_archive/261208_Hangul-6_초기화/](../../../_archive/261208_Hangul-6_초기화/)로 폐기했다(§0). Hangul-6는 커리큘럼 순서가 오면 이 구조로 새로 만든다.

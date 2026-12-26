@@ -60,7 +60,7 @@
 ## 4. 쓰는 것
 
 - 산출물: 레슨 폴더 `draft/`의 Dwight판([production_guide_v3 §5](<../../../02_product/02_course_creation/instructions/production_guide_v3.md#5. 판, 폴더, 파일>)). 정확한 경로와 판 번호는 지시서 "산출물" 칸에 있다. 폴더가 없으면 만든다.
-- 파일: 레슨 폴더 `draft/{L}_draft_v{N}_dwight_{NN}.md`(production_guide_v3 §5). 맨 위 frontmatter(작성log 칸, 입력: outline 판과 지시서 링크, 메모. 칸은 production_guide_v3 §5), 그 아래 머리 주석(레슨, 상태: Ji 확인 전, Brian 검토 전).
+- 파일: 레슨 폴더 `draft/{L}_draft_v{N}_dwight_{NN}.md`(production_guide_v3 §5). 맨 위 frontmatter(입력: outline 판과 지시서 링크, 메모. 칸은 production_guide_v3 §5). 작성log 칸(날짜부터 토큰소모금액까지)은 적지 않는다: 자기 토큰을 셀 수 없어 부른 세션이 quality-cost-tracking 스킬로 채운다(Ji 2026-12-26), 그 아래 머리 주석(레슨, 상태: Ji 확인 전, Brian 검토 전).
 - **링크 사슬**(대사퀄리티 지속개선 grilling Round 12 Q2, Ji 2026-12-14. dwight, Brian, 메인 세션이 같이 쓰는 규칙은 여기 한 곳):
   - 레슨 산출물(지시서, dwight판, 예측 목록, Brian판, ji판, ji_edit판, FINAL, 출처 표, 협업 보고) frontmatter 입력 목록에 그 판을 만든 입력 파일을 링크로 쓴다. 앞으로 가는 길은 쓰지 않는다.
   - `draft/`·`outline/`에 파일을 만든 쪽이 그 레슨 폴더 인덱스(production_guide_v3 §5)에 행을 더한다. `지시서/`, `feedback/`, `self-check/` 파일은 인덱스가 폴더 한 줄로 가리킨다.

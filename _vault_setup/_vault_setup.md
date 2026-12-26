@@ -38,7 +38,7 @@ vault 운영 도구와 외부 자료를 .md로 변환하는 작업의 지도다.
 | [AGENTS.md](../AGENTS.md) | Codex 시작 지침. 공통 규칙서와 기존 파일을 여는 순서 |
 | [스킬 원본](../.claude/skills/), [Codex 연결](../.agents/skills/) | 두 환경에서 같은 `SKILL.md` 원본 사용. 스킬을 추가하면 Codex 연결도 한 개 등록 |
 | [역할 원본](../.claude/agents/), [Codex 역할 설정](../.codex/agents/) | Brian·Dwight의 정의와 환경별 모델 설정. [역할별 메모리](../.claude/agent-memory/) 공유 |
-| [공유 hook](../.claude/hooks/), [Claude 설정](../.claude/settings.json), [Codex 설정](../.codex/hooks.json) | 본질 점검, 대화 기록과 하루 마감 확인, turn 끝에 장부 없이 사라진 파일 감지([lesson-link-fix.py](../.claude/scripts/lesson-link-fix.py) `detect`) |
+| [공유 hook](../.claude/hooks/), [Claude 설정](../.claude/settings.json), [Codex 설정](../.codex/hooks.json) | 본질 점검, 대화 기록과 하루 마감 확인, turn 끝에 장부 없이 사라진 파일 감지([lesson-link-fix.py](../.claude/scripts/lesson-link-fix.py) `detect`), 이번 답에서 쓴 판의 비용 확정([quality-cost-tracking](../.claude/skills/quality-cost-tracking/SKILL.md)) |
 | [_archive index](../_archive/_archive.md) | 이전 보관 자료의 vault 외부 이관 안내 |
 | [이름_장부.md](이름_장부.md) | 파일·폴더를 옮기거나 이름을 바꾸거나 지운 기록(2026-12-23~). 옛 이름을 지금 자리로 찾는 곳 |
 | [03_tech index](../03_tech/03_tech.md) | 일반 tech 학습 자료 찾기 |

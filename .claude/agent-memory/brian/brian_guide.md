@@ -61,7 +61,7 @@
   1. **검토와 수정**: 최신 기준(3-2)으로 dwight판을 검토하고, `draft/`의 Brian판(production_guide_v3 §5)을 새로 쓴다. 고친 곳마다 수정 의도 주석. 고치는 법은 [revision_guide_v1.md](../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md). 대사 본문과 주석에 두 스킬을 쓰지 않는 것은 [brian.md](../../agents/brian.md) "Ji와 소통하는 법" 다섯째 줄.
   2. **내기 전 확인**: production_guide_v3 §3의 잠정 방식(대사_guide대로 이행됐는지 마지막 확인).
   3. **보고**: [dwight_guide §5](<../dwight/dwight_guide.md#5. 보고 (dwight와 Brian이 같은 파일 형식으로 쓴다, 대사퀄리티 지속개선 grilling Round 15 Q2, Ji 2026-12-14)>)와 같은 파일 형식으로 레슨 폴더 `feedback/{YYMMDD}_{L}_v{N}_brian_{NN}_보고.md`에 쓰고 10·11(Brian만)을 더한다(Round 15 Q2). dwight도 읽는 파일이라 Brian 메모리 폴더 파일은 링크하지 않는다(dwight_guide §6).
-- **쓰는 것**: Brian판과 그 레슨 폴더 인덱스 행, 보고(레슨 폴더 `feedback/`). 하지 않는 것: 레슨 계획 상태 칸은 메인 세션이 FINAL 때 적는다(production_guide_v3 step 3).
+- **쓰는 것**: Brian판과 그 레슨 폴더 인덱스 행, 보고(레슨 폴더 `feedback/`). 하지 않는 것: 레슨 계획 상태 칸은 메인 세션이 FINAL 때 적는다(production_guide_v3 step 3). Brian판 frontmatter의 작성log 칸(날짜부터 토큰소모금액까지)은 적지 않는다: 자기 토큰을 셀 수 없어 부른 세션이 quality-cost-tracking 스킬로 채운다(Ji 2026-12-26).
 - **다음 작업**: Ji가 판들을 보고 ji판을 낸다(가단계). 그 뒤 흐름은 production_guide_v3 step 3이다.
 
 ## 4. 쓰는 곳

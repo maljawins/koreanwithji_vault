@@ -1587,3 +1587,110 @@
 - 이행: 계획 b4933da558로 12곳(이 log 11, _archive.md 1) 고침. 뒤 조사 실패 칸 전부 0. [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html)의 숫자와 git 칸을 맞춤. 새 branch에 바뀐 파일과 12-21_audit의 새 파일을 커밋하고 push.
 - 특이사항: mp4 26개는 앞 백업처럼 뺌(GitHub 한 파일 100MB 한도, 넘는 것 6개). 앞 turn에 적은 시각 14:10·14:15가 실제(13:55~13:57)와 달라 바로잡음. 이 항목은 push 전에 씀. push 결과는 그 turn의 보고에 있음.
 <!-- claude-turn:a85244ed-261226140133 -->
+
+## 2026-12-26 16:13 작성log 자동 기록 스킬 quality-cost-tracking, token단가 시트
+- Ji가 시킨 것: 작성log.xlsx로 판마다 퀄리티와 비용을 tracking하는 스킬 `quality-cost-tracking`(draft·conti 지시 때 자동, subagent·api도 끝나면 바로 채움, PLAN 모드). 도중 지시: 새 sheet에 실제 모델의 token 단가를 표로 가져오고, 토큰소모금액은 그 sheet 값으로 계산.
+- 이해한 것: Ji가 판의 점수와 비용을 같은 기준으로 견줘 다음 판을 누구에게 맡길지 정하게 한다. 작업 하나 = 그 지시의 답이 끝날 때까지, api = 따로 불러 받아 온 판만, conti 담당은 잠정 `display`(Ji Round 1 답).
+- 이행: [스킬](../../.claude/skills/quality-cost-tracking/SKILL.md), [quality-cost-tracking.py](../../.claude/scripts/quality-cost-tracking.py), 시험자료, Codex 입구를 새로 만듦. [vault_logging.py](../../.claude/hooks/vault_logging.py)에 비용 확정과 안 적은 판 막기(한 번)를 더하고, 마감 때 worklog 인덱스를 덮어쓰던 버그를 고침. [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx)에 `token단가` 시트(28줄, 19모델, 공식 문서 2026-12-26). 단가는 그 시트에만 있음. production_guide_v3, CLAUDE.md, AGENTS.md, dwight_guide, brian_guide, _vault_setup, audit 문서 셋을 이음.
+- 확인: 자체 시험 53개, hook 시험, 망가뜨리기 22곳 통과. 임시 vault에서 진짜 답을 끝내 봄: Codex 합계와 똑같음(130,436), Claude Code는 0.2~0.5% 적음. 링크 조사 실패 0.
+- 특이사항: 옛 행은 아직 안 바꿈. Ji의 "응" 뒤에 할 것: 옛 18행 고치기, 예시 13행 지우기, `Hangul-5_draft_v4_ji_02` 행 넣기, 판 16개 머리 칸(본문 그대로). 미리보기 `C:\Users\Jigyo\AppData\Local\Temp\claude\s\755791813542\scratchpad\qct\작성log_고친안.xlsx`. 넣는 법(vault 맨 위, Excel 닫고): `.venv/Scripts/python.exe C:/Users/Jigyo/AppData/Local/Temp/claude/s/755791813542/scratchpad/qct/apply.py C:/Users/Jigyo/AppData/Local/Temp/claude/s/755791813542/scratchpad/qct 미리`로 다시 견준 뒤 끝 글자를 `넣기`로. 값은 같은 폴더 `recount.json`. 도중에 멈추면 다시 돌리지 말고 그 폴더 `backup_*`에서 되돌린다. subagent dwight·Brian을 진짜로 불러 `--agent`로 적는 것은 아직 안 해 봄.
+<!-- claude-turn:a85244ed-261226141609 -->
+<!-- claude-turn:a85244ed-261226160523 -->
+<!-- claude-turn:a85244ed-261226160553 -->
+
+## 2026-12-26 16:33 작성log 옛 행 고침, 모델 이름 하나로, Gemini 단가
+- Ji가 시킨 것: 옛 행 고치기 OK. 추가: Sheet1의 H열과 `token단가` 시트의 A열이 글자 하나 다르지 않게, Gemini 단가도 확인해 시트에 넣기. 질문: `총token` 시트는 왜 만들었고 어떻게 쓰이나.
+- 이해한 것: 시트에서 모델 이름으로 단가를 바로 찾을 수 있어야 한다. 그래서 script가 이름을 따로 만들지 않고 `token단가` A칸 글자를 그대로 H에 적게 한다.
+- 이행: [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx) 옛 18행 고침, 예시 13행 지움, `Hangul-5_draft_v4_ji_02` 행 넣음(모두 41행까지). 판 16개 머리 칸을 같은 값으로(본문 그대로). 물어본 모델의 `(advisor)` 표시는 뺌. `token단가`는 42줄 30모델: Gemini 11모델과 `적용 시작` 칸을 더함(Gemini 3.8·3.6 Flash는 2027-01-01부터 두 배). [quality-cost-tracking.py](../../.claude/scripts/quality-cost-tracking.py)는 요청한 날의 단가로 세고, Gemini 생각 토큰도 센다. [SKILL.md](../../.claude/skills/quality-cost-tracking/SKILL.md), [진행현황](../../02_product/12-21_audit/harness_진행현황_261226.html)(항목 2 끝남), [총plan](../../02_product/12-21_audit/harness_총plan_261226.md)을 맞춤.
+- 확인: Excel에서 열어 봄(3행 줄 높이, 적용 시작 날짜 모양 고침). H의 모델 이름 26개가 A칸과 같음. omni 5행(23, 24, 26, 29, 30)의 이름 다섯은 단가 시트에 없음. Ji 칸과 `총token` 바뀜 0, 판 본문 바뀜 0. 자체 시험 54개, 망가뜨리기 27곳, hook 시험 통과. 링크 조사 실패 0.
+- 특이사항: `총token`은 agent가 만든 기록을 못 찾음. 지금 아무 칸도 script도 읽지 않음. 둘지 지울지, omni 이름 다섯을 단가 시트에 넣을지는 Ji에게 물음. 40행 O·P(53%, 17%)는 끝난 때의 누적값이고 그 작업 몫은 42%, 6%. 고치지 않고 알림만. 백업: `C:\Users\Jigyo\AppData\Local\Temp\claude\s\755791813542\scratchpad\qct\backup_162814`. subagent를 진짜로 불러 적는 것은 다음 판에서 확인.
+<!-- claude-turn:a85244ed-261226162152 -->
+
+## 2026-12-26 16:35 작성log에서 Hangul-5_draft_v4_ji_02 뺌
+- Ji가 시킨 것: `Hangul-5_draft_v4_ji_02.md`는 Ji가 직접 쓰고 있는 파일이고 token이 들어가지 않는다. 빼고 나머지만 작업.
+- 이해한 것: 이 판은 이번 작업에서 뺀다. 파일도 시트 행도 두지 않고, 나머지(옛 18행, 예시 지우기, 모델 이름, Gemini 단가)는 그대로 둔다.
+- 이행: [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx)에 앞 turn이 넣은 41행(A~E만 있던 행)을 뺌. 이제 40행까지. 다른 칸은 바뀐 것 없음. 판 파일은 agent가 쓴 적 없음.
+- 특이사항: 앞 항목의 "행 넣음(모두 41행까지)"은 이 항목으로 바뀜. script는 `_ji_번호` 판에 토큰을 넣지 않는다. 다만 `sync`나 "작성log 채워"를 돌리면 날짜와 작성담당이 있는 Ji판은 A~E만 있는 행으로 들어간다.
+<!-- claude-turn:a85244ed-261226163418 -->
+
+## 2026-12-26 16:46 omni 판도 정가로 금액 계산, 총token 시트 지움
+- Ji가 시킨 것: omni 모델 이름 다섯을 `token단가`에 넣고, 단가도 찾아 채워서 똑같이 계산되게. `총token` 시트 지우기 OK.
+- 이해한 것: omni 판도 Claude·Codex 판과 같은 기준(정가로 치면 얼마)으로 견준다. 실제로는 무료 창구(NVIDIA, OpenRouter, Gemini)로 썼다([omni_provider.md](../../03_tech/omni_provider.md)).
+- 이행: [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx) `token단가`에 다섯 줄(47줄 35모델). Kimi K3.1 Pro는 Moonshot, Step 5 Preview는 StepFun 공식 단가. Nemotron 셋은 NVIDIA의 공식 단가를 못 찾아 Baseten·Perplexity 공식 단가, `:free`는 같은 모델의 유료 단가. 금액: 23행 $1.63, 24행 $1.87, 26행 $1.21, 29행 $0.45, 30행 $5.39. 그 판 다섯의 머리 칸에 토큰소모금액 줄을 더함(본문 그대로). `총token` 시트 지움. [quality-cost-tracking.py](../../.claude/scripts/quality-cost-tracking.py)는 앞으로 omni 판도 금액을 센다. [SKILL.md](../../.claude/skills/quality-cost-tracking/SKILL.md) 맞춤.
+- 확인: H열 이름이 모두 A열에 있음. 토큰이 있는 행은 모두 금액이 있음. 24·29·30행은 손으로 따로 셈해 같음. 자체 시험 54개, 망가뜨리기 28곳, hook 시험 통과. 링크 조사 실패 0.
+- 특이사항: 지난 계획의 "omni면 금액을 비운다"는 이 결정으로 바뀜. Nemotron은 파는 회사마다 값이 다르다. 백업 `C:\Users\Jigyo\AppData\Local\Temp\claude\s\755791813542\scratchpad\qct\backup_omni`.
+<!-- claude-turn:a85244ed-261226164128 -->
+
+## 2026-12-26 19:54 Hangul-5 v5_ji_edit_02 쓰기 전 질문 (Round 1)
+- Ji가 시킨 것: `Hangul-5_draft_v4_ji_02`를 보고 v5_ji_edit_02 작성, 작성log.xlsx 작성, 레슨 outline 갱신. 애매한 점은 grilling으로 질문.
+- 이해한 것: v3가 Ji의 v2 순서를 따르지 않은 것이 가장 큰 문제다. v5는 v4 메모의 순서를 그대로 따르고, 메모가 없는 부분(ㅎ, 구개음화, 효과·물고기)은 v2 메모의 순서로 맞춘다. 화면과 주석은 Hangul FINAL 모양으로 통일한다.
+- 이행: [Hangul-5_draft_v4_ji_02.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v4_ji_02.md), v2, v3, Hangul-1~4 FINAL, 레슨 계획, 대사 기준 문서, [표준 발음법 발췌.md](<../../02_product/01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>)를 읽고 대조함. 만들거나 고친 레슨 파일은 없음. Round 1 질문 넷을 올림: ㄴ 첨가 조건, "원래 native Korean만", 끊긴 Mango 문장, 예외 없는 단언 둘(겹받침, 합성어).
+- 특이사항: v5, 수정기록, outline v3, 레슨 인덱스는 Ji 답 뒤에 쓴다. `record`는 `--from 19:50`으로 돌려 이번 읽기도 넣는다. [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx)는 Excel에서 열려 있어 닫아야 새 행이 들어간다. v4_ji_02 행은 이미 있음.
+<!-- claude-turn:f616a925-261226195004 -->
+
+## 2026-12-26 20:12 Hangul-5 v5_ji_edit_02 Round 1 답과 Round 2 질문
+- Ji가 시킨 것: Round 1 답. N-insertion은 compound word에만 생기는 현상이 아니다(담요는 한 단어). 규칙은 인지만 하고 단어 발음을 통째로 외우며, 특히 exception이 많은 rule이라고 보강한다. 방에는 Linking 없이 [방에]이고 Mango처럼 [방게]가 아니다. 한국은 실생활에서 [항국]이고 이때는 Mango처럼 난다. "often"은 쓰지 않고 "most cases"로. 불고기는 예외로 따로 언급. 예외를 발견하면 작성 중에 grilling으로 묻는다(shared understanding = 레슨 전체의 logical coherence). 대사를 쓸 때 ji-script-writing, humanizer를 꼭 쓴다.
+- 이해한 것: 예외가 많다는 것은 Intro에서 이미 세웠으니 규칙을 약하게 고치지 않고, 학생이 이 레슨 안에서 들은 단어끼리 부딪히는 자리만 정한다.
+- 이행: v4 원문과 2-1 기준 편을 다시 읽고, v4의 예 단어를 뒤에 나오는 규칙에 하나씩 대 봄. 레슨 파일은 만들거나 고치지 않음. Round 2 질문 넷을 올림: 신고·앉고와 한국 [항국], 색연필 자리, 맛있다·같이가 N-insertion을 안 따르는 것, 불고기 자리.
+- 특이사항: 내가 Round 1에서 한국(ㄴ+ㄱ)의 근거로 감기(ㅁ+ㄱ)를 든 것은 틀린 예였음(Ji 지적). 작성log `record`는 v5를 저장한 뒤 `--from 19:50`으로 돌린다.
+<!-- claude-turn:f616a925-261226200907 -->
+
+## 2026-12-26 20:48 Hangul-5 v5_ji_edit_02, outline v3 작성
+- Ji가 시킨 것: Round 2 답(앉고는 겹받침 뒤 fortition, 신고는 동사 변화 fortition, 한국은 둘 다 아님. 맛있다는 N-insertion의 첫 예외, 겉이불·밭일은 구개음화 자리인데 N-insertion. 불고기는 합성어 fortition의 예외, 옮기다는 겹받침 fortition의 예외, 콩기름은 예외가 아니라 언급하지 않음, 물고기는 뜻이 예외). 작업 중에 곧이어 [고디어]를 palatalization의 예외로 추가.
+- 이해한 것: v4 메모의 설명 순서가 그대로 들려야 하고, 규칙은 외우는 것이 아니라 알아보는 것이며, 예외는 받아들이고 단어 발음을 통째로 익힌다는 말이 레슨 전체에서 어긋나지 않아야 한다.
+- 이행: [Hangul-5_draft_v5_ji_edit_02.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v5_ji_edit_02.md)(3,883단어, 약 25.9분), [Hangul-5_outline_v3.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v3.md), 수정기록 둘([대사](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/수정기록/Hangul-5_draft_v4tov5_수정기록.md), [outline](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/수정기록/Hangul-5_outline_v2tov3_수정기록.md)), 레슨 인덱스, [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx) v5 행. 링크 조사 깨진 링크 0.
+- 특이사항: Ji가 20:44에 v5를 복사해 [Hangul-5_draft_v6_ji_03.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v6_ji_03.md)를 만들었고, 세션은 그 뒤 20:45에 v5를 더 다듬었다. v6에는 그 수정이 없다. 20:47에 본 v6 본문은 20:44의 v5와 같았다(머리 칸만 다름). v6은 세션이 건드리지 않음. 레슨 계획 확정 행과 어긋난 곳은 고치지 않고 Ji에게 갱신안을 올림.
+<!-- claude-turn:f616a925-261226203520 -->
+<!-- claude-turn:f616a925-261226203933 -->
+
+## 2026-12-26 23:59 Hangul-5 v7_ji_edit_03 작성 (AI voiceover 기준)
+- Ji가 시킨 것: `2-1_draft_ji_02.md`는 Ji가 지움. v6_ji_03을 바탕으로 v7 작성. "신라 is pronounced 실라"를 AI에게 읽히면 "실라 is pronounced 실라"가 되니, Ji가 v6에서 일부를 "this word is pronounced OO"로 바꾼 것처럼 고친다.
+- 이해한 것: 화면이 단어를 보여 주고, 소리는 바뀐 발음만 들려야 학생이 차이를 안다. Ji가 고친 내용과 순서는 그대로 둔다.
+- 이행: [Hangul-5_draft_v7_ji_edit_03.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v7_ji_edit_03.md)(3,779단어, 약 25.2분). 같은 소리가 되풀이되는 24곳을 고침(this로 가리키기, 바뀐 소리만 말하기, 중간 단계는 "꼳. 닙."처럼 끊기). v6 영어의 문법과 오타를 고침. [수정기록](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/수정기록/Hangul-5_draft_v6tov7_수정기록.md), 레슨 인덱스, 작성log, 이름 장부(2-1_draft_ji_02 지움).
+- 특이사항: 실제 AI 음성으로는 확인하지 않음. outline v3와 작은 줄 넷이 달라졌고 고치지 않음. 레슨 계획 갱신안은 아직 Ji 답 전.
+<!-- claude-turn:f616a925-261226235553 -->
+
+## 2026-12-27 00:02 Hangul-5 대사에 맞춰 레슨 계획 고침
+- Ji가 시킨 것: "응"(Q1 v7이 확정되면 outline v4를 만든다, Q2 레슨 계획을 지금 대사에 맞게 고친다).
+- 이해한 것: 추천대로 확정. "응"은 v7 대사 확인이 아니라 두 질문의 답이라, outline v4는 아직 만들지 않고 레슨 상태 칸에도 Ji 확인을 적지 않는다.
+- 이행: [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md). consonant assimilation → sound change rules(Hangul-4, 5, 6 레슨 사이 행), I dunno와 해장국 예 뺌, 사전 쓰는 법은 Intro-2 행 더함, 동사 활용의 fortition은 그 문법 레슨에서 발음도 가르친다는 행을 코스 공통 표에 더함. 파일의 규칙대로 Intro-2 항목(확인 요청만)을 새로 둠.
+- 특이사항: Hangul-4 outline v2 §4에 "consonant assimilation이라는 이름으로 묶는 것은 Hangul-5에서 한다"가 남아 있다. Ji 확인 판이라 고치지 않고 보고함. Hangul-5 "다루는 것"의 Consonant Assimilation(자음동화)은 이름이 아니라 다루는 내용이라 그대로 둠.
+<!-- claude-turn:f616a925-261227000132 -->
+
+## 2026-12-27 00:04 Hangul-4 outline v2의 옛 이름 한 줄 고침
+- Ji가 시킨 것: "응"(Hangul-4 outline v2의 "consonant assimilation이라는 이름"을 "sound change rules라는 이름"으로).
+- 이해한 것: 레슨 계획과 같은 이름으로 맞춘다. 그 한 줄만 고친다.
+- 이행: [Hangul-4_outline_v2.md §4](<../../02_product/02_course_creation/production/02_Hangul/4_Consonant_types_Batchim/outline/Hangul-4_outline_v2.md#4. 범위: 다루지 않는 것과 행선지>) 한 줄.
+- 특이사항: Hangul-5 v7은 아직 Ji 확인 전. 확정되면 FINAL과 outline v4를 만든다.
+<!-- claude-turn:f616a925-261227000356 -->
+
+## 2026-12-27 00:45 Hangul-5 대사 FINAL 저장, v8_ji_04 기준으로 맞춤, 셀프개선 데이터 제안
+- Ji가 시킨 것: (00:29) 자기가 고친 판에 13부 N-insertion의 Sino-Korean word 화면에 실제 한자만 더해 FINAL로 저장. Hangul-5 제작에서 agent가 고친 것을 셀프개선에 쓸 기록을 어디에 어떤 형식으로 남길지. (00:31) spector는 기획 전이니, 기획할 때 Hangul-5 데이터를 쓸 수 있는 방안으로. (00:34) Ji 수정은 새로 만든 v8_ji_04에 있고 v7은 세션이 쓴 그대로.
+- 이해한 것: FINAL의 바탕은 v8이다. 셀프개선은 규칙이나 체계를 만들지 않고, spector 기획 때 꺼내 쓸 재료를 남기는 방안만 제안한다.
+- 이행: [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)(대사는 v8 그대로, 화면 세 줄에 한자), [Hangul-5_outline_v4.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v4.md)와 수정기록, 인덱스(v7·v8·FINAL 행), 레슨 계획 Hangul-5 상태 칸, v7의 비어 있던 작성log 칸을 원래 값으로, v8 머리 칸(담당 Ji, 입력 v7)과 작성log 행. Ji 판의 본문은 고치지 않음.
+- 특이사항: 셀프개선 데이터 파일은 제안만 했고 만들지 않음(Ji 답 기다림). outline v4는 Ji 확인 전. 실제 AI 음성으로는 확인하지 않음. 이번 파일들은 git 커밋 전.
+<!-- claude-turn:f616a925-261227002957 -->
+<!-- claude-turn:f616a925-261227003142 -->
+<!-- claude-turn:f616a925-261227003409 -->
+
+## 2026-12-27 00:55 Hangul-5 v7 되돌림, 세션 보고와 수정 데이터 작성, outline v4 Ji 확인
+- Ji가 시킨 것: Q1(수정 데이터 파일 만들기), Q2(outline v4를 Ji 확인으로 적기) OK. v7이 세션이 처음 쓴 그대로인지 점검하고 아니면 되돌리기. feedback에 세션 보고도 남기기. self-check에 이 세션에서 나온 수정 사항과 수정의 의도 정리.
+- 이해한 것: spector를 기획할 때 꺼내 쓸 사례를 사실과 해석으로 갈라 남긴다. 규칙으로 올리지 않는다.
+- 이행: [Hangul-5_draft_v7_ji_edit_03.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v7_ji_edit_03.md) 12부 화면 메모에서 빠진 한 문장(굳히다를 먼저 강조하는 순서)을 되돌려 Ji에게 넘긴 판과 같게 함. [261227_Hangul-5_session_보고.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/feedback/261227_Hangul-5_session_보고.md), [261227_Hangul-5_수정데이터.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/self-check/261227_Hangul-5_수정데이터.md)(Ji 수정 48자리, 세션이 먼저 잡은 9자리, Ji가 둔 문장 6개). [Hangul-5_outline_v4.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v4.md), 레슨 인덱스, 레슨 계획 상태 칸에 Ji 확인 2026-12-27.
+- 특이사항: 수정 데이터의 [추정] 의도와 몫 가름(Agent 27, Ji 21)은 세션 판단이고 Ji 확인 전. 앞 제안의 예시에서 N-insertion 조건을 "미리 알 수 있었다"로 적은 것은 v3 때와 grilling 때를 나눠 바로잡음. v7의 작성log 값은 처음 쓸 때의 값 그대로 둠.
+<!-- claude-turn:f616a925-261227004314 -->
+
+## 2026-12-27 00:56 Hangul-5 세션 임시 자료 백업
+- Ji가 시킨 것: 컴퓨터를 끄기 전에, 이 세션이 전역 환경에 임시로 둔 자료를 Ji가 만든 5_Sound_change_rules\temp 폴더에 모두 백업.
+- 이해한 것: 수정 과정의 원본과 대화가 재부팅이나 임시 폴더 정리로 사라지지 않게 vault 안에 둔다.
+- 이행: temp 폴더에 261227_Hangul-5_세션백업.zip(임시 작업 파일, 대화 기록, 고치기 전 사본)과 안내 파일(다음 항목에서 temp_index로 합침). zip 안 파일이 원본과 같은지 대조함. 레슨 인덱스에 temp 줄 더함.
+- 특이사항: 백업을 만든 뒤의 대화는 들어 있지 않음. git 커밋은 하지 않음. 남은 질문: production_guide_v3의 feedback 폴더 줄에 "메인 세션 보고"를 더할지(추천: 응).
+<!-- claude-turn:f616a925-261227005425 -->
+
+## 2026-12-27 00:58 temp 폴더 인덱스
+- Ji가 시킨 것: temp 폴더에 temp_index.md를 만들어 각 파일이 어디에 쓰였는지 명시.
+- 이해한 것: 나중에 백업을 열었을 때 이름만 보고는 알 수 없는 파일을 바로 고를 수 있게 한다.
+- 이행: [temp_index.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/temp/temp_index.md)에 zip 안 파일마다 한 행. 앞 항목에서 만든 안내 파일은 여기로 합치고 지움. 다른 세션이 남긴 임시 파일 일곱은 zip에서 뺌.
+- 특이사항: 링크 조사가 "가이드 §5에 없는 폴더 temp" 1건을 알림. Ji가 만든 폴더라 그대로 둠.
+<!-- claude-turn:f616a925-261227005538 -->
+<!-- claude-turn:f616a925-261227005554 -->

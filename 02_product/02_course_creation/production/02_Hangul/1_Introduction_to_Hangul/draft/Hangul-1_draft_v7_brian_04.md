@@ -6,12 +6,12 @@ effort: high
 모델: opus 5.5
 시작시간: 15:18:51
 완료시간: 15:42:35
-토큰소모량: 16255686
-토큰소모금액: 7.8939
+토큰소모량: 16720780
+토큰소모금액: 10.0256
 입력:
   - "[Hangul-1_draft_v3_brian_01.md (Brian 자기 판을 고침)](Hangul-1_draft_v3_brian_01.md)"
   - "[Hangul-1_outline_v2.md](../outline/Hangul-1_outline_v2.md)"
-메모: "누가: Brian(subagent) / Brian 자기 v1(v3_brian_01)을 최신 기준으로 고침. Brian 수정 B2-NN 주석. 작업기록은 self-check/의 261213_v2_brian_작업기록 / 작성log: Brian 호출 2. 이 판 말고도 audit 보고와 두 가이드 초안을 같이 써서 토큰에 포함."
+메모: "누가: Brian(subagent) / Brian 자기 v1(v3_brian_01)을 최신 기준으로 고침. Brian 수정 B2-NN 주석. 작업기록은 self-check/의 261213_v2_brian_작업기록 / 작성log: Brian 호출 2. 이 판 말고도 audit 보고와 두 가이드 초안을 같이 써서 토큰에 포함. [자동 요약 1번의 토큰은 빠짐]"
 ---
 <!--
 레슨: Hangul-1 Introduction to Hangul (KWJ-L0004)

@@ -7,6 +7,7 @@ effort: high
 시작시간: 22:00:54
 완료시간: 22:18:56
 토큰소모량: 2812859
+토큰소모금액: 0.4477
 입력:
   - "[261218_Hangul-4_v1_dwight_01_대사_지시서.md](../지시서/261218_Hangul-4_v1_dwight_01_대사_지시서.md)"
   - "[Hangul-4_outline_v1.md](../outline/Hangul-4_outline_v1.md)"

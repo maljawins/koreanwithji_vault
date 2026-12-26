@@ -145,7 +145,7 @@
 
 - 다루지 않음(Ji): 받침이라는 말의 뜻(발받침), 받침과 문법의 관계(화창하다 → 화창한 날), Strong = Aspirated, tissue paper trick, ㅇ과 ㅡ의 placeholder 복습, 시옷 이름의 발음(shi-ot), "romanization이 실제 소리를 못 담는 대표 예", Dad vs 닫과 unreleased라는 이름(Hangul-1에서 다룸), 닭, ㄿ이 읊 한 단어뿐이라는 것, 실제 단어 읽기 연습, "sound change rule"이라는 이름. 모두 Ji가 draft v3_ji_01~v7_ji_03에서 지웠다.
 - ㅎ의 aspirator 역할(ㅎ과 만나 격음이 되는 것)은 Hangul-5에서 다룬다(plan 레슨 사이 → Hangul-5).
-- 받침 뒤 된소리를 consonant assimilation이라는 이름으로 묶는 것은 Hangul-5에서 한다(plan 레슨 사이 → Hangul-5).
+- 받침 뒤 된소리를 sound change rules라는 이름으로 묶는 것은 Hangul-5에서 한다(plan 레슨 사이 → Hangul-5).
 - 겹받침 뒤에 모음이나 자음이 올 때의 발음(앉아 → 안자, 읽는 → 잉는 등)은 Hangul-5에서 다룬다. 여기서는 음절 하나로 한정한다(plan 레슨 사이 → Hangul-5, Ji 별도지정).
 - 표준 발음법 제10~11항의 예외(밟- → [밥], 넓- → [넙] 등)는 Hangul-5에서 다룬다.
 - 띄어쓰기와 사이시옷은 Hangul-6에서 다룬다.

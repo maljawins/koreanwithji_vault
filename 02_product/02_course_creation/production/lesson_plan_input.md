@@ -272,10 +272,21 @@
 | Hangul 전체 | 표준 romanization 대신 영어 화자가 읽는 대로 쓴 Ji의 표기를 쓴다(예: 어 = uh. 모음 표기 목록은 Hangul-3 항목). Hangul-4 outline_ji의 서(seo), 스(seu) 같은 표준 표기도 이 방식으로 맞춘다 | Hangul-3 outline_ji 어·기타 instruction, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
 | Hangul 전체 | Hangul 레슨은 한국어를 처음 시작하는 생초보자를 위한 것이다 | Ji 별도지정(2026-12-03, Hangul-6 레벨 확인) | Hangul: 확정 근거 2026-12-03 |
 | Hangul 전체 | 자음 세 종류는 Plain, tense, aspirated로 통일한다. Hangul-4 outline_ji의 Basic, Aspirated, Tense (Double)와 Hangul-2 outline_ji의 double consonants도 이 용어로 맞춘다 | V8 Hangul-4 brainstorm, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
+| Hangul-5, Level 1~12 | 동사가 활용할 때 생기는 fortition(신고 → 신꼬, 갈 거예요 → 갈 꺼예요, 남게 → 남께)은 Hangul-5에서 소리만 들려준다. 그 문법을 가르치는 레슨에서 발음도 같이 가르친다 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) | Hangul: 확정 근거 2026-12-27 / Level 1~12: 확인 전 |
 
 ---
 
 ## 레슨 항목
+
+### Intro
+
+#### Intro-2 How to study vocabulary
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 레슨 사이 | 확인 필요 | → Hangul-5: Hangul-5가 사전에서 Sino-Korean word를 알아보는 법(단어 옆 한자)을 이 레슨에서 자세히 다뤘다고 안내한다. 이 레슨에 넣을지 이 섹션 계획 때 확인한다 | Hangul-5 항목 레슨 사이 "← Intro-2" 행 |
+
+- 상태: 확인 요청만
 
 ### Hangul
 
@@ -373,7 +384,7 @@
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-3: Hangul-3이 다음 레슨에서 받침을 배운다고 예고한다 | Hangul-3 outline_ji Closure |
 | 레슨 사이 | 확정 근거 2026-12-19 | ← Hangul-2: Hangul-2 outline_ji ㄷ 절에 있던 Dad와 닫 설명은 여기서도 하지 않는다. 받침 7개 소리(악, 앋, 압)에서 끝소리를 막을 때 생기는 긴장으로만 이어받는다 | Ji 별도지정(2026-12-03), Hangul-4 draft FINAL(Ji 2026-12-19) |
 | 레슨 사이 | 확정 근거 2026-12-19 | ← Hangul-1: Hangul-1이 Dad VS 닫과 unreleased를 들려줬다(닫은 뜻 없이 소리만). 여기서는 그 이름과 예를 다시 부르지 않고, 받침에서 끝소리를 막을 때 생기는 긴장으로 이어받는다 | Hangul-1 draft FINAL(Ji 2026-12-13, ji_01 grilling Round 1 Q3), Hangul-4 draft FINAL(Ji 2026-12-19) |
-| 레슨 사이 | 확정 근거 2026-12-03 | → Hangul-5: 뒤에 다른 음절이 올 때 바뀌는 소리(sound change rule)는 다음 레슨에서 배운다. 받침 뒤 된소리(악기 → 아끼)는 여기서 쌍자음 발음 요령으로 미리 보이고, Hangul-5가 이것을 consonant assimilation이라고 부르며 이어받는다 | outline_ji 4, 4-2, Hangul-5 outline_ji 1 |
+| 레슨 사이 | 확정 근거 2026-12-27 | → Hangul-5: 뒤에 다른 음절이 올 때 바뀌는 소리(sound change rule)는 다음 레슨에서 배운다. 받침 뒤 된소리(악기 → 아끼)는 여기서 쌍자음 발음 요령으로 미리 보이고, Hangul-5가 이것을 sound change rules라고 부르며 이어받는다 | outline_ji 4, 4-2. 부르는 이름은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 레슨 사이 | 확정 근거 2026-12-03 | → Hangul-5: 겹받침 뒤에 모음이나 자음이 올 때의 발음(앉아, 읽는 등)은 Hangul-5에서 다룬다. 여기서는 음절 하나로 한정한다 | Ji 별도지정(2026-12-03), outline_ji Compound 받침 |
 | 자료 지정 | 확정 근거 2026-12-03 | 자음 종류 설명은 Go Billy #7(Double and Strong Consonants)에서, ㅅ 설명은 Go Billy How to pronounce ㅅ and ㅆ에서 발췌한다 | outline_ji 1, 2 |
 
@@ -389,18 +400,19 @@
 | 다루는 것 | 확정 근거 2026-12-03 | 닭이는 실생활에서 [다기]로 발음된다. 이 발음을 기준으로 한다. 표준 발음법 제14항 해설은 [달기]라고 적는다 | Ji 별도지정(2026-12-03, 원어민 확인), worklog 2026-09-27 |
 | 다루는 것 | 확정 근거 2026-12-03 | V8의 "ㅂ sound change"는 ㅂ 받침의 비음화(합니다 → 함니다)다. ㅂ 불규칙 활용은 1-12 Irregular Verbs #1에서 다룬다 | V8 Hangul-5 brainstorm, Ji 별도지정(2026-12-03) |
 | 다루는 것 | 확정 근거 2026-12-03 | 받침 rules, Consonant Assimilation(자음동화), linking(연음), nasalization, ㅂ sound change, Exceptions to the rule(맛없다, 효과 등) | V8 brainstorm |
-| 다루는 것 | 확정 근거 2026-12-04 | ㄹ 뒤 된소리(실수 → 실쑤)와, 앞말이 받침으로 끝나 사이시옷을 쓸 수 없는 합성어의 된소리(물고기 → 물꼬기, 해장국 → 해장꾹)를 여기서 다룬다. Hangul-6은 사이시옷과 무관해 언급하지 않는다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v1·v2 피드백) |
+| 다루는 것 | 확정 근거 2026-12-27 | ㄹ 뒤 된소리(실수 → 실쑤)와, 앞말이 받침으로 끝나 사이시옷을 쓸 수 없는 합성어의 된소리(물고기 → 물꼬기)를 여기서 다룬다. Hangul-6은 사이시옷과 무관해 언급하지 않는다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v1·v2 피드백). 예에서 해장국을 뺌은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 다루는 것 | 확정 근거 2026-12-04 | ㄴ insertion(표준 발음법 제29항, 예: 깻잎 → 깬닙처럼 ㄴ이 덧나는 소리)을 다룬다. Hangul-6이 사이시옷 뒤 ㄴㄴ 소리를 "Hangul-5에서 배운 대로 읽는다"고만 안내하기 때문이다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v4 갱신안) |
 | 다루는 것 | 참고 | Ji의 예전 자료(Ji_draft, Amira 수업)는 받침을 Amplifier(ㄱ ㄷ ㅂ), Nasal(ㄴ ㄹ ㅁ ㅇ), ㅎ으로 나눠 규칙을 설명했다. 아래 자료 지정(설명 방식은 raw 우선)의 후보다. Ji가 참고로 두기로 했다(2026-12-03) | raw Ji-Hangul-5-2, Amira-Hangul-5-2·5-3 |
-| 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-4: 받침과 발음법을 recap한다. 쌍자음 발음법에서 본, 받침과 뒤 음절이 서로 영향을 주는 현상을 consonant assimilation이라고 부르며 시작하고, Hangul-4의 맥락을 그대로 이어간다 | outline_ji 1, 2 |
+| 레슨 사이 | 확정 근거 2026-12-27 | ← Hangul-4: 받침과 발음법을 recap한다. 쌍자음 발음법에서 본, 받침과 뒤 음절이 서로 영향을 주는 현상을 sound change rules라고 부르며 시작하고, Hangul-4의 맥락을 그대로 이어간다 | outline_ji 1, 2. 부르는 이름은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-1, Hangul-2: 받침 소리 심화를 Hangul-4와 나눠 맡는다 | Hangul-1 raw Ji 메모, V8 Hangul-2 brainstorm |
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-4: 겹받침 뒤에 모음이나 자음이 올 때의 발음은 여기서 다룬다(표준 발음법 제14항, 이 레슨 raw 발췌) | Ji 별도지정(2026-12-03) |
 | 레슨 사이 | 확정 근거 2026-12-03 | → Hangul-6: 사이시옷 뒤의 된소리와 ㄴ 소리(빗물 → 빈물, 깻잎 → 깬닙)는 여기서 다루지 않고 Hangul-6에서 가르친다. 사이시옷 개념을 먼저 배워야 설명할 수 있기 때문이다 | Ji 별도지정(2026-12-03) |
+| 레슨 사이 | 확정 근거 2026-12-27 | ← Intro-2: Sino-Korean word인지 사전에서 찾아보는 법은 여기서 설명하지 않는다. 자세히 다룬 Intro-2로 돌아가 보라고 안내한다. 영향: Intro-2 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 자료 지정 | 확정 근거 2026-12-03 | 가르칠 sound change rule의 종류는 국립국어원 표준 발음법(raw `06_ext_sources/표준 발음법 발췌.md`, 제12~29항)을 기준으로 정한다. 그 규칙을 설명하는 방식은 raw(Ji_draft, YouTube, Amira)를 우선한다 | outline_ji 2, Ji 별도지정(2026-12-03) |
-| 자료 지정 | 확정 근거 2026-12-03 | Ji_draft의 영어 예 Kindness → Kain nis, I don't know → I dunno, Did you → D' Jew를 보여 준다 | outline_ji 1 |
+| 자료 지정 | 확정 근거 2026-12-27 | Ji_draft의 영어 예 Kindness → Kain nis, Did you → D' Jew를 보여 준다 | outline_ji 1. I don't know → I dunno를 뺌은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 
 - 자료 메모: `outline_ji` [02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/outline_ji/Hangul-5_outline_ji.md](02_Hangul/5_Sound_change_rules/outline/outline_ji/Hangul-5_outline_ji.md)(파일 날짜 2026-11-16). 레슨의 틀과 자료 지정이 있고 규칙 목록은 없다(규칙은 V8 brainstorm과 기준 자료). outline Agent는 반드시 읽는다. raw [02_Hangul/5_Sound_change_rules/](02_Hangul/5_Sound_change_rules/): 01_Ji_draft 2개(batchim sound change rules, compound 받침. 옛 번호, 참고), 02_yt_md 7개, 03_Amira 7개, 06_ext_sources `표준 발음법 발췌.md`(표준 발음법 제12~16항 받침의 발음, 제17~22항 음의 동화, 제23~28항 경음화, 제29항 ㄴ 첨가). V8의 "효과"는 raw 어디에도 없다.
-- 상태: Ji 확인 2026-12-03
+- 상태: Ji 확인 2026-12-03. 영어 대사 최종본 Ji 확정 2026-12-27 ([production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md](02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)). outline v4(FINAL의 논리를 옮김) Ji 확인 2026-12-27 ([production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v4.md](02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v4.md))
 
 #### Hangul-6 Spacing & Special Rules: 띄어쓰기 & 사이시옷
 
@@ -414,7 +426,7 @@
 | 다루는 것 | 확정 근거 2026-12-04 | 띄어쓰기 기본 규칙(단어마다 띄움)과 띄어쓰기가 생긴 역사. 조사는 언급하지 않는다(1-1에서 처음 다룬다) | raw YT-Hangul-6-1, 6-3, Hangul-6 outline1 v4(Ji v3 피드백 2026-12-04) |
 | 다루는 것 | 확정 근거 2026-12-04 | 사이시옷 표기 조건의 예외(외래어, 한자어끼리). 한자어끼리는 숫자, 횟수만 보인다 | raw HTSK-Hangul-6-1, Hangul-6 outline2 v2(Ji 2차 v1 피드백 2026-12-04) |
 | 다루는 것 | 확정 근거 2026-12-03 | raw의 띄어쓰기 규칙 예는 상당수가 아직 배우지 않은 문법(조사, 이다/아니다, 하다 동사, 보조 동사)을 전제한다 | Agent 추론. raw YT-Hangul-6-1 |
-| 레슨 사이 | 확정 근거 2026-12-04 | ← Hangul-4, Hangul-5: 사이시옷 뒤 된소리는 Hangul-4에서 미리 본 받침 뒤 된소리와 Hangul-5의 consonant assimilation을, ㄴ 소리는 Hangul-5의 소리 변화를 전제한다 | Agent 추론, Hangul-6 outline2 v2(Ji 2차 v1 피드백 2026-12-04) |
+| 레슨 사이 | 확정 근거 2026-12-27 | ← Hangul-4, Hangul-5: 사이시옷 뒤 된소리는 Hangul-4에서 미리 본 받침 뒤 된소리와 Hangul-5의 sound change rules(fortition)를, ㄴ 소리는 Hangul-5의 소리 변화를 전제한다 | Agent 추론, Hangul-6 outline2 v2(Ji 2차 v1 피드백 2026-12-04). 부르는 이름은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 레슨 사이 | 확정 근거 2026-12-04 | ← Hangul-1: native Korean word와 Sino-Korean word가 무엇인지는 Hangul-1에서 배웠다. 여기서는 다시 설명하지 않고 가르는 방법(사전 검색)만 준다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v3 피드백) |
 
 - 자료 메모: `outline_ji` 없음. Ji의 판단은 V8 brainstorm, raw YT-Hangul-6-2 끝 블록, 레벨 확인(2026-12-03) 때 Ji가 정한 것이다. Ji의 자료 지정은 없다. raw [02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/): `02_yt_md` 3개(띄어쓰기 가이드, 사이시옷, 띄어쓰기 역사), `04_HTSK` 1개(사이시옷 규칙이 가장 자세함), `06_ext_sources` 2개(`표준 발음법 발췌.md`: 제28항, 제30항 사이시옷 발음. [한글 맞춤법 발췌.md](<../../01_raw/01_by_level_lesson/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/06_ext_sources/한글 맞춤법 발췌.md>): 제2항, 제30항 사이시옷 표기, 제5장 띄어쓰기 제41~50항).

@@ -7,6 +7,7 @@ effort: high
 시작시간: 11:38:52
 완료시간: 12:03:19
 토큰소모량: 5864299
+토큰소모금액: 1.8736
 입력:
   - "[Hangul-3_draft_v1_dwight_01.md (Brian이 고친 원본)](Hangul-3_draft_v1_dwight_01.md)"
   - "[Hangul-2_outline_v2.md](../../2_Consonants/outline/Hangul-2_outline_v2.md)"

@@ -6,13 +6,13 @@ effort: high
 모델: opus 5.5
 시작시간: 14:23:58
 완료시간: 14:44:39
-토큰소모량: 9926892
-토큰소모금액: 6.3124
+토큰소모량: 10699156
+토큰소모금액: 10.086
 입력:
   - "[Hangul-2_draft_v1_dwight_01.md (Brian이 고친 원본)](Hangul-2_draft_v1_dwight_01.md)"
   - "[Hangul-2_outline_v1.md](../outline/Hangul-2_outline_v1.md)"
   - "[261215_Hangul-2_v1_dwight_01_대사_지시서.md](../지시서/261215_Hangul-2_v1_dwight_01_대사_지시서.md)"
-메모: "누가: Brian(subagent) / dwight판(v1_dwight_01)을 Brian이 고침. 74문장 중 6 고침(V1-01~06). Ji 수정의 바탕"
+메모: "누가: Brian(subagent) / dwight판(v1_dwight_01)을 Brian이 고침. 74문장 중 6 고침(V1-01~06). Ji 수정의 바탕 [자동 요약 1번의 토큰은 빠짐]"
 ---
 <!--
 Hangul-2 Consonants: 대사 v2_brian_01판 (영어 대사 + 화면 메모)

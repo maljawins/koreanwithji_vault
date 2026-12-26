@@ -142,7 +142,7 @@
   <b>⑥ spector (audit 항목 3, 아직 기획 전):</b> dwight 발전과정·feedback, brian 발전과정·feedback, FINAL → data → self-check + 개선.
   자리: 레슨 폴더 <code>self-check/</code>(있음), <code>instructions/05_self-improve/data/</code>(잠정, 아직 안 만듦).
 </div>
-<div class="legend">모든 단계 공통: turn마다 hook 둘(essence_check, vault_logging)이 돌고, turn이 끝날 때 lesson-link-fix <code>detect</code>가 장부 없이 사라진 파일을 잡는다(Claude·Codex). ji판·ji_edit판 본문은 agent가 고치지 않는다(production_guide_v3 §2 나단계, frontmatter·주석 링크는 고칠 수 있음). 판을 하나 쓰면 draft 맨 위 frontmatter(작성log 칸, 입력, 메모)를 채우고 <a href="../02_course_creation/작성log.xlsx">작성log.xlsx</a>에 한 행.</div>
+<div class="legend">모든 단계 공통: turn마다 hook 둘(essence_check, vault_logging)이 돌고, turn이 끝날 때 lesson-link-fix <code>detect</code>가 장부 없이 사라진 파일을 잡는다(Claude·Codex). ji판·ji_edit판 본문은 agent가 고치지 않는다(production_guide_v3 §2 나단계, frontmatter·주석 링크는 고칠 수 있음). 판을 하나 쓰면 세션이 quality-cost-tracking <code>record</code>를 돌려 맨 위 frontmatter의 작성log 칸을 채우고, turn 끝 hook이 마지막 답까지 더해 확정한다(Ji 2026-12-26). 같은 값이 <a href="../02_course_creation/작성log.xlsx">작성log.xlsx</a>에 한 행으로 들어간다.</div>
 
 <!-- ===================== 2 ===================== -->
 <h2>2. 이름: 한 레슨의 판 사슬</h2>
@@ -228,7 +228,7 @@
 <tr><td>레슨 인덱스</td><td>레슨 폴더 루트 <code>{레슨}.md</code></td><td>그 파일을 만든 쪽</td><td>파일 생길 때, Ji 확인 받을 때</td><td>쓰기</td></tr>
 <tr class="grp"><td colspan="5">E. 기록과 추적</td></tr>
 <tr><td>conversation_log.md</td><td><code>01_inbox/conversation_log/</code></td><td><span class="tag t-s">세션</span></td><td>매 turn</td><td>쓰기</td></tr>
-<tr><td>draft frontmatter → 작성log.xlsx</td><td>판 파일 맨 위 → <code>02_course_creation/</code></td><td><span class="tag t-s">세션</span> · subagent(판 직후) · <span class="tag t-j">Ji</span>(점수, 토큰소모율, omni일 때 환경)</td><td>판 하나 끝날 때</td><td>쓰기. 원본은 frontmatter</td></tr>
+<tr><td>draft·conti frontmatter → 작성log.xlsx</td><td>판 파일 맨 위 → <code>02_course_creation/</code></td><td><span class="tag t-s">세션</span>(quality-cost-tracking 스킬, subagent 판도 세션이) · turn 끝 hook(확정) · <span class="tag t-j">Ji</span>(점수, 토큰소모율, omni일 때 환경)</td><td>판 하나 끝날 때</td><td>쓰기. 원본은 frontmatter</td></tr>
 <tr><td>이름_장부.md</td><td><code>_vault_setup/</code></td><td><span class="tag t-s">세션</span>(lesson-link-fix <code>move</code>·<code>record</code>)</td><td>옮기거나 이름을 바꾸거나 지울 때</td><td>덧붙이기만</td></tr>
 </table>
 

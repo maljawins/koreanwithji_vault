@@ -7,6 +7,7 @@ effort: high
 시작시간: 14:43:14
 완료시간: 14:59:30
 토큰소모량: 2300829
+토큰소모금액: 1.211
 입력:
   - "[Hangul-3_draft_v2_brian_01.md](Hangul-3_draft_v2_brian_01.md)"
   - "[Hangul-3_draft_v3_ji_01.md (Ji 피드백 10개를 반영)](Hangul-3_draft_v3_ji_01.md)"

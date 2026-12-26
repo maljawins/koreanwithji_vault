@@ -3,6 +3,8 @@
 
 UserPromptSubmit: makes a turn ID, stores it per session, tells Claude the marker to write.
 Stop: blocks the end of the turn once if the marker is missing from the required files.
+Stop also closes the numbers of the drafts written in this turn in 작성log.xlsx
+(.claude/scripts/quality-cost-tracking.py) and blocks once for a draft that was written but not recorded.
 """
 
 from __future__ import annotations
@@ -10,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import subprocess
 import sys
 import tempfile
 from datetime import datetime
@@ -27,6 +30,9 @@ STATE_DIR = (
 )
 CONVERSATION_LOG = ROOT / "01_inbox" / "conversation_log" / "conversation_log.md"
 DAILY_INDEX = ROOT / "00_daily_worklog" / "00_daily_worklog.md"
+COST_SCRIPT = ROOT / ".claude" / "scripts" / "quality-cost-tracking.py"
+VENV_PYTHON = ROOT / ".venv" / "Scripts" / "python.exe"  # openpyxl lives here, not in the hook's Python
+COST_SECONDS = 7  # the Stop hook itself is stopped at 10
 SEOUL = ZoneInfo("Asia/Seoul")
 DAY_CLOSE_WORDS = (
     "오늘 마감",
@@ -160,21 +166,22 @@ def on_prompt(event: dict[str, Any]) -> None:
     )
 
 
-def on_stop(event: dict[str, Any]) -> None:
+def check_log(event: dict[str, Any]) -> dict[str, Any]:
+    """Is this turn logged? Returns the hook output ({} = nothing to say)."""
     session_id = str(event.get("session_id") or "")
     path = state_file(session_id)
     state = read_state(path)
     record = state["sessions"].get(session_id)
     if not record or record.get("status") == "complete":
-        return
+        return {}
     turn_id = str(record["turn_id"])
     if CLIENT == "codex" and event.get("turn_id") != turn_id:
-        return
+        return {}
 
     if str(event.get("permission_mode") or "") == "plan":
         record["status"] = "deferred_plan"
         write_state(path, state)
-        return
+        return {}
 
     missing = []
     logged = contains(CONVERSATION_LOG, marker(turn_id))
@@ -182,11 +189,12 @@ def on_stop(event: dict[str, Any]) -> None:
         date = str(record["date"])
         daily_log = ROOT / "00_daily_worklog" / f"{date}_log" / f"{date}_log.md"
         logged = logged or contains(daily_log, marker(turn_id))
-        for label, path in (
+        # `path`는 상태 파일이다. 여기서 같은 이름을 쓰면 아래 write_state가 인덱스를 덮어쓴다(2026-12-26 고침).
+        for label, document in (
             ("the daily log", daily_log),
             ("the daily-worklog index", DAILY_INDEX),
         ):
-            if not contains(path, daily_marker(turn_id)):
+            if not contains(document, daily_marker(turn_id)):
                 missing.append(label)
     if not logged:
         missing.append("the conversation_log entry")
@@ -194,32 +202,66 @@ def on_stop(event: dict[str, Any]) -> None:
     if not missing:
         record["status"] = "complete"
         write_state(path, state)
-        return
+        return {}
 
     if event.get("stop_hook_active") or record.get("status") in ("blocked_once", "unresolved"):
         record["status"] = "unresolved"
         write_state(path, state)
-        write_json(
-            {
-                "systemMessage": "Vault logging still needs attention. The guard will not loop; resolve it in the next editable turn."
-            }
-        )
-        return
+        return {
+            "systemMessage": "Vault logging still needs attention. The guard will not loop; resolve it in the next editable turn."
+        }
 
     record["status"] = "blocked_once"
     write_state(path, state)
     required_markers = f"Use the exact turn marker {marker(turn_id)}."
     if record.get("daily_close"):
         required_markers += f" Use {daily_marker(turn_id)} in both daily-worklog files."
-    write_json(
-        {
-            "decision": "block",
-            "reason": (
-                f"Before ending, complete {', '.join(missing)}. "
-                f"{required_markers}"
-            ),
-        }
-    )
+    return {
+        "decision": "block",
+        "reason": (
+            f"Before ending, complete {', '.join(missing)}. "
+            f"{required_markers}"
+        ),
+    }
+
+
+def close_costs(event: dict[str, Any]) -> dict[str, Any]:
+    """Final numbers of this turn's drafts. A failure here never stops the log check."""
+    session_id = str(event.get("session_id") or "")
+    if not session_id or str(event.get("permission_mode") or "") == "plan":
+        return {}
+    command = [str(VENV_PYTHON), "-B", "-I", str(COST_SCRIPT), "finalize", "--client", CLIENT]
+    command += ["--session", session_id, "--transcript", str(event.get("transcript_path") or "")]
+    try:
+        done = subprocess.run(command, capture_output=True, timeout=COST_SECONDS, check=True)
+        result = json.loads(done.stdout.decode("utf-8"))
+        return {"message": str(result["message"]), "empty": list(result["empty"]), "told": list(result["told"])}
+    except (OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError) as error:
+        return {"message": f"작성log를 이번 답까지 맞추지 못했다({type(error).__name__}). 판을 썼다면 \"작성log 채워\"라고 한다."}
+
+
+def on_stop(event: dict[str, Any]) -> None:
+    costs = close_costs(event)
+    output = check_log(event)
+    new, told, message = costs.get("empty", []), costs.get("told", []), costs.get("message", "")
+    active = bool(event.get("stop_hook_active"))
+
+    if new and not active:
+        ask = (
+            f"작성log에 안 적은 판: {', '.join(new)}. 이 세션이나 이 세션이 부른 subagent가 쓴 판이면 "
+            f"quality-cost-tracking 스킬대로 `.venv/Scripts/python.exe -I .claude/scripts/quality-cost-tracking.py "
+            f"record 판이름`을 돌린다(subagent 판은 --agent를 붙인다). 쓰지 않은 판이면 그대로 끝낸다."
+        )
+        reason = " ".join(filter(None, (output.get("reason"), ask)))
+        output = {"decision": "block", "reason": reason}
+    elif active and new + told:
+        message = " ".join(filter(None, (message, f"작성log에 안 적은 판: {', '.join(new + told)}.")))
+
+    # When the turn goes on, the numbers change again and the next Stop reports them.
+    if message and output.get("decision") != "block":
+        output["systemMessage"] = " ".join(filter(None, (output.get("systemMessage"), message)))
+    if output:
+        write_json(output)
 
 
 def main() -> None:

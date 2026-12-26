@@ -3,11 +3,11 @@
 작성담당: subagent
 환경: claude
 effort: medium
-모델: sonnet 5.5
+모델: sonnet 5.5, opus 5.5
 시작시간: 18:54:47
 완료시간: 19:02:09
-토큰소모량: 3276789
-토큰소모금액: 1.3264
+토큰소모량: 3480889
+토큰소모금액: 2.3355
 입력:
   - "[261212_Hangul-1_v2_dwight_02_대사_지시서.md](../지시서/261212_Hangul-1_v2_dwight_02_대사_지시서.md)"
   - "[Hangul-1_outline_v2.md (Ji 확인 2026-12-09)](../outline/Hangul-1_outline_v2.md)"
