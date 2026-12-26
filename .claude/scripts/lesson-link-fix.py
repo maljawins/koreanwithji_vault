@@ -557,7 +557,7 @@ def move_ops(old, new, note, c, ref="기록 없음", who="기록 없음"):
     for f, lines, refs in c["docs"]:
         for r in refs:
             t = rt(r)
-            if not t or lc.is_moves(f) or (r.kind == "plain" and (lc.is_bridge(f, lines[r.i - 1]) or lc.NAME_NOTE.search(lines[r.i - 1]))): continue
+            if not t or lc.is_moves(f) and (r.kind == "plain" or lines[r.i - 1].lstrip().startswith("|")) or (r.kind == "plain" and (lc.is_bridge(f, lines[r.i - 1]) or lc.NAME_NOTE.search(lines[r.i - 1]))): continue     # 장부·옮김표: 표 행과 맨글자는 두고, 머리말 링크는 고친다(2026-12-26)
             nt, nf = mp(t[0]), mp(f)
             if (nt, nf) == (t[0], f) or not os.path.exists(lc.full(t[0])): continue     # 옮기기 전에 그 자리에 없던 파일(먼저 떠난 파일)의 경로는 바꾸지 않는다(Ji 2026-12-24 옛자료 총점검)
             nl = nt if r.kind == "plain" else relink(nt, os.path.dirname(nf), t[1], r.kind)     # nl: 이름 new(옮길 자리)를 덮지 않게
@@ -828,6 +828,10 @@ def self_test():
         os.makedirs(lc.full("hh"), exist_ok=True); open(lc.full("hh/r.html"), "w", encoding="utf-8").write('<a href="../g/i/h/u.md">u</a>')   # 옮기기도 href는 감싸지 않음
         res = res and [o[6] for o in move_ops("g/i/h", "g/k", "t", context()) if o[0] == "edit" and o[1] == "hh/r.html"] == ["../g/k/u.md"]
         print(f"  move: {'통과' if res else '실패'}"); ok &= res
+        L0 = lc.read(lc.LEDGER); open(lc.full(lc.LEDGER), "w", encoding="utf-8", newline="").write("머리 [y](../e/y.md)\n\n" + L0 + "| 2026-12-26 | [y](../e/y.md) | x | 옮김 | t | t | t |\n")   # 장부 머리말 링크는 move가 고치고, 표 행은 두지 않는다
+        got = sorted(o[2] for o in move_ops("e/y.md", "e2/y.md", "t", context()) if o[0] == "edit" and o[1] == lc.LEDGER)
+        open(lc.full(lc.LEDGER), "w", encoding="utf-8", newline="").write(L0); SEEN.pop(lc.full(lc.LEDGER), None); res = got == [1]
+        print(f"  move가 장부 머리말 링크도 고침: {'통과' if res else '실패 ' + str(got)}"); ok &= res
         jf = "j/L_draft_v3_ji_01.md"; os.makedirs(lc.full("j"), exist_ok=True)                 # Ji 파일: frontmatter 링크는 고쳐지고 본문은 막힌다
         open(lc.full(jf), "w", encoding="utf-8", newline="").write('---\n입력:\n  - "[y](../e/y.md)"\n---\n본문\n')
         a = [("edit", jf, 3, 9, 18, None, "<../e/y.md>")]; b = [("edit", jf, 5, 0, 2, None, "바뀐")]

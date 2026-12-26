@@ -905,7 +905,7 @@
 ## 2026-12-24 11:42 12-21 audit 진행현황 보고서 HTML
 - Ji 요청: 12-21부터의 audit 최종 계획, 링크 점검·수정 시스템 계획, 지금까지 실행 현황을 12-21_audit 폴더에 12-24_audit진행현황.html로, visual aid와 함께. i-have-adhd, get-to-the-point, 4MAT, CLEAR 적용.
 - 이해: 최종 계획 = Track A(harness_파일체계안 실행 순서 1~5 + 4단계 고칠 안), Track B(link-fix-system_261223 순서, 1·2는 12-23 규칙 적기·계획 갱신, 3~9). 항목 2(작성log 스킬)·3(spector)은 큰 작업의 나머지. Ji가 어디까지 왔고 무엇을 정할지 한 번에 보게 한다. 다른 파일은 안 고침.
-- 이행: [12-24_audit진행현황.html](../../02_product/12-21_audit/12-24_audit진행현황.html) 작성(Write, 약 2.4만 자). 맨 위 결론·Ji 할 일 하나·Track별 진행 막대·숫자 타일, 4MAT 순서 Why/What/How/What if, CLEAR(Calibrate·Link는 Why, Envision·Abstraction은 What, Repeat는 끝 "남은 것 한 장"). 숫자는 오늘 다시 셈: lesson-link-fix 30/147/49/0/0/0/6/0/0/12, link_check 0(122개), 장부 날짜 행 277, 링크 뒤 "§N" 511(살아 있는 문서 434), 실제 파일 가리키는 백틱 경로 315(89개 파일, 대략 셈). href 19개 모두 있음, dash 0, 조사 숫자 보고서 전후 같음. advisor 점검 반영(8단계에 §N·백틱이 남음, A 5단계 미완, 커밋 위험을 맨 위로, 도구가 다른 숫자를 한 줄에 놓지 않음, 레슨 제작 재개 판단).
+- 이행: [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html) 작성(Write, 약 2.4만 자). 맨 위 결론·Ji 할 일 하나·Track별 진행 막대·숫자 타일, 4MAT 순서 Why/What/How/What if, CLEAR(Calibrate·Link는 Why, Envision·Abstraction은 What, Repeat는 끝 "남은 것 한 장"). 숫자는 오늘 다시 셈: lesson-link-fix 30/147/49/0/0/0/6/0/0/12, link_check 0(122개), 장부 날짜 행 277, 링크 뒤 "§N" 511(살아 있는 문서 434), 실제 파일 가리키는 백틱 경로 315(89개 파일, 대략 셈). href 19개 모두 있음, dash 0, 조사 숫자 보고서 전후 같음. advisor 점검 반영(8단계에 §N·백틱이 남음, A 5단계 미완, 커밋 위험을 맨 위로, 도구가 다른 숫자를 한 줄에 놓지 않음, 레슨 제작 재개 판단).
 - 특이사항: 마지막 git 커밋 12-14, audit 전체 커밋 전(.gitattributes·이름_장부 untracked, run 백업은 scratchpad뿐). Ji 질문 4개(커밋, 5묶음, §N·백틱 순서, 레슨 재개). 표식 앵커 122는 12-23 시험 21(Obsidian 실패)로 보면 도구 판정이 맞을 수 있음(추정). 24k자라 CLAUDE.md §5대로면 obsidian-cli create 대상이었는데 Write로 만듦. 브라우저로 렌더링 확인은 안 함.
 <!-- claude-turn:405d199a-261224113427 -->
 
@@ -913,7 +913,7 @@
 - Ji 요청: "질문 1 - 링크 고칠 때 땜질하지 말고 현재 세션에서 우리가 새로 결정한 규칙에 맞게 바꿔 / 질문 2 응"
 - 이해: 5묶음에서 새 표기(지운 파일, 없는 폴더 등)와 짐작을 빼고, 장부 사슬, 링크 방식, CLAUDE.md §5 모양(앵커 = 제목 글자), Round 13 없는 파일 모양, Round 16 KEPT만으로 다시 짠다. omni session판은 v2_dwight_02.
 - 이행: lesson-link-fix.py에 표식 앵커(`<a id>`) → 아래 제목, 기록 속 사라진 대상 링크 → Round 13 모양 규칙 추가(백업 scratchpad llf_before_b5.py, self-test 통과). 장부 되채우기 7행 준비(scratchpad rows_b5.md, worklog 근거). 손 고침 61곳 준비(scratchpad b5_manual.py, 계획 cd9fe6a000, 12파일): 옛 MEMORY 사본 링크 7, raw 자리표시 2, 1-5_approach의 1-4_conti → 11-14 시험판(11-14 글, 11-16에 같은 자리에 새 판), 9월 worklog 없는 파일 모양 5, 웹 클리퍼 이름표 3, 제목 판 3, conversation_log 표기 설명 39 → 코드. KEPT 8줄 준비(scratchpad kept_b5.py: 옛 diff 꼬리표 설명 6, lessons.md 계획 2묶음). 시뮬레이션: 도구 고침 195(앵커 145, 옛 이름 흔적 37, 깨진 링크 13), 뺌 = lessons 안 8, conversation_log 449, 옛 MEMORY 66(도구 이름 점수가 brian/reports를 골랐으나 글 뜻은 dwight 보고).
-- 특이사항: 아무것도 실행 안 함. 제목이 없어진 앵커 2곳(01_raw_aggregate 9·12행)은 Ji 질문. 다른 세션(405d199a)의 12-24_audit진행현황.html 숫자는 5묶음 뒤 맞지 않게 됨(실행 뒤 보고). 그 세션 메모의 "표식 앵커는 Obsidian에서 안 열림(12-23 시험 21)"이 표식 → 제목 규칙과 맞음.
+- 특이사항: 아무것도 실행 안 함. 제목이 없어진 앵커 2곳(01_raw_aggregate 9·12행)은 Ji 질문. 다른 세션(405d199a)의 [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html) 숫자는 5묶음 뒤 맞지 않게 됨(실행 뒤 보고). 그 세션 메모의 "표식 앵커는 Obsidian에서 안 열림(12-23 시험 21)"이 표식 → 제목 규칙과 맞음.
 <!-- claude-turn:0df8e4de-261224113108 -->
 
 ## 2026-12-24 11:48 5묶음 질문 1 반영: 사라진 절 표시, 12행은 CLAUDE.md §9
@@ -931,7 +931,7 @@
 <!-- claude-turn:0df8e4de-261224115004 -->
 
 ## 2026-12-24 12:06 5묶음 마지막 17곳 실행, link-fix-system_261224·audit 진행현황 갱신
-- Ji 요청: "OK 실행 후에 link-fix-system_261224.html (1223 복사본) 현재 상태에 맞게 갱신, 12-24_audit진행현황.html도 갱신해줘"
+- Ji 요청: "OK 실행 후에 link-fix-system_261224.html [= link-fix-system_261226.html] (1223 복사본) 현재 상태에 맞게 갱신, 12-24_audit진행현황.html도 갱신해줘"
 - 이해: 같은 옛 이름이 두 파일로 갈린 17곳 diff를 run, 그 뒤 두 HTML을 지금 숫자와 상태로.
 - 이행: diff 다시 만들어 2b53dde173과 같음 확인 후 run(4파일, 17곳, 백업 scratchpad step8_b5_after_backup.zip, 자체 확인 7가지 통과). 조사: 깨진 링크 2·새 모양 아님 6(lessons 안), 앵커 0, 옛 이름 0, 후보 0/3. link_check 깨진 링크 0, "옛 경로가 남은 곳" 1(261212_brian_dwight_계획.md 75행 dwight/reports, 5묶음 장부 행 때문, 질문으로 올림). link-fix-system_261224.html: 제목·머리말 12-24, 지금 상태 줄, 1절 상태 칸 8개, 4절 7·8·9단계, "5~7단계 결과"·"8단계 결과"(1~5묶음 5,013곳), 6절 12-24 규칙 표와 질문, 끝에. 12-24_audit진행현황.html: 갱신 시각, 결론, Track B 계획 링크와 8단계 칸, 타일(5,013, 6, 290), 날짜 칸, 3-3 표(30→2, 49→6, 147→0), 묶음 5행, 4-1 2행, 위험 숫자, 질문 2를 옛 경로 1 질문으로, 남은 것 한 장. 두 파일 href 깨짐 0, em dash 0. 바꾸기 전 사본 scratchpad lfs1224_before_upd.html, audit_before_upd.html.
 - 특이사항: audit HTML은 다른 세션이 만든 파일. "§N" 511·백틱 315는 11:40 셈 그대로(5묶음 뒤 다시 안 셈). 장부 290행, lesson-link-fix.py 689줄은 직접 셈.
@@ -945,16 +945,16 @@
 <!-- claude-turn:0df8e4de-261224121229 -->
 
 ## 2026-12-24 12:22 harness 두 계획 HTML 최신 결정 검토, 파일체계안_261224·총plan_261224 작성
-- Ji 요청: (1) log를 따라 harness_4단계_고칠안_261221.html과 harness_파일체계안_261221.html이 최신 결정을 반영하는지 검토 (2) 앞뒤 결정이 부딪히면 최신이 이김 (3) 그걸 바탕으로 harness_총plan_261224.md(i-have-adhd, get-to-the-point, mermaid) 작성. 4단계 고칠안은 지울 예정, 파일체계안은 261224로 다시 쓰고 1221은 지울 예정, 둘 다 가리키는 링크 검토. 목적: 어느 세션에서도 agent와 Ji가 한 자료로 계획과 현황을 보며 길을 잃지 않게.
+- Ji 요청: (1) log를 따라 harness_4단계_고칠안_261221.html과 harness_파일체계안_261221.html이 최신 결정을 반영하는지 검토 (2) 앞뒤 결정이 부딪히면 최신이 이김 (3) 그걸 바탕으로 [harness_총plan_261226.md](../../02_product/12-21_audit/harness_총plan_261226.md)(i-have-adhd, get-to-the-point, mermaid) 작성. 4단계 고칠안은 지울 예정, 파일체계안은 261224로 다시 쓰고 1221은 지울 예정, 둘 다 가리키는 링크 검토. 목적: 어느 세션에서도 agent와 Ji가 한 자료로 계획과 현황을 보며 길을 잃지 않게.
 - 이해: ji-system-design으로 진행. 총plan = 상태판과 지도(얇게), 자세한 것은 파일체계안_261224(Track A)와 link-fix-system_261224(Track B). 규칙 정본(production_guide_v3 §5, CLAUDE.md §5)은 가리키기만. 지우기·참조 고치기는 Ji 확인 뒤.
-- 이행: 근거 = grilling 기록 Round 1~16, `conversation_log` 12-21 21:04 ~ 12-24 12:12, `link-fix-system_261224` 5·6절(worklog는 261220까지라 12-21 뒤는 없음). 결과: 두 12-21판 모두 최신 아님(실행 상태, .claude 32→76, guard 없앰, detect hook, 스킬 13, 폴더 수정기록/·old-*·`outline_ji`, lessons 폐지, frontmatter 칸·옛이름 없앰·따옴표·LF, 다리 셋 → 장부·기록도 지금 양식, 옮김표 → 장부 등 23항목). [harness_파일체계안_261224.html](../../02_product/12-21_audit/harness_파일체계안_261224.html)(workflow, 판 사슬 예, 지금 폴더, 누가 언제 표, "12-21판에서 바뀐 것" 23행, 실행 기록, 부록 A 레슨별 짧은 이름표, 부록 B 대응표는 장부에 있음 확인) 와 [harness_총plan_261224.md](../../02_product/12-21_audit/harness_총plan_261224.md)(지금 여기, 범위, 판별 기준 넷, mermaid 셋: 로드맵·대사 workflow·문서 지도, 상태표, Track별 남은 일, Ji 질문 5, 위험, 갱신 규칙) 작성. 4KB 넘어 obsidian-cli 스킬 54행대로 Write. 숫자 12:17 직접 셈: 2/0/6/0/0/0/0/0/0/3, link_check 0·옛 경로 1, 장부 290행(12-21 행 110), "§N" 512(살아 있는 문서 434), 백틱 315(89파일). md 링크 32·html href 12 모두 있음, 앵커 맞음, dash 0, 조사 숫자 그대로.
-- 특이사항: 1221 두 파일을 가리키는 곳: 살아 있는 문서 handoff 42행, 12-24_audit진행현황.html 99·361행(다른 세션 관리), 기록 _archive/_archive.md 9행, 옮김표.md 3행, conversation_log 여러 항목, grilling 29행(글자). 새 체계안 머리말의 1221 링크는 글자로 바꿈. Hard Stop 5: grilling 24·37행 "ji판(Ji+세션 공동)"은 4단계 일괄 바꾸기로 뜻이 뒤집힘(60행도 추정) → 질문 5. 다른 세션(0df8e4de)이 같은 시간에 5묶음·link-fix-system_261224·진행현황을 고침. 12:12 KEPT 추천 정정을 총plan에 반영. 지우기·링크 고치기·01_inbox 포인터는 안 함.
+- 이행: 근거 = grilling 기록 Round 1~16, `conversation_log` 12-21 21:04 ~ 12-24 12:12, `link-fix-system_261224` 5·6절(worklog는 261220까지라 12-21 뒤는 없음). 결과: 두 12-21판 모두 최신 아님(실행 상태, .claude 32→76, guard 없앰, detect hook, 스킬 13, 폴더 수정기록/·old-*·`outline_ji`, lessons 폐지, frontmatter 칸·옛이름 없앰·따옴표·LF, 다리 셋 → 장부·기록도 지금 양식, 옮김표 → 장부 등 23항목). [harness_파일체계안_261224.html](../../02_product/12-21_audit/harness_대사작성파일체계_261226.html)(workflow, 판 사슬 예, 지금 폴더, 누가 언제 표, "12-21판에서 바뀐 것" 23행, 실행 기록, 부록 A 레슨별 짧은 이름표, 부록 B 대응표는 장부에 있음 확인) 와 [harness_총plan_261224.md](../../02_product/12-21_audit/harness_총plan_261226.md)(지금 여기, 범위, 판별 기준 넷, mermaid 셋: 로드맵·대사 workflow·문서 지도, 상태표, Track별 남은 일, Ji 질문 5, 위험, 갱신 규칙) 작성. 4KB 넘어 obsidian-cli 스킬 54행대로 Write. 숫자 12:17 직접 셈: 2/0/6/0/0/0/0/0/0/3, link_check 0·옛 경로 1, 장부 290행(12-21 행 110), "§N" 512(살아 있는 문서 434), 백틱 315(89파일). md 링크 32·html href 12 모두 있음, 앵커 맞음, dash 0, 조사 숫자 그대로.
+- 특이사항: 1221 두 파일을 가리키는 곳: 살아 있는 문서 handoff 42행, [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html) 99·361행(다른 세션 관리), 기록 _archive/_archive.md 9행, 옮김표.md 3행, conversation_log 여러 항목, grilling 29행(글자). 새 체계안 머리말의 1221 링크는 글자로 바꿈. Hard Stop 5: grilling 24·37행 "ji판(Ji+세션 공동)"은 4단계 일괄 바꾸기로 뜻이 뒤집힘(60행도 추정) → 질문 5. 다른 세션(0df8e4de)이 같은 시간에 5묶음·link-fix-system_261224·진행현황을 고침. 12:12 KEPT 추천 정정을 총plan에 반영. 지우기·링크 고치기·01_inbox 포인터는 안 함.
 <!-- claude-turn:405d199a-261224121045 -->
 
 ## 2026-12-24 12:23 12-12 계획 문서 dwight 보고 자리를 feedback/으로, spector 방향 메모
 - Ji 요청: "dwight 보고원문은 현재 harness체계로 봤을 때 각 production\{레벨}\{레슨}\feedback 폴더임. 이대로 표시해줘" + 참고: 새 체계에서 brian은 단순 수정만, self-check와 self-improve는 spector가 맡고, 대사 퀄리티가 셀프로 나아지는 시스템을 새로 기획할 예정. 05_self-improve 폴더 파일은 전부 옛 self-check·self-improve 자료이고, spector 기획 중 필요 없는 것은 _archive, 필요한 내용만 뽑아 씀.
 - 이해: 261212_brian_dwight_계획.md 75행 경로를 지금 harness 자리(레슨 feedback/ 폴더)로. 참고 내용은 spector 기획의 방향(이번에 고칠 것 아님).
-- 이행: 75행 `.claude/agent-memory/dwight/reports/{YYMMDD}_{L}_보고.md` → `02_product/02_course_creation/production/{레벨}/{레슨}/feedback/`. link_check 0, lesson-link-fix 조사 그대로(lessons 안 8, 후보 3). link-fix-system_261224.html 지금 상태 줄과 6절 질문을 Ji 답으로, 12-24_audit진행현황.html 4-1 2행과 질문 2를 답함으로. 두 파일 href 깨짐 0, em dash 0.
+- 이행: 75행 `.claude/agent-memory/dwight/reports/{YYMMDD}_{L}_보고.md` → `02_product/02_course_creation/production/{레벨}/{레슨}/feedback/`. link_check 0, lesson-link-fix 조사 그대로(lessons 안 8, 후보 3). [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 지금 상태 줄과 6절 질문을 Ji 답으로, [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html) 4-1 2행과 질문 2를 답함으로. 두 파일 href 깨짐 0, em dash 0.
 - 특이사항: 05_self-improve의 다른 옛 규칙 글은 spector 기획 때 정리할 자료라 이번에 손대지 않음. spector 방향(brian 단순 수정, self-check·self-improve는 spector)은 SSOT 자리를 정하지 않아 conversation_log에만 남김.
 <!-- claude-turn:0df8e4de-261224122209 -->
 
@@ -969,7 +969,7 @@
 - Ji 요청: KEPT walkthrough 피드백. (1) 12-21_audit의 옛 HTML 5개(harness 261221 둘, link-fix-system 261221~261223)는 outdated, harness·링크 점검은 1224가 최신 맥락. obsidian-cli로 지우고 깨진 링크가 어떻게 되는지 확인. (2) "A → A" 뜻 질문. 근거표의 잠정최종 → 같은 날 다시 FINAL 사건 줄은 링크로 1-1_draft_FINAL.md를 가리키게. 4 OK. 옛 diff 꼬리표와 _ji, ji_edit판이 절대 헷갈리지 않게. KEPT 중 1-1·1-2·2-1을 가리키는 것은 production draft의 1-1_draft_FINAL, 1-2_draft_v10_ji_04, 2-1_draft_ji_01을 가리키게. 질문: 1-2_draft_v10_ji_04를 Obsidian에서 1-2_draft_FINAL로 바꾸면 링크가 자동으로 고쳐지나. (3) 02_product/lessons도 obsidian-cli로 지우고 확인. (4) agent-memory/brian은 MEMORY.md, brian_guide.md만 남기고 나머지는 261224_brian-memory_before_audit 폴더로, obsidian-cli로 옮겨 링크 자동 업데이트 확인. (5) inbox handoff 두 개 필요 없음, 지우고 확인.
 - 이해: 지우기는 Ji가 이 요청으로 승인. 링크 고치기는 diff → 응. brian 메모리는 숨김 폴더라 obsidian-cli가 못 봄 → 규칙대로 멈추고 승인 요청.
 - 이행: obsidian-cli delete로 HTML 5개·handoff 2개, eval trashFile로 02_product/lessons(31파일, mp4 1개 포함) 휴지통으로(Windows 휴지통에서 확인, 복원 가능). Obsidian은 지운 파일을 가리키던 링크를 하나도 안 고침(가리키는 파일 수 그대로). turn 끝 감지가 잡음 → 장부 지움 8행(계획 48c9ad51ce, 백업 scratchpad ledger_backup_r12_261224.zip), 감지 조용해짐. 조사: 깨진 링크 27, 옛 이름 흔적 30(고칠 수 있음, lessons 사본이 사라져 장부 사슬이 살아남), 있으면 안 되는 대상 42 → 도구 고침(장부 사슬로 지금 파일에 닿으면 지운 대상으로 안 봄, 백업 llf_before_gonechain.py, self-test 통과) 뒤 37. link_check 깨진 링크 2(과정_기록 129, 장부 머리말 3이 link-fix-system_261223을 가리킴). 근거표 209행: 옛 이름 글자를 FINAL 링크로, 같은 줄 FINAL 링크 꺾쇠 모양으로, KEPT 3행 글자 맞춤(self-test 통과). brian 메모리: obsidian-cli file → not found, Obsidian이 .claude를 안 봄 확인. 안 옮김.
-- 특이사항: brian/grilling/판정사례표_셈.py를 lesson-link-fix가 불러 쓰고, grilling 스킬·brian.md·link_check·ji-system-design이 brian/ 하위 경로를 가리킴(옮기면 같이 고쳐야 함). 다른 세션이 harness_총plan_261224.md, harness_파일체계안_261224.html을 만듦(총plan도 지운 handoff를 가리킴). 링크 고치기·옛 꼬리표 줄·KEPT 11~13·brian 옮기기는 Ji 확인 전.
+- 특이사항: brian/grilling/판정사례표_셈.py를 lesson-link-fix가 불러 쓰고, grilling 스킬·brian.md·link_check·ji-system-design이 brian/ 하위 경로를 가리킴(옮기면 같이 고쳐야 함). 다른 세션이 [harness_총plan_261226.md](../../02_product/12-21_audit/harness_총plan_261226.md), harness_파일체계안_261224.html을 만듦(총plan도 지운 handoff를 가리킴). 링크 고치기·옛 꼬리표 줄·KEPT 11~13·brian 옮기기는 Ji 확인 전.
 <!-- claude-turn:0df8e4de-261224124556 -->
 
 ## 2026-12-24 13:17 지운 뒤 링크 고치기: 장부 되채움 8행, 도구 48곳, 손 고침 22곳 diff 준비(실행 전)
@@ -1169,7 +1169,7 @@
 <!-- claude-turn:5a1542c4-261224173037 -->
 
 ## 2026-12-24 17:58 장부·도구 묶음 실행, 진행현황·link-fix-system HTML 갱신, 8단계 진행 답
-- Ji 요청: "OK 실행하고 12-24_audit진행현황.html, link-fix-system_261224.html 갱신해줘. 그리고 현재 링크 점검 3~9단계에서 8단계는 얼마나 진행됐는지? (참고: harness_파일체계안_261224.html)"
+- Ji 요청: "OK 실행하고 12-24_audit진행현황.html [= 12-26_audit진행현황.html [= harness_진행현황_261226.html]], link-fix-system_261224.html [= link-fix-system_261226.html] 갱신해줘. 그리고 현재 링크 점검 3~9단계에서 8단계는 얼마나 진행됐는지? (참고: harness_파일체계안_261224.html [= harness_파일체계안_261226.html [= harness_대사작성파일체계_261226.html]])"
 - 이해: 앞 turn diff대로 실행, 두 HTML을 지금 상태로, 8단계 진행 정도를 셈으로 답.
 - 이행: lesson-link-fix.py 백업(scratchpad 657505545652 llf_before_bundle.py) 뒤 mir4 판 설치, self-test 통과. sim.py run: A 93c73a2e40(장부 18행, 되돌림 17, _archive 인덱스, html 경로 안내 1행, 백업 bundleA_run.zip), B 6495fbbe20(43곳, bundleB_run.zip), 둘 다 계획 번호 같음, 자체 확인 7가지 통과. 첫 run은 스크립트 인자 버그로 적용 전 멈춤(바뀐 것 없음). 조사: 깨진 0, 흔적 0, 새 모양 아님 0, 사람이 가름 3, Obsidian 모양 아님 2, 레슨 인덱스 1. link_check 깨진 0, 옛 경로 5(KEPT 줄, link_check가 KEPT를 모름). 다시 셈: "§N" 540(살아 있음 406), 실제 파일 백틱 452(살아 있음 166). 두 HTML 갱신(백업 scratchpad 같은 이름), 진행현황의 깨진 href 1곳(꺾쇠 든 href) 고침.
 - 특이사항: 앞 두 항목 제목 시각 "17:45", "18:40"은 잘못 적음(실제 약 17:20, 17:30). harness_파일체계안_261224.html에도 꺾쇠 든 href 1곳(8묶음 move가 href에도 꺾쇠를 씀, 조사가 못 잡음): 보고만.
@@ -1178,7 +1178,7 @@
 ## 2026-12-24 18:20 KEPT를 link_check로, href 꺾쇠 고침 diff와 커밋 목록(실행 전)
 - Ji 요청: "OK 질문 전부 응, diff랑 커밋 목록 보여줘"
 - 이해: 질문 1(KEPT를 link_check로)과 2(href 꺾쇠)의 diff, 커밋할 변경 목록을 묶음별로 보여 주기. 실행과 커밋은 Ji 확인 뒤.
-- 이행: scratchpad 657505545652 mir5에 도구 고침: KEPT 표를 link_check.py로 옮기고 kept_line(줄·파일 범위), link_check 옛 경로 칸이 KEPT 줄을 건너뜀, relink가 href·src에는 꺾쇠 없이(check_links·check_anchor·move), 조사가 꺾쇠 든 href를 새 모양 아님으로. self-test 15.1·15.2, move href, link_check KEPT 줄 더함, 통과. vault에 대 보기: link_check 옛 경로 5 → 0, 고칠 곳 1(harness_파일체계안_261224.html, 계획 87e4767cdb). diff: 도구두가지_diff_261224.txt. 커밋 목록: 13,113 바뀜(01_raw 밖 지움 9,558·새·바뀜 784, 01_raw 지움 1,300·새 1,357·바뀜 88, mp4 26개 1.75GB).
+- 이행: scratchpad 657505545652 mir5에 도구 고침: KEPT 표를 link_check.py로 옮기고 kept_line(줄·파일 범위), link_check 옛 경로 칸이 KEPT 줄을 건너뜀, relink가 href·src에는 꺾쇠 없이(check_links·check_anchor·move), 조사가 꺾쇠 든 href를 새 모양 아님으로. self-test 15.1·15.2, move href, link_check KEPT 줄 더함, 통과. vault에 대 보기: link_check 옛 경로 5 → 0, 고칠 곳 1([harness_대사작성파일체계_261226.html](../../02_product/12-21_audit/harness_대사작성파일체계_261226.html), 계획 87e4767cdb). diff: 도구두가지_diff_261224.txt. 커밋 목록: 13,113 바뀜(01_raw 밖 지움 9,558·새·바뀜 784, 01_raw 지움 1,300·새 1,357·바뀜 88, mp4 26개 1.75GB).
 - 특이사항: mp4 520MB 등은 GitHub 한도(100MB)를 넘어 .gitignore에 *.mp4를 더하자고 제안. 01_raw 바뀜은 agent가 쓴 것이 아니라 따로 커밋하자고 제안.
 <!-- claude-turn:5a1542c4-261224180624 -->
 
@@ -1192,7 +1192,7 @@
 ## 2026-12-24 18:35 9단계 할 일 명시, 8단계 "§N" 목록과 diff(실행 전)
 - Ji 요청: "질문 1. 발견한 문제점을 9단계에서 잊지 않고 조치할 수 있게 link-fix-system_261224.html에 명시해놓는다. 다음 OK"
 - 이해: 찾아서 미룬 문제(SKILL 27행 KEPT 자리, 경로 뒤 조사 건너뜀, 6절 규칙 SKILL로)를 9단계 칸에 적기. "다음 OK" = 8단계 "§N" 목록과 diff 만들기까지. 실행은 Ji 확인 뒤.
-- 이행: link-fix-system_261224.html 9단계 li에 "12-24에 찾아 9단계로 미룬 것" 세 줄. scratchpad 657505545652 mir6에 check_sections(§N 글자) 더함: 링크 뒤 "§N"을 `[이름 §N](<경로#제목>)`로, 절 안 항목(§6-5)은 위 제목으로, 여러 절이 이어지면 안 고침. self-test 30.3 더함, 통과. vault에 대 보기: 543곳 = 제목 하나 453 + 위 제목 44(고침) + 여러 절 46(안 고침). 고침 497곳 114파일(살아 있는 문서 373, 기록 124), 계획 11f98d9c8a. sim에 적용: 자체 확인 7가지 통과, 뒤 link_check 모두 0, 다른 조사 칸 늘지 않음. diff: §N_diff_261224.txt, §N_tool_diff_261224.txt.
+- 이행: [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 9단계 li에 "12-24에 찾아 9단계로 미룬 것" 세 줄. scratchpad 657505545652 mir6에 check_sections(§N 글자) 더함: 링크 뒤 "§N"을 `[이름 §N](<경로#제목>)`로, 절 안 항목(§6-5)은 위 제목으로, 여러 절이 이어지면 안 고침. self-test 30.3 더함, 통과. vault에 대 보기: 543곳 = 제목 하나 453 + 위 제목 44(고침) + 여러 절 46(안 고침). 고침 497곳 114파일(살아 있는 문서 373, 기록 124), 계획 11f98d9c8a. sim에 적용: 자체 확인 7가지 통과, 뒤 link_check 모두 0, 다른 조사 칸 늘지 않음. diff: §N_diff_261224.txt, §N_tool_diff_261224.txt.
 - 특이사항: 여러 절 46곳을 어떻게 링크할지, 위 제목 44곳 모양을 Ji에게 질문.
 <!-- claude-turn:5a1542c4-261224183033 -->
 
@@ -1200,12 +1200,12 @@
 - Ji 요청: "OK 질문 전부 응, §N 실행해"
 - 이해: 절 안 항목은 위 제목으로, 여러 절 46곳은 다음 묶음(절마다 링크)으로. 도구 설치 뒤 §N 497곳 실행.
 - 이행: 도구 백업(scratchpad 657505545652 llf_before_sec.py) 뒤 mir6 lesson-link-fix 설치, self-test 통과. 계획 11f98d9c8a 다시 세어 같음 확인 후 run(sec_backup.zip), 497곳 114파일, 자체 확인 7가지 통과. 뒤 조사에서 두 가지 고침: CATS 표에 "§N 글자"가 없어 남은 46곳이 보고에 안 보이던 것(도구 28행에 더함, self-test 통과), 직전 log 항목에 내가 쓴 예시 링크 `[이름 §N](<경로#제목>)`가 깨진 링크로 잡힌 것(백틱으로 감쌈). 지금: 깨진 링크 0, 앵커 깨짐 0, §N 글자 46(여러 절), link_check 모두 0.
-- 특이사항: 12-24_audit진행현황.html, link-fix-system_261224.html의 "§N 540" 수치가 어긋남(갱신 안 보고). 직전 보고에서 link-fix-system_261224.html 경로를 05_self-improve로 잘못 적음(실제 02_product/12-21_audit).
+- 특이사항: [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html), link-fix-system_261224.html의 "§N 540" 수치가 어긋남(갱신 안 보고). 직전 보고에서 [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 경로를 05_self-improve로 잘못 적음(실제 02_product/12-21_audit).
 <!-- claude-turn:5a1542c4-261224183724 -->
 
 ## 2026-12-24 18:55 진행 HTML 두 개 갱신, "§N" 여러 절 46곳 diff(실행 전)
 - Ji 요청: "OK 질문 전부 응, 46곳 diff 보여줘"
-- 이해: 12-24_audit진행현황.html, link-fix-system_261224.html의 §N 수치 갱신. 여러 절 46곳을 절마다 링크로 바꾸는 diff. 실행은 Ji 확인 뒤.
+- 이해: [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html), link-fix-system_261224.html의 §N 수치 갱신. 여러 절 46곳을 절마다 링크로 바꾸는 diff. 실행은 Ji 확인 뒤.
 - 이행: 두 HTML 백업(scratchpad 657505545652 audit_before_sec.html, lfs_before_sec.html) 뒤 갱신: 머리 시각 18:45, 결론·지금 상태(둘째 갈래 §N 497 고침, 46 남음, 고친 곳 기준 약 92% = 5,749 / 6,247), 묶음 표 11행, 타일·합 5,749, 8단계 칸, 4-1 3행 진행 중. link-fix-system 지금 상태의 "link_check 옛 경로 5" 문장을 모든 칸 0으로(18:25에 풀림). mir6 도구: 여러 절이면 첫 절은 링크 글자에, 뒤 절은 `[§M](<경로#제목>)`으로 하나씩, 하나라도 제목이 없으면 줄째 둠. self-test 30.3 고침, 통과. vault 조사: 46곳 모두 고칠 수 있음(2절 39, 3절 4, 4절 3), 31파일, 계획 d16cc3feb3. sim: 자체 확인 7가지 통과, 뒤 §N 0, link_check 0(sim의 앵커 깨짐 1은 01_raw를 안 베껴 생긴 것). diff: §N여러절_diff_261224.txt, §N여러절_tool_diff_261224.txt.
 - 특이사항: 대사_guide_v1.md 6행은 relink가 돌아가는 경로(../../../_archive/261120…)를 짧은 경로(../../261120…)로 바꿈, 같은 대상.
 <!-- claude-turn:5a1542c4-261224184145 -->
@@ -1289,7 +1289,7 @@
 - Ji 요청: "OK 도구 설치하고 4곳 되돌려"
 - 이해: 보여 준 도구 diff(점만으로 된 경로는 링크로 안 바꿈)를 설치하고, 계획 번호가 f9a48b19f7과 같을 때만 4곳을 되돌린다.
 - 이행: 설치된 도구가 diff 기준 그대로임을 확인, 옛 판 백업(scratchpad 657505545652 llf_before_dots.py) 뒤 설치, self-test 통과(32.6 포함). 계획 번호 다시 계산해 같음, run: 자체 확인 7가지 통과, Obsidian 새 다름 0, 고친 md 3개 색인 다시 읽힘 뒤 다름 0, 백업 new_dots_backup.zip. 첫 run 명령은 내 실행 script가 인자를 먼저 지워 diff만 찍고 아무것도 안 씀(고쳐 다시 실행). 조사: 모든 고칠 칸 0(이름 규칙 0이라 지난 turn의 1은 사본 자리 탓이 맞음), link_check 0.
-- 특이사항: link-fix-system_261224.html "8단계 결과" 표에 이 4곳 행이 없고 도구 줄 수가 1,024로 적혀 있음(지금 1,027). 한 행 더하는 안을 Ji에게 물음.
+- 특이사항: [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) "8단계 결과" 표에 이 4곳 행이 없고 도구 줄 수가 1,024로 적혀 있음(지금 1,027). 한 행 더하는 안을 Ji에게 물음.
 <!-- claude-turn:5a1542c4-261225113105 -->
 
 ## 2026-12-25 11:55 html에 되돌림 4곳 적기, 9단계 SKILL·CLAUDE.md diff
@@ -1302,7 +1302,7 @@
 ## 2026-12-25 12:10 9단계 전 방향 점검(본질과 Obsidian 쓰는 목적)
 - Ji 요청: 9단계 시작 전에 지금까지 한 것이 목적에 맞는지 다시 점검. 본질 = 어느 세션의 어느 작업이든 agent가 정확한 경로를 찾고, Ji가 직접 읽을 때 링크와 앵커가 작동. Obsidian은 읽는 도구가 아니라 내부 링크 자동 업데이트와 obsidian-cli 8개 명령 때문에 씀. Ji는 VS Code(편집 화면 + 미리보기)로 읽고 씀, 미리보기에서 안 돼도 편집 화면과 Obsidian에서 되면 됨(Ji 결정).
 - 이해: 파일은 안 고치고 점검 보고만. ji-system-design §7 형식.
-- 이행: 판정 = 방향은 맞음(Obsidian 자동 갱신이 먼저, 체계는 못 잡은 것을 잡음). Obsidian 대조도 맞음, 다만 이유를 "Ji가 Obsidian에서 연다"로 잘못 적었음: 맞는 이유는 "Obsidian은 자기가 링크로 읽은 것만 옮길 때 고친다"(12-24 20:30 시험). 잘못 적은 곳: link-fix-system_261224.html 303행 완료 조건과 55행 상태 글, 12-24_audit진행현황.html 135행 타일, scratchpad의 근본원인 보고 36행과 9단계 SKILL 초안 9행. 꼭 4: 이 이유 고침, VS Code 편집 화면에서 새 모양(./ 붙은 앵커, 백틱 든 링크 글자) 시험 안 함, 점 폴더(.claude, .agents, .codex)는 Obsidian이 안 읽어 옮겨도 안 고침(agent가 가장 많이 읽는 곳, 조사가 잡지만 SKILL 초안 경우 1 목록에 빠짐), Codex turn 끝 감지는 /hooks 다시 승인 전이라 꺼져 있음. 해야 2: _ 낱말 백틱 280곳이 미리보기에서 코드 글씨로 보이는 값, 같은 폴더로 옮길 때 ./가 남는지 시험 안 함.
+- 이행: 판정 = 방향은 맞음(Obsidian 자동 갱신이 먼저, 체계는 못 잡은 것을 잡음). Obsidian 대조도 맞음, 다만 이유를 "Ji가 Obsidian에서 연다"로 잘못 적었음: 맞는 이유는 "Obsidian은 자기가 링크로 읽은 것만 옮길 때 고친다"(12-24 20:30 시험). 잘못 적은 곳: [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 303행 완료 조건과 55행 상태 글, [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html) 135행 타일, scratchpad의 근본원인 보고 36행과 9단계 SKILL 초안 9행. 꼭 4: 이 이유 고침, VS Code 편집 화면에서 새 모양(./ 붙은 앵커, 백틱 든 링크 글자) 시험 안 함, 점 폴더(.claude, .agents, .codex)는 Obsidian이 안 읽어 옮겨도 안 고침(agent가 가장 많이 읽는 곳, 조사가 잡지만 SKILL 초안 경우 1 목록에 빠짐), Codex turn 끝 감지는 /hooks 다시 승인 전이라 꺼져 있음. 해야 2: _ 낱말 백틱 280곳이 미리보기에서 코드 글씨로 보이는 값, 같은 폴더로 옮길 때 ./가 남는지 시험 안 함.
 - vault에서 바꾼 파일: 이 log뿐.
 <!-- claude-turn:5a1542c4-261225120359 -->
 
@@ -1314,8 +1314,8 @@
 - vault에서 바꾼 파일: 이 log뿐.
 <!-- claude-turn:5a1542c4-261225121537 -->
 
-## 2026-12-25 12:55 link-fix-system_261224.html 본질에 맞게 다시 씀, 스킬 조사
-- Ji 요청: link-fix-system_261224.html 갱신(ji-system-design, tech_expl·4MAT·CLEAR, get-to-the-point·i-have-adhd, 도표). 1) Ji가 짚은 본질로, 2) 1단계부터 끝 단계까지, 단계마다 한 일·할 일을 4MAT·CLEAR로 본질과 연결, 3) find-skills로 개발 스킬 조사해 제안. 질문: diff가 뭔지, 겹침 수가 뭔지.
+## 2026-12-25 12:55 [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 본질에 맞게 다시 씀, 스킬 조사
+- Ji 요청: [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 갱신(ji-system-design, tech_expl·4MAT·CLEAR, get-to-the-point·i-have-adhd, 도표). 1) Ji가 짚은 본질로, 2) 1단계부터 끝 단계까지, 단계마다 한 일·할 일을 4MAT·CLEAR로 본질과 연결, 3) find-skills로 개발 스킬 조사해 제안. 질문: diff가 뭔지, 겹침 수가 뭔지.
 - 이해: 이 html 하나를 고친다(요청이 승인). 옛 세부는 지우지 않고 접어 둔다.
 - 이행: 백업(scratchpad 657505545652 lfs_before_essence.html) 뒤 맨 위에 새 부분: 본질(Ji 말 그대로, Obsidian은 읽는 도구가 아님), 이사·주소 이전 서비스 비유, Obsidian이 알아보는 링크 막대(5,631 / 약 6,176, 밖 545 원인별), 12단계(9 Obsidian 밖 줄이기, 10 Ji 화면 시험, 11 SKILL, 12 마무리·백업 새로 짬, 8/12 끝), 단계 카드(Why/What/How/What if, 예방·복구·자·길 꼬리표), 스킬 제안 표, 말 풀이, 정리, 질문 4. 옛 내용은 "지난 기록"으로 접음, 옛 완료 조건 행에 12-25 바뀜 표시. 겹침 수 실측: 주석 링크 191 가운데 같은 파일 입력과 겹침 12(머리 12), 안 겹침 179. 스킬 조사: skills.sh 검색 11번과 후보 8개 페이지 확인. 추천: ji-system-design 한 줄(재는 자가 본질 전체를 재는지), safe-refactor, request-refactor-plan, tdd(나중). ponytail은 이미 출처, improve-codebase-architecture는 보안 점검 Fail. html 태그 짝·링크 4개·em dash 0 확인.
 - 특이사항(찾은 것): 12-24_audit진행현황.html이 아직 "9단계 중 8단계, 9단계 = SKILL"이라 이번 12단계와 어긋남. 고칠 안을 Ji에게 물음.
@@ -1324,7 +1324,7 @@
 ## 2026-12-25 13:30 진행현황 html 12단계, ji-system-design 한 줄, 스킬 설치, 9-2 frontmatter diff
 - Ji 요청: "OK 질문 전부 응, 진행현황 html 고치고 frontmatter diff 보여줘". 일하는 중에 더함: 권장 스킬 3개(safe-refactor, request-refactor-plan, tdd)를 vault 안에 설치.
 - 이해: 질문 1~5 추천대로 확정. 진행현황 html을 12단계로, ji-system-design §6 한 줄(질문 4-1)과 html 표에 적은 과정_기록 한 줄, 스킬 설치(글을 다 읽은 뒤 vault 원본 + Codex 입구). 9-2는 diff만 보이고 고치지 않음.
-- 이행: 12-24_audit진행현황.html 백업(scratchpad 657505545652 audit_before_12steps.html) 뒤 결론·막대 12칸·남은 일 표·단계 목록을 12단계로. ji-system-design §6에 "완료를 재는 셈이 본질 전체를 재는지" 한 줄, 과정_기록 #100(obsidian-cli append, append가 넣은 빈 줄 하나를 지워 표 이음). 스킬: scratchpad에 받아 전문 읽음(글만, 명령·키 없음, skills.sh 점검 Safe·Low). safe-refactor, tdd를 .claude/skills에 그대로 복사하고 .agents/skills에 원본 입구. request-refactor-plan은 mattpocock 저장소에 지금 없음(목록 사이트만 옛 기록) → 설치 못 함. 9-2: 입력 값 121개(앞의 125는 대략 셈) 모두 입력 칸, 뒤 글 119, 앞 글 2. 글을 링크 글자 안으로, [로 시작하면 따옴표. Obsidian에 바꾼 뒤 글을 읽혀 69개 파일 frontmatter 링크 136 → 254(전부). 도구 사본 tool10: check_fm_value(새 모양 아님) 더하고 Ji 파일 frontmatter 자체 확인을 "링크 안만 바뀜 또는 글자 그대로"로, self-test 32.7과 직접 확인 통과, 도구가 vault에서 찾은 121곳 계획 647d740b28이 scratch 계산과 같음. 문서 diff: production_guide_v3 §5 한 문장, CLAUDE.md §5 한 문장(200줄 그대로).
+- 이행: [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html) 백업(scratchpad 657505545652 audit_before_12steps.html) 뒤 결론·막대 12칸·남은 일 표·단계 목록을 12단계로. ji-system-design §6에 "완료를 재는 셈이 본질 전체를 재는지" 한 줄, 과정_기록 #100(obsidian-cli append, append가 넣은 빈 줄 하나를 지워 표 이음). 스킬: scratchpad에 받아 전문 읽음(글만, 명령·키 없음, skills.sh 점검 Safe·Low). safe-refactor, tdd를 .claude/skills에 그대로 복사하고 .agents/skills에 원본 입구. request-refactor-plan은 mattpocock 저장소에 지금 없음(목록 사이트만 옛 기록) → 설치 못 함. 9-2: 입력 값 121개(앞의 125는 대략 셈) 모두 입력 칸, 뒤 글 119, 앞 글 2. 글을 링크 글자 안으로, [로 시작하면 따옴표. Obsidian에 바꾼 뒤 글을 읽혀 69개 파일 frontmatter 링크 136 → 254(전부). 도구 사본 tool10: check_fm_value(새 모양 아님) 더하고 Ji 파일 frontmatter 자체 확인을 "링크 안만 바뀜 또는 글자 그대로"로, self-test 32.7과 직접 확인 통과, 도구가 vault에서 찾은 121곳 계획 647d740b28이 scratch 계산과 같음. 문서 diff: production_guide_v3 §5 한 문장, CLAUDE.md §5 한 문장(200줄 그대로).
 - 특이사항(찾은 것): 새로 들인 tdd 파일 셋이 CRLF, tdd SKILL 16행 링크 둘이 꺾쇠 없음(조사 새 모양 아님 2, Obsidian 모양 아님 +3). 같이 고칠지 물음.
 <!-- claude-turn:5a1542c4-261225130351 -->
 <!-- claude-turn:5a1542c4-261225130549 -->
@@ -1422,7 +1422,7 @@
 - 이행은 [Hangul-5 Ji판](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v2_ji_01.md)과 레슨 계획, outline v1, 지시서, 제작·수정·대사 가이드, 기준 네 편, 목소리 프로필, 실례집 주요 절, Hangul-1~4 확정 대사를 대조한 뒤 가단계에서 나단계로 넘어갈 때 지킬 판단을 정리함. 레슨 파일은 그대로 둠.
 - 특이사항은 레슨 인덱스가 v1까지라 Ji가 지정한 v2와 본문 메모를 우선함. Obsidian CLI가 실행 중인 앱을 찾지 못해 대화 기록만 직접 추가함. hook 표식 없음.
 
-## 2026-12-25 19:10 링크 점검 VS Code 기준으로 전환, 12-21_audit 갱신, docmv_expl.md
+## 2026-12-25 19:10 링크 점검 VS Code 기준으로 전환, 12-21_audit 갱신, [docmv_expl_261226.md](../../02_product/12-21_audit/link-fix-system/docmv_expl_261226.md)
 - Ji가 시킨 것: 앞으로 링크 점검은 VS Code 기준 방향으로 간다. 02_product/12-21_audit 자료에 반영. 미리보기 앵커 안 되는 건 문제없음(편집 모드로 바꿔 클릭, 1초). 질문 1~5 전부 OK. docmv 작동원리를 tech_expl, 4MAT, CLEAR, mermaid로 docmv_expl.md에(12-21_audit).
 - 이해한 것: Obsidian에 기대지 않는 체계로 계획을 다시 짜고(10 VS Code 시험, 11 도구, 12 문서, 13 백업), 질문 3(설정 두 줄과 시험 폴더)과 질문 4(docmv 사본 시험)를 실행. 12-21_audit 밖 문서(CLAUDE.md §5 등)는 고치지 않고 찾아 보고(Hard Stop 5).
 - 이행: docmv 0.1.0 내려받아 따로 폴더에서 원본 코드 읽음(실행 전). vault 사본(md 2,493 복사, 그 밖 37,311은 빈 자리표시 파일)에서 docmv audit만 -I로 실행: md 링크 5,815 중 ok 5,708, 앵커 깨짐 0, broken 107 = 01_raw 38, 기록 64, 살아 있는 5(파일 이름 "Part#1"의 #를 앵커로 자름). 코드에서 확인한 한계: md만, 주석 안 링크 건너뜀, 저장 안 한 변경 있으면 apply 멈춤, 기본 ./ 붙임, 장부 없음. .vscode/settings.json에 두 줄(markdown.updateLinksOnFileMove.enabled always, markdown.validate.enabled true). 시험 폴더 _vscode_linktest/(a.md, sp ace/t.md, 옮길곳/README.md): obsidian create가 응답 없어 멈추고 Write로 만듦. 처음 이름 _linktest_tmp가 12-23 장부의 지운 폴더와 겹쳐 조사가 "있으면 안 되는 대상" 7을 내서 새 이름으로 옮김. link-fix-system html(백업 lfs_before_pivot.html): 머리말, 한 줄 결론, 1절 본질(미리보기는 편집 모드, 깨지는 길 셋, 옮길 때 세 길, 비유), 2절 지금 상태(조사, docmv 교차 확인, 없어짐·새로·그대로 표, 옛 자는 접은 칸), 13단계 타일, 9 끝남(9-4 없앰), 10~13 카드 새로, 말 풀이 2행, 정리, 질문 칸 비움. 진행현황 html(백업 audit_before_pivot.html): 결론, 할 일, 타일 9~13, 단계 목록, 3-1 그림 앞 안내, 남은 일 4·4-1, 1,114줄, 요약. harness_총plan §4 두 줄. docmv_expl.md 새로(mermaid 3개). link_check 0, 조사: 깨진 링크 1(시험 폴더의 일부러 깨진 링크), Hangul-5 2, Obsidian 대조 못 함 1(Obsidian 응답 없음). 태그 균형, em dash 0.
@@ -1537,7 +1537,7 @@
 - Ji가 시킨 것: link-fix-system html에 작동 원리 walkthrough 란 추가. 두 script가 hooks 폴더에 없는데 자동인지 스킬을 지시해야 하는지, Codex /hooks 승인은 왜·어떻게. Hangul-5 §N 7곳과 인덱스 1곳도 맞춰줘.
 - 이해한 것: 체계를 Ji가 한눈에 이해하게 html 1-1절로 쓰고(부품, 자동/규칙/지시 구분, 장면별 흐름, 안전장치, Codex 승인), 대화에서 두 질문에 답. Hangul-5 두 칸은 Ji 지시로 지금 고침.
 - 이행: .claude/settings.json·.codex/hooks.json·detect 함수 확인(Stop hook이 lesson-link-fix.py detect를 직접 부름). Codex hook 신뢰 방식은 OpenAI 문서(developers.openai.com/codex/hooks)로 확인: 바뀐 hook은 hash 기준 검토 전까지 건너뜀, /hooks로 신뢰. §N 7곳: 계획 08b0c0afed(v4_ji_02 주석), 백업 scratchpad/secN7_backup_261225.zip, 자체 확인 통과. 레슨 인덱스 5_Sound_change_rules.md에 v4_ji_02 행과 한 문장. 조사 실패 칸 전부 0, link_check 0. html: 1-1절 신설, 지금 상태·12단계 카드·Ji가 정할 것(이름 유지) 갱신. 진행현황 html 맞춤.
-- 특이사항: v4_ji_02는 Ji판이지만 Ji가 지시해 주석 안 링크만 고침. §2~3은 "[Hangul-4 FINAL §2](...)~3"으로 남음(읽기엔 §2~3). 커밋 안 함.
+- 특이사항: v4_ji_02는 Ji판이지만 Ji가 지시해 주석 안 링크만 고침. §2~3은 `[Hangul-4 FINAL §2](...)~3` 모양으로 남음(읽기엔 §2~3). 커밋 안 함.
 <!-- claude-turn:5a1542c4-261225212337 -->
 
 ## 2026-12-26 12:12 링크통일_261225 브랜치 푸쉬
@@ -1546,3 +1546,44 @@
 - 이행한 것: 추적 중인 파일의 수정과 삭제를 커밋하고 origin에 푸쉬한다. 추적 안 된 mp4는 직전 저장 커밋(38b9ddc8)처럼 뺐다.
 
 <!-- claude-turn:75b563e3-261226121214 -->
+
+## 2026-12-26 13:05 audit 문서 다섯을 지금 상태로 갱신하고 이름 261226, 다음 세션 handoff
+- Ji가 시킨 것: git push는 완료했어. 12-21_audit 폴더 자료들 현재 상태에 맞게 갱신 후 261226으로 파일명 변경. 다음 세션에서 audit 이어서 진행할 handoff 프롬프트 작성.
+- 이해한 것: 다섯 문서의 낡은 상태(커밋 없음, obsidian-cli 우선, 11단계 다음 등)를 12-26 사실로 고치고, move로 이름을 바꾼 뒤 링크·장부를 맞춤. handoff는 대화창에.
+- 이행: 백업 scratchpad/audit_before_261226/. harness_총plan(지금 여기, §0·§2·§4·§5·§6·§7·§8), 진행현황 html(결론, 13단계, 타일, 체계 다섯, 3-1, 날짜 12-25·26, 4-1~4-4, 남은 것 한 장, CSS에 붙어 들어간 GitHub 주소 지움), link-fix-system(머리말, 지금, 13단계 카드), 파일체계안(스킬 14개, obsidian-cli 뺌, 링크 규칙, 5단계), docmv_expl(지난 상태 문장) 갱신. move로 이름 바꿈: harness_총plan·harness_파일체계안·link-fix-system _261224→_261226, 12-24_audit진행현황→12-26_audit진행현황, docmv_expl.md→docmv_expl_261226.md(장부 357~361행). link-fix-system 옮길 때 run이 되돌림(장부 머리말 링크를 move가 안 고침) → 도구 고침(시험 먼저, 장부·옮김표는 표 행·맨글자만 두고 머리말 링크는 고침, diff scratchpad/tool16_diff.txt, 백업 llf_before_16.py) → 다시 옮김. 조사로 옛 옮김표 머리말 링크 1곳, log·과정_기록·_archive.md 옛 이름 글자 29곳 run. 다리 폴더 안 옛 이름 글자는 손으로 새 이름. 어제 log 예시 `[…](...)`를 백틱으로. 뒤 조사: 실패 칸 모두 0, link_check 0, detect 0, 장부 339행.
+- 특이사항: docmv_expl은 이름에 날짜가 없어 _261226을 붙임. 진행현황은 원래 앞 날짜 모양(12-24_)을 살려 12-26_로. 고친 것은 커밋 안 함.
+<!-- claude-turn:5a1542c4-261226122422 -->
+
+## 2026-12-26 12:52 Codex hook 승인 확인(터미널만 됨), A 5단계 확인, 질문 3~5, 작성log 스크립트 계획
+- Ji가 시킨 것: 12-21 audit handoff대로 이어서 진행. Codex /hooks 승인은 Ji가 해 놨으니 제대로 작동하는지 확인하고 나머지는 그대로 진행.
+- 이해한 것: 승인이 실제로 도는지 증거로 확인 → A 5단계 세 환경 → 질문 3·4·5 다시 올림 → 항목 2는 계획만 보이고 "응" 받음. spector는 Ji가 시작하라고 할 때.
+- 이행: 읽기와 시험만. 고친 파일은 이 log뿐. Codex 승인 상태를 app-server hooks/list로 조회: `C:\` 경로는 hook 다섯 모두 trusted, `c:\` 경로는 modified 2·untrusted 3. 실제 turn 시험(읽기 전용, 기록 안 남김) 셋: `C:\`는 기록 안내·본질 점검 안내가 들어오고 기록 없다고 막고 detect 목록이 12:47:15에 갱신됨. `c:\`는 확장 Codex와 터미널 Codex 둘 다 안내 NONE(확장 쪽 시험에서 detect 목록도 그대로). 남아 있는 12월 세션 기록을 보면 VS Code Codex 메인 세션은 모두 `c:\`. 역할 파일 둘이 가리키는 파일은 다 있고 모델 둘도 Codex 모델 목록에 있음. Omni는 Claude로 갈음, link_check 0. 항목 2: [작성log.xlsx](../../02_product/02_course_creation/작성log.xlsx)와 draft frontmatter 44개를 맞대 봄.
+- 특이사항: A 5단계와 B 13단계는 VS Code 쪽 승인이 남아 끝으로 바꾸지 않음(상태 문서 셋 안 고침). 원인은 [link-fix-system_261226.html](../../02_product/12-21_audit/link-fix-system/link-fix-system_261226.html) 1-1절이 터미널에서 승인하라고 안내한 것. 고칠 안을 질문으로. 질문 5는 다시 읽고 고칠 자리를 바꿈(24행 두 곳, 37행 한 곳, 60행은 Round 12 Q7에 맞아 둠). Hangul-5 v3_ji_edit_01의 토큰소모량·금액은 시트에만 있음. SubagentStart hook은 승인만 확인하고 돌려 보지 않음.
+<!-- claude-turn:a85244ed-261226124553 -->
+
+## 2026-12-26 12:59 VS Code Codex 훅 승인 방법
+- Ji가 시킨 것: 터미널 환경 말고 VS code에서도 작동하게 하려면 어떻게 해야하는지?
+- 이해한 것: VS Code Codex 패널에서 vault 훅을 승인하는 메뉴와 실행 확인 방법 안내.
+- 이행: 설치된 확장의 Review hooks, Allow selected, 설정의 Hooks → From Projects → Trust를 확인했다. 기존 경로별 승인 결과를 대조하고, 새 VS Code 대화의 로그 표식 확인 방법을 안내했다.
+- 특이사항: hook 표식 없음. 앞 답변이 12:47 별도 시험의 unresolved를 당시 요청 결과로 잘못 연결한 점을 바로잡았다.
+
+## 2026-12-26 13:04 VS Code Codex 훅 승인 후 실행 확인
+- Ji가 시킨 것: 승인해놓았음. 제대로 작동되는지 확인해줘.
+- 이해한 것: VS Code에서 승인한 vault 훅이 실제로 실행되는지 확인.
+- 이행: VS Code 세션과 작업 경로를 확인했다. 이번 요청에 기록 표식과 본질 점검 안내가 들어왔고, 같은 turn의 기록 상태가 생성됐다. 받은 표식을 이 항목에 남겼다.
+- 특이사항: 종료 훅 두 개는 이 응답 뒤에 실행된다. Brian·Dwight 시작 훅은 이 요청에서 실행 조건이 없었다.
+<!-- codex-turn:01a2b084-1011-7661-8601-422969325100 -->
+
+## 2026-12-26 13:57 audit 폴더 문서 역할 나눔, Codex hook 확인 끝, ji·ji_edit 글자 바로잡음
+- Ji가 시킨 것: Codex /hooks 승인 완료 확인하고 문서에 반영(질문 6). 12-21_audit 폴더에 인덱스를 만들고 파일마다 목적대로 고치고 이름 둘 바꾸고 링크 문서 둘은 link-fix-system 폴더로(질문 3). 01_inbox에 한 줄은 안 넣음(질문 4). grilling의 ji와 ji_edit을 정확히 구분(질문 5). 작성log(질문 7)는 따로 지시.
+- 이해한 것: 상태는 진행현황 한 곳에만 두고, 총plan은 전체 계획, 대사작성파일체계는 대사 작성 체계, link-fix-system은 끝난 자료로 나눈다. 앞으로도 이 역할대로 쓴다.
+- 이행: Codex는 `C:\`와 `c:\` 모두 hook 다섯 trusted. `c:\` 실제 turn에서 종료 hook 둘이 돎(기록 없다고 한 번 막음, detect 목록 13:51:40 갱신). 13:04 VS Code 세션은 표식을 받음. `move`로 넷 옮김(장부 4행): [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html), [harness_대사작성파일체계_261226.html](../../02_product/12-21_audit/harness_대사작성파일체계_261226.html), [link-fix-system/](../../02_product/12-21_audit/link-fix-system/)의 둘. [12-21_audit.md](../../02_product/12-21_audit/12-21_audit.md) 새로 씀. [harness_총plan_261226.md](../../02_product/12-21_audit/harness_총plan_261226.md)에서 상태·질문·위험을 빼고 계획만. 진행현황은 A 5/5, B 13/13 끝으로. 대사작성파일체계는 .claude 35개, 폴더 그림, lessons 지움을 지금대로. [_vault_setup.md](../../_vault_setup/_vault_setup.md) Codex 승인 방법을 VS Code와 터미널로 나눔. grilling 24행 둘, 37행 하나를 ji_edit으로 고치고 `_ji_{NN}`, `_ji_edit_{NN}`을 붙임. 출처표.py 전체 실행 확인(Hangul-4, 쓰기 없음).
+- 특이사항: 뒤 조사: 깨진 링크 0, link_check 0, 옛 이름 흔적 12(기록 글자 11, _archive.md 1. 링크는 열림)는 고치지 않고 Ji에게 물음. link-fix-system html의 닫히지 않은 표와 답이 끝난 옛 질문 찌꺼기는 전부터 있던 것이라 같이 고침. Codex에서 Brian·dwight를 실제로 부르는 것은 시험 안 함. 커밋 안 함. 백업 scratchpad/bk_1, z1~z4.zip.
+<!-- claude-turn:a85244ed-261226135114 -->
+
+## 2026-12-26 14:04 옛 이름 12곳 고침, post-link-fix-system_261226 branch로 push
+- Ji가 시킨 것: 질문 8(기록에 보이는 옛 파일 이름 12곳을 새 이름으로) OK. 새 branch post-link-fix-system_261226으로 현재 상태를 push.
+- 이해한 것: 옛 이름을 고친 뒤, 지금 작업 폴더 상태를 새 branch에 커밋해 GitHub에 올린다. 그 앞 branch 링크통일_261225는 그대로 둔다.
+- 이행: 계획 b4933da558로 12곳(이 log 11, _archive.md 1) 고침. 뒤 조사 실패 칸 전부 0. [harness_진행현황_261226.html](../../02_product/12-21_audit/harness_진행현황_261226.html)의 숫자와 git 칸을 맞춤. 새 branch에 바뀐 파일과 12-21_audit의 새 파일을 커밋하고 push.
+- 특이사항: mp4 26개는 앞 백업처럼 뺌(GitHub 한 파일 100MB 한도, 넘는 것 6개). 앞 turn에 적은 시각 14:10·14:15가 실제(13:55~13:57)와 달라 바로잡음. 이 항목은 push 전에 씀. push 결과는 그 turn의 보고에 있음.
+<!-- claude-turn:a85244ed-261226140133 -->

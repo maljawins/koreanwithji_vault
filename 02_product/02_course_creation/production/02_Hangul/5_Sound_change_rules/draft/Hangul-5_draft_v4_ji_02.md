@@ -22,25 +22,30 @@ effort:
 
 > 화면: 악기 [아끼]. 첫 음절의 ㄱ 받침은 그대로 두고 기와 끼를 대비. 닫다, 압박, 첫사랑, 낮잠도 뒤 음절에서 달라지는 첫소리만 표시.
 
-In the last lesson, you learned that when you hold the tension from 악 and go straight into 기, you get a tense 쌍기역 sound, like 악기. [아끼]
+In the last lesson, you learned that when you hold the tension from 악 and go straight into 기, you get a tense 쌍기역 sound, like 악기. (화면으로 악기[아끼] - musical instrument) 
 
 But if you look at the actual spelling, there's no 쌍기역 in it. And it's the first 기역 받침 that changed the sound of the next one.
 
 <!-- 의도: Calibrate. [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>)의 발음 요령을 거꾸로 읽는다. 끼를 낼 줄 아는 학생에게 이제 설명할 것은 왜 그렇게 쓰지도 않은 끼가 들리는가다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro, [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) Intro와 맺음. -->
 
-So you actually learned ONE of the sound change rules already.
+So actually, you've already learned ONE of the sound change rules, where one consonant affects the sound of the next one. And before we get into the rest of the rules, there's a couple of things you need to understand.
 
-Now, although I did name this lesson "Sound Change RULES," I need you to understand that these changes are something that happens naturally when you speak and that these "rules" are only there to show you how to go from one sound to the next more smoothly and easily.
+First, the sound changes happen naturally when you speak and the "rules" are only there to show you how you can transition from one sound to the next more easily and smoothly, just like how the D in "kindness" goes silent, or how it turns into a J sound in "did you" in English.
 
-So I really don't want you to sit there and try and blindly memorize every single one of them. What I DO want though, is for you to be able to understand why and how some words are pronounced differently from the way they're written so you can recognize those words when you hear them.
+So I really don't want you to sit there and try to blindly memorize these rules. What I DO want, is for you to be able to understand why and how some words are pronounced differently from the way they're written so you can recognize those words when you hear them.
+
+Ji 설명 - 윗부분 논리가 이렇게 흐르게 다듬기
+ - Sound changes는 누군가 억지로 만들어낸 게 아니라 말할 때 보다 더 smooth하고 쉬운(easy) transition을 위해 자연스럽게 일어나는 현상임. 영어의 kindness에서 D는 silent, 혹은 did you 에서 D가 J소리로 변하듯이.
+ - "Rules"는 어떻게 이런식으로 소리가 "자연스럽게" 변하는지 보여주기 위해 있을 뿐이다. 때문에 규칙을 무작정 외우려고 하기보다 이를("rules") 통해 쓰인것과 다르게 발음되는 단어를 들었을 때 왜, 그리고 어떻게 소리가 달라진건지 "이해"할 수 있게 되는 것이 중요함.
+
 
 <!-- 의도: Why. 혼자 읽은 음절은 맞는데 단어로 들으면 다른 이유가 이 수업의 범위다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro의 당부와 [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 맺음. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 여는 말. -->
 
 > 화면: tough / though. t 뒤에 추가된 h와 두 단어에 공통으로 쓰인 ough.
 
-Plus, there's a plenty of exceptions to these rules. So you're going to have to just "accept it" when you run into one, just like you did with English spelling, which is far worse.
+Plus, there's a plenty of exceptions to the rules. So you're going to have to just "accept it" when you run into one, just like you did with English spelling, which is far more random than Korean.
 
-I mean, the only difference in between "tough" and "though" is one letter. But you just accepted that this one's "tough" and this one's "though" at some point. And that's pretty much what you need to do with the exceptions in Korean, too.
+I mean, the only difference in between these two words (화면으로 tough VS though) is one letter. But at some point, you just accepted that this one's "tough" and this one's "though." And that's pretty much what you need to do with the exceptions in Korean, too.
 
 <!-- 의도: Link. 같은 철자를 다르게 읽는 영어 경험은 예외를 대하는 태도에만 쓴다. 다음 단락에서 이어 말할 때의 변화와 구별한다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro, [Hangul-3 FINAL](../../3_Vowels/draft/Hangul-3_draft_FINAL.md) 같은 소리를 적는 여러 모음. -->
 
@@ -48,7 +53,7 @@ I mean, the only difference in between "tough" and "though" is one letter. But y
 
 > 화면: Spelling / Pronunciation. 옷 (clothes) [옫]과 옷이 [오시]. 철자는 고정하고 발음 쪽에서 ㅅ을 이의 ㅇ 자리로.
 
-We'll start with the easiest one, which is called linking.
+We'll start with the easiest one, called linking.
 
 This is 옷, meaning "clothes." [옫] And you know why the 시옷 sounds like a 디귿 here. But as soon as you add 이, you get 옷이. [오시]
 
@@ -58,7 +63,7 @@ Since the 이응 at the beginning of 이 doesn't have a sound of its own, the �
 
 > 화면: 꽃을 [꼬츨], 밭에 [바테], 깎아 [까까], 있어 [이써], 앞으로 [아프로]. 강에 [강에], 방에 [방에]에서는 두 ㅇ의 위치를 구분.
 
-The same thing happens with the 치읓 in 꽃을, [꼬츨], and the 티읕 in 밭에, [바테]. And you can hear it in 깎아, [까까], 있어, [이써], and 앞으로, [아프로].
+The same thing happens with 꽃을, [꼬츨], 밭에, [바테], 있어, [이써], and 앞으로, [아프로].
 
 The only sound you CAN'T move over is the "ng" sound, like in 강. 'Cause the only place 이응 can make that sound is in the 받침 position. So in this case, you still end the first syllable with "ng,: like 강에 and 방에.
 
@@ -66,9 +71,15 @@ The only sound you CAN'T move over is the "ng" sound, like in 강. 'Cause the on
 
 > 화면: 밭에 [바테] / 밭 아래 [바다래]. 꽃을 [꼬츨] / 꽃 위 [꼬뒤]. 아래 (below)와 위 (above)를 별도 단어로 표시.
 
-Now, in all those examples where the 받침 moved over, you heard the sound it normally makes at the BEGINNING of a syllable. But sometimes what moves over is one of the seven 받침 sounds you learned in the last lesson.
+Ji 설명
+ - 46줄에 exception이 많다고 했었음. 밭 아래 [바다래], 꽃 위 [꼬뒤] 를 Linking의 Exception으로 소개한다.
+ - 밭, 아래, 꽃, 위 뜻을 화면으로 보여준다.
+ - 앞서 본 것처럼 받침 소리가 "그대로" linking되는 게 아니라 전 레슨에서 배운 뒤에 다른 음절이 없을 때의 (음절을 끝낼 때의) 7 받침 sounds (ㄱㄴㄷㄹㅁㅂㅇ)로 바뀌어서 linking되는 사례로 보여준다.
+ - "아래" 와 "위"가 particle이 아니라 그 자체로 독립적인 단어이기 때문에 이렇게 된다는 것은 굳이 설명하지 않는다.
 
-For example, in 밭에, the 티읕 went straight into 에. But 아래, which means "below," is a word in its own right. So when you say 밭 아래, you pronounce 밭 the way you would on its own, [받], and it's THAT 디귿 sound that links up with 아래. [바다래]
+Now, there's a couple of exceptions. In all of the previous examples, you heard the sound it normally makes at the BEGINNING of a syllable. But sometimes what moves over is one of the seven 받침 sounds you learned in the last lesson.
+
+For example, when you add 아래 after 밭, you pronounce 밭 the way you would on its own, [받], and it's THAT 디귿 sound that links up with 아래. So this is pronouinced [바다래]
 
 It's the same with 꽃, "flower." [꼳] So even though you just heard [꼬츨] in 꽃을, when you put 위, "above," after 꽃, you get [꼬뒤].
 
@@ -82,21 +93,32 @@ Linking is pretty straightforward with compound 받침, too. The first consonant
 
 In the last lesson, I told you to pronounce only the dominant letter in a compound 받침. So this was [읍]. But that was when we had to fit everything into ONE syllable.
 
-Now that we've added 어, there's room for both of them. The 리을 stays at the bottom, and the 피읖 goes over to 어, so you get [을퍼]. [읍], [을퍼].
+Now that we've added 어, there's room for both of them. The 리을 stays at the bottom, and the 피읖 goes over to 어, so you get [을퍼].
 
-And in 앉아, the 니은 stays and the 지읒 moves over. [안자] 읽어, [일거]. 젊어, [절머].
+In 앉아, the 니은 stays and the 지읒 moves over. So you get [안자]
+
+And it works exactly the same with 핥아, 읽어, and 젊어.
 
 <!-- 의도: 앞에서 배운 dominant letter와 방금 설명한 두 소리가 모순처럼 들리는 자리를 읊 하나로 푼다. / 배경: [Hangul-4 FINAL §5](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#5. Compound 받침>), [Ji 겹받침](../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-04_compound_받침_ji_draft.md) 64~71행, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [Ji판](Hangul-5_draft_v2_ji_01.md) Linking with compound 받침. -->
 
 > 화면: 값 [갑] → 값어치 [가버치]. 여덟이의 사전 발음 [여덜비]와 일상에서 들을 수 있는 [여더리]를 구분.
 
-But in 값어치, meaning "worth," you only hear the 비읍. 값 on its own is [갑], and that 비읍 links up with 어, so you get [가버치].
+Ji 설명
+ - 아래 내용 또한 Exception으로 소개한다.
+ - 앞서 본 것처럼 compound 받침의 두번째 자음이 linking되는 게 아니라 compound 받침의 dominant sound만 linking되는 사례로 보여준다.
 
-And with 여덟, "eight," the standard pronunciation when you add 이 is [여덜비], with both consonants. But in everyday conversation, you might very well hear [여더리], with just the 리을.
+But in some words, it's only the dominant 받침 that links with the next syllable. For example, in this word (화면으로 값어치 보여주기), which means "worth", only the dominant 받침 비읍 in 값 moves over and links up with 어, so you get [가버치], not [갑서치]
+
+And in 여덟, meaning "eight," the dominant 받침 is the 리을. So when you add 이, it's pronounced [여더리], not [여덜비].
 
 <!-- 의도: What if. 값어치와 여덟이는 한 소리만 들리는 이유가 다르다. Ji가 지목한 현실 발음과 사전 발음을 가른다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) 겹받침, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항 해설과 제15항 붙임, [국립국어원 여덟이](<https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=314400>). -->
 
 > 화면: 값어치와 값을 나란히. 값을 → 갑 + 슬 → [갑쓸]. 넋이 → 넉 + 시 → [넉씨], 없어 → 업 + 서 → [업써]. 가운데 칸은 자음의 자리만 표시.
+
+Ji 설명
+ - 예시를 "값을"로 들지 않는다. (다시 한번 값이 나오면 학생이 헷갈린다.)
+ - "넋이"
+
 
 Now, if I go back to 값 and add 을, BOTH consonants come out again. [갑쓸]
 

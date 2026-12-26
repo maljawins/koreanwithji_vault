@@ -21,7 +21,7 @@
 
 | Q | 의도 | 추천과 이유 | Ji 답 | 결과 |
 |---|---|---|---|---|
-| Q1 새 판 파일명 | 12-17 규칙(son_dw, opu_br)과 작성log B열 규칙 중 하나로 | `{L}_draft_v{N}_{담당}_{NN}.md`, 담당 dwight/brian/ji, 모델은 작성log F·G | 누가 쓰든 새 판이면 v+1. 담당은 dwight, brian, ji(Ji 혼자), ji판(Ji+세션 공동). NN은 담당별 번호. 모델은 대사 상단 frontmatter와 작성log로 확인, frontmatter에 작성log를 기록 | 바꿈: 담당에 ji판 추가, frontmatter 신설 |
+| Q1 새 판 파일명 | 12-17 규칙(son_dw, opu_br)과 작성log B열 규칙 중 하나로 | `{L}_draft_v{N}_{담당}_{NN}.md`, 담당 dwight/brian/ji, 모델은 작성log F·G | 누가 쓰든 새 판이면 v+1. 담당은 dwight, brian, ji(Ji 혼자, `_ji_{NN}`), ji_edit(Ji+세션 공동, `_ji_edit_{NN}`). NN은 담당별 번호. 모델은 대사 상단 frontmatter와 작성log로 확인, frontmatter에 작성log를 기록 | 바꿈: 담당에 ji_edit 추가, frontmatter 신설 |
 | Q2 지난 레슨 소급 | 이름까지 바꿀지 | 옮기기만, 새 이름은 Hangul-5부터. 이유: 끝난 레슨이라 링크만 깨짐 | 셀프 개선 도입을 위해 지난 레슨 데이터도 새 양식으로 맞춘다. 체계 확정 뒤 한 번에 | 틀림(목적을 놓침): 지난 레슨은 spector의 데이터라 같은 양식이 필요 |
 | Q3 lesson_plan_input 위치 | 산출물이라 production 루트 | production 루트로 되돌림 | Ji가 직접 옮김(확인: production 루트에 있음) | 받음 |
 | Q4 불필요 파일 | HTML 4번 표대로 | _archive 9행, 삭제 2행, 잠금 파일 둠 | OK | 받음 |
@@ -34,7 +34,7 @@ HTML 표 3·고칠 것에 대한 Ji 메모: B의 대사_guide_v4_재료는 쓰�
 
 | Q | 의도 | 추천과 이유 | Ji 답 | 결과 |
 |---|---|---|---|---|
-| Q1 담당 넷과 FINAL | 판 번호가 작성log 행과 1:1, spector가 FINAL을 고정 이름으로 찾음 | dwight/brian/ji(Ji 혼자)/ji판(Ji+세션), NN은 담당별, Ji 예시 v5_ji_edit_02는 v6 오타, FINAL은 마지막 판 복사 `{L}_draft_FINAL.md` | OK | 받음 |
+| Q1 담당 넷과 FINAL | 판 번호가 작성log 행과 1:1, spector가 FINAL을 고정 이름으로 찾음 | dwight/brian/ji(Ji 혼자, `_ji_{NN}`)/ji_edit(Ji+세션, `_ji_edit_{NN}`), NN은 담당별, Ji 예시 v5_ji_edit_02는 v6 오타, FINAL은 마지막 판 복사 `{L}_draft_FINAL.md` | OK | 받음 |
 | Q2 frontmatter 칸 | 작성log 열 다듬을 때 두 번 고치지 않게 | 1번 작업에선 "draft 맨 위 frontmatter"만, 칸은 2번 작업 | OK | 받음 |
 | Q3 ji_edit_guard 새 이름 | `_ji_NN`(Ji 혼자 판)이 안 막힘 | `_ji_NN`·`_ji_edit_NN` 둘 다 막음, 옛 패턴은 지난 레슨 이름 바꿀 때까지 유지, 링크 단계에서 | OK | 받음 |
 | Q4 확정과 실행 순서 | 이름 바꾸기 뒤 링크를 한 번만 고침 | HTML 확정본 → 이동·archive → 지난 레슨 이름 → 링크 한 번에 → 세 환경 확인. 4단계 끝까지 레슨 작업 쉼 | OK | 받음 |

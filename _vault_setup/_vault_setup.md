@@ -43,4 +43,8 @@ vault 운영 도구와 외부 자료를 .md로 변환하는 작업의 지도다.
 | [이름_장부.md](이름_장부.md) | 파일·폴더를 옮기거나 이름을 바꾸거나 지운 기록(2026-12-23~). 옛 이름을 지금 자리로 찾는 곳 |
 | [03_tech index](../03_tech/03_tech.md) | 일반 tech 학습 자료 찾기 |
 
-Codex 세션을 vault에서 열고 `/hooks`에서 이 vault의 hook 상태를 확인한다. 새 hook이나 변경된 hook은 Codex가 검토를 요청할 때 화면에서 승인한다.
+**Codex hook 승인**(Ji만 할 수 있다): Codex는 폴더 주소의 글자까지 구별해 승인을 기억한다. VS Code 확장은 `c:\`로, 터미널은 `C:\`로 열려서 한쪽 승인이 다른 쪽에 닿지 않는다(2026-12-26 확인). 그래서 Codex를 쓰는 곳마다 따로 승인하고, [Codex 설정](../.codex/hooks.json)이 바뀌면 쓰는 곳마다 다시 승인한다. 승인 전에는 새 hook과 바뀐 hook이 돌지 않는다.
+
+- VS Code: Codex 설정의 Hooks → From Projects → Trust. "Review hooks" 알림이 뜨면 Allow selected.
+- 터미널: Codex를 켜고 `/hooks`에서 승인한다.
+- 확인: 새 Codex 대화에 한마디 하고, 그 turn의 [conversation_log.md](../01_inbox/conversation_log/conversation_log.md) 항목에 `codex-turn` 표식이 있으면 돈다.
