@@ -9,7 +9,7 @@ effort:
 토큰소모량: 
 토큰소모금액:
 입력:
-  - "[Hangul-5_draft_v1_dwight_01.md](Hangul-5_draft_v1_dwight_01.md)"
+  - "[Hangul-5_draft_v3_ji_edit_01.md](Hangul-5_draft_v3_ji_edit_01.md)"
 메모: "누가: Ji가 Hangul-5_draft_v3_ji_edit_01.md 기반으로 대사 수정 및 피드백 작성."
 ---
 <!--
@@ -24,35 +24,25 @@ effort:
 
 In the last lesson, you learned that when you hold the tension from 악 and go straight into 기, you get a tense 쌍기역 sound, like 악기. [아끼]
 
-But if you look at the actual spelling, there's no 쌍기역 in it.
+But if you look at the actual spelling, there's no 쌍기역 in it. And it's the first 기역 받침 that changed the sound of the next one.
 
-<!-- 의도: Calibrate. [Hangul-4 FINAL](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md>) §4의 발음 요령을 거꾸로 읽는다. 끼를 낼 줄 아는 학생에게 이제 설명할 것은 왜 그렇게 쓰지도 않은 끼가 들리는가다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro, [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) Intro와 맺음. -->
+<!-- 의도: Calibrate. [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>)의 발음 요령을 거꾸로 읽는다. 끼를 낼 줄 아는 학생에게 이제 설명할 것은 왜 그렇게 쓰지도 않은 끼가 들리는가다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro, [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) Intro와 맺음. -->
 
-So you actually already know one of the sound changes, where one consonant affects the sound of the next one.
+So you actually learned ONE of the sound change rules already.
 
-Now, although I did name this lesson "Sound Change RULES," I need you to understand that these changes happen naturally when you speak and the "rules" are only there to show you how to go from one sound to the next more easily.
+Now, although I did name this lesson "Sound Change RULES," I need you to understand that these changes are something that happens naturally when you speak and that these "rules" are only there to show you how to go from one sound to the next more smoothly and easily.
 
-So I really don't want you to sit there and try to blindly memorize every single one of them. What I DO want though, is for you to be able to understand why and how some words are pronounced differently from the way they're written so you can recognize those words when you hear them.
+So I really don't want you to sit there and try and blindly memorize every single one of them. What I DO want though, is for you to be able to understand why and how some words are pronounced differently from the way they're written so you can recognize those words when you hear them.
 
 <!-- 의도: Why. 혼자 읽은 음절은 맞는데 단어로 들으면 다른 이유가 이 수업의 범위다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro의 당부와 [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 맺음. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 여는 말. -->
 
 > 화면: tough / though. t 뒤에 추가된 h와 두 단어에 공통으로 쓰인 ough.
 
-Plus, there's a plenty of exceptions to these rules. So when you run into one, you're going to have to just "accept it." I mean, it is what it is just like you did when you leanred English spelling, which is far worse than Korean.
+Plus, there's a plenty of exceptions to these rules. So you're going to have to just "accept it" when you run into one, just like you did with English spelling, which is far worse.
 
-I mean the only difference in spelling between "tough" and "though" is that H after the T. But somehow, the exact same four letters at the end sound like "uff" in one and "oh" in the other.
-
-But at some point, you just accepted that this one's "tough" and this one's "though." And that's pretty much what I'd recommend you do with the exceptions in Korean, too.
+I mean, the only difference in between "tough" and "though" is one letter. But you just accepted that this one's "tough" and this one's "though" at some point. And that's pretty much what you need to do with the exceptions in Korean, too.
 
 <!-- 의도: Link. 같은 철자를 다르게 읽는 영어 경험은 예외를 대하는 태도에만 쓴다. 다음 단락에서 이어 말할 때의 변화와 구별한다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro, [Hangul-3 FINAL](../../3_Vowels/draft/Hangul-3_draft_FINAL.md) 같은 소리를 적는 여러 모음. -->
-
-> 화면: kindness, I don't know → I dunno, Did you? 철자는 남겨 두고 d와 d + y에 표시.
-
-And even when you know exactly how to pronounce each word in English, you don't necessarily enunciate every single sound when you speak. The D in "kindness" practically disappears. And when you say "Did you?" you get a J sound where the D in "did" meets the Y in "you."
-
-In Korean, a lot of what you hear depends on what comes right after the 받침.
-
-<!-- 의도: 영어에서 소리가 만나는 자리로 초점을 옮긴다. Did you는 구개음화에서 다시 쓴다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro, [Ji-Hangul-5-2](../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-03_batchim_sound_change_rules_ji_draft.md) 7~24행, [레슨 계획](../../../lesson_plan_input.md) Hangul-5 자료 지정. -->
 
 ## Linking
 
@@ -60,25 +50,23 @@ In Korean, a lot of what you hear depends on what comes right after the 받침.
 
 We'll start with the easiest one, which is called linking.
 
-This is 옷, meaning "clothes." [옫] And you know why the 시옷 sounds like a 디귿 here. You can't end a Korean syllable with that hissing S sound.
+This is 옷, meaning "clothes." [옫] And you know why the 시옷 sounds like a 디귿 here. But as soon as you add 이, you get 옷이. [오시]
 
-But as soon as you add 이, you get 옷이. [오시]
+Since the 이응 at the beginning of 이 doesn't have a sound of its own, the 시옷 moves over to the second syllable and takes its place. And now you're now STARTING a syllable with 시옷, which is why this is pronounced as [오시]
 
-Now, the 이응 at the beginning of 이 is just a placeholder. It doesn't have a sound of its own, so the 시옷 can take its place. And since you're now STARTING a syllable with 시옷, you can pronounce it exactly the way you normally would in 시. [오시]
-
-<!-- 의도: 학생이 아는 ㅅ 받침의 제약을 먼저 살려 왜 [오디]로 읽지 않는지 설명한다. / 배경: [Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md) ㅅ과 ㅇ, [Hangul-4 FINAL](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md>) §2~3, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항. [Ji판](Hangul-5_draft_v2_ji_01.md) Linking대로 조사나 어미를 전제하지 않는다. -->
+<!-- 의도: 학생이 아는 ㅅ 받침의 제약을 먼저 살려 왜 [오디]로 읽지 않는지 설명한다. / 배경: [Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md) ㅅ과 ㅇ, [Hangul-4 FINAL §2](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#2. ㅅ VS ㅆ "Smooth" VS "Sound">)~3, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항. [Ji판](Hangul-5_draft_v2_ji_01.md) Linking대로 조사나 어미를 전제하지 않는다. -->
 
 > 화면: 꽃을 [꼬츨], 밭에 [바테], 깎아 [까까], 있어 [이써], 앞으로 [아프로]. 강에 [강에], 방에 [방에]에서는 두 ㅇ의 위치를 구분.
 
 The same thing happens with the 치읓 in 꽃을, [꼬츨], and the 티읕 in 밭에, [바테]. And you can hear it in 깎아, [까까], 있어, [이써], and 앞으로, [아프로].
 
-One sound you CAN'T move over is the "ng" sound in 강. 'Cause the only place 이응 can make that sound is in the 받침 position. So even with another 이응 right next to it, you still end the first syllable with "ng." 강에. 방에.
+The only sound you CAN'T move over is the "ng" sound, like in 강. 'Cause the only place 이응 can make that sound is in the 받침 position. So in this case, you still end the first syllable with "ng,: like 강에 and 방에.
 
 <!-- 의도: 첫소리 ㅇ과 받침 ㅇ의 차이만 여기서 닫는다. 좋아와 굳이는 [Ji판](Hangul-5_draft_v2_ji_01.md) Linking의 지시대로 각각 ㅎ과 구개음화로 옮겼다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항 해설. -->
 
 > 화면: 밭에 [바테] / 밭 아래 [바다래]. 꽃을 [꼬츨] / 꽃 위 [꼬뒤]. 아래 (below)와 위 (above)를 별도 단어로 표시.
 
-Now, in all those examples where the consonant moved over, you heard the sound it normally makes at the BEGINNING of a syllable. But sometimes what moves over is the sound it makes at the END, one of those seven 받침 sounds you learned in the last lesson.
+Now, in all those examples where the 받침 moved over, you heard the sound it normally makes at the BEGINNING of a syllable. But sometimes what moves over is one of the seven 받침 sounds you learned in the last lesson.
 
 For example, in 밭에, the 티읕 went straight into 에. But 아래, which means "below," is a word in its own right. So when you say 밭 아래, you pronounce 밭 the way you would on its own, [받], and it's THAT 디귿 sound that links up with 아래. [바다래]
 
@@ -98,7 +86,7 @@ Now that we've added 어, there's room for both of them. The 리을 stays at the
 
 And in 앉아, the 니은 stays and the 지읒 moves over. [안자] 읽어, [일거]. 젊어, [절머].
 
-<!-- 의도: 앞에서 배운 dominant letter와 방금 설명한 두 소리가 모순처럼 들리는 자리를 읊 하나로 푼다. / 배경: [Hangul-4 FINAL](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md>) §5, [Ji 겹받침](../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-04_compound_받침_ji_draft.md) 64~71행, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [Ji판](Hangul-5_draft_v2_ji_01.md) Linking with compound 받침. -->
+<!-- 의도: 앞에서 배운 dominant letter와 방금 설명한 두 소리가 모순처럼 들리는 자리를 읊 하나로 푼다. / 배경: [Hangul-4 FINAL §5](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#5. Compound 받침>), [Ji 겹받침](../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-04_compound_받침_ji_draft.md) 64~71행, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [Ji판](Hangul-5_draft_v2_ji_01.md) Linking with compound 받침. -->
 
 > 화면: 값 [갑] → 값어치 [가버치]. 여덟이의 사전 발음 [여덜비]와 일상에서 들을 수 있는 [여더리]를 구분.
 
@@ -116,7 +104,7 @@ And you probably noticed that even though I moved over a single 시옷, what you
 
 In 악기, 닫다, 압박, 첫사랑 and 낮잠, each 받침 was followed by the very same letter. Well, it turns out they don't have to be the same.
 
-<!-- 의도: 값어치와 값을에서 바뀐 조건 하나로 두 자음과 ㅆ을 차례로 듣게 한다. ‘같다’는 앞 수업의 다섯 예에서 철자가 같았다는 뜻이다. / 배경: [Hangul-4 FINAL](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md>) §4, [Ji판](Hangul-5_draft_v2_ji_01.md) 겹받침 끝의 순서 변경. -->
+<!-- 의도: 값어치와 값을에서 바뀐 조건 하나로 두 자음과 ㅆ을 차례로 듣게 한다. ‘같다’는 앞 수업의 다섯 예에서 철자가 같았다는 뜻이다. / 배경: [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>), [Ji판](Hangul-5_draft_v2_ji_01.md) 겹받침 끝의 순서 변경. -->
 
 > 화면: Tension-makers = 받침 소리 ㄱ, ㄷ, ㅂ. 뒤의 ㄱ, ㄷ, ㅂ, ㅅ, ㅈ에 각각 ㄲ, ㄸ, ㅃ, ㅆ, ㅉ을 짝지어 표시.
 
@@ -184,7 +172,7 @@ In Sino-Korean words, if the consonant right after a 리을 받침 is 디귿, �
 
 The exception is when the same Chinese character appears twice in a row, like 절 in 절절하다. [절절하다] There aren't too many of those, though.
 
-<!-- 의도: Calibrate. 학생이 사전에서 확인할 수 있는 단서를 먼저 준다. 한자를 읽을 필요는 없다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) 한자어, [Hangul-1 FINAL](<../../1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md>) §2, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제26항. -->
+<!-- 의도: Calibrate. 학생이 사전에서 확인할 수 있는 단서를 먼저 준다. 한자를 읽을 필요는 없다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) 한자어, [Hangul-1 FINAL §2](<../../1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md#2. Sino-Korean and native Korean words>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제26항. -->
 
 > 화면: 신다 (to wear shoes or socks) → 신고 [신꼬] (put on … and …), 가다 (to go) → 갈 거예요 [갈 꺼예요] (I'll go), 남다 (to remain) → 남게 [남께] (so that some is left).
 
@@ -206,7 +194,7 @@ In lesson two, when I explained why 네 sometimes sounds like 데, we talked abo
 
 Well, when one of our three tension-makers comes right before 니은 or 미음, it's the 받침 ITSELF that changes. It takes on that nasal quality of the next consonant. That's a form of consonant assimilation, and since the 받침 becomes a nasal sound, too, we call this particular change nasalization.
 
-<!-- 의도: 첫머리 악에 다른 음절을 붙여 변화 방향이 반대가 됨을 알린다. 악마의 소리를 먼저 들려주고 ㄱ에서 이유를 푼다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Nasalization, [Hangul-2 FINAL](<../../2_Consonants/draft/Hangul-2_draft_FINAL.md>) §3, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제18항. -->
+<!-- 의도: 첫머리 악에 다른 음절을 붙여 변화 방향이 반대가 됨을 알린다. 악마의 소리를 먼저 들려주고 ㄱ에서 이유를 푼다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Nasalization, [Hangul-2 FINAL §3](<../../2_Consonants/draft/Hangul-2_draft_FINAL.md#3. Common Question: Why Does 네 Sound Like 데?>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제18항. -->
 
 > 화면: give me → gimme, let me → lemme. 앞마당 (front yard) 앞 | 마당 → [암마당]. 양 입술이 닫힌 채 코로 공기가 나가는 모습.
 
@@ -294,7 +282,7 @@ And 기역, 디귿, 비읍 and 지읒 all have aspirated versions. So when 히�
 
 With 히읗 at the bottom, you'll come across three of those combinations. 낳고, [나코]. 좋다, [조타]. 놓지, [노치]. And if 히읗 is the second half of a compound 받침, the first half stays at the bottom. 많고, [만코]. 잃다, [일타]. 옳지, [올치].
 
-<!-- 의도: How. 좋아에서 아를 다로 바꾸어 이번에는 ㅎ의 공기가 어디서 들리는지 짚는다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) ㅎ 경우 2-1, [Hangul-4 FINAL](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md>) §1, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12항 1. ㅂ 짝은 순서를 뒤집을 때 들려준다. -->
+<!-- 의도: How. 좋아에서 아를 다로 바꾸어 이번에는 ㅎ의 공기가 어디서 들리는지 짚는다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) ㅎ 경우 2-1, [Hangul-4 FINAL §1](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#1. The Three Types of Consonants>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12항 1. ㅂ 짝은 순서를 뒤집을 때 들려준다. -->
 
 > 화면: 박하 [바카], 깨끗하다 [깨끄타다], 입학 [이팍], 잊히다 [이치다]. 깨끗의 ㅅ → ㄷ 소리, ㄷ + ㅎ → ㅌ. 긁히다 [글키다], 넓히다 [널피다].
 

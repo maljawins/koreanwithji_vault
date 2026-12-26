@@ -317,7 +317,7 @@ def check_shape(c):
     for f, lines, refs in c["docs"]:
         for r in refs:
             if r.kind == "href" and r.raw.startswith("<"): out.append(Finding("새 모양 아님", "href 감싸기", f"{f}:{r.i}", r.raw, edit(r, r.raw.strip("<>")))); continue     # html href·src는 감싸지 없이
-            if r.kind not in ("link", "wiki") or line_body(f, lines, r.i) or kept(c, f, lines[r.i - 1]) or lc.under(f, lc.BRIDGE_DIRS) or lc.is_moves(f): continue     # 옛이름 칸이 든 행도 링크 모양은 고친다(옛 이름은 자체 확인이 지킨다, Ji 2026-12-24)
+            if r.kind not in ("link", "wiki") or line_body(f, lines, r.i) or kept(c, f, lines[r.i - 1]) or lc.is_moves(f) and lines[r.i - 1].lstrip().startswith("|"): continue     # 옛이름 칸이 든 행, 다리 폴더, 장부·옮김표 머리말도 링크 모양은 고친다(옛 이름은 자체 확인이 지킨다, Ji 2026-12-24·25). 장부 표 행은 덧붙이기만
             if r.kind == "wiki":
                 name, sub = WIKI.match(r.raw).group(1).strip(), (WIKI.match(r.raw).group(2) or "")
                 got = [p for p in c["idx"].get(name if os.path.splitext(name)[1] else name + ".md", []) if os.path.isfile(lc.full(p))]
@@ -879,6 +879,13 @@ def self_test():
         sh = [("edit", "a/x.md", 2, 4, 15, None, "../c/y.md")]
         res = not apply(sh, "run", plan_id(sh), os.path.join(tmp, "r.zip")) and lc.read("a/x.md") == other
         print(f"  조사 뒤 바뀐 파일은 쓰지 않음: {'통과' if res else '실패'}"); ok &= res
+        au = "02_product/12-21_audit/p.md"; os.makedirs(lc.full(os.path.dirname(au)), exist_ok=True)   # 다리 폴더와 장부 머리말도 링크 모양은 본다. 장부 표 행은 안 본다(행은 덧붙이기만)
+        open(lc.full(au), "w", encoding="utf-8", newline="").write("옛 이름 c/l1.md [y](<../../c/y.md>)\n"); L0 = lc.read(lc.LEDGER)
+        open(lc.full(lc.LEDGER), "w", encoding="utf-8", newline="").write("머리 [y](<../c/y.md>)\n\n" + L0 + "| 2026-12-25 | [y](<../c/y.md>) | c/y.md | 옮김 | t | t | t |\n")
+        got = sorted(x.where for x in survey()[0] if x.cat == "새 모양 아님" and x.where.startswith((au, lc.LEDGER)))
+        res = got == [au + ":1", lc.LEDGER + ":1"]
+        open(lc.full(lc.LEDGER), "w", encoding="utf-8", newline="").write(L0); os.remove(lc.full(au))
+        print(f"  다리 폴더·장부 머리말 링크 모양: {'통과' if res else '실패 ' + str(got)}"); ok &= res
     finally: lc.ROOT = real; shutil.rmtree(tmp, ignore_errors=True)
     tmp = tempfile.mkdtemp(); lc.ROOT = tmp                                       # link: 낸 글자가 그대로 조사를 통과한다(쓰는 쪽과 재는 쪽이 같은 함수)
     try:

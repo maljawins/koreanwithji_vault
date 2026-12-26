@@ -1,6 +1,6 @@
 # docmv는 어떻게 작동하나
 
-2026-12-25 메인 세션. docmv 0.1.0 원본 코드(약 1,700줄)를 직접 읽고, vault 사본에서 읽기만 시험한 결과로 썼다. 쓰는 법: [tech_expl.md](<../../03_tech/tech_expl.md>)(용어마다 괄호 비유), 4MAT(What, How, Why, What if), CLEAR(Calibrate, Link, Envision, Abstraction, Repeat). 이 문서를 쓰게 된 까닭은 [link-fix-system_261224.html](<link-fix-system_261224.html>) 11단계(옮기기 명령을 만들 때 원리를 참고함)다.
+2026-12-25 메인 세션. docmv 0.1.0 원본 코드(약 1,700줄)를 직접 읽고, vault 사본에서 읽기만 시험한 결과로 썼다. 쓰는 법: [tech_expl.md](../../03_tech/tech_expl.md)(용어마다 괄호 비유), 4MAT(What, How, Why, What if), CLEAR(Calibrate, Link, Envision, Abstraction, Repeat). 이 문서를 쓰게 된 까닭은 [link-fix-system_261224.html](link-fix-system_261224.html) 11단계(옮기기 명령을 만들 때 원리를 참고함)다.
 
 ## 1. 한 줄로 (CLEAR Calibrate)
 

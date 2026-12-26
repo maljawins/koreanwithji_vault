@@ -2,7 +2,7 @@
 
 이 폴더의 파일마다 무엇인지와 맥락이다(production_guide_v3 §5). 전 판(지금 작업하는 판의 입력이 아닌 판)은 Ji가 열라고 할 때만 연다(production_guide_v3 §0). 열 때는 이 표로 그 판이 무엇인지 알고 읽는다.
 
-**지금 작업 중인 판**은 [draft v3_ji_edit_01](draft/Hangul-5_draft_v3_ji_edit_01.md)과 [outline v2](outline/Hangul-5_outline_v2.md)다. 2026-12-25 Ji판을 바탕으로 메인 세션이 직접 작성했다. 두 판 모두 Ji 확인 전이다.
+**지금 작업 중인 판**은 [draft v3_ji_edit_01](draft/Hangul-5_draft_v3_ji_edit_01.md)과 [outline v2](outline/Hangul-5_outline_v2.md)다. 2026-12-25 Ji판을 바탕으로 메인 세션이 직접 작성했다. 두 판 모두 Ji 확인 전이다. 그 뒤 Ji가 draft v3를 고치고 피드백을 단 [draft v4_ji_02](draft/Hangul-5_draft_v4_ji_02.md)를 썼다(2026-12-25).
 
 ## 폴더 구조
 
@@ -32,6 +32,7 @@
 | [Hangul-5_draft_v1_dwight_01.md](draft/Hangul-5_draft_v1_dwight_01.md) | Codex 메인 세션이 Dwight 역할로 직접 작성, 2026-12-21 | [지시서 261220](지시서/261220_Hangul-5_v1_dwight_01_대사_지시서.md), [outline v1](outline/Hangul-5_outline_v1.md), 대사_guide_v3 | Ji 확인 전 | 첫 대사 초안. Brian 검토 생략 | 2,023단어, 약 13.5분. 14부분의 대사, 화면 메모, 문단별 의도·근거 주석 |
 | [Hangul-5_draft_v2_ji_01.md](draft/Hangul-5_draft_v2_ji_01.md) | Ji, 2026-12-25 | [draft v1](draft/Hangul-5_draft_v1_dwight_01.md) | Ji가 씀 | 공동 수정의 입력 | 한국어 메모에 설명 순서와 예 선택이 담겨 있다. |
 | [Hangul-5_draft_v3_ji_edit_01.md](draft/Hangul-5_draft_v3_ji_edit_01.md) | 메인 세션, 2026-12-25 | [Ji판](draft/Hangul-5_draft_v2_ji_01.md), 대사_guide_v3 | Ji 확인 전 | 공동 수정 첫 초안 | 13부분. 영어 대사, 화면 메모, 의도와 근거 주석. Brian 검토 생략. |
+| [Hangul-5_draft_v4_ji_02.md](draft/Hangul-5_draft_v4_ji_02.md) | Ji, 2026-12-25 | [draft v3](draft/Hangul-5_draft_v3_ji_edit_01.md) | Ji가 씀 | Ji 수정과 피드백이 담긴 최신 판 | v3_ji_edit_01을 바탕으로 Ji가 대사를 고치고 피드백을 단 판(frontmatter 메모). 머리 주석 기준 본문 3,664단어, 약 24.4분. |
 | [outline/outline_ji/Hangul-5_outline_ji.md](outline/outline_ji/Hangul-5_outline_ji.md) | Ji, 파일 날짜 2026-12-03 | Ji가 직접 설계 | Ji가 씀 | outline Agent가 레슨 계획 자료 메모로 읽는다. 대사 Agent에게는 길 밖(production_guide_v3 §0) | 레슨의 틀과 자료 지정. 규칙 목록은 없다. "자음동화 규칙 전부"라는 말은 실제(표준 발음법 제4장)와 달랐다(input_guide §3 예). Ji가 계속 고치는 문서라 지금 판을 따른다 |
 | [Hangul-5_draft_son_dw_v1.md](../../../../../_archive/261221_Hangul-5/Hangul-5_draft_son_dw_v1.md) | 메인 세션이 dwight 대행, 2026-12-20 | 지시서 261220, outline v1, 대사_guide_v3 | Ji 확인 전 | 보관된 이전 환경의 초안 | 약 1,310단어(약 9분). 닭 예시를 본문에서 안 씀(outline·레슨 계획 충돌). 보고에 Ji 질문 5개 |
 

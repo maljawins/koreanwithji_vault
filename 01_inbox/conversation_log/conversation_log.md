@@ -1504,3 +1504,45 @@
 - 특이사항: 링크 고침 diff를 run 전에 Ji에게 따로 보이지 않음(Ji가 이동을 직접 지시하고 푸시까지 한 뒤 보고하라고 함, 고침은 옮긴 스킬을 가리키던 링크 6곳뿐). 4번 이름 바꾸기 때 VS Code가 못 고치는 것: SKILL frontmatter name, .agents 사본 폴더, 글자로 적힌 lesson-link-fix, 장부 record.
 <!-- claude-turn:5a1542c4-261225205228 -->
 <!-- claude-turn:5a1542c4-261225205309 -->
+
+## 2026-12-25 21:15 lesson-link-fix 이름 유지, Codex 사본 같은지 확인
+- Ji가 시킨 것: lesson-link-fix 스킬 이름 유지한다. 질문: 현재 codex용 lesson-link-fix 스킬도 동일한가?
+- 이해한 것: 이름 바꾸기 시험은 취소. Codex 사본(.agents/skills/lesson-link-fix)이 Claude 원본과 같은 일을 하는지 확인.
+- 이행: 두 SKILL.md 비교(읽기만). Codex 사본은 원본을 끝까지 읽고 따르라는 안내 파일이라 절차는 같음. 다른 점은 description: 원본에 있는 부르는 말 목록과 "옮길 때 move 명령" 문장이 없음. AGENTS.md 13행·CLAUDE.md §5가 move 규칙을 Codex에도 줌. 파일은 안 고침.
+- 특이사항: description을 원본처럼 맞출지 Ji에게 질문.
+<!-- claude-turn:5a1542c4-261225210456 -->
+
+## 2026-12-25 21:17 Codex·Claude lesson-link-fix SKILL.md 같은지 검토
+- Ji가 시킨 것: .agents/skills/lesson-link-fix/SKILL.md와 .claude/skills/lesson-link-fix/SKILL.md 내용이 동일한지 검토.
+- 이해한 것: 두 파일을 지금 상태로 다시 읽고 같은지, 다르면 무엇이 다르고 일에 영향이 있는지.
+- 이행: 다시 읽음(읽기만). 글자는 다름: Codex 6줄 578바이트(20:30 뒤 안 바뀜), 원본 53줄 11,521바이트. Codex 본문은 원본을 끝까지 읽고 따르라는 안내 한 줄이라 절차는 같음(다른 스킬 13개도 같은 방식, SSOT). 다른 것은 description(부르는 말 목록, move 명령 문장 없음). 안내 링크는 지금 모양(조사 새 모양 아님 0). 파일은 안 고침.
+- 특이사항: 앞 turn 질문 1(description 맞추기) 그대로 둠.
+<!-- claude-turn:5a1542c4-261225210613 -->
+
+## 2026-12-25 21:20 링크 점검 체계 최종 점검, audit 다음 단계 핸드오프 프롬프트
+- Ji가 시킨 것: 1. 링크 점검 체계 최종 점검 2. audit 다음단계 실행하는 핸드오프 프롬프트 작성.
+- 이해한 것: Ji 기준 넷(깨지는 모든 경우를 단순하게, 바뀌어도 맥락 유지, 토큰 적게, 정확)으로 체계를 다시 재고 빈틈을 보고. 다음 세션이 audit 다음 단계(상태 정본 정리, A 5단계 세 환경, 항목 2 작성log 스킬, 항목 3 spector)를 이어 받을 프롬프트를 대화창에 씀.
+- 이행: 읽기만. self-test 통과, detect 0, Claude·Codex Stop hook 연결 확인, VS Code 설정 두 줄, 장부 사슬 where 정상, 조사 깨진 0·앵커 0·새 모양 아님 0. 빈틈 하나: 모양 점검이 다리 폴더(12-21_audit)와 장부·옮김표 파일을 통째로 건너뜀 → 꺾쇠 필요 없는 링크 34곳(harness_총plan 24, docmv_expl 2, 이름_장부 머리말 4, 옮김표 4), 깨진 것 0. Ji 12-24 원칙("옛이름 칸이 든 행도 링크 모양은 고친다, 옛 이름은 자체 확인이 지킨다")과 어긋남 → 고칠 안을 질문으로. harness_총plan은 12-24 상태(obsidian-cli 우선, 커밋 질문)라 핸드오프 첫 단계로 넣음. 파일은 안 고침.
+- 특이사항: 앞 turn(Codex 사본 같은지) 답이 끊겨 이번 보고에 한 줄로 넣음. Codex description 맞추기 질문은 그대로.
+<!-- claude-turn:5a1542c4-261225210910 -->
+
+## 2026-12-25 21:25 다리 폴더·장부 머리말 링크 34곳 맞춤, Codex 스킬 설명 맞춤
+- Ji가 시킨 것: 질문 1. diff 안 보여줘도 돼, 34곳 다 현재 방식으로 맞춰줘. 질문 2. OK.
+- 이해한 것: 모양 점검이 다리 폴더와 장부·옮김표를 건너뛰지 않게 도구를 고치고(시험 먼저), 34곳을 run. Codex 사본 description을 원본과 같게.
+- 이행: 시험 "다리 폴더·장부 머리말 링크 모양" 넣어 실패 확인 → check_shape에서 다리 폴더·장부 파일 통째 제외를 "장부·옮김표 표 행만 제외"로 → self-test 통과, 설치(diff scratchpad/tool15_diff.txt, 백업 llf_before_15.py). diff --칸 "새 모양 아님" → 계획 24b2d40b0b(파일 5, 34곳) → run, 백업 scratchpad/batch34_backup_261225.zip, 자체 확인 통과. 백업과 비교: 5개 파일 모두 꺾쇠만 빠짐. 조사: 새 모양 아님 0, 깨진 0, 앵커 0, link_check 0. SKILL 11행 "다리와 그 글도 링크 모양은 고친다", .agents 사본 description = 원본. link-fix-system html 12단계 카드에 기록.
+- 특이사항: Ji 지시로 diff를 Ji에게 보이지 않고 run(scratchpad에 diff 파일은 둠). 커밋은 안 함.
+<!-- claude-turn:5a1542c4-261225211359 -->
+
+## 2026-12-25 21:32 링크 점검 작동 원리 walkthrough, Codex /hooks 설명, Hangul-5 남은 8곳 맞춤
+- Ji가 시킨 것: link-fix-system html에 작동 원리 walkthrough 란 추가. 두 script가 hooks 폴더에 없는데 자동인지 스킬을 지시해야 하는지, Codex /hooks 승인은 왜·어떻게. Hangul-5 §N 7곳과 인덱스 1곳도 맞춰줘.
+- 이해한 것: 체계를 Ji가 한눈에 이해하게 html 1-1절로 쓰고(부품, 자동/규칙/지시 구분, 장면별 흐름, 안전장치, Codex 승인), 대화에서 두 질문에 답. Hangul-5 두 칸은 Ji 지시로 지금 고침.
+- 이행: .claude/settings.json·.codex/hooks.json·detect 함수 확인(Stop hook이 lesson-link-fix.py detect를 직접 부름). Codex hook 신뢰 방식은 OpenAI 문서(developers.openai.com/codex/hooks)로 확인: 바뀐 hook은 hash 기준 검토 전까지 건너뜀, /hooks로 신뢰. §N 7곳: 계획 08b0c0afed(v4_ji_02 주석), 백업 scratchpad/secN7_backup_261225.zip, 자체 확인 통과. 레슨 인덱스 5_Sound_change_rules.md에 v4_ji_02 행과 한 문장. 조사 실패 칸 전부 0, link_check 0. html: 1-1절 신설, 지금 상태·12단계 카드·Ji가 정할 것(이름 유지) 갱신. 진행현황 html 맞춤.
+- 특이사항: v4_ji_02는 Ji판이지만 Ji가 지시해 주석 안 링크만 고침. §2~3은 "[Hangul-4 FINAL §2](...)~3"으로 남음(읽기엔 §2~3). 커밋 안 함.
+<!-- claude-turn:5a1542c4-261225212337 -->
+
+## 2026-12-26 12:12 링크통일_261225 브랜치 푸쉬
+- Ji가 시킨 것: GitHub 저장소의 링크통일_261225 브랜치에 푸쉬.
+- 이해한 것: 지금 작업 폴더의 커밋 안 된 수정까지 커밋해서 올린다.
+- 이행한 것: 추적 중인 파일의 수정과 삭제를 커밋하고 origin에 푸쉬한다. 추적 안 된 mp4는 직전 저장 커밋(38b9ddc8)처럼 뺐다.
+
+<!-- claude-turn:75b563e3-261226121214 -->
