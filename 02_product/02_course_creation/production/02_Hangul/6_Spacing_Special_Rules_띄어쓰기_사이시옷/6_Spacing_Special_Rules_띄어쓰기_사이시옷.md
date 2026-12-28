@@ -27,3 +27,10 @@
 - [display/](display/): 영상 편집 때 붙일 자료. 입력이 아니다. `이상규_국립국어원장_기사.png`, `뼈해장국.png`, `할머니뼈해장국.png`(2026-12-04 Hangul-6 outline 피드백 때 Ji가 준 예: 띄어쓰기 외우기에 집착하지 말 것, 띄어쓰기로 뜻이 바뀌는 예. 그 outline은 폐기됨, production_guide_v3 §5)
 - [outline/outline_ji/](outline/outline_ji/): 비어 있다. 이 레슨에는 outline_ji가 없다(레슨 계획 자료 메모). 옛 산출물은 2026-12-08 폐기(production_guide_v3 §5).
 - 레슨 계획: [production/lesson_plan_input.md](../../lesson_plan_input.md) Hangul-6 항목.
+
+
+## 새 제작판
+
+| 파일 | 누가 언제 | 기준과 입력 | Ji 확인 | 지금 쓰임 | 읽을 때 알아야 할 것 |
+|---|---|---|---|---|---|
+| [Hangul-6_outline_v1.md](outline/Hangul-6_outline_v1.md) | 세션, 2026-12-27 | 판 머리의 입력 | 확인 전 | outline 검수 | 단어 경계에서 시작해 사이시옷의 위치, 소리, 사전 확인으로 이어진다. |

@@ -2,7 +2,7 @@
 
 이 폴더의 파일마다 무엇인지와 맥락이다(production_guide_v3 §5). 전 판(지금 작업하는 판의 입력이 아닌 판)은 Ji가 열라고 할 때만 연다(production_guide_v3 §0). 열 때는 이 표로 그 판이 무엇인지 알고 읽는다.
 
-**지금 정본**: 대사는 [draft/Hangul-5_draft_FINAL.md](draft/Hangul-5_draft_FINAL.md)(Ji 확정 2026-12-27). outline은 [outline v4](outline/Hangul-5_outline_v4.md)(FINAL의 논리를 옮김, Ji 확인 2026-12-27).
+**지금 정본**: 대사는 [draft/Hangul-5_draft_FINAL.md](draft/Hangul-5_draft_FINAL.md)(Ji 확정 2026-12-27, 마지막 수정 Ji 확인 2026-12-28). outline은 [Hangul-5_outline_v5.md](outline/Hangul-5_outline_v5.md)(2026-12-28 FINAL의 논리를 옮김, Ji 확인 2026-12-28).
 
 ## 폴더 구조
 
@@ -27,7 +27,8 @@
 | [02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v1.md](outline/Hangul-5_outline_v1.md) | 메인 세션, 2026-12-19 | outline_guide_v3, 레슨 계획 Hangul-5, Hangul-4 outline v1, Hangul-3 FINAL, Hangul-2 FINAL, Hangul-1 FINAL, 표준발음법 제12~29항, Ji_draft, outline_ji, Go Billy/Miss Vicky/Amira raw | Ji 확인 전 | v2 이전의 구성 | outline_guide_v3 §5 형식. 표준발음법 조항별 규칙을 14개 부분으로 구성. Hangul-4 "긴장" 원리 확장, Hangul-6 분담 반영. 2026-12-19 Hangul-4 draft FINAL에 맞춰 Hangul-4에 기대는 자리를 같은 판 안에서 고침(Ji 지시, v2 만들지 않음). 3-3 겹받침 연음 예를 표준발음법 제14항대로 바로잡음 |
 | [Hangul-5_outline_v2.md](outline/Hangul-5_outline_v2.md) | 메인 세션, 2026-12-25 | [outline v1](outline/Hangul-5_outline_v1.md), [Ji판](draft/Hangul-5_draft_v2_ji_01.md), [draft v3](draft/Hangul-5_draft_v3_ji_edit_01.md) | Ji 확인 전 | v3 이전의 구성 | 13부분. 겹받침 연음에서 경음화로, ㅎ에서 구개음화로 이어진다. |
 | [Hangul-5_outline_v3.md](outline/Hangul-5_outline_v3.md) | 메인 세션, 2026-12-26 | [outline v2](outline/Hangul-5_outline_v2.md), [Ji판 v4](draft/Hangul-5_draft_v4_ji_02.md), [draft v5](draft/Hangul-5_draft_v5_ji_edit_02.md) | Ji 확인 전 | v4의 바탕 | 16부분(Intro와 Summary 포함). v5 대사를 먼저 쓰고 논리를 옮겼다. |
-| [Hangul-5_outline_v4.md](outline/Hangul-5_outline_v4.md) | 메인 세션, 2026-12-27 | [outline v3](outline/Hangul-5_outline_v3.md), [Ji판 v6](draft/Hangul-5_draft_v6_ji_03.md), [대사 FINAL](draft/Hangul-5_draft_FINAL.md) | Ji 확인 2026-12-27 | 지금 구성 | 16부분. 대사 FINAL에 맞춰 v3의 작은 줄만 고쳤다. |
+| [Hangul-5_outline_v4.md](outline/Hangul-5_outline_v4.md) | 메인 세션, 2026-12-27 | [outline v3](outline/Hangul-5_outline_v3.md), [Ji판 v6](draft/Hangul-5_draft_v6_ji_03.md), [대사 FINAL](draft/Hangul-5_draft_FINAL.md) | Ji 확인 2026-12-27 | v5의 바탕 | 16부분. 대사 FINAL에 맞춰 v3의 작은 줄만 고쳤다. |
+| [Hangul-5_outline_v5.md](outline/Hangul-5_outline_v5.md) | 메인 세션, 2026-12-28 | [outline v4](outline/Hangul-5_outline_v4.md), [대사 FINAL](draft/Hangul-5_draft_FINAL.md) | Ji 확인 2026-12-28 | 지금 구성 | 16부분. Ji가 2026-12-28에 고친 FINAL에 맞춤. 많이 바뀐 곳은 3-9 번외(한국, 한국말)와 3-16 Summary. |
 
 ## draft
 
@@ -41,7 +42,7 @@
 | [Hangul-5_draft_v6_ji_03.md](draft/Hangul-5_draft_v6_ji_03.md) | Ji, 2026-12-26 | [draft v5](draft/Hangul-5_draft_v5_ji_edit_02.md) | Ji가 씀 | v7의 입력 | 최신 v5 본문을 바탕으로 Ji가 직접 고친 판. 원래 단어 대신 this로 가리키는 자리를 Ji가 먼저 바꿨다. 머리 주석의 단어 수는 v5의 값이다. |
 | [Hangul-5_draft_v7_ji_edit_03.md](draft/Hangul-5_draft_v7_ji_edit_03.md) | 메인 세션, 2026-12-26 | [Ji판 v6](draft/Hangul-5_draft_v6_ji_03.md) | Ji가 v8에서 고침 | v8의 바탕 | 3,779단어, 약 25.2분. AI voiceover로 읽을 때를 기준으로 고쳤다. |
 | [Hangul-5_draft_v8_ji_04.md](draft/Hangul-5_draft_v8_ji_04.md) | Ji, 2026-12-27 | [draft v7](draft/Hangul-5_draft_v7_ji_edit_03.md) | Ji가 씀 | FINAL의 바탕 | Ji가 v7에서 여덟 줄을 고친 판. 머리 주석의 상태 줄과 단어 수는 v7의 값이다. |
-| [Hangul-5_draft_FINAL.md](draft/Hangul-5_draft_FINAL.md) | Ji 확정, 메인 세션 저장, 2026-12-27 | [Ji판 v8](draft/Hangul-5_draft_v8_ji_04.md) | Ji 확정 2026-12-27 | 대사 정본. conti의 입력 | 14부분과 Intro, Summary. 3,765단어, 약 25.1분. 13부 화면에 한자를 더함. this와 끊어 읽기의 뜻은 머리 주석에 있다. |
+| [Hangul-5_draft_FINAL.md](draft/Hangul-5_draft_FINAL.md) | Ji 확정, 메인 세션 저장, 2026-12-27 | [Ji판 v8](draft/Hangul-5_draft_v8_ji_04.md) | Ji 확정 2026-12-27 | 대사 정본. conti의 입력 | 14부분과 Intro, Summary. 3,873단어, 약 25.8분. 13부 화면에 한자를 더함. 2026-12-28 Summary와 8부 끝(한국, 한국말)을 Ji 설명대로 다시 쓰고 Ji가 손봄. 같은 날 최종 점검에서 색연필과 돌다리의 뜻, 영어 여섯 곳을 고침(Ji 확인 2026-12-28). this와 끊어 읽기의 뜻은 머리 주석에 있다. |
 | [outline/outline_ji/Hangul-5_outline_ji.md](outline/outline_ji/Hangul-5_outline_ji.md) | Ji, 파일 날짜 2026-12-03 | Ji가 직접 설계 | Ji가 씀 | outline Agent가 레슨 계획 자료 메모로 읽는다. 대사 Agent에게는 길 밖(production_guide_v3 §0) | 레슨의 틀과 자료 지정. 규칙 목록은 없다. "자음동화 규칙 전부"라는 말은 실제(표준 발음법 제4장)와 달랐다(input_guide §3 예). Ji가 계속 고치는 문서라 지금 판을 따른다 |
 | [Hangul-5_draft_son_dw_v1.md](../../../../../_archive/261221_Hangul-5/Hangul-5_draft_son_dw_v1.md) | 메인 세션이 dwight 대행, 2026-12-20 | 지시서 261220, outline v1, 대사_guide_v3 | Ji 확인 전 | 보관된 이전 환경의 초안 | 약 1,310단어(약 9분). 닭 예시를 본문에서 안 씀(outline·레슨 계획 충돌). 보고에 Ji 질문 5개 |
 
@@ -55,6 +56,7 @@
 | [대사 v6에서 v7](수정기록/Hangul-5_draft_v6tov7_수정기록.md) | 메인 세션, 2026-12-26 | [Ji판 v6](draft/Hangul-5_draft_v6_ji_03.md) | Ji 확인 전 | 대사 변경 근거 | voiceover로 고친 자리, Ji 영어를 바꾼 곳, outline v3와 달라진 줄 넷 |
 | [outline v2에서 v3](수정기록/Hangul-5_outline_v2tov3_수정기록.md) | 메인 세션, 2026-12-26 | [Ji판 v4](draft/Hangul-5_draft_v4_ji_02.md), [draft v5](draft/Hangul-5_draft_v5_ji_edit_02.md) | Ji 확인 전 | 앞뒤 구성 대조 | 레슨 계획과 어긋난 곳도 여기 있다 |
 | [outline v3에서 v4](수정기록/Hangul-5_outline_v3tov4_수정기록.md) | 메인 세션, 2026-12-27 | [Ji판 v6](draft/Hangul-5_draft_v6_ji_03.md), [대사 FINAL](draft/Hangul-5_draft_FINAL.md) | Ji 확인 전 | 앞뒤 구성 대조 | 바뀐 줄과 누가 바꿨는지 |
+| [outline v4에서 v5](수정기록/Hangul-5_outline_v4tov5_수정기록.md) | 메인 세션, 2026-12-28 | [outline v4](outline/Hangul-5_outline_v4.md), [대사 FINAL](draft/Hangul-5_draft_FINAL.md) | Ji 확인 2026-12-28 | 앞뒤 구성 대조 | 바뀐 줄과 까닭 |
 
 ## conti
 

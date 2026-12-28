@@ -8,7 +8,7 @@
 <!--
 Hangul-4 Consonant types & 받침: 영어 대사 최종본 (영어 대사 + 화면 메모)
 상태: 다단계 FINAL, Ji 확정 2026-12-19.
-한 일: v8_ji_edit_03에서 Ji가 맺음 두 줄을 고침(복습 당부를 "going back over all the lessons in the Hangul section"에서 "reviewing everything you've learned so far"로, 작별 줄 앞으로 옮김).
+한 일: v8_ji_edit_03에서 Ji가 맺음 두 줄을 고침(복습 당부를 "going back over all the lessons in the Hangul section"에서 "reviewing everything you've learned so far"로, 작별 줄 앞으로 옮김). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자가 든 여섯 줄을 자음 이름으로, 모음 낱글자 1곳을 소리(이)로 바꿨다.
 대사 분량: 1,099단어, 약 7.3분(150 wpm)
 em dash 0, en dash 0, curly quote 0
 -->
@@ -63,7 +63,7 @@ So here it is again: 살, smooth, and 쌀, sound.
 
 > 화면: 표 형태로 칼럼 = Plain | Aspirated, 값 = 사 | 샤 / 서 | 셔 / 소 | 쇼 / 수 | 슈 / 스 | 시
 
-Also, when 시옷 meets ㅣ or vowels that have two strokes, it gets "aspirated" and turns into a "sh" sound, which is why there's no separate "aspirated" letter for 시옷.
+Also, when 시옷 meets 이 or vowels that have two strokes, it gets "aspirated" and turns into a "sh" sound, which is why there's no separate "aspirated" letter for 시옷.
 
 사, 샤.
 서, 셔.
@@ -90,19 +90,19 @@ You can clearly hear each one "end" as exactly one syllable. That's why any lett
 
 <!-- 의도: Hangul-2에서 들은 "cut off clean"과 ㅅ 받침의 남는 소리에서 출발해, 깔끔하게 끝낼 수 있는 소리가 일곱뿐이라 모든 받침이 이 일곱 가운데 하나로 소리 난다는 결론에 닿게 한다. / 근거: v7_ji_03 3부(Ji 영어), Hangul-2 FINAL 106행, 표준 발음법 제8항. / v3: Ji 영어 그대로. -->
 
-Among these, ㄴ, ㄹ, ㅁ, and ㅇ are self-explanatory.
+Among these, 니은, 리을, 미음, and 이응 are self-explanatory.
 
-And now we're left with ㄱ, ㄷ, and ㅂ.
+And now we're left with 기역, 디귿, and 비읍.
 
-ㄱ, ㅋ, and ㄲ are all pronounced as ㄱ when they're in the 받침 position. So these three all sound like 악.
+기역, 키읔, and 쌍기역 are all pronounced as 기역 when they're in the 받침 position. So these three all sound like 악.
 
 > 화면: "these three" 할 때 악, 앜, 앆 보여 주기
 
-And ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, and ㅊ are all pronounced as ㄷ. So these six all sound like 앋.
+And 디귿, 티읕, 시옷, 쌍시옷, 지읒, and 치읓 are all pronounced as 디귿. So these six all sound like 앋.
 
 > 화면: "these six" 할 때 앋, 앝, 앗, 았, 앚, 앛 보여 주기
 
-And ㅂ and ㅍ are both pronounced as ㅂ. So these two both sound like 압.
+And 비읍 and 피읖 are both pronounced as 비읍. So these two both sound like 압.
 
 > 화면: "these two" 할 때 압, 앞 보여 주기
 
@@ -128,7 +128,7 @@ The trick is to maintain that tension while you move on to the next sound.
 
 첫사랑 means "first love." Tension from 첫, then 사랑, so it's pronounced 처싸랑.
 
-낮잠 literally means "day sleep," or "nap." ㅈ also sounds like ㄷ in the 받침 position, and that gives you 나짬.
+낮잠 literally means "day sleep," or "nap." 지읒 also sounds like 디귿 in the 받침 position, and that gives you 나짬.
 
 <!-- 의도: 쌍자음 발음의 핵심(받침 긴장 유지 → 다음 소리)을 다섯 실단어로 연습시킨다. 발음 표기(아끼 등)는 Ji가 v2에서 그대로 둠. / 근거: v7_ji_03 4부, outline 3-5, Ji_draft types_of_consonants 115~132행. / v3: Ji 영어 그대로(Let's practice with real words는 Ji가 지움). -->
 

@@ -14,11 +14,11 @@ effort: high
 ---
 <!--
 Hangul-2 Consonants: 대사 최종본 (영어 대사 + 화면 메모)
-상태: Ji 확정 2026-12-16("Hangul-2_draft_v1_ji_edit_완성_2.md를 Hangul-2 FINAL로 한다" [= Hangul-2_draft_v5_ji_02.md]). 다음 step은 conti(display_guide).
+상태: Ji 확정 2026-12-16("Hangul-2_draft_v1_ji_edit_완성_2.md를 Hangul-2 FINAL로 한다" [= Hangul-2_draft_v5_ji_02.md]). 다음 step은 conti(display_guide). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자 6곳을 자음 이름으로, 모음 낱글자 5곳을 소리(아, 에, 워)로 바꿨다. ㅅ, ㅎ 첫 문장은 이름이 겹치지 않게 다듬었다.
 바탕: Hangul-2_draft_v5_ji_02.md(Ji 2차 수정, 고치지 않음). 대사는 그 파일과 같고, Ji 확인(2026-12-16 질문 2 OK)으로 영어 네 곳만 고쳤다(3부 "So sometimes 네 can sound", "a stuffy nose", ㅂ "V from BTS is", 3부 "Korean learning"). 주석만 정리했다(메인 세션의 다듬음 E-01~E-26 주석은 뺐다. 원문은 [Hangul-2_draft_v4_ji_edit_01.md](Hangul-2_draft_v4_ji_edit_01.md). 의도 주석은 Ji 2차 문장에 맞췄다).
 흐름: dwight판 → Brian판 → Ji 1차 ji판([Hangul-2_draft_v3_ji_01.md](Hangul-2_draft_v3_ji_01.md)) → 메인 세션 완성본 → Ji 2차(완성_2) → 이 최종본. Brian 판정 안(B2)은 아직 없다.
 표기: # 섹션 / ## 소주제(화면 제목) / ### 자음(화면 제목) / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모(무엇을 보여 주는지만) / HTML 주석 = 의도와 근거(낭독하지 않음).
-대사 분량: 1044단어(주석, 화면 메모, 제목 제외. 스크립트로 셈. 2026-12-22 Ji 수정 반영), 150wpm 기준 약 7.0분. em dash 0, en dash 0, curly quote 0.
+대사 분량: 1043단어(주석, 화면 메모, 제목 제외. 스크립트로 셈. 2026-12-28 수정 반영), 150wpm 기준 약 7.0분. em dash 0, en dash 0, curly quote 0.
 -->
 
 
@@ -41,7 +41,7 @@ In 한글, there are 14 basic consonants and 5 double consonants, which, as you 
 
 ## 1. Consonants
 
-To show you what each letter sounds like in both places within one syllable block, I'm going to put the vowel ㅏ next to each consonant. Then I'll add the same consonant at the bottom. That way, you'll get a preview of how each letter sounds in the 받침 position before you properly learn about it in lesson four.
+To show you what each letter sounds like in both places within one syllable block, I'm going to put the vowel 아 next to each consonant. Then I'll add the same consonant at the bottom. That way, you'll get a preview of how each letter sounds in the 받침 position before you properly learn about it in lesson four.
 
 <!-- 의도: 자음마다 ㅏ와 같은 자음 받침을 붙이는 틀을 한 번 세우고, 받침 소리는 맛보기로 밝혀 lesson four로 미룬다. / 근거: outline 3-2, 기준 Hangul-1 FINAL L166, 프로필 §7(미룰 것은 레슨 번호를 대고 미룸). -->
 
@@ -73,7 +73,7 @@ This is 디귿, which looks like "a door", and it has a D sound. So this is 닫.
 
 ### ㄹ
 
-This is 리을, the one from the last lesson. At the top, it's usually romanized as R, like in "rattlesnake." But it's also romanized as L when it goes at the bottom, where it sounds a bit closer to 'L'. So with ㅏ and another ㄹ at the bottom, you get 랄.
+This is 리을, the one from the last lesson. At the top, it's usually romanized as R, like in "rattlesnake." But it's also romanized as L when it goes at the bottom, where it sounds a bit closer to 'L'. So with 아 and another 리을 at the bottom, you get 랄.
 
 I'll leave a link to a 60-second video on how to pronounce it correctly in the summary file. Or, if you'd like to watch it first, you can pause the lesson and scan this QR code.
 
@@ -93,7 +93,7 @@ This is 비읍, and it looks like 'a bucket,' so this is 밥.
 
 > 화면: ㅂ(쓰는 순서). 그림 bucket. 글자 밥 - Bab.
 
-By the way, Korean doesn't have a V sound, so it's "spelled" with ㅂ instead. For example, V from BTS is written 뷔.
+By the way, Korean doesn't have a V sound, so it's "spelled" with 비읍 instead. For example, V from BTS is written 뷔.
 
 > 화면: V → 뷔. BTS의 V라는 말과 함께 글자만.
 
@@ -101,11 +101,11 @@ By the way, Korean doesn't have a V sound, so it's "spelled" with ㅂ instead. F
 
 ### ㅅ
 
-ㅅ is 시옷, and it looks like the summit of a mountain. So, it has an S sound at the top but not at the bottom. In the 받침 position, it sounds more like a D, so this is 삿, not '사ㅅ...' (Sas).
+This is 시옷, and it looks like the summit of a mountain. So, it has an S sound at the top but not at the bottom. In the 받침 position, it sounds more like a D, so this is 삿, not '사ㅅ...' (Sas).
 
 If you remember from the last lesson, a Korean syllable is supposed to be "cut off clean". But an 's' after the vowel, by nature, can't help but make you KEEP that hissing sound at the end, like '사ㅅ...' (Sas).
 
-So at the bottom, 시옷 turns into a 디귿, the D sound, to properly close off the syllable with no extra sound trailing off into the next one.
+So at the bottom, 시옷 turns into a 디귿, the D sound, to properly close off the syllable.
 
 You'll also see other consonants that sound like a D in the 받침 position for the same reason as we go on. 
 
@@ -125,7 +125,7 @@ This is 이응, 'an empty circle'. It's a placeholder consonant that has no soun
 
 This is 지읒, and this one takes a little creativity: it looks like someone 'jumping'. So it has a J sound at the top but a D sound at the bottom, which makes this 잦.
 
-And Korean doesn't have a 'Z' sound, so it's written with a ㅈ instead. For example, pizza is written as '피자'.
+And Korean doesn't have a 'Z' sound, so it's written with a 지읒 instead. For example, pizza is written as '피자'.
 
 > 화면: Pizza → 피자.
 
@@ -161,7 +161,7 @@ This is 피읖, and it looks like pillars. It has a P sound, so this is 팦.
 
 > 화면: ㅍ(쓰는 순서). 그림 pillars. 글자 팦 - Pap.
 
-Korean doesn't have an F sound either, so it's written with ㅍ instead. For example, "photo" becomes 포토 in Korean.
+Korean doesn't have an F sound either, so it's written with 피읖 instead. For example, "photo" becomes 포토 in Korean.
 
 > 화면: Photo → 포토.
 
@@ -169,7 +169,7 @@ Korean doesn't have an F sound either, so it's written with ㅍ instead. For exa
 
 ### ㅎ
 
-The last of the 14 is ㅎ, 히읗, and it looks like a man wearing a hat. It has an H sound, and it's another D at the bottom, so this is 핳.
+The last of the 14 is 히읗, and it looks like a man wearing a hat. It has an H sound, and it's another D at the bottom, so this is 핳.
 
 > 화면: ㅎ(쓰는 순서). 그림 man with a hat. 글자 핳 - Had.
 
@@ -177,9 +177,9 @@ The last of the 14 is ㅎ, 히읗, and it looks like a man wearing a hat. It has
 
 ## 3. Common Question: Why Does 네 Sound Like 데?
 
-This is the vowel ㅔ, "eh." And as we just saw, 니은 has an N sound, as in "nose," so this is 네, and it means "yes."
+This is the vowel 에, "eh." And as we just saw, 니은 has an N sound, as in "nose," so this is 네, and it means "yes."
 
-And this is the vowel ㅝ, "wuh." If you put it together with 미음, you get 뭐, which means "what."
+And this is the vowel 워, "wuh." If you put it together with 미음, you get 뭐, which means "what."
 
 These are both very commonly used words, but apparently, to some people, 네 sounds like 데 and 뭐 sounds like 붜.
 
@@ -189,7 +189,7 @@ These are both very commonly used words, but apparently, to some people, 네 sou
 
 Now, both N and M are nasal sounds: the sounds you make through your nose.
 In English, you give them a lot of that nasal hum, but Korean 니은 and 미음 have much less of it.
-And sometimes, that makes people kind of sound like they have a stuffy nose, making the N sound come out like a D, and an M like a B. This is why 네 can sound like 데, and 뭐 like 붜. Plus, this only happens at the beginning of a word, not in the middle.
+And sometimes, that makes people kind of sound like they have a stuffy nose, making the N sound come out like a D, and an M like a B. This is why 네 can sound like 데, and 뭐 like 붜. And this only happens at the beginning of a word, not in the middle.
 
 <!-- 의도: 네/데와 뭐/붜를 한 이유로 푼다. N, M은 콧소리이고, 영어보다 한국어 니은, 미음은 콧소리가 훨씬 적어 코 막힌 소리처럼 D, B로 들린다. / 근거: Ji 결정 2026-12-15(Korean Linguist의 코 막힌 비유를 축으로, Go Billy의 원인 "한국어 ㄴ은 영어 N보다 콧소리가 적다"를 붙이고, 뭐/붜도 같은 이유로), raw Korean Linguist(YT-Hangul-2-5) Denasalization 절, raw Go Billy(YT-Hangul-2-4) The Role of Nasal Sound 절. 76%, 94%, IPA, 혀 위치는 outline §4대로 쓰지 않았다. 이유의 범위(단어 첫머리에서만, outline 3-4)는 Ji가 이 문단 끝(Plus, ...)으로 옮겼다(2026-12-22). -->
 
@@ -207,7 +207,7 @@ Now for the five 'double' consonants, also known as 'tense consonants'. They're 
 
 # Summary
 
-So that was all 19 consonants. In the next lesson, we'll learn the vowels, including the ㅏ we borrowed in this lesson.
+So that was all 19 consonants. In the next lesson, we'll learn the vowels, including the 아 we borrowed in this lesson.
 
 <!-- 의도: 자음 19개를 다 봤음을 알리고, 이 레슨 내내 빌려 쓴 ㅏ가 다음 레슨에서 모음으로 제대로 나온다고 잇는다. 첫머리의 "beginning with the consonants"를 닫는다. / 근거: outline 3-6, 레슨 계획 레슨 사이 → Hangul-3, 프로필 §7(맺음에서 첫머리 약속을 닫음). 받침, 쌍자음 발음은 그 자리에서 이미 lesson four로 미뤄 다시 부르지 않았다(대사_guide_v3 §5-3). -->
 

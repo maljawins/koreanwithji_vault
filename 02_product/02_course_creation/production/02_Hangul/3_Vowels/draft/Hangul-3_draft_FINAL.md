@@ -11,15 +11,15 @@ Hangul-3 Vowels: 영어 대사 최종본 (영어 대사 + 화면 메모)
 상태: 다단계 FINAL, Ji 확정 2026-12-18
 outline: [Hangul-3 outline v1](../outline/Hangul-3_outline_v1.md)(FINAL에서 거꾸로 씀, Ji 확인 2026-12-19). 대사를 쓸 때는 Hangul-3 outline이 없었고, dwight 지시서가 Hangul-2 outline v2를 제작 outline으로 적었다.
 dwight 지시서: [261217_Hangul-3_v1_dwight_01_대사_지시서.md](../지시서/261217_Hangul-3_v1_dwight_01_대사_지시서.md)
-대사 분량: 약 1,107단어(주석, 화면 메모, 제목 제외. 2026-12-22 Ji 수정 반영), 150wpm 기준 약 7.4분
-FINAL 뒤 고침(2026-12-19): 메인 세션이 Ji 승인으로 ㅚ "pronouned" 두 번 → "pronounced", 화면 메모 2곳(Basic vowels 가로·세로 묶음, 기본 모음 romanization의 "야 yeo" → "여 yuh")을 고쳤다. ㅑ 문장과 나머지 오타는 Ji가 직접 고쳤다. 대사 뜻은 그대로.
+대사 분량: 약 1,053단어(주석, 화면 메모, 제목 제외. 2026-12-28 수정 반영), 150wpm 기준 약 7.0분
+FINAL 뒤 고침(2026-12-19): 메인 세션이 Ji 승인으로 ㅚ "pronouned" 두 번 → "pronounced", 화면 메모 2곳(Basic vowels 가로·세로 묶음, 기본 모음 romanization의 "야 yeo" → "여 yuh")을 고쳤다. ㅑ 문장과 나머지 오타는 Ji가 직접 고쳤다. 대사 뜻은 그대로. FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자 2곳을 자음 이름으로, 모음 낱글자가 든 여덟 줄을 소리로 바꾸고, 대사에 섞인 읽지 않을 글 3곳을 화면 메모로 옮겼다.
 -->
 
 # Intro
 
 > 화면: 모음 21개(기본 10, compound 11) 한눈에 보이는 표. 좌측 기본 모음, 우측 compound 모음.
 
-In the last lesson, we learned all 19 consonants. Now we're going to learn the vowels, the other half of 한글.
+In the last lesson, we learned all 19 consonants. Now, it's time to learn the vowels, the other half of 한글.
 
 <!-- 의도: 지난 레슨(자음 19개)에서 이 레슨(모음 21개)으로 넘어가며 코스 안의 자리를 잡는다. / 근거: outline_ji Intro, 레슨 계획 Hangul-3 레슨 핵심, Hangul-2 FINAL 맺음("next lesson, we'll learn the vowels"). 인사는 쓰지 않는다(대사_guide_v3 §5-7, Hangul-3 레슨 계획에 인사 행 없음). -->
 
@@ -36,7 +36,7 @@ Of the ten basic vowels, five are horizontal and five are vertical.
 
 If the vowel has a long vertical part, it goes on the right of the main consonant, and if it has a long horizontal part, it goes under the main consonant.
 
-Since every syllable block needs at least one consonant and one vowel, we'll start each block with ㅇ.
+Since every syllable block needs at least one consonant and one vowel, we'll start each block with 이응.
 That way, you can hear the vowel on its own and see where it goes in writing.
 
 > 화면: ㅇ + 모음 → 아, 야, 어, 여, 오, 요, 우, 유, 으, 이. 각 블록 아래에 Ji식 romanization(아 a, 야 ya, 어 uh, 여 yuh, 오 o, 요 yo, 우 u, 유 yu, 으 eu, 이 i). ㅇ 위는 "no sound".
@@ -138,7 +138,7 @@ Korean has about 10,000 English loanwords. And the vowel 으 is essential for wr
 
 For example, "stress" in English has five consonants wrapped around just one vowel sound in a single syllable.
 
-But as you learned in lesson one, a Korean syllable block can have only one main consonant and one vowel per syllable, which means, to write 'stress' in 한글, you can only pair ㄹ as the main consonant with ㅔ to make 레 sound.
+But as you learned in lesson one, a Korean syllable block can have only one main consonant and one vowel per syllable, which means, to write 'stress' in 한글, you can only pair 리을 as the main consonant with the vowel 에 to make 레 sound.
 
 But we still need room for the other consonants. That's where 으 comes in as a neutral vowel to pair up with those consonants in their own syllable blocks.
 
@@ -152,7 +152,7 @@ I'm sure you know the Hongdae guy and his famous catchphrase.
 
 > 화면: Hongdae guy 영상 클립 재생(credit @seansolo, "Do you live alone?").
 
-(Context: Seansolo라는 크리에이터가 만든 캐릭터인데 완전히 바이럴이 됐다. 이 사람이 만든 두꺼운 한국어 억양 캐치프레이즈 중 "Do you live alone? - 두유 리브 얼론?"이라는 대사가 있다.)
+> 배경 설명(읽지 않음): Seansolo라는 크리에이터가 만든 캐릭터인데 완전히 바이럴이 됐다. 이 사람이 만든 두꺼운 한국어 억양 캐치프레이즈 중 "Do you live alone? - 두유 리브 얼론?"이라는 대사가 있다.
 
 Now you know why he says it like that.
 
@@ -176,7 +176,7 @@ It's also pretty close to the sound you make when you're grossed out, like this.
 
 > 화면: Brother 으~ 영상 클립 재생. "Brother eugh" 자막.
 
-(Context: 바이럴된 밈 영상 — 어떤 아랍 사람이 나와서 grossed out 된 상태로 "Brother eugh"라고 외치는데 그 eugh 파트가 한글의 으 발음과 거의 100% 일치함.)
+> 배경 설명(읽지 않음): 바이럴된 밈 영상 — 어떤 아랍 사람이 나와서 grossed out 된 상태로 "Brother eugh"라고 외치는데 그 eugh 파트가 한글의 으 발음과 거의 100% 일치함.
 
 <!-- 의도: Ji_draft의 "proper way"와 "unforgettable way(Brother 으)" 두 가지를 모두 준다. Brother 으 영상은 레슨 계획 자료 지정. / 근거: Ji_draft 71~83행, outline_ji 'ㅡ' 발음법, 레슨 계획 자료 지정(Brother 으 영상). -->
 
@@ -206,25 +206,26 @@ Let's first go over the three groups of compound vowels that sound the same.
 
 > 화면: ㅏ + ㅣ = ㅐ(그래픽), ㅓ + ㅣ = ㅔ(그래픽). 아래 둘 다 "eh".
 
-This is 아이 ㅏ plus ㅣ. And this is 어이 ㅓ plus ㅣ. And they both sound like "에"
+This is 아이, 아 plus 이. And this is 어이, 어 plus 이. And they both sound like "에."
 
 ### ㅒ and ㅖ — both "yeh"
 
 > 화면: ㅑ + ㅣ = ㅒ, ㅕ + ㅣ = ㅖ. 아래 둘 다 "yeh".
 
-And this is 야이 ㅑ plus ㅣ and this is 여이 ㅕ plus ㅣ, and they both sound like "예."
+And this is 야이, 야 plus 이, and this is 여이, 여 plus 이, and they both sound like "예."
 
 ### ㅚ, ㅙ, and ㅞ — all "weh"
 
 > 화면: ㅗ + ㅣ = ㅚ, ㅗ + ㅐ = ㅙ, ㅜ + ㅔ = ㅞ. 아래 셋 다 "weh".
 
-These are 오이, ㅗ plus ㅣ, 오애, ㅗ plus ㅐ, and 우에, ㅜ plus ㅔ, which all sound like "왜."
+These are 오이, 오 plus 이, 오애, 오 plus 애, and 우에, 우 plus 에, which all sound like "왜."
 
 Now, you would think the first one is pronounced like oi. But it's still pronounced as "weh" even though there's no "eh" in it. Hangul is usually pronounced the way it's written, and this is one of the few exceptions.
 
 <!-- 의도: outline_ji "ㅐ/ㅔ, ㅒ/ㅖ, ㅚ/ㅙ/ㅞ = 같은 소리"를 세 그룹으로 묶어 설명한다. 각각의 짜임(그래픽 결합)도 같이 보여 준다. / 근거: outline_ji Compound vowels, 레슨 계획 다루는 것, 기타 instruction. -->
 
-Technically though, each vowel in these groups was supposed to have a very slight difference. And apparently, some people could tell them apart thirty or forty years ago. But these days, even native speakers can't really hear the differences. For example, if your name was "재승", people would ask you "Which 'EH' is it? 아이 or 어이?" (화면으로 재승, 제승). So you can practically treat the ones grouped together as the same sound.
+Technically though, each vowel in these groups was supposed to have a very slight difference. And apparently, some people could tell them apart thirty or forty years ago. But these days, even native speakers can't really hear the differences. For example, if your name was "재호", people would ask you "Which 'EH' is it? 아이 or 어이?" So you can practically treat the ones grouped together as the same sound.
+> 화면: "재호" 할 때 재호, 제호 나란히 보여 주기.
 
 And as for which one to use when writing, you'll have to learn that word by word, just like you did in English.
 > 화면: English 철자 비교 — Here / Hear, Peace / Piece, Sight / Cite.
@@ -242,30 +243,29 @@ Now, the rest of the compound vowels are pretty straightforward.
 
 > 화면: ㅗ + ㅏ = ㅘ. "오아" 빨리 말하면 "와" 됨 표시. 아래 "wa".
 
-This is 와, ㅗ plus ㅏ.
+This is 와, 오 plus 아.
 
 ### ㅝ — "wuh"
 
 > 화면: ㅜ + ㅓ = ㅝ. 아래 "wuh".
 
-This is 워, ㅜ plus ㅓ.
+This is 워, 우 plus 어.
 
 ### ㅟ — "wi"
 
 > 화면: ㅜ + ㅣ = ㅟ. 아래 "wi".
 
-This is 위, ㅜ plus ㅣ.
+This is 위, 우 plus 이.
 
 ### ㅢ — "ui"
 
 > 화면: ㅡ + ㅣ = ㅢ. 아래 "ui". "영어에 없는 소리, romanization 믿지 말 것" 표시.
 
-This is 의 ㅡ plus ㅣ. You pronounce it by taking the 으 sound you just learned and then going straight into 이, and say "의." This one will probably take some practice to get it right.
+This is 의, 으 plus 이. You pronounce it by taking the 으 sound you just learned and then going straight into 이, and say "의." This one will take some practice to get it right. I'll let you hear it a few more times. 의, 의, 의.
 
 > 화면: 입술 평평하게(으) → 입술 벌리며(이). 화살표로 빠른 연결 표시.
 
 <!-- 의도: outline_ji 기타 instruction "의 발음법은 아까 설명해준 ㅡ 발음법에 ㅣ를 빠르게 이어붙인 거라고 설명"을 따른다. / 근거: outline_ji 기타 instruction, 레슨 계획 다루는 것(의 = ui, romanization 믿지 말 것). -->
-
 
 
 # Summary
@@ -274,7 +274,7 @@ So that was all 21 vowels — 10 basic and 11 compound.
 
 > 화면: 기본 모음 10개, compound 모음 11개 전체 복습 화면.
 
-In this lesson, you learned the sounds of Korean vowels, where they go in a syllable block and how two extra strokes change the sound, as well as how 으 is used as a placeholder vowel.
+In this lesson, you learned the sounds of Korean vowels, how two extra strokes change the sound,and saw where they go in a syllable block as well as how 으 is used as a placeholder vowel.
 
 You also learned about compound vowels including the three groups that each share the same sound.
 

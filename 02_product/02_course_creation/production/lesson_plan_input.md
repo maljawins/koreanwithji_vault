@@ -272,7 +272,7 @@
 | Hangul 전체 | 표준 romanization 대신 영어 화자가 읽는 대로 쓴 Ji의 표기를 쓴다(예: 어 = uh. 모음 표기 목록은 Hangul-3 항목). Hangul-4 outline_ji의 서(seo), 스(seu) 같은 표준 표기도 이 방식으로 맞춘다 | Hangul-3 outline_ji 어·기타 instruction, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
 | Hangul 전체 | Hangul 레슨은 한국어를 처음 시작하는 생초보자를 위한 것이다 | Ji 별도지정(2026-12-03, Hangul-6 레벨 확인) | Hangul: 확정 근거 2026-12-03 |
 | Hangul 전체 | 자음 세 종류는 Plain, tense, aspirated로 통일한다. Hangul-4 outline_ji의 Basic, Aspirated, Tense (Double)와 Hangul-2 outline_ji의 double consonants도 이 용어로 맞춘다 | V8 Hangul-4 brainstorm, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
-| Hangul-5, Level 1~12 | 동사가 활용할 때 생기는 fortition(신고 → 신꼬, 갈 거예요 → 갈 꺼예요, 남게 → 남께)은 Hangul-5에서 소리만 들려준다. 그 문법을 가르치는 레슨에서 발음도 같이 가르친다 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) | Hangul: 확정 근거 2026-12-27 / Level 1~12: 확인 전 |
+| Hangul-5, Level 1~12 | 동사가 활용할 때 생기는 fortition(신고 → 신꼬, 갈 거예요 → 갈 꺼예요, 남도록 → 남또록)은 Hangul-5에서 소리만 들려준다. 그 문법을 가르치는 레슨에서 발음도 같이 가르친다 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인). 예 남도록은 Hangul-5 draft FINAL(Ji 2026-12-28 확인) | Hangul: 확정 근거 2026-12-28 / Level 1~12: 확인 전 |
 
 ---
 
@@ -412,7 +412,7 @@
 | 자료 지정 | 확정 근거 2026-12-27 | Ji_draft의 영어 예 Kindness → Kain nis, Did you → D' Jew를 보여 준다 | outline_ji 1. I don't know → I dunno를 뺌은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 
 - 자료 메모: `outline_ji` [02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/outline_ji/Hangul-5_outline_ji.md](02_Hangul/5_Sound_change_rules/outline/outline_ji/Hangul-5_outline_ji.md)(파일 날짜 2026-11-16). 레슨의 틀과 자료 지정이 있고 규칙 목록은 없다(규칙은 V8 brainstorm과 기준 자료). outline Agent는 반드시 읽는다. raw [02_Hangul/5_Sound_change_rules/](02_Hangul/5_Sound_change_rules/): 01_Ji_draft 2개(batchim sound change rules, compound 받침. 옛 번호, 참고), 02_yt_md 7개, 03_Amira 7개, 06_ext_sources `표준 발음법 발췌.md`(표준 발음법 제12~16항 받침의 발음, 제17~22항 음의 동화, 제23~28항 경음화, 제29항 ㄴ 첨가). V8의 "효과"는 raw 어디에도 없다.
-- 상태: Ji 확인 2026-12-03. 영어 대사 최종본 Ji 확정 2026-12-27 ([production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md](02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)). outline v4(FINAL의 논리를 옮김) Ji 확인 2026-12-27 ([production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v4.md](02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v4.md))
+- 상태: Ji 확인 2026-12-03. 영어 대사 최종본 Ji 확정 2026-12-27, 마지막 수정 Ji 확인 2026-12-28 ([production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md](02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)). outline v5(FINAL의 논리를 옮김) Ji 확인 2026-12-28 ([Hangul-5_outline_v5.md](02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v5.md))
 
 #### Hangul-6 Spacing & Special Rules: 띄어쓰기 & 사이시옷
 

@@ -1701,3 +1701,89 @@
 - 이행: mp4를 제외한 변경분 62개 파일을 커밋하고 `origin/post-Hangul-5`에 push 완료.
 - 특이사항: push 뒤 이 대화 기록을 추가했으므로 이 기록만 로컬에 미커밋 상태.
 <!-- codex-turn:01a2b326-7393-7e50-80d9-5944bcd0c21f -->
+
+## 2026-12-27 12:07 Hangul-6 outline v1 새로 작성
+- Ji가 시킨 것: “Hangul-6 outline 작업 후 dwight 호출 후 draft_v1 작성해줘”. 이어 “Hangul-6 기존 자료 확인하지 말고 관련 지침대로 새로 작업해”.
+- 이해한 것: 이 레슨의 기존 원본과 산출물을 열지 않고, 확정 레슨 계획과 공통 가이드로 outline을 새로 쓴다. Ji 확인 뒤 그 판을 Dwight에게 넘긴다.
+- 이행: [Hangul-6_outline_v1.md](../../02_product/02_course_creation/production/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/outline/Hangul-6_outline_v1.md) 작성과 [레슨 인덱스](../../02_product/02_course_creation/production/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/6_Spacing_Special_Rules_띄어쓰기_사이시옷.md) 등록. 큰 집과 큰집으로 뜻 차이를 보여 준 다음 김칫국으로 사이시옷의 위치를 짚고 발음과 사전 확인으로 잇는다. 로컬 입력 링크 네 개를 확인했다.
+- 특이사항: Ji의 outline 확인을 요청했다. Dwight 호출과 draft v1은 확인 뒤 진행한다.
+<!-- codex-turn:01a2b572-7a50-7101-9009-ae452622e846 -->
+
+## 2026-12-28 16:23 Hangul 섹션 FINAL 대사의 자음 낱글자를 자음 이름으로
+- Ji가 시킨 것: Hangul 섹션 draft FINAL 대사에서 각 자음을 자음 이름으로 바꾸기(audio 생성에 필요). 예: ㄱ, ㄷ, and ㅂ → 기역, 디귿, and 비읍.
+- 이해한 것: AI 음성이 낱글자를 잘못 읽지 않게, 소리 내어 읽는 대사만 바꾼다. 제목, 화면 메모, 주석은 읽지 않으므로 그대로 둔다.
+- 이행: [Hangul-2_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/2_Consonants/draft/Hangul-2_draft_FINAL.md) 6곳, [Hangul-3_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/3_Vowels/draft/Hangul-3_draft_FINAL.md) 2곳, [Hangul-4_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 여섯 줄. 머리 줄에 고친 내용을 적음. Hangul-1과 Hangul-5는 대사에 바꿀 자음이 없어 손대지 않음. Hangul-2의 "ㅅ is 시옷"은 "This is 시옷"으로, "ㅎ, 히읗"은 "히읗"으로 다듬음.
+- 특이사항: 대사 속 모음 낱글자 15줄(Hangul-1~4)은 요청 밖이라 두고 Ji에게 물음. 대사 줄에 섞인 읽지 않을 글(Hangul-1 괄호 화면 메모 2곳, Hangul-3 Context 문단)과 Hangul-2 '사ㅅ...' 2곳도 알림. 작성log: Hangul-2는 이미 적힌 판이라 record가 멈춤(값 그대로), Hangul-3·4는 Ji 판으로 둠. 실제 AI 음성으로는 확인하지 않음.
+<!-- claude-turn:64d5c127-261228162101 -->
+
+## 2026-12-28 16:28 Hangul 섹션 FINAL 대사의 모음 낱글자와 읽지 않을 글
+- Ji가 시킨 것: “응, 모음도 바꾸고 읽지 않을 글은 화면 메모로 옮겨줘”.
+- 이해한 것: AI 음성이 대사 줄을 그대로 읽어도 되게, 모음 낱글자는 소리(아, 오 등)로 바꾸고 읽지 않을 글은 대사 줄에서 뺀다.
+- 이행: 모음 낱글자가 든 15줄 가운데 12줄을 바꿈([Hangul-1_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md) 1, [Hangul-2_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/2_Consonants/draft/Hangul-2_draft_FINAL.md) 5, [Hangul-3_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/3_Vowels/draft/Hangul-3_draft_FINAL.md) 5, [Hangul-4_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 1). 읽지 않을 글 5곳을 화면 메모로 옮김(Hangul-1 2곳, Hangul-3 3곳. 앞 보고에서 빠뜨린 Brother eugh 설명과 "화면으로 재승, 제승" 포함). 머리 줄의 고친 내용과 단어 수를 맞춤(Hangul-1 952, Hangul-3 약 1,053).
+- 특이사항: Hangul-3의 세 줄(209, 215, 221행. 아이, 야이, 오이 묶음)은 말이 겹쳐 고칠 문장만 Ji에게 보임, 답 기다림. '사ㅅ...' 2곳, (mai)·(dei), Hangul-4의 (옥)꼬리 줄은 그대로 두고 알림. 작성log: Hangul-1·2는 이미 적힌 판이라 record가 멈춤(값 그대로). 실제 AI 음성으로는 확인하지 않음.
+<!-- claude-turn:64d5c127-261228162614 -->
+
+## 2026-12-28 17:19 Hangul-3 겹치는 세 줄, Hangul-5 ㄴ insertion 이름
+- Ji가 시킨 것: 1. Hangul-3 세 줄 고침 OK. 2. AI로 들어 볼 세 곳('사ㅅ...', (mai)·(dei), (옥)꼬리)은 일단 지금대로 둠. 3. Hangul-5 FINAL의 N-insertion 이름을 ㄴ insertion으로. 이어 “대사의 발음은 니은 insertion으로 할거야”.
+- 이해한 것: 규칙 이름은 ㄴ insertion이고, 소리 내어 읽는 대사는 앞의 audio 결정과 같이 니은 insertion으로 적는다.
+- 이행: [Hangul-3_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/3_Vowels/draft/Hangul-3_draft_FINAL.md) 세 줄 고침. [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md) 대사 10곳은 니은 insertion, 제목·화면 메모·의도 주석 5곳은 ㄴ insertion. 머리 줄에 고친 내용을 적음.
+- 특이사항: Hangul-5 주석의 "v4_ji_02 N-insertion 메모" 2곳은 옛 판의 제목을 가리키는 말이라 둠. Hangul-5 outline v4와 Hangul-6 outline v1에 옛 이름 N-insertion이 남아 있어 Ji에게 고칠지 물음. 실제 AI 음성으로는 확인하지 않음.
+<!-- claude-turn:64d5c127-261228171731 -->
+<!-- claude-turn:64d5c127-261228171806 -->
+
+## 2026-12-28 18:35 Hangul-5 FINAL Summary 다시 쓰기
+- Ji가 시킨 것: Hangul-5 FINAL Summary에 새로 적은 Ji 설명대로 Summary를 재작성.
+- 이해한 것: 규칙을 되짚는 맺음을 버리고, 공식 규칙 가운데 필요한 것만 골랐다는 것과 "외우지 말고 받아들여라"를 당부로 남긴다. Ji 설명의 순서를 그대로 따른다.
+- 이행: [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md) Summary 전체를 새로 씀(3,808단어, 약 25.4분). Ji 설명 원문은 Summary 끝 주석에 옮겨 둠. [레슨 인덱스](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/5_Sound_change_rules.md)의 단어 수를 맞춤. 작성log는 record로 적음(작성담당이 Ji에서 세션으로 바뀜).
+- 특이사항: Ji 확인 전. "읽을 수도 없다"는 학생이 이제 한글을 읽을 수 있어 "이해할 수 없다"로 옮김. outline v4 3-16의 "약 250페이지"와 옛 줄기가 새 Summary와 어긋나 고칠 안을 Ji에게 올림.
+<!-- claude-turn:55c97296-261228183310 -->
+
+## 2026-12-28 19:11 Hangul-5 FINAL Summary 원어민 검토
+- Ji가 시킨 것: Ji가 손본 Summary를 영어 원어민 입장에서 검토.
+- 이해한 것: Ji의 흐름과 강조는 두고, 원어민 귀에 걸리거나 글자 그대로 들으면 틀린 곳만 짚는다. 검토 요청이라 파일은 고치지 않는다.
+- 이행: 꼭 고칠 곳 다섯(첫 문장의 "Like I told you", "where it goes through", "So every now and then"의 이어짐, "too many exceptions ... like you saw", 마지막 당부의 "as well as")과 작은 것 둘을 고칠 문장과 함께 보고.
+- 특이사항: 파일은 그대로이고 Ji의 "응" 뒤에 반영한다. 반영할 때 의도 주석, 단어 수, 레슨 인덱스도 맞춰야 한다. outline v5는 아직 답이 없고, Ji가 UNDERSTANDING을 다시 넣어 앞서 낸 문구도 바뀌어야 한다.
+<!-- claude-turn:55c97296-261228191121 -->
+
+## 2026-12-28 20:10 Hangul-5 FINAL 8부 한국, 한국말 다시 쓰기
+- Ji가 시킨 것: 선택한 줄(8부 끝 Ji 설명)을 읽고 그 파트를 재작성.
+- 이해한 것: 1부의 방에, 방게와 맞대지 않고 mango로만 설명한다. 공식 규칙이 아니라는 것을 밝히고 한국 [항국]에서 한국말 [항궁말]로 잇는다.
+- 이행: [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md) 8부 끝 세 문단과 화면 메모, 의도 주석을 새로 씀. Ji 설명 원문은 주석에 둠. 단어 수(3,848단어, 약 25.7분)와 레슨 인덱스를 맞춤.
+- 특이사항: Ji 확인 전. 그 사이 Ji가 FINAL의 다른 곳도 고쳐서 단어 수에 함께 들어감. outline v4의 8부 줄에 한국말이 없어 v5를 만들 때 넣자고 올림.
+<!-- claude-turn:55c97296-261228200950 -->
+
+## 2026-12-28 20:15 Hangul-5 outline v5와 수정기록
+- Ji가 시킨 것: "응, FINAL에 맞춰 outline v5랑 수정기록 만들어줘".
+- 이해한 것: FINAL 수정은 끝났고(Ji 확인 2026-12-28), 논리의 정본인 outline이 옛 내용으로 남지 않게 FINAL 전체와 맞춘다. 문장만 다듬은 곳은 옮기지 않는다.
+- 이행: [Hangul-5_outline_v5.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v5.md)와 [수정기록](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/수정기록/Hangul-5_outline_v4tov5_수정기록.md)을 만듦. 부분 순서는 그대로이고 예(각도, 남도록), 3-7 "대부분" 뺌, 3-9 번외 한국말, 3-16 Summary, ㄴ insertion 이름이 바뀜. [레슨 인덱스](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/5_Sound_change_rules.md)에 두 행을 더함. FINAL은 대사를 그대로 두고 확인 표시와 의도 주석만 맞춤.
+- 특이사항: outline v5는 Ji 확인 전. 레슨 계획 코스 공통 표의 "남게 → 남께"와 상태 칸, Hangul-6 outline v1의 N-insertion 두 곳과 v4 링크가 어긋나 고칠 안을 Ji에게 올림.
+<!-- claude-turn:55c97296-261228201415 -->
+
+## 2026-12-28 20:17 Hangul-5 FINAL 합성어 예외에 돌다리 추가
+- Ji가 시킨 것: "in most cases"는 넣지 않음(예외가 많다고 이미 말했으니 들어 있는 뜻). 볶음밥은 예외가 아님(보끔빱). 불고기 뒤에 돌다리를 예외로 하나 추가.
+- 이해한 것: 합성어 fortition의 문장은 그대로 두고 예외만 하나 늘린다.
+- 이행: [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md) 6부 불고기 뒤에 돌다리 화면 메모와 두 문장, 근거 주석을 더함. 단어 수(3,864단어, 약 25.8분)와 레슨 인덱스를 맞춤.
+- 특이사항: 세션이 볶음밥을 tense가 안 되는 예로 든 것은 틀렸음(Ji 정정). outline v5 확정과 다른 문서의 옛 내용 고치기는 Ji 답이 없어 그대로 두고 다시 물음. outline v5에는 아직 돌다리가 없음.
+<!-- claude-turn:55c97296-261228201737 -->
+
+## 2026-12-28 21:22 Hangul-5 FINAL 최종 점검
+- Ji가 시킨 것: "마지막으로 Hangul-5 FINAL 최종 점검 후에 아직 답 못받은 것에 대해 정리하자".
+- 이해한 것: Ji가 손본 지금 FINAL을 학생 귀와 사실 기준으로 끝까지 보고, 남은 결정(outline v5 확정, 다른 문서의 옛 내용)을 지금 FINAL에 맞춰 다시 정리한다. 점검이라 파일은 고치지 않는다.
+- 이행: [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md) 전체를 읽음(3,871단어, 약 25.8분). 뜻이 틀린 곳 둘(색연필 crayon, 돌다리 stepping stones), 영어로 걸리는 곳 여섯을 고칠 문장과 함께 보고. 본문의 dash, 낱글자 자모, 대괄호 발음은 0건.
+- 특이사항: FINAL은 2026-12-28 21:19에 다시 저장됐고, 20:15에 만든 outline v5가 Summary 순서, 이·여·히·혀 조건, 돌다리에서 어긋남. FINAL 주석의 색연필과 random 근거, 단어 수도 옛 내용. 모두 Ji의 "응" 뒤에 고친다. 실제 AI 음성으로는 확인하지 않음.
+<!-- claude-turn:55c97296-261228212034 -->
+<!-- claude-turn:55c97296-261228212213 -->
+
+## 2026-12-28 21:25 Hangul-5 FINAL 마무리와 outline v5 확정
+- Ji가 시킨 것: "응, 셋 다 추천대로 고쳐줘"(FINAL 여덟 곳, outline v5 확정, 다른 문서의 옛 내용).
+- 이해한 것: 보고한 안 그대로만 고치고, FINAL과 outline v5와 레슨 계획이 같은 내용을 가리키게 한다.
+- 이행: [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md) 뜻 둘(colored pencil, stone bridge)과 영어 여섯 곳을 고치고 주석을 맞춤(3,873단어, 약 25.8분). [Hangul-5_outline_v5.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v5.md)와 수정기록에 돌다리, 이·여·히·혀, Summary 순서를 넣고 Ji 확인 2026-12-28로 적음. [레슨 인덱스](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/5_Sound_change_rules.md), [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md)(남도록, 상태 칸), [Hangul-6_outline_v1.md](../../02_product/02_course_creation/production/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/outline/Hangul-6_outline_v1.md)(ㄴ insertion 두 곳, 입력 링크 v5)를 맞춤. 작성log는 record로 적음.
+- 특이사항: Hangul-5 대사와 outline은 확정됐고 다음은 conti. 실제 AI 음성으로는 확인하지 않음.
+<!-- claude-turn:55c97296-261228212447 -->
+
+## 2026-12-28 21:29 현재 브랜치 커밋과 push
+- Ji가 시킨 것: 현재 branch(post-Hangul-5)에 커밋하고 push, 그전 버전은 덮어씀.
+- 이해한 것: 원격 post-Hangul-5는 로컬 HEAD(b5ac792f)와 같아서 fast-forward로 충분하다. 강제 push는 필요 없다. 동영상(mp4)은 빼고 텍스트 산출물만 올린다(직전 snapshot 규칙과 같음).
+- 이행: 수정된 draft, outline, 수정기록, 레슨 인덱스, lesson_plan_input, 작성log, conversation_log를 커밋하고 push함(결과는 아래 특이사항에 적음).
+- 특이사항: mp4 15개(display, archive, 03_tech 등)는 커밋하지 않고 untracked로 남김.
+<!-- claude-turn:a6b0a4f8-261228212843 -->

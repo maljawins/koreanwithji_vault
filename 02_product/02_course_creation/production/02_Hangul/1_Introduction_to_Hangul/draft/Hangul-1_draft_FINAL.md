@@ -15,12 +15,12 @@ effort: high
 ---
 <!--
 Hangul-1 Introduction to Hangul: 대사 최종본 (영어 대사 + 화면 메모)
-상태: Ji 확정 2026-12-13("전부 고치고 최종본으로 확정한다"). 같은 날 Ji 답으로 두 곳 더(Both 약 문장, ㅇ 화면 표기). 다음 step은 conti(display_guide).
+상태: Ji 확정 2026-12-13("전부 고치고 최종본으로 확정한다"). 같은 날 Ji 답으로 두 곳 더(Both 약 문장, ㅇ 화면 표기). 다음 step은 conti(display_guide). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 모음 낱글자 1곳을 소리(오)로 바꾸고, 대사에 섞인 화면 지시 2곳을 화면 메모로 옮겼다.
 바탕: Hangul-1_draft_v12_ji_03.md(Ji 3차 수정, 고치지 않음)에 메인 세션 원어민 검토 7곳(2026-12-13 20:11 보고)을 넣고 주석을 정리했다.
 흐름: Ji 1차 ji판 → 메인 세션 완성본 → Ji 2차 → 메인 세션 v11_ji_edit_02 → Ji 3차 → 이 최종본. Ji 결정 기록은 261213_Hangul-1_ji_01_grilling.md.
 표기: # 섹션 / ## 소주제(화면 제목) / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모(무엇을 보여 주는지만) / HTML 주석 = 의도와 근거(낭독하지 않음).
 주석 모양: 의도 / 근거 / 최종 검토(Ji 3차에서 바꾼 것이 있으면 그것과 이유).
-대사 분량: 957단어(주석, 화면 메모, 제목 제외. 스크립트로 셈. 2026-12-22 Ji 수정 반영), 150wpm 기준 약 6.4분. em dash 0, en dash 0, curly quote 0.
+대사 분량: 952단어(주석, 화면 메모, 제목 제외. 스크립트로 셈. 2026-12-28 수정 반영), 150wpm 기준 약 6.3분. em dash 0, en dash 0, curly quote 0.
 -->
 
 # Intro
@@ -101,9 +101,9 @@ But if you practice exactly the way I show you in the last lesson of this sectio
 
 <!-- 의도: 1부의 "쉽게 설계됐다"의 실물. 글자 수와 짝지어 블록을 만드는 방식을 보이고, 데·파·이를 깐다(5부 데이·파이 포석). 글자 소리는 앞 Disclaimer가 다음 레슨으로 보냈으니 말로는 짜임만, 소리 표기는 화면이 맡는다. / 근거: Ji 2차 화면 메모("romanization으로 ㄷ,ㅔ,ㅍ,ㅏ,ㅇ,ㅣ 각각 보여준다"), 레슨 계획 Hangul-3 표기 목록(ㅔ = eh), 레슨 계획 299행(ㅇ 무음은 Hangul-2·3). / 최종 검토: ㅇ 아래 표기를 "no sound"로. 대사는 그대로 두고 화면으로만 보인다(Ji 2026-12-13) -->
 
-And a block can also have a consonant at the bottom, called 받침. So if you add this character at the 받침 position(화면으로 ㄴ 보여주기), which represents the 'n' sound, 데, 파, and 이 become 덴, 판, and 인.
+And a block can also have a consonant at the bottom, called 받침. So if you add this character at the 받침 position, which represents the 'n' sound, 데, 파, and 이 become 덴, 판, and 인.
 
-> 화면: 데, 파, 이 아래로 ㄴ이 내려와 덴, 판, 인. ㄴ 아래 작은 글씨로 n. 받침 자리 강조.
+> 화면: "this character" 할 때 ㄴ 보여 주기. 데, 파, 이 아래로 ㄴ이 내려와 덴, 판, 인. ㄴ 아래 작은 글씨로 n. 받침 자리 강조.
 
 <!-- 의도: 받침이 무엇인지 이름과 모양만 간략히. 같은 세 블록에 더해 새 글자 없이 받침 자리만 보게 한다. / 근거: Ji 2차 화면 메모("romanization으로 ㄴ: n 보여준다"), outline_ji 받침 예. / 최종 검토: "this block" → "a block". 바로 앞에 블록이 셋(데, 파, 이)이라 "this block" 하나가 무엇인지 뜬다 -->
 
@@ -133,7 +133,7 @@ And since 한글 is read one syllable block at a time, there's also a huge diffe
 
 <!-- 의도: 음절 세기에서 소리 내는 법으로 넘어가는 다리. 블록 단위로 읽는다는 것(4·5부)이 발음 차이의 이유가 되고, 방금 들은 day·pie로 "gliding"을 짚어 뒤의 o와 toy가 같은 원리의 예로 들리게 한다. / 근거: Ji 2차 메모("이렇게 한글을 syllable block단위로 읽기 때문에 syllable을 발음하는 법에도 아주 큰 차이가 있다", "영어 앞의 day와 pie에서 봤듯, 보통 모음을 gliding 시키는 경우가 많다"). -->
 
-For example, in English, you often slide your "o" leaving a slight "oo" sound at the end, like in "go." But when you pronounce the Korean vowel ㅗ, you stay on "oh" and stop there.
+For example, in English, you often slide your "o" leaving a slight "oo" sound at the end, like in "go." But when you pronounce the Korean vowel 오, you stay on "oh" and stop there.
 
 > 화면: go의 o 옆에 "oh-oo", ㅗ 옆에 "oh". ㅗ 쪽은 소리가 끊기는 모양.
 
@@ -149,9 +149,9 @@ The same goes for 받침, the bottom consonant of a syllable block. In English, 
 
 <!-- 의도: 모음에서 받침으로. 4부에서 이름만 본 받침을 다시 일으키고 unreleased의 뜻을 준다. 예는 뒤의 책과 닫이 맡는다(이 문장의 book, dad는 Ji가 뺐다, 2026-12-22). / 근거: raw Miss Vicky Part#1 26~33행, 레슨 계획 Hangul-1 다루는 것. -->
 
-For example, 책, which means "book," ends in this letter (화면으로 ㄱ 표시) which sounds like 'g' or 'k'. But it's not "chaeg" or "chaek." It's just 책.
+For example, 책, which means "book," ends in this letter, which sounds like 'g' or 'k'. But it's not "chaeg" or "chaek." It's just 책.
 
-> 화면: 책(book). 끝 받침 ㄱ 강조. 책 옆에 chaeg / chaek 이 떴다가 지워진다.
+> 화면: 책(book). "this letter" 할 때 끝 받침 ㄱ 강조. 책 옆에 chaeg / chaek 이 떴다가 지워진다.
 
 <!-- 의도: unreleased를 책 하나로 듣게 하고, "chaeg도 chaek도 아니다, 그냥 책"으로 Romanization이 비슷한 소리일 뿐이라는 3부를 귀로 확인시킨다. / 근거: raw Miss Vicky 26~33행. chaeg은 Ji의 표기(ㄱ = g), chaek은 영어 화자가 흔히 쓰는 표기. / 최종 검토: Ji가 약 예를 빼고 책 하나로 바꿨다(2026-12-22. 그 전은 "Both 약 ... and 책 ... end in ㄱ", Ji 2026-12-13). -->
 
