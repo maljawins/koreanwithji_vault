@@ -273,3 +273,12 @@
 - 이행: git 상태를 읽기만 하고 확인함. post-Hangul-7의 내용은 post-Hangul-5와 같은 커밋(6c176153)이고, Hangul-6 FINAL과 Hangul-7 작업은 GitHub에 없다. 지워졌다고 나온 raw 파일은 폴더 이름 변경으로 옮겨진 것이고 내용이 같다. 영상은 빼고 커밋해 같은 브랜치에 올리기를 추천함.
 - 특이사항: 커밋과 push는 하지 않음. Ji 답을 기다린다. Round 17 Q1(Numbers-1까지 시험)도 답을 기다린다.
 <!-- claude-turn:bb616271-261230134142 -->
+
+
+## 2026-12-30 14:28 post-Hangul-7에 commit하고 push
+
+- Ji가 시킨 것: "응, 영상만 빼고 commit해서 post-Hangul-7에 push해줘"
+- 이해한 것: Hangul-6, 7을 비롯해 지금까지의 변경을 GitHub에 백업한다. mp4는 뺀다.
+- 이행: 파일 177개를 commit(29eff7ca)하고 origin의 post-Hangul-7에 push함. 원격과 로컬이 같은 commit인 것을 확인함. 올리기 전에 비밀 키 모양과 100MB 넘는 파일이 없는지 확인함. 이 기록은 바로 뒤의 작은 commit으로 올림.
+- 특이사항: mp4 27개는 GitHub에 없다(따로 백업 필요). PR은 열지 않음. Round 17 Q1(Numbers-1까지 시험)은 Ji 답을 기다린다.
+<!-- claude-turn:bb616271-261230142728 -->
