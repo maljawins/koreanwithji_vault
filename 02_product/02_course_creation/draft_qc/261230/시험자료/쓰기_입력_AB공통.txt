@@ -1,0 +1,1294 @@
+
+
+######## 1. Style reference: Hangul-4 FINAL (Ji approved) ########
+
+---
+날짜: 2026-12-19
+작성담당: Ji
+환경:
+effort:
+모델:
+시작시간:
+완료시간:
+토큰소모량:
+토큰소모금액:
+입력:
+  - "[Hangul-4_draft_v8_ji_edit_03.md (맺음 두 줄만 Ji가 고침)](Hangul-4_draft_v8_ji_edit_03.md)"
+메모: "누가: Ji 확정 / v8_ji_edit_03에서 맺음 두 줄만 Ji가 고침 / 작업일시: Ji 확정 2026-12-19 22:01, 22:08 머리 줄 고침 (worklog 261219) / 작성log: v8에서 맺음 두 줄만 Ji가 고침. / FINAL 뒤 고침(Ji 지시): 자음 낱글자가 든 여섯 줄을 이름으로, 모음 낱글자 1곳을 소리로(2026-12-28), 화면 예시 단어에 Ji romanization을 붙임(2026-12-29)."
+---
+<!--
+Hangul-4 Consonant types & 받침: 영어 대사 최종본 (영어 대사 + 화면 메모)
+상태: 다단계 FINAL, Ji 확정 2026-12-19.
+한 일: v8_ji_edit_03에서 Ji가 맺음 두 줄을 고침(복습 당부를 "going back over all the lessons in the Hangul section"에서 "reviewing everything you've learned so far"로, 작별 줄 앞으로 옮김). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자가 든 여섯 줄을 자음 이름으로, 모음 낱글자 1곳을 소리(이)로 바꿨다. FINAL 뒤 고침(2026-12-29, Ji 지시): 화면에 뜨는 한국어 예시 단어 옆에 [Ji_romanization.md](../../Ji_romanization.md) 표기로 romanization을 붙였다. 음절 사이는 하이픈으로 나누고, 소리가 바뀌는 단어는 바뀌기 전과 바뀐 뒤를 둘 다 적는다(예: 악기 ag-gi → a-ggi). 받침은 대표음으로 적었다(앜, 앆도 ag).
+대사 분량: 1,099단어, 약 7.3분(150 wpm)
+em dash 0, en dash 0, curly quote 0
+-->
+
+# Intro
+
+> 화면: 한글 문장 몇 줄. 뜻은 띄우지 않는다.
+
+So far, you've learned how 한글 is pronounced in general, as well as all the consonants and vowels. So I'm sure you have a pretty good idea of the basics at this point.
+
+But when you listen to an actual Korean sentence, you'll notice some words sound a bit different from how they're spelled. This happens when you read multiple syllables together, and we'll cover that in the next lesson.
+
+So in this lesson, we're going to go over a few prerequisites about consonants and 받침 to get you ready for the next lesson.
+
+<!-- 의도: 학생이 지금까지 배운 것에서 출발해, 실제 문장이 쓰인 것과 다르게 들리는 경험으로 다음 레슨(여러 음절을 함께 읽을 때)을 열고, 이 레슨은 그 준비라고 자리를 잡는다. / 근거: v7_ji_03 Intro(Ji 영어), 프로필 §1. / v3: Ji 영어 그대로. -->
+
+## 1. The Three Types of Consonants
+
+> 화면: 자음 세 종류와 네 짝 시각화. plain | aspirated | tense 표 형태로 보여 준다. 각 값에 이렇게 넣는다. ㄱ ㅋ ㄲ | ㄷ ㅌ ㄸ | ㅂ ㅍ ㅃ | ㅈ ㅊ ㅉ | ㅅ X ㅆ / ㅇ ㅎ X (X 유지)
+
+In Korean, there are three types of consonants: plain, aspirated, and tense.
+
+The plain consonants are 기역, 니은, 디귿, 리을, 미음, 비읍, 시옷, 이응, and 지읒.
+
+And these five, 키읔, 티읕, 피읖, 치읓, and 히읗, are called "aspirated consonants," which means there's a bit of extra air added to the sound.
+
+And as you saw in lesson two, these five, 쌍기역, 쌍디귿, 쌍비읍, 쌍시옷, and 쌍지읒, are tense consonants.
+
+Obviously, there's no such thing as a "tense" or "double" 이응, since you can't double "nothing."
+
+Another thing you might have noticed is that 시옷 is the only consonant that has a tense version but no "aspirated" letter of its own. Well, it does sometimes change into a "sh" sound, but we'll get to that in a minute, after we look at the difference between 시옷 and 쌍시옷.
+
+<!-- 의도: 세 종류와 짝을 Ji의 표로 보이고, ㅇ에 tense가 없는 까닭과 ㅅ에 aspirated 글자가 없다는 것을 짚어 2부의 sh로 넘긴다. / 근거: v7_ji_03 1부(Ji 영어), outline 3-2, Ji_draft types_of_consonants 80행, Hangul-2 FINAL 4부. / v3: Ji 영어 그대로. -->
+
+## 2. ㅅ VS ㅆ "Smooth" VS "Sound"
+
+> 화면: 살 sal vs 쌀 ssal(의미 Flesh/Rice).
+
+If you're a native English speaker, you'll probably find these two sounds quite hard to distinguish.
+
+So I'm going to let you hear the difference first. 살, 쌀. 살, 쌀. 살, 쌀.
+
+Now, I'm sure 쌀 is way easier for you, 'cause it sounds closer to the English "s," like in "sound," whereas 살 sounds a lot softer.
+
+But that's not to say you can't find the single 시옷 sound in English. It's actually very similar to the sound you make when an "s" is followed by another consonant.
+
+The word "smooth," for example, has a very short "s" sound right before "mooth." All you have to do is take that sound and stretch it out by adding a vowel to it, like 스, 스, 스, 사, 사, 사, 사, 살.
+
+So here it is again: 살, smooth, and 쌀, sound.
+
+<!-- 의도: 살 vs 쌀을 먼저 귀로 듣게 하고, 익숙한 쌀(sound의 s)에서 출발해 ㅅ도 영어 안에 있는 소리(자음 앞 s의 hissing)로 잇고, smooth의 s를 늘이는 시연으로 소리를 만들게 한다. / 근거: v7_ji_03 2부(Ji 영어), Ji_draft types_of_consonants 48행, outline 3-3. / v3: Ji 영어 그대로(you'll probably, Now, by adding a vowel 모두 Ji v3 문장). -->
+
+> 화면: 표 형태로 칼럼 = Plain | Aspirated, 값 = 사 sa | 샤 sha / 서 suh | 셔 shuh / 소 so | 쇼 sho / 수 soo | 슈 shoo / 스 seu | 시 shi
+
+Also, when 시옷 meets 이 or vowels that have two strokes, it gets "aspirated" and turns into a "sh" sound, which is why there's no separate "aspirated" letter for 시옷.
+
+사, 샤.
+서, 셔.
+소, 쇼.
+수, 슈.
+스, 시.
+
+<!-- 의도: 1부에서 미룬 ㅅ의 aspirated 소리 sh를 푼다. "two strokes"는 Hangul-3에서 학생이 들은 말(두 획 = Y)이다. / 근거: v7_ji_03 2부, outline 3-3, Hangul-3 FINAL 122행. / v3: Ji 영어 그대로. -->
+
+## 3. 7 sounds of 받침.
+
+> 화면: 7 sounds of 받침.
+
+You know by now that a Korean syllable is supposed to be "cut off clean." And in lesson two, you briefly learned that this is why some consonants sound different in the 받침 position than they do at the top.
+
+For example, an "s" sound after a vowel leaves an extra "스" sound trailing at the end, so it can't properly "close off" the syllable.
+
+And it turns out THESE are the only seven sounds that can cut a syllable off clean as a final consonant.
+> 화면: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ 보여 주기
+
+악, 안, 앋, 알, 암, 압, 앙.
+
+You can clearly hear each one "end" as exactly one syllable. That's why any letter in the 받침 position ends up turning into one of these seven sounds when there's no other syllable after it.
+
+<!-- 의도: Hangul-2에서 들은 "cut off clean"과 ㅅ 받침의 남는 소리에서 출발해, 깔끔하게 끝낼 수 있는 소리가 일곱뿐이라 모든 받침이 이 일곱 가운데 하나로 소리 난다는 결론에 닿게 한다. / 근거: v7_ji_03 3부(Ji 영어), Hangul-2 FINAL 106행, 표준 발음법 제8항. / v3: Ji 영어 그대로. -->
+
+Among these, 니은, 리을, 미음, and 이응 are self-explanatory.
+
+And now we're left with 기역, 디귿, and 비읍.
+
+기역, 키읔, and 쌍기역 are all pronounced as 기역 when they're in the 받침 position. So these three all sound like 악.
+
+> 화면: "these three" 할 때 악 ag, 앜 ag, 앆 ag 보여 주기
+
+And 디귿, 티읕, 시옷, 쌍시옷, 지읒, and 치읓 are all pronounced as 디귿. So these six all sound like 앋.
+
+> 화면: "these six" 할 때 앋 ad, 앝 ad, 앗 ad, 았 ad, 앚 ad, 앛 ad 보여 주기
+
+And 비읍 and 피읖 are both pronounced as 비읍. So these two both sound like 압.
+
+> 화면: "these two" 할 때 압 ab, 앞 ab 보여 주기
+
+<!-- 의도: 일곱 가운데 설명이 필요한 ㄱ ㄷ ㅂ 세 묶음을 보인다. 글자는 화면이, 대표음은 말이 맡는다. / 근거: v7_ji_03 3부, outline 3-4, 표준 발음법 제9항. / v3: Ji 영어 그대로. -->
+
+And when you pronounce them, you have to resist the urge to release that final consonant and stop it before it fully comes out, like 악, 앋, and 압.
+
+And doing that should make you feel some tension in your mouth. And THIS tension is the key to pronouncing double consonants.
+
+<!-- 의도: ㄱ ㄷ ㅂ 받침에서 소리를 막을 때 생기는 긴장을 짚고, 그 긴장을 4부 쌍자음 발음으로 넘기는 다리로 쓴다. / 근거: v7_ji_03 3부(Ji 영어), outline 3-5 Ji의 선택, Ji_draft types_of_consonants 113~115행. / v3: Ji가 v3에서 새로 쓴 문장(As you heard, like 악, And THIS tension) 그대로. v2에서 내가 뺀 And와 넣은 in을 Ji가 되돌렸으므로 다시 손대지 않음. -->
+
+## 4. How to pronounce double (tense) consonants
+
+> 화면: 다섯 실단어 블록 분해(악+기 ag-gi → a-ggi, 닫+다 dad-da → da-dda, 압+박 ab-bag → a-bbag, 첫+사랑 chuhd-sa-rang → chuh-ssa-rang, 낮+잠 nad-jam → na-jjam). tension 느낌 아이콘.
+
+The trick is to maintain that tension while you move on to the next sound.
+
+악기 means "musical instrument." You maintain the tension from the first syllable, 악, and then say 기, so it sounds like 아끼.
+
+닫다 means "to close." 닫 creates the tension, so when you move on to 다, you get 다따.
+
+압박 means "pressure." 압, tension, then 박, so it's pronounced 아빡.
+
+첫사랑 means "first love." Tension from 첫, then 사랑, so it's pronounced 처싸랑.
+
+낮잠 literally means "day sleep," or "nap." 지읒 also sounds like 디귿 in the 받침 position, and that gives you 나짬.
+
+<!-- 의도: 쌍자음 발음의 핵심(받침 긴장 유지 → 다음 소리)을 다섯 실단어로 연습시킨다. 발음 표기(아끼 등)는 Ji가 v2에서 그대로 둠. / 근거: v7_ji_03 4부, outline 3-5, Ji_draft types_of_consonants 115~132행. / v3: Ji 영어 그대로(Let's practice with real words는 Ji가 지움). -->
+
+But there are a lot of words that start with a double consonant right from the first syllable, like 꼬리, 따로, 빠르다, 싸다, and 짜다.
+
+> 화면: 꼬리 ggo-ri: tail, 따로 dda-ro: separately, 빠르다 bba-reu-da: quick, 싸다 ssa-da: cheap, 짜다 jja-da: salty
+
+These are probably harder to pronounce than the five before. So when you first practice them, imagine the plain version of the double consonant as a 받침 in front of the word, and keep that same tension as you say it.
+
+(옥)꼬리. (앋)따로. (압)빠르다. (앋)싸다. (앋)짜다.
+
+> 화면: imaginary 받침 시각화. (옥)꼬리 (og)ggo-ri, (앋)따로 (ad)dda-ro, (압)빠르다 (ab)bba-reu-da, (앋)싸다 (ad)ssa-da, (앋)짜다 (ad)jja-da. 괄호 안 받침 글자는 흐리게.
+
+Once you get used to the feeling of that tension in your mouth, you'll be able to pronounce double consonants a lot more easily.
+
+<!-- 의도: 단어 첫머리 쌍자음은 앞에 받침이 없어 더 어렵다는 것을 인정하고, 상상의 받침으로 같은 긴장을 만들게 한다. / 근거: v7_ji_03 4부, outline 3-5 Ji의 선택, Ji_draft types_of_consonants 137행. / v3: Ji 영어 그대로. -->
+
+## 5. Compound 받침
+
+> 화면: 10개 겹받침 표(첫째/둘째 dominant 색 구분).
+
+Last but not least, we have compound 받침, called 겹받침 in Korean. These only appear in the 받침 position, meaning you'll never see them at the beginning of a syllable. And there are eleven in total, but 리을시옷 is almost never used today, so we'll leave it out. That leaves ten.
+
+> 화면: "리을시옷" 할 때 ㄽ 보여 주기
+
+Now, they're not really as complicated as they look. Just because there are two consonants in a row doesn't mean you pronounce both of them. You only pronounce the dominant letter as one of the seven sounds of 받침 we learned earlier.
+
+For 기역시옷, 니은지읒, 니은히읗, 리을비읍, 리을티읕, 리을히읗, and 비읍시옷, the first letter is the dominant one.
+
+So, this is pronounced 넉,
+this is pronounced 안,
+this is ALSO pronounced 안,
+and this is pronounced 널,
+and this is pronounced 할,
+and this is pronounced 일,
+and this is pronounced 갑.
+
+> 화면: "this" 할 때마다 차례로 넋 nuhg, 앉 an, 않 an, 넓 nuhl, 핥 hal, 잃 il, 값 gab을 하나씩 보여 주기. 첫째 글자(dominant) 색 강조.
+
+And in 리을기역, 리을미음, and 리을피읖, the second letter is the dominant one.
+
+So, this is pronounced 익,
+this is pronounced 삼,
+and this is pronounced 읍.
+
+> 화면: "this" 할 때마다 차례로 읽 ig, 삶 sam, 읊 eub을 하나씩 보여 주기. 둘째 글자(dominant) 색 강조.
+
+<!-- 의도: 겹받침이 받침 자리에만 온다는 것, 어려워 보여도 dominant letter 하나만 3부의 일곱 소리 가운데 하나로 발음한다는 것, 일곱은 첫째 글자·셋은 둘째 글자가 dominant라는 것을 주고, 묶음마다 실제 글자가 어떻게 소리 나는지 바로 들려준다. 규칙 이름은 말이 읽고, 예 글자는 화면이 "this"에 맞춰 보인다. / 근거: v7_ji_03 5부(Ji 영어), outline 3-6, Ji_draft compound_받침 16~20행, 표준 발음법 제10~11항(넋[넉], 앉[안], 넓[널], 핥[할], 값[갑], 읽[익], 삶[삼], 읊[읍]), 제12항(않[안], 잃[일]). / v3: (1) 대사 안 괄호 "(화면으로 ㄽ)", "this(넋)" 등은 화면 메모로 옮겼다(대사에 남으면 읽힐 수 있다). (2) 할, 일 뒤 쉼표(목록이 이어짐). (3) "the second letter is the dominant one:" 뒤 콜론을 마침표로(다음 줄이 So로 새로 시작). 발음 열 개는 모두 맞아 내용은 손대지 않음. -->
+
+## 6. Closure
+
+> 화면: 한글 전체 복습 화면(자음, 모음, 받침, 겹받침). 다음 레슨 예고(sound change rule).
+
+You've now learned all nineteen consonants, all twenty-one vowels, and how to pronounce 받침. And that means you know how to pronounce any syllable block on its own.
+
+So in the next lesson, we're going to learn how to pronounce multiple syllables together, naturally.
+
+Just a heads-up, though: the next lesson won't be so easy.
+
+So I'd recommend reviewing everything you've learned so far before you move on. I'll see you in the next one.
+
+<!-- 의도: Ji 메모를 영어로. 지금까지 배운 것(자음, 모음, 받침)을 묶어 "음절 하나는 다 발음할 수 있다"로 닫고, Intro가 연 약속(여러 음절을 함께 읽기)을 다음 레슨으로 잇고, 다음 레슨이 쉽지 않을 수 있으니 Hangul 섹션을 복습하라고 당부한다. / 근거: v7_ji_03 6부(Ji 영어), 프로필 §5(어려움은 내용에 대해 인정하고 바로 할 일로, 당부는 명령보다 I'd recommend 모양), §7(레슨 끝 다음 레슨 + 작별). / v3: Ji 영어 그대로(And that means you know how, we're going to learn how to pronounce, won't be so easy 모두 Ji v3 문장). -->
+
+
+
+######## 2. Style reference: Hangul-5 FINAL, the lesson just before this one (Ji approved) ########
+
+---
+날짜: 2026-12-29
+작성담당: 세션
+환경: claude
+effort: high
+모델: opus 5.6
+시작시간: 01:16:26
+완료시간: 01:42:16
+토큰소모량: 2781543
+토큰소모금액: 1.4693
+입력:
+  - "[Hangul-5_draft_v11_ji_06.md](Hangul-5_draft_v11_ji_06.md)"
+메모: "누가: Ji 확정 2026-12-29 (v12_ji_edit_05의 이름을 바꿈) / 메인 세션(Claude)이 v11_ji_06에서 밭에, 밭이를 끝에, 끝이로 바꾸고 13부의 집안일, 겉이불, 밭일 자리를 맞춤(Ji 2026-12-29). / FINAL 뒤 고침(Ji 지시): 화면 예시 단어에 Ji romanization을 붙임(2026-12-29)."
+---
+<!--
+Hangul-5 Sound Change Rules (KWJ-L0008): 영어 대사 최종본 (영어 대사 + 화면 메모)
+상태: 다단계 FINAL, Ji 확정 2026-12-29. v12_ji_edit_05의 이름을 바꾼 것이다. 전에 FINAL이던 판은 v9_ji_05다.
+한 일: 1부와 12부의 밭에, 밭이를 끝에, 끝이로 바꿨다. 13부의 담요는 집안일로 바꾸고(Ji가 v11에서) 까닭을 붙였다. palatalization의 조건에 히, 혀를 더한 것(Ji가 v11에서)에 화면과 다음 문장을 맞췄다. 밭일을 밭이와 맞대던 문장과 한여름을 다시 부르던 문장은 뺐다. 화면의 빠진 뜻을 채웠다. 화면의 뜻풀이에서 "to + verb"는 dictionary form에만 쓴다(Ji). FINAL 뒤 고침(2026-12-29, Ji 지시): 화면에 뜨는 한국어 예시 단어 옆에 [Ji_romanization.md](../../Ji_romanization.md) 표기로 romanization을 붙였다. 음절 사이는 하이픈으로 나누고, 소리가 바뀌는 단어는 바뀌기 전과 바뀐 뒤를 둘 다 적는다(예: 난로 nan-ro → nal-lo). 바뀌는 중간 단계(업서, 넉시 등)와 X를 단 틀린 발음에는 붙이지 않았다. 같은 줄에 다시 나온 단어는 바뀐 뒤만 적었다.
+표기: # 섹션 / ## 소주제(화면 제목) / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거(낭독하지 않음). 대사에서 발음은 Hangul-4 FINAL처럼 대괄호 없이 소리 나는 대로 적고, 대괄호 발음은 화면에만 쓴다.
+AI voiceover: 맞춤법대로 쓴 단어는 AI가 이미 바뀐 소리로 읽는다(신라 → "실라"). 그래서 원래 단어와 바뀐 소리를 나란히 말하는 자리는 단어를 말하지 않고 this로 가리킨다. this는 화면에서 그때 강조된 단어이고, 화면 메모에 적힌 순서대로 하나씩 강조한다. 바뀌기 전 소리나 중간 단계를 들려줄 때는 음절마다 마침표를 찍어 끊어 읽게 한다(난. 로. / 꼳. 닙.).
+대사 분량: 3,891단어(제목, 화면 메모, 주석 제외), 150wpm 기준 약 25.9분. 발음 시범과 쉼은 넣지 않은 값이다.
+-->
+
+# Intro
+
+> 화면: 악기 [아끼] ag-gi → a-ggi - musical instrument. 기와 끼를 나란히.
+
+In the last lesson, you learned that when you hold the tension from 악 and go straight into 기, you get a tense 쌍기역 sound, so it sounds like 아끼.
+
+But if you look at the actual spelling, there's no 쌍기역 in it. It's the 기역 받침 that changed the sound of the next one.
+
+So you've already learned ONE of the sound change rules, where one consonant affects the sound of the next one. And before we get into the rest of them, there are a couple of things you need to understand.
+
+<!-- 의도: 이미 입으로 낸 소리에서 출발해, 쓰지 않은 끼가 왜 나는지를 이 레슨의 물음으로 세운다. / 근거: v4_ji_02 Intro(Ji 영어), Hangul-4 FINAL 4부 악기. -->
+
+> 화면: kindness의 d가 흐려진다. did you의 d + y → j.
+
+First, nobody sat down and MADE these rules up. These changes just happen naturally when you speak. And English does this all the time. For example, the D in "kindness" goes silent, and the D in "did you" turns into a J sound.
+
+So the word "rules" might make this sound like a big deal, but they're only there to make it easier to go from one sound to the next, not harder. 
+
+<!-- 의도: 규칙을 외울 목록이 아니라 자연스러운 현상을 보여 주는 설명으로 자리 잡게 한다. / 근거: v4_ji_02 Intro "Ji 설명" 두 줄의 순서(자연스러운 현상 → 영어 예 → rules는 보여 줄 뿐 → 이해). -->
+
+> 화면: tough / though 나란히. though의 앞 h 강조.
+
+And second, there are plenty of exceptions to these rules. So when you run into one, you're just going to have to ACCEPT it and learn the word AS you hear it, just like you did with English, which is far worse and more random than Korean.
+
+For example, the only difference between these two words is one letter. But at some point, you just accepted that this one's "tough" and this one's "though." And that's pretty much what you need to do with the exceptions in Korean, too.
+
+My point is, I don't want you to try and blindly memorize the rules you're about to learn. What I DO want, though, is for you to be able to understand why and how some words are pronounced differently from the way they're written, so you can recognize those words when you hear them.
+
+<!-- 의도: 예외를 대하는 태도를 레슨 앞에서 세운다. 뒤의 예외 자리와 ㄴ insertion, Summary가 이 말에 기댄다. / 근거: v4_ji_02 Intro(Ji 영어). "a couple of things"에 맞춰 Plus를 And second로. -->
+
+# Main Lesson
+
+## 1. Linking
+
+> 화면: ㅇ 자리가 비어 있고, 받침이 그 자리로 옮겨 가는 모양.
+
+We'll start with the easiest one, called "linking."
+
+As you know, 이응 doesn't have a sound of its own at the top of a syllable. So when it comes right after a 받침, the 받침 takes over that empty spot in the next syllable.
+
+> 화면: 옷 [옫] od (clothes) → 옷은 [오슨] od-eun → o-seun (clothes, topic). 꽃을 [꼬츨] ggod-eul → ggo-cheul (flower, obj.), 끝에 [끄테] ggeud-eh → ggeu-teh (at the end), 있어 [이써] id-uh → i-ssuh (have, exist), 앞으로 [아프로] ab-eu-ro → a-peu-ro (from now on).
+
+For example, when you say 옷 on its own, it ends with a 디귿 sound. But when you add 은 to it, the 시옷 moves over, and you get 오슨.
+
+It's the same with these words. The 치읓 moves over to 을, so it's pronounced 꼬츨, and the 티읕 moves over to 에, so it's 끄테. Likewise, this is pronounced 이써, and this is pronounced 아프로.
+
+<!-- 의도: 빈자리를 받침이 차지한다는 한 가지로 linking을 이해시키고, 지난 레슨의 7 받침 소리와 달라지는 까닭을 같은 단어로 들려준다. / 근거: v4_ji_02 Linking 메모 1~3, Hangul-2 FINAL ㅇ, Hangul-4 FINAL 3부. 뒤가 이, 야, 여, 요, 유인 예는 쓰지 않는다(Ji). -->
+
+> 화면: 방에 [방에] bang-eh (in the room). 방게 X. 옆에 mango.
+
+But this doesn't happen with an 이응 받침, because that "ng" sound can only go at the bottom of a syllable. So this is just pronounced 방에. It doesn't turn into 방게, with a G sound after the "ng" like in "mango."
+
+<!-- 의도: 같은 규칙을 이응 받침에 대 볼 학생에게 바로 답한다. mango는 8부 한국 [항국]에서 되가져온다. / 근거: v4_ji_02 Linking 메모 4, v2_ji_01, Ji 답(Round 1 Q3). -->
+
+> 화면: 맛 mad (taste) + 있다 id-da → id-dda (to have) → 맛있다 [마싣따] mad-id-da → ma-shid-dda (to taste good). 맛 mad + 없다 uhb-da → uhb-dda (to not have) → 맛없다 [마덥따] mad-uhb-da → ma-duhb-dda (to taste bad). 작은 글씨로 맛있다 [마딛따] ma-did-dda도 표준 발음.
+
+Now, I told you there'd be exceptions, so here's a few of them with linking.
+
+Two words you're going to hear ALL the time are 맛있다 and 맛없다. 맛 means "taste," 있다 means "to have," and 없다 means "to not have." So 맛있다 means something tastes good, and 맛없다 means it tastes bad.
+
+As you heard, 맛있다 links the way you'd expect, with 시옷 moving over to 있다, like 마싣따. But in 맛없다, what moves over is the 디귿 sound you get when you say 맛 on its own. Again, 마싣따, and 마덥따.
+
+> 화면: 멋 muhd (style, swag). 멋있다 [머싣따] muhd-id-da → muh-shid-dda (to look cool) / 멋없다 [머덥따] muhd-uhb-da → muh-duhb-dda (to lack style). 작은 글씨로 멋있다 [머딛따] muh-did-dda도 표준 발음.
+
+And 멋 means "style" or "swag," so 멋있다 means something or someone looks cool, and 멋없다 means the opposite. You can hear the same difference in these two: 머싣따, 머덥따.
+
+> 화면: 끝에 [끄테] ggeud-eh → ggeu-teh (at the end) / 밭 아래 [바다래] bad a-reh → ba-da-reh (below the field), 꽃을 [꼬츨] ggod-eul → ggo-cheul (flower, obj.) / 꽃 위 [꼬뒤] ggod wi → ggo-dwi (above the flower). 밭 bad (field), 아래 a-reh (below), 꽃 ggod (flower), 위 wi (above).
+
+It happens with these two, as well. In 끝에 and 꽃을, the 티읕 and the 치읓 moved over just as they are. But here, the same 티읕 gives you 바다래, and the same 치읓 gives you 꼬뒤. So with these exceptions, the 받침 turns into one of the seven 받침 sounds from the last lesson first, and THEN it links.
+
+<!-- 의도: Intro의 "예외가 많다"를 첫 규칙에서 바로 회수한다. 무엇이 넘어가는지(원래 글자 / 7 받침 소리)만 듣게 하고, 독립된 단어라서 그렇다는 이유는 말하지 않는다. 따가 나는 까닭은 말하지 않는다(v6에서 Ji가 뺌). / 근거: v4_ji_02 Linking exception 메모, 표준 발음법 제15항. -->
+
+## 2. Linking with compound 받침
+
+> 화면: 앉 [안] an → 앉아 [안자] an-a → an-ja (sit). ㄴ은 남고 ㅈ이 옮겨 간다.
+
+In the last lesson, you learned about the dominant letter in a compound 받침. But when you have a following syllable that starts with 이응, the second letter moves over, so you end up hearing BOTH of them.
+
+So on its own, this is 안. But when you add 아 to it, the 지읒 moves over, and you get 안자.
+
+> 화면: 읊 [읍] eub → 읊어 [을퍼] eub-uh → eul-puh (recite). 핥아 [할타] hal-a → hal-ta (lick), 읽어 [일거] ig-uh → il-guh (read), 젊어 [절머] juhm-uh → juhl-muh (be young).
+
+And it doesn't matter which letter is the dominant one. So on its own, this is 읍, with 피읖 as the  dominant letter. But when you add 어, the 피읖 moves over, and now you can hear the 리을 in 을퍼.
+
+And here's a few more examples: this is 할타, this is 일거, and this is 절머.
+
+<!-- 의도: 지난 레슨에서 배운 dominant letter가 언제까지 맞는 말인지 범위를 잡고, 둘째 글자가 dominant인 읊으로 첫째 글자도 살아난다는 것을 들려준다. / 근거: v4_ji_02 Compound 받침 메모 1, Hangul-4 FINAL 5부, 표준 발음법 제14항. -->
+
+> 화면: 값어치 [가버치] gab-uh-chi → ga-buh-chi (value, worth). 닭이 [다기] dag-i → da-gi (chicken, subj.), 닭은 [다근] dag-eun → da-geun (chicken, topic). 여덟이 [여더리] yuh-duhl-i → yuh-duh-ri (eight, subj.). 사라지는 글자는 흐리게.
+
+But there are exceptions here, too, where only the dominant letter moves over, and the other one just disappears.
+
+This word, for example, which means "value or worth," is pronounced 가버치, not 갑서치. And 닭 means "chicken," but when you add 이 or 은 to it, you get 다기 and 다근, not 달기 and 달근. The number eight, 여덟, loses its 비읍 the same way, so when you add 이, it's pronounced 여더리, not 여덜비.
+
+<!-- 의도: 넘어가는 것이 dominant letter 하나뿐인 드문 단어를 예외로 받아들이게 한다. / 근거: v4_ji_02 Compound 받침 Exception, 예 3은 v2_ji_01의 여덟이. 닭이, 닭은, 여덟이는 Ji가 정한 실생활 발음이다(표준은 [달기], [달근], [여덜비]). -->
+
+> 화면: 악기 ag-gi → a-ggi (musical instrument), 닫다 dad-da → da-dda (to close), 압박 ab-bag → a-bbag (pressure), 첫사랑 chuhd-sa-rang → chuh-ssa-rang (first love), 낮잠 nad-jam → na-jjam (nap). 받침과 뒤 첫 글자를 같은 색으로 짝짓기. 이어서 받침 소리 ㄱ, ㄷ, ㅂ = Tension-makers / 뒤의 ㄱ ㄷ ㅂ ㅅ ㅈ → ㄲ ㄸ ㅃ ㅆ ㅉ.
+
+Now, when you learned how to pronounce double consonants in the last lesson, the 받침 and the consonant after it were the SAME letter in all five examples: 악기, 닫다, 압박, 첫사랑, and 낮잠.
+
+But they don't have to be the same. After a 기역, 디귿, or 비읍 받침 sound, any consonant that has a tense version becomes tense. So from now on, I'm going to call these three 받침 sounds "tension-makers."
+
+> 화면: 없어 → 업서 → [업써] uhb-uh → uhb-ssuh (not have, not exist). 넋이 → 넉시 → [넉씨] nuhg-i → nuhg-ssi (soul, subj.).
+
+And some compound 받침 have a tension-maker as their first letter. So when the second letter moves over, it becomes tense, since it lands right after a tension-maker. So this is pronounced 업써, and this is pronounced 넉씨, both with a tense 시옷 sound.
+
+<!-- 의도: "같은 글자끼리"만 본 지난 레슨을 다섯 자음으로 넓히고, tension-maker라는 이름을 세워 겹받침 linking과 fortition을 잇는다. / 근거: v4_ji_02 "아래 순서를 그대로 따른다" 메모, 값을은 쓰지 않는다(Ji), 표준 발음법 제14항, 제23항. -->
+
+## 3. Fortition
+
+> 화면: plain → tense. 각도 [각또] gag-do → gag-ddo (angle).
+
+This change from a plain consonant to a tense one is called fortition.
+
+So this word, for example, comes out as 각또, where the tension from holding 기역 at the end of 각 carries right into the 디귿 in 도.
+
+> 화면: 꽃다발 [꼳따발] ggod-da-bal → ggod-dda-bal (꽃 ggod:flower, 다발 da-bal: bundle, 꽃다발: bouquet), 옆집 [엽찝] yuhb-jib → yuhb-jjib (옆 yuhb:side, 집 jib:house, 옆집: next door). 꽃의 ㅊ → ㄷ 소리, 옆의 ㅍ → ㅂ 소리.
+
+Here's a few more examples. The 치읓 in 꽃 sounds like a 디귿 at the bottom, which makes it a tension-maker. So when you add 다발 after it, it's pronounced 꼳따발. And the 피읖 in 옆 sounds like a 비읍, so when you add 집 to it, you get 엽찝.
+
+<!-- 의도: 이름을 주고, 글자가 아니라 받침 "소리"가 기준이라는 것을 꽃다발, 옆집으로 확인한다. / 근거: v4_ji_02 Fortition(Ji 영어), Hangul-4 FINAL 3부(ㅆ도 ㄷ 소리), 표준 발음법 제23항. -->
+
+## 4. Fortition after compound 받침
+
+> 화면: 앉고 [안꼬] an-go → an-ggo (sit and), 젊지 [점찌] juhm-ji → juhm-jji (young, right?), 넓게 [널께] nuhl-geh → nuhl-ggeh (widely), 핥다 [할따] hal-da → hal-dda (to lick). 남는 받침과 tense가 된 자음 강조. 뒤에 오는 ㄱ ㄷ ㅂ ㅅ ㅈ. ㄶ, ㅀ은 따로 빼 둔다.
+
+But there are a few other 받침s that give you fortition besides the three tension-makers we just saw.
+
+First, in most cases, if a consonant that comes after a compound 받침 has a tense version, it becomes tense. It usually doesn't matter which compound 받침 it is, except for 니은히읗 and 리을히읗. And we'll get to those when we look at the sound changes with 히읗.
+
+So in this word, you still only hear the dominant letter, 니은, but the 고 after it turns into 꼬: 안꼬. Likewise, this becomes 점찌, this becomes 널께, and this becomes 할따.
+
+> 화면: 옮기다 [옴기다] om-gi-da (to move something). 끼에 X.
+
+One exception is 옮기다, which means "to move" something. Although 옮 has a compound 받침, 기 still stays plain, so it's just 옴기다, not 옴끼다.
+
+<!-- 의도: tension-maker가 없어도 생기는 첫째 경우. dominant letter만 들린다는 지난 레슨의 말과 이어 두 소리를 따로 듣게 한다. / 근거: v4_ji_02 Fortition after compound 받침 메모, "In most cases"(Ji, Round 1 Q4), 옮기다 예외(Ji, Round 2 Q4), 표준 발음법 제24항, 제25항. -->
+
+## 5. Fortition after ㄴ, ㄹ, ㅁ
+
+> 화면: 받침 ㄴ, ㄹ, ㅁ.
+
+The second case is after a 니은, 리을, or 미음 받침. But this mostly happens when one of the two syllables has a specific grammatical role. But you've only JUST started learning 한글.
+
+So like I said at the beginning, you're just going to have to accept them the way they sound for now. And I'll teach you the pronunciation along with it when we get to the grammar.
+
+> 화면: "this" 할 때마다 하나씩. 신다 shin-da → shin-dda (to wear, for feet) → 신고 [신꼬] shin-go → shin-ggo (wear and). 가다 ga-da (to go) → 갈 거예요 [갈꺼예요] gal guh-yeh-yo → gal-gguh-yeh-yo (I will go). 남다 nam-da → nam-dda (to remain) → 남도록 [남또록] nam-do-rog → nam-ddo-rog (so that it remains).
+
+I'll just let you hear a few of them. This is pronounced 신꼬, this is pronounced 갈 꺼예요, and this is pronounced 남또록.
+
+<!-- 의도: 둘째 경우. 문법 설명 없이 소리만 받아들이게 하고, 그 문법을 배울 때 발음도 같이 가르친다고 약속한다. verb ending이라는 말은 쓰지 않는다(Ji). / 근거: v4_ji_02 Fortition after ㄴ,ㄹ,ㅁ 메모, 표준 발음법 제24항, 제27항. 신다, 남다는 기본형도 [신따], [남따]라 화면에만 두고 읽지 않는다. -->
+
+## 6. Fortition in compound words
+
+> 화면: 같은 철자 잠자리 둘. 왼쪽은 잠을 자는 자리, 오른쪽은 잠자리(곤충) 사진.
+
+This word has two meanings.
+
+One of them is a compound word, which means it's made up of two words put together: 잠, "sleep," and 자리, "spot" or "place." So it means where you sleep. The other one isn't a compound word. It just means "dragonfly."
+
+> 화면: 잠 jam (sleep) + 자리 ja-ri (spot, place) → 잠자리 [잠짜리] jam-ja-ri → jam-jja-ri (where you sleep) / 잠자리 [잠자리] jam-ja-ri (dragonfly). 이어서 뒤 단어 첫 글자 ㄱ ㄷ ㅂ ㅅ ㅈ.
+
+The first one is pronounced 잠짜리, with fortition, and the other one is just 잠자리, without it.
+
+That's because when two words come together to make a compound word, these five letters at the start of the second word become tense, even if the 받침 before them is not a tension-maker.
+
+> 화면: 눈 noon (snow) + 사람 sa-ram (person) → 눈사람 [눈싸람] noon-sa-ram → noon-ssa-ram (snowman). 달 dal (moon) + 빛 bid (light) → 달빛 [달삗] dal-bid → dal-bbid (moonlight). 김 gim (seaweed) + 밥 bab (rice) → 김밥 [김빱] gim-bab → gim-bbab (kimbap). 빵 bbang (bread) + 집 jib (house) → 빵집 [빵찝] bbang-jib → bbang-jjib (bakery). 작은 글씨로 김밥 [김밥] gim-bab도 표준 발음.
+
+So 눈, "snow," and 사람, "person," make "a snowman." And it's pronounced 눈싸람.
+달 is "moon" and 빛 is "light," so "moonlight." And it's pronounced 달삗.
+김 is "seaweed," and 밥 is "rice," so it's pronounced 김빱.
+And 빵 is "bread," and 집 is "house," so together it means "bakery," and it's pronounced 빵찝.
+
+> 화면: 불 bool (fire) + 고기 go-gi (meat) → 불고기 [불고기] bool-go-gi.
+
+One exception is 불고기, which is 불, "fire," and 고기, "meat" combined. But there's no fortition in it. It's just pronounced 불고기.
+
+> 화면: 돌 dol (stone) + 다리 da-ri (bridge) → 돌다리 [돌다리] dol-da-ri (stone bridge).
+
+Another one is 돌다리, which is 돌, "stone," and 다리, "bridge." It's pronounced 돌다리, not 돌따리.
+
+<!-- 의도: 철자가 같은 두 단어로 "합쳐진 말"이라는 조건을 귀로 먼저 듣게 한 뒤 이유를 준다. 불고기는 14부 물고기 [물꼬기]와 맞대진다. / 근거: v4_ji_02 Fortition in compound words 메모, "in most cases"는 넣지 않음(Ji 2026-12-28, 예외가 많다고 이미 말했다), 불고기 예외(Ji, Round 2 Q4), 돌다리 예외(Ji 2026-12-28. 뜻은 stone bridge. stepping stones는 징검다리), 표준 발음법 제28항. -->
+
+## 7. ㄷ, ㅅ, ㅈ Fortition after ㄹ in Sino-Korean words
+
+> 화면: ㄹ 받침 + ㄷ, ㅅ, ㅈ → ㄸ, ㅆ, ㅉ. 갈등_sino-korean.png [갈뜽] gal-deung → gal-ddeung (conflict), 실수_sino-korean.png [실쑤] shil-soo → shil-ssoo (mistake), 발전_sino-korean.png [발쩐] bal-juhn → bal-jjuhn (development). 단어 옆 한자 강조.
+
+There's also a type of fortition you only get in Sino-Korean words, which, as you learned in the very first lesson, are the words that are derived from Chinese.
+
+When a Sino-Korean word has a 리을 받침 followed by a 디귿, 시옷, or 지읒, that second consonant becomes tense. So these words are pronounced 갈뜽, 실쑤, and 발쩐.
+
+And the only way to tell if a word is Sino-Korean is to look it up in the dictionary. If it is, you'll see Chinese characters next to it. I went over how to use a dictionary in detail in "How to study vocabulary," in the intro section of the course, so you can go back to that lesson if you need to.
+
+<!-- 의도: Hangul-1에서 배운 Sino-Korean을 짧게 되부르고, 학생이 스스로 알아낼 길은 사전뿐이라는 것과 그 방법이 있는 레슨을 알려 준다. / 근거: v4_ji_02 ㄷㅅㅈ Fortition 메모, Hangul-1 FINAL 2부, 레슨 계획 Intro-2, 표준 발음법 제26항. 같은 한자가 반복되는 예외는 쓰지 않는다(Ji). Intro-2 대사는 아직 없다. -->
+
+## 8. Nasalization
+
+> 화면: ㄴ, ㅁ = nasal sounds. Give me → Gimme, Let me → Lemme.
+
+In lesson two, you learned about the nasal sounds, 니은 and 미음. And nasal sounds have a big effect on pronunciation in English, as well. For example, "give me" turns into "gimme," and "let me" turns into "lemme." It's actually harder to separate the words clearly and say "give. me." and "let. me."
+
+And something similar happens to the three tension-makers in Korean when they meet a nasal sound. This is called nasalization.
+
+<!-- 의도: 학생이 아는 nasal sound와 영어 경험(Gimme, Lemme)에서 출발해, 이미 이름 붙인 tension-maker와 만나는 자리로 좁힌다. / 근거: v4_ji_02 Nasalization 메모 1, Hangul-2 FINAL 3부. -->
+
+> 화면: ㅂ 소리 → ㅁ. 앞마당 [암마당] ab-ma-dang → am-ma-dang (front yard), 감사합니다 [감사함니다] gam-sa-hab-ni-da → gam-sa-ham-ni-da (thank you).
+
+This word, for example, means "front yard," and it's much harder to enunciate it as 앞. 마당. So the 비읍 받침 sound turns into a 미음, and it's pronounced 암마당, the same way this one comes out as 감사함니다.
+
+> 화면: ㄱ 소리 → ㅇ. Big mouth. 악마 [앙마] ag-ma → ang-ma (devil), 작년 [장년] jag-nyuhn → jang-nyuhn (last year), 국물 [궁물] goog-mool → goong-mool (broth).
+
+A 기역 sound turns into an 이응. If you say "big mouth" fast, you can feel a slight "ng" sound brush past in the middle. In Korean, that change is a lot more obvious. So this word, which means "devil," is pronounced 앙마. Likewise, this is pronounced 장년 and this is pronounced 궁물.
+
+> 화면: ㄷ 소리 → ㄴ. Good night. 첫날 [천날] chuhd-nal → chuhn-nal (first day), 옛날 [옌날] yehd-nal → yehn-nal (the old days), 끝나다 [끈나다] ggeud-na-da → ggeun-na-da (to end).
+
+And a 디귿 sound turns into a 니은, kind of like how the D in "good night" almost sounds like an N. So this word, meaning "first day," is pronounced 천날. And in the same way, this becomes 옌날, and this becomes 끈나다.
+
+<!-- 의도: 또박또박 끊는 쪽이 오히려 어렵다는 것을 들려주고, 세 tension-maker가 저마다 어떤 콧소리로 바뀌는지 영어 짝(big mouth, good night)과 함께 하나씩 준다. / 근거: v4_ji_02 Nasalization 메모 2~7의 순서, 표준 발음법 제18항. 작년, 국물, 옛날, 끝나다는 "추가 예시" 자리에 세션이 고름. -->
+
+> 화면: ㄴ 받침 + ㄱ → ㅇ. mango의 n 강조.
+
+As a side note, when a 니은 받침 comes right before a 기역, the 니은 sounds like an 이응 in most cases. It's similar to how the N in "mango" turns into an "ng" sound because of the G that comes after it.
+
+> 화면: 한국 [항국] han-goog → hang-goog - Korea
+
+This isn't an official rule, though. Technically, you're supposed to pronounce the 니은 clearly. But as you know, native speakers don't always follow every rule to the letter. So this word, which means "Korea," is pronounced 항국.
+
+> 화면: 한국말 [항궁말] han-goog-mal → hang-goong-mal - Korean (Language). 말 mal (language). 국의 ㄱ과 말의 ㅁ 강조.
+
+And if you add 말, which means "language," you get the word for the Korean language. Now the 기역 at the bottom of 국 is right in front of a nasal sound, 말. So it turns into an 이응, and the whole word is pronounced 항궁말.
+
+<!-- 의도: 학생이 아는 mango의 소리로 ㄴ이 ㅇ처럼 나는 까닭을 먼저 주고, 공식 규칙은 아니지만 실제로는 이렇게 말한다는 것을 한국으로 들려준다. 이어 한국말에서 방금 배운 nasalization(ㄱ → ㅇ)이 한 번 더 일어나는 것을 듣게 한다. 1부의 방에와는 맞대지 않는다(Ji 2026-12-28. "에"에는 ㄱ이 없어 비교하면 헷갈린다). 4부의 앉고 [안꼬]와 5부의 신고 [신꼬]가 있어 "in most cases"로 둔다. / 근거: 아래 Ji 설명, 표준 발음법 제18항(국말 → 궁말). 한국 [항국]은 실생활 발음이다(표준은 [한국]).
+Ji 설명 원문(2026-12-28):
+Ji 설명 - 방에, 방게 비교하지 않음. 대신 Mango는 쓴다. (이유: '에' 에는 ㄱ이 없음. 하지만 '국'에는 'ㄱ'이 있음. 비교 대상으로 쓰면 헷갈리기만 함.) 아래 point 논리적으로 흐름이 맞게 작성
+ - ㄴ받침 + ㄱ음절 시 ㄴ이 ㅇ처럼 변함. Mango에서 n이 g와 만나서 생기는 현상과 비슷함.
+ - 이건 공식 규칙은 아님. 규칙대로라면 ㄴ을 똑바로 발음해야 함.
+ - 하지만 너도 알다시피 원어민들이 정석대로 모든 규칙을 지키는 것은 아님.
+ - 그래서 한국은 항국으로 발음됨
+ - 그리고 뒤에 이어 "한국말"을 추가로 예시를 들어서 한국말이 어떻게 항궁말로 발음되는지 설명.
+-->
+
+## 9. When ㄴ turns into ㄹ
+
+> 화면: ㄴ + ㄹ, ㄹ + ㄴ → ㄹㄹ. online, all night의 n과 l 강조.
+
+When 니은 and 리을 meet, the 니은 turns into a 리을 to make the transition smoother, no matter which one comes first.
+
+And there's nothing like this in English. In "online" and "all night," you can clearly hear both the N and the L. But as you learned in the very first lesson, 리을 isn't really an L. It has a sound of its own.
+
+> 화면: 난로 [날로] nan-ro → nal-lo (stove). 실내 [실래] shil-neh → shil-leh (indoor).
+
+If you try to pronounce a 리을 PROPERLY right after a 니은 받침, you'll notice that it's harder on your tongue: 난. 로. It's so much easier to just say 날로. And it's the same the other way around. 실래 is a lot easier to say than 실. 내.
+
+> 화면: ㄴ + ㄹ: 한류 [할류] han-ryoo → hal-lyoo (the Korean Wave), 신라 [실라] shin-ra → shil-la (Silla, an ancient kingdom). ㄹ + ㄴ: 설날 [설랄] suhl-nal → suhl-lal (Lunar New Year), 칼날 [칼랄] kal-nal → kal-lal (blade).
+
+So with the 니은 first, this word becomes 할류, and this one becomes 실라. And with the 리을 first, you get 설랄 and 칼랄.
+
+<!-- 의도: 영어 화자가 online에서 겪지 못한 일이라는 것을 인정하고, 혀로 직접 비교해 리을이 이기는 까닭을 납득하게 한다. / 근거: v4_ji_02 When ㄴ turns into ㄹ 메모의 순서, Hangul-1 FINAL 3부 ㄹ("neither one really captures the real sound"), 표준 발음법 제20항. v4 메모는 lesson 2라고 했지만 Hangul-2는 받침 ㄹ이 L에 조금 더 가깝다고 해서 첫 레슨을 가리킨다. 한류, 설날은 "추가예시" 자리에 세션이 고름. -->
+
+## 10. When ㄹ turns into ㄴ
+
+> 화면: 1. ㅁ, ㅇ 받침 + ㄹ → ㄴ. 음료 [음뇨] eum-ryo → eum-nyo (beverage, drink).
+
+But it can also go the other way, where the 리을 turns into a 니은. And there are two cases.
+
+The first one is when the 리을 comes after a 미음 or 이응 받침. This is another one that's much harder to enunciate one syllable at a time. With this word, for example, saying 음뇨 is a lot easier and more natural than trying to get the 리을 right, like 음. 료.
+
+> 화면: 종로_Jongno.JPG. 종로 jong-ro → jong-no (Jongno, an area in Seoul). Jongno의 n 강조.
+
+And it's just as hard to enunciate a 리을 after an 이응 받침. This is the name of a subway station in Seoul, 종로3가. Again, it's so much easier to say 종노 than to enunciate 로 after 종. And as you can see, 로 is romanized with an N instead of an R or an L.
+
+<!-- 의도: 앞 부분과 반대 방향을 두 경우로 나눠 열고, 실제 역 표지판의 N을 증거로 보여 준다. / 근거: v4_ji_02 When ㄹ turns into ㄴ 경우 1, 표준 발음법 제19항. 로마자는 Ji가 고른 표지판 사진 안에 있는 것만 말한다. -->
+
+> 화면: 2. After ㄱ, ㅂ 받침 ㄹ → ㄴ / ㄱ 받침 → ㅇ, ㅂ 받침 → ㅁ (nasalization)
+
+The second case is when the 리을 comes after the tension you get from a 기역 or 비읍 받침. I left out the 디귿, because there are practically no words where a 리을 comes after that sound.
+
+> 화면: 석류 사진 (pomegranate). 석류 → 석뉴 → [성뉴] suhg-ryoo → suhng-nyoo.
+
+This word, for example, means "pomegranate," and it's a lot harder to enunciate it as 석. 류. So the 리을 turns into a 니은, and you get 석. 뉴. But now there's a 기역 right in front of a nasal sound, so you end up with 성뉴 due to nasalization.
+
+> 화면: 협력 (cooperation). 협력 → 협녁 → [혐녁] hyuhb-ryuhg → hyuhm-nyuhg.
+
+It's the same with this word, which means "cooperation." The 리을 turns into a 니은, which gives you 협. 녁. Then the 비읍 turns into a 미음, so it's pronounced 혐녁.
+
+<!-- 의도: 두 단계로 바뀌는 단어에서 순서를 들려줘야 8부 nasalization을 학생이 스스로 댈 수 있다. / 근거: v4_ji_02 경우 2, 표준 발음법 제19항 붙임. ㄷ 소리 뒤 ㄹ은 핫라인 같은 외래어가 있어 "practically"로 둠. -->
+
+## 11. Sound changes with ㅎ
+
+> 화면: 좋아 [조아] jod-a → jo-a (be good). ㅎ이 사라진다. 많아 [마나] man-a → ma-na (a lot), 싫어 [시러] shil-uh → shi-ruh (dislike).
+
+Now, 히읗 can change in several different ways, depending on what comes after it.
+
+The first one is when it's followed by an 이응. Going by what you learned about linking, you'd probably expect this word to be pronounced 조하. But the 히읗 just goes silent, so it's 조아.
+
+And it also goes silent if it's part of a compound 받침. And once it's gone, the other letter is free to move over. So in this word, the 니은 moves over, and you get 마나, and in this one, the 리을 moves over, and you get 시러.
+
+> 화면: 히읗 hi-eud + 이 i → 히읗이 [히으시] hi-eud-i → hi-eu-shi (the letter ㅎ, subj.).
+
+Funnily enough, the name of the letter itself is an exception. When you add 이 to 히읗, you pronounce it as if it ended in a 시옷: 히으시.
+
+<!-- 의도: linking을 배운 학생이 예상할 조하와 실제 소리를 맞대고, ㅎ이 빠진 뒤 남은 받침이 옮겨 가는 데까지 듣게 한다. / 근거: v2_ji_01 ㅎ 경우 1, v4_ji_02에 Ji가 둔 문장, 표준 발음법 제12항 4, 제16항. -->
+
+> 화면: ㄱ → ㅋ, ㄷ → ㅌ, ㅂ → ㅍ, ㅈ → ㅊ. 낳고 [나코] nad-go → na-ko (give birth and), 좋다 [조타] jod-da → jo-ta (to be good), 놓지 [노치] nod-ji → no-chi (put down, right?). 많고 [만코] man-go → man-ko (a lot and), 잃다 [일타] il-da → il-ta (to lose), 옳지 [올치] ol-ji → ol-chi (that's right).
+
+Next, as you learned in the last lesson, these four letters each have an aspirated version. And when those four meet a 히읗, the 히읗 aspirates them and turns them into 키읔, 티읕, 피읖, and 치읓.
+
+So in this word, the 히읗 turns the 기역 into a 키읔, and you get 나코, the same way this becomes 조타, and this becomes 노치. And there just aren't any words where a 비읍 comes after a 히읗 받침.
+
+And when a compound 받침 has a 히읗 in it, the first letter stays where it is, and the 히읗 aspirates the next sound. So this becomes 만코, this becomes 일타, and this becomes 올치.
+
+> 화면: 박하 [바카] bag-ha → ba-ka (mint), 입학 [이팍] ib-hag → i-pag (starting school), 잊히다 [이치다] id-hi-da → i-chi-da (to be forgotten). 깨끗하다 → 깨끋하다 → [깨끄타다] ggeh-ggeud-ha-da → ggeh-ggeu-ta-da (to be clean).
+
+And the same thing happens when the 히읗 comes in the second syllable. That's how you get 바카, 이팍, 이치다, and 깨끄타다. In that last one, the 시옷 at the bottom sounds like a 디귿, so it combines with the 히읗 to give you a 티읕: 깨끄타다.
+
+> 화면: 긁히다 [글키다] geug-hi-da → geul-ki-da (to get scratched), 넓히다 [널피다] nuhl-hi-da → nuhl-pi-da (to widen).
+
+And with a compound 받침, the second letter combines with the 히읗 and gets aspirated, so this becomes 글키다, and this becomes 널피다.
+
+<!-- 의도: 지난 레슨의 "extra air"가 ㅎ에서 온다고 이어, 앞뒤 어느 쪽이든 같은 원리라는 것을 듣게 한다. / 근거: v2_ji_01 aspirated recap과 ㅎ 경우 2-1, 2-2의 순서, Hangul-4 FINAL 1부, 표준 발음법 제12항 1과 붙임. -->
+
+> 화면: 좋습니다 → 졷습니다 → [조씀니다] jod-seub-ni-da → jo-sseum-ni-da (be good). 괜찮습니다 [괜찬씀니다] gwehn-chan-seub-ni-da → gwehn-chan-sseum-ni-da (be okay), 잃습니다 [일씀니다] il-seub-ni-da → il-sseum-ni-da (lose).
+
+Other than that, a 히읗 받침 works like a 디귿 sound. So when a 시옷 comes after it, you get fortition, and that's why this is pronounced 조씀니다.
+
+And it's no different with a compound 받침, so this is pronounced 괜찬씀니다, and this is pronounced 일씀니다.
+
+> 화면: 닿는 → 닫는 → [단는] dad-neun → dan-neun (touching), 쌓네 → 싿네 → [싼네] ssad-neh → ssan-neh (pile up).
+
+And when a 니은 comes after a 히읗 받침, the 디귿 sound gets "nasalized" and turns into a 니은. So this is pronounced 단는, and this is pronounced 싼네.
+
+<!-- 의도: ㅎ 받침이 ㄷ 소리라는 것 하나로 fortition과 nasalization을 학생이 다시 대 보게 한다. 새 규칙으로 늘리지 않는다. / 근거: v2_ji_01 ㅎ 경우 3, 4, Hangul-2 FINAL 핳, 표준 발음법 제12항 2, 3. -->
+
+## 12. Palatalization
+
+> 화면: did you, education의 d → j. future의 t → ch.
+
+At the beginning of this lesson, I told you how the D in "did you" turns into a J sound. You can hear that same J sound in "education." And the T in "future" is actually pronounced "ch."
+
+Something very similar happens in Korean, where a 디귿 turns into a 지읒 and a 티읕 turns into a 치읓. This is called palatalization, and it only happens when the 받침 meets 이, 여, 히 or 혀.
+
+> 화면: 끝에 [끄테] ggeud-eh → ggeu-teh (at the end) / 끝이 [끄치] ggeud-i → ggeu-chi (end, subj.). 같이 [가치] gad-i → ga-chi (together). 굳이 [구지] good-i → goo-ji (unnecessarily).
+
+So earlier, when the 티읕 moved over to 에, you got 끄테. But if you add 이 instead, the 티읕 turns into a 치읓, so you get 끄치, not 끄티. That's also why this word, which means "together," is pronounced 가치. And with a 디귿, you get a 지읒, so this one is pronounced 구지.
+
+> 화면: 붙여 [부처] bood-yuh → boo-chuh (stick, attach).
+
+And with 여, this word is pronounced 부처.
+
+> 화면: 굳이 [구지] good-i → goo-ji (unnecessarily) / 굳히다 → 구티다 → [구치다] good-hi-da → goo-chi-da (to harden). 굳혀 [구처] good-hyuh → goo-chuh (harden). like in this word에서 굳히다를 먼저 강조하고, 이어서 굳이 → 굳히다 → 굳혀 순서.
+
+And if there's a 히읗 in between, like in this word, the 히읗 aspirates the 디귿 into a 티읕 first, and then that 티읕 turns into a 치읓. So while this is 구지, this is 구치다, and this is 구처.
+
+> 화면: 곧이어 [고디어] god-i-uh → go-di-uh (soon after). 고지어에 X.
+
+One exception is this word, which means "soon after." The 디귿 is right in front of 이, so you'd expect it to turn into a 지읒. But it just links, and you get 고디어, not 고지어.
+
+<!-- 의도: Intro의 did you를 되가져와 영어에서 출발하고, 조건(이, 여, 히, 혀)을 먼저 준 뒤 이 → 여 → 히 순서로 넓힌다. 이 조건이 13부에서 ㄴ insertion과 맞대진다. 조건이 맞는데도 linking만 되는 곧이어를 예외로 둔다. / 근거: v2_ji_01 Palatalization 순서(영어 → 조건 → 경우 1, 2, 3), v4_ji_02의 밭에/밭이를 끝에/끝이로 바꿈(Ji 2026-12-29. 13부의 밭일과 겹치지 않게), 곧이어 예외(Ji 2026-12-26), 표준 발음법 제17항. -->
+
+## 13. When ㅇ turns into ㄴ (ㄴ insertion)
+
+> 화면: 받침 + 이, 야, 여, 요, 유. 받침은 그대로, ㅇ → ㄴ.
+
+When we looked at linking, you learned that the 받침 moves over when the next syllable starts with an 이응. But when that next syllable starts with 이, 야, 여, 요, or 유, you get something called 니은 insertion instead.
+
+The 받침 stays right where it is, as one of the seven 받침 sounds without linking, and the 이응 is pronounced as a 니은.
+
+> 화면: 한여름 [한녀름] han-yuh-reum → han-nyuh-reum (midsummer). 집안일 [지반닐] jib-an-il → ji-ban-nil - 집 jib: house 안 an: inside 일 il: chore (housework).
+
+So this word, which means "midsummer," is pronounced 한녀름, not 하녀름. And this word, "housework," is pronounced 지반닐, not 지바닐. 안 doesn't start with 이, 야, 여, 요, or 유, so the 비읍 links as usual. But 일 does, so it turns into 닐.
+
+> 화면: 꽃 ggod (flower) + 잎 ib (leaf) → 꽃잎 (petal). 꽃잎 → 꼳닙 → [꼰닙] ggod-ib → ggon-nib. 할 일 (things to do) → 할닐 → [할릴] hal il → hal-lil.
+
+Some words change twice. 꽃 is "flower" and 잎 is "leaf," so this one means "petal." 니은 insertion gives you 꼳. 닙. Then nasalization turns the 디귿 sound into a 니은, so you end up with 꼰닙, not 꼬칩. And this one means "things to do." 니은 insertion gives you 할. 닐. And since a 니은 turns into a 리을 when the two meet, it becomes 할릴, not 하릴.
+
+<!-- 의도: linking과 어디서 갈리는지를 다음 음절의 모음으로 세우고, 받침 유지 + linking 없음 + ㅇ → ㄴ 셋을 한 번에 준다. 이어 8부, 9부에서 배운 변화가 겹치는 단어로 넘어간다. 합성어인지는 여기서 말하지 않고(Ji, Round 1 Q1), 아래에서 palatalization과 갈리는 자리에서 말한다(Ji 2026-12-29). 집안일은 한 단어 안에 linking이 되는 안과 ㄴ insertion이 되는 일이 같이 있어서, 바로 위의 "without linking"과 부딪히지 않게 까닭을 준다. / 근거: v4_ji_02 N-insertion 메모와 예 1~4, 표준 발음법 제29항. 담요는 겉이불의 이불과 뜻이 둘 다 blanket이라 집안일로 바꿈(Ji 2026-12-29). -->
+
+> 화면: 맛있다 [마싣따] mad-id-da → ma-shid-dda (to taste good). 만닏따에 X.
+
+Now, 니은 insertion particularly has a LOT of exceptions.
+
+The first one is a word you already know: 맛있다. The second syllable starts with 이, so going by this rule, it should be 만닏따. But it just links, and you get 마싣따.
+
+> 화면: ㄷ, ㅌ 받침 + 이, 여, 히, 혀. 같이 [가치] gad-i → ga-chi (together) = Palatalization.
+
+같이 doesn't get 니은 insertion, either. In most cases, when a 디귿 or 티읕 받침 is followed by a syllable that starts with 이, 여, 히 or 혀, you get palatalization. So it's pronounced 가치, not 간니.
+
+> 화면: compound word = ㄴ insertion. 겉 guhd (outside) + 이불 i-bool (blanket) → 겉이불 (outer blanket) → 걷니불 → [건니불] guhd-i-bool → guhn-ni-bool. 밭 bad (field) + 일 il (work) → 밭일 (field work) → 받닐 → [반닐] bad-il → ban-nil.
+
+But in a compound word, you get 니은 insertion instead, even when it meets that exact same condition.
+
+For example, 겉 is "outside" and 이불 is "blanket," so this one means "outer blanket." And since it's a compound word, it's pronounced 건니불, not 거치불.
+
+And 밭 is "field" and 일 is "work," so this one means "field work." It's a compound word, too, so it's pronounced 반닐, not 바칠.
+
+<!-- 의도: 학생이 이미 들은 맛있다와 같이가 이 규칙과 부딪히는 자리를 바로 다룬다. 같이와 겉이불, 밭일은 조건이 같은데 소리가 갈리고, 가르는 것은 compound word인지다. 밭이와 맞대지 않는다. "compound word가 아니다"라고 하면 그럼 이가 무엇인지 묻게 된다(Ji 2026-12-29). / 근거: Ji 2026-12-29(v9의 "pretty random"은 틀렸다. compound word면 ㄴ insertion, 아니면 palatalization. 맛있다와 Sino-Korean 예외는 유지), 표준 발음법 제17항(뒤가 조사나 접미사), 제29항(합성어와 파생어). 같은 조건에서도 ㄴ insertion이 생긴다는 것을 even when으로 말한다(Ji 2026-12-29). "In most cases"는 12부의 곧이어 때문에 남긴다. -->
+
+> 화면: 독 dog(毒) toxin + 약 yag(藥) medicine, drug → 독약(毒藥) [도갹] dog-yag → do-gyag poison. 한자 강조.
+
+Strictly speaking, 니은 insertion is only supposed to happen in native Korean words. So this word, which means "poison" and is Sino-Korean, just links normally, and you get 도갹.
+
+But in reality, that doesn't hold up at all. There are way too many Sino-Korean words that DO get 니은 insertion. So again, just be aware that this rule exists, and learn the pronunciation of each word as a whole.
+
+> 화면: 색 sehg(色) color + 연필 yuhn-pil(鉛筆) pencil → 색연필(色鉛筆) colored pencil. 한자 강조. 색연필 → 색년필 → [생년필] sehg-yuhn-pil → sehng-nyuhn-pil. 서울역 (Seoul Station) → 서울녁 → [서울력] suh-ool-yuhg → suh-ool-lyuhg. 역 yuhg(驛) = station. 한자 강조.
+
+For example, 색 is "color" and 연필 is "pencil," so it means "colored pencil." And even though it's a Sino-Korean word, 니은 insertion still happens, which gives you 색.*년*.필. Then nasalization turns that into 생년필.
+
+And this one means "Seoul Station." 역, "station," is Sino-Korean, but you still get 서울. 녁. Then the 니은 turns into a 리을, so it's pronounced 서울력, not 서우력.
+
+> 화면: 식용유(食用油) [시굥뉴] shig-yong-yoo → shi-gyong-nyoo (cooking oil). 식 shig(食) eat / 용 yong(用) used for / 유 yoo(油) oil. 
+
+Sometimes, you even get both in the same word. This one means "cooking oil," and it's pronounced 시굥뉴. There's no 니은 insertion in 식용, but there is one in 유.
+
+> 화면: 금융(金融) [금늉] geum-yoong → geum-nyoong / [그뮹] geu-myoong (finance). 한자 강조.
+
+And with this word, which means "finance," 금늉 and 그뮹 are both accepted as correct.
+
+<!-- 의도: "native Korean word에만"이라는 원칙과 실제가 어긋난다는 것을 규칙대로인 독약 하나와 어긋나는 네 단어로 보여 주고, 단어째 외우는 것을 결론으로 준다. / 근거: v4_ji_02 N-insertion 예외 메모, 색연필은 예외 쪽 맨 앞으로(Ji OK, Round 2 Q2), Ji 답(Round 1 Q1). 색연필 뜻은 crayon이 아니라 colored pencil이다(Ji 확인 2026-12-28. crayon은 크레용). -->
+
+## 14. Common exceptions
+
+> 화면: 효과 (effect) [효과] hyo-gwa / [효꽈] hyo-ggwa.
+
+There are two more words I'd like to show you before we finish.
+
+This one means "effect." Going by what you've learned so far, you'd read it as 효. 과. I mean, there's not even a 받침 in 효. But everyone pronounces it as 효꽈 with fortition in 꽈. So in 2017, the National Institute of Korean Language officially recognized that pronunciation, too.
+
+<!-- 의도: 규칙을 찾을 받침 자체가 없는 단어로, 사람들이 말하는 소리가 표준이 된 예를 준다. / 근거: v4_ji_02 Common exceptions(Ji가 둔 영어), v2_ji_01 효과, 국립국어원 효과 발음(2017). -->
+
+> 화면: 물 mool (water) + 고기 go-gi (meat) → 물고기 [물꼬기] mool-go-gi → mool-ggo-gi (fish).
+
+And the last one is 물고기, which means "fish." 물 is "water" and 고기 is "meat." It's a compound word, and unlike 불고기, it does get fortition: 물꼬기. So there's nothing unusual about the pronunciation. What's a little odd about this one is the MEANING.
+
+There's another word for fish in Korean, 생선, and only one of the two is specifically for fish you eat. And you'd think it would be 물고기 since it literally means "water meat." But it's actually the other way around.
+
+> 화면: 수족관 물고기 mool-ggo-gi (fish) 사진 / 마트 수산 코너 생선 sehng-suhn (fish you eat) 사진.
+
+The fish you'd see in an aquarium are 물고기, and the fish you buy at the supermarket is 생선.
+
+<!-- 의도: 불고기와 맞대 발음은 규칙대로라는 것을 먼저 정리하고, 예외는 뜻이라고 밝힌 뒤 Ji의 반전으로 간다. / 근거: v2_ji_01 물고기 메모, "발음이 아니라 뜻이 예외"(Ji, Round 2 Q4), 한국어기초사전 생선. -->
+
+# Summary
+
+> 화면: 이 레슨의 규칙 이름을 순서대로 한 줄씩.
+
+What you just learned is arguably the most difficult part of 한글. But you can find comfort in the fact that while English pronunciation is pure chaos with virtually NO rules, Korean at least HAS rules.
+
+> 화면: 국립국어원 한글 맞춤법, 표준어 규정 해설 표지.
+
+Speaking of which, the National Institute of Korean Language has an official guide to Korean spelling and pronunciation, which goes through every single rule by the book. But it's a whopping 260 pages long, and it's full of linguistic jargon you don't need to know at all and things that couldn't possibly make sense to you at this level. On top of that, the whole thing is written in Korean, so you wouldn't be able to understand it anyway. You COULD have AI translate it for you, but as someone who actually took the time to go through the guide, I don't recommend that at all.
+
+And if I'd covered all of it, this lesson would've been at least three hours long, and most of it would've gone right over your head. And I'm sure you don't want that.
+
+So in this lesson, I deliberately didn't cover every pronunciation rule there is, and I didn't explain everything by the book, either.
+
+Instead, I narrowed the rules down to only the ones you really need as someone who's just starting to learn 한글. And I compared them to similar sound changes in English wherever I could so they'd be easier for you to understand.
+
+So note that every now and then, you might run into a word that follows a rule you didn't learn in this lesson. And you'll most certainly run into a lot of exceptions that don't follow the rules you did learn in this lesson.
+
+So once again, I want you to keep in mind that what matters is NOT "memorizing" the rules, but "UNDERSTANDING" them, as well as ACCEPTING how each word is actually pronounced and learning it as you hear it.
+
+> 화면: 다음 레슨 예고. Spacing.
+
+In the next lesson, we're going to learn about spacing in Korean. I'll see you in the next one.
+
+<!-- 의도: 규칙을 되짚지 않고 당부로 닫는다. 어려운 게 당연하다고 인정하되 한국어에는 규칙이 있다는 것을 먼저 말하고, 공식 규칙 가운데 필요한 것만 골랐다는 것을 정직하게 말한 뒤, Intro의 당부(외우지 말고 이해하기, 들리는 대로 받아들이기)로 돌아간다. / 근거: 아래 Ji 설명, Ji가 손본 순서, 이 레슨 Intro. "읽을 수도 없다"는 understand로 옮겼다(학생은 이제 한글을 소리 내어 읽을 수 있다). 쪽수는 국립국어원 2018년 해설 본문 끝 260쪽 기준.
+Ji 설명 원문(2026-12-28):
+Ji 설명 - Summary는 레슨을 끝내기에 앞서 몇 가지 당부의 말로 재작성한다.
+ - 사람들이 한글을 배울 때 가장 어려워하는 게 이 소리변화임. 때문에 내가 전 레슨에서 예고했듯이 쉽지만은 않은 내용이었을 것이다. 하지만 "공식적인 규칙"은 이보다 훨씬 더 많고 더 어렵다.
+ - 국립국어원의 공식 guide to Korean spelling and pronunciation 라는게 있다. 이 문서에서 모든 rule들을 정석대로 다룬다.
+ - 하지만 이 문서는 분량이 무려 260페이지인 데다가 대부분이 전혀 네가 알 필요가 없는 언어학적 jargon들과 지금 네 레벨에서 절대 이해할 수 없는 내용들로 이뤄져있다. 게다가 문서가 한국어로 쓰였기 때문에 넌 읽을 수도 없다. AI로 문서를 번역하면 읽을 수는 있겠지만 전혀 추천하지 않는다.
+ - 만약에 전부 다룰 거였으면 이 레슨은 아마 최소 3시간은 됐을 것이고, 너는 이해도 안 됐을 것이다. But I'm sure you don't want that.
+ - 다행인 건 영어의 발음은 정해진 "규칙"이라는 것 없이 혼돈 그 자체이지만 한국어는 "규칙"이라는 게 있다는 점이다.
+ - 그래서 이 레슨에서는 이제 막 한글을 막 배우기 시작한 너의 입장에서 정말로 필요한 규칙들만 추리고 또 추렸다.
+ - 그리고 최대한 영어에서 일어나는 비슷한 소리 변화와의 비교로 네 입장에서 이해하기 쉬운 설명 방식을 썼다.
+ - 때문에 모든 발음 규칙을 전부, 그리고 정석대로 cover한 것은 아니다.
+ - 그래서 앞으로 이 레슨에서 배우지 않은 규칙이 적용된 사례를 간혹 보게 될 수도 있다. 게다가 레슨에서 봤듯이 규칙을 따르지 않는 예외도 많다.
+ - 그러니 다시 한번 말하지만 중요한 것 규칙을 외우는 게 아니라 실제 단어의 소리를 듣고 "받아들이는 것"이라는 점을 명심하길 바란다.
+ - 다음 시간에는 spacing에 대해 알아볼 것이다. I'll see you in the next one.
+-->
+
+
+
+######## 3. How Ji corrected Hangul-5: before / what Ji said / FINAL ########
+
+## 3. Ji가 고치거나 바로잡은 자리
+
+### v3를 보고 Ji가 v4에 적은 것 (v3는 앞선 Codex 세션이 썼다)
+
+| # | 자리 | 고치기 전 | Ji가 한 말이나 고친 것 | FINAL | 수정의 의도 | 몫과 근거 |
+|---|---|---|---|---|---|---|
+| 1 | 전체 순서 | v2 메모와 다른 순서 | "v2에서 정해준 논리 순서를 v3에서 멋대로 따르지 않고 작성했음." | v4 메모의 순서. 메모가 없는 부분은 v2의 순서 | Ji가 정한 설명 순서가 곧 학생이 이해하는 순서다 [추정] | Agent 몫. v2가 v3의 입력이었다 |
+| 2 | 전체 화면과 주석 | "악기. [악끼]"처럼 대괄호 발음이 대사 안에 있음 | "화면과 주석 또한 Hangul 섹션 FINAL에 맞게 통일해야 함." | "so it sounds like 아끼." 대괄호 발음은 화면에만 | 레슨끼리 같은 모양으로 읽히게 [Ji] | Agent 몫. Hangul-1~4 FINAL이 있었다 |
+| 3 | 1부 Linking의 첫 예 | "But as soon as you add 이, you get 옷이. [오시]" | "뒤에 N-insertion과의 혼선이 없도록 예시에는 뒤에 붙는 ㅇ음절이 이,야,여,요,유가 아닌 음절을 선택한다." | "But when you add 은 to it, the 시옷 moves over, and you get 오슨." | 앞의 예가 뒤에 배울 규칙과 부딪히지 않게 [Ji] | Agent 몫. v3 안에 N-insertion 조건이 같이 있어서 대 보면 보였다 |
+| 4 | 1부 맛있다, 맛없다의 자리 | Common exceptions(맨 뒤) | "Intro에 exception이 많다고 했었던 것을 회수하며" Linking의 예외로 옮김 | "Now, I told you there'd be exceptions, so here are a few of them with linking." | Intro에서 한 말을 바로 확인시켜, 예외를 받아들이는 태도를 처음부터 만든다 [추정] | Ji 몫. v2에서는 Ji도 맨 뒤에 두었다 |
+| 5 | 2부 값을 | "Now, if I go back to 값 and add 을, BOTH consonants come out again." | "("값을"은 예시로 쓰지 않는다.)" | 값을을 쓰지 않고 없어, 넋이만 | 바로 앞 예외 값어치 [가버치]와 부딪히지 않게 [추정] | Ji 몫. v2에서는 Ji가 넣은 예였다 |
+| 6 | 6부 합성어의 예 | 문고리, 아침밥, 길가 | "각 단어의 뜻 설명 (어떤 단어의 조합인지 알려준다)" 눈사람, 달빛, 김밥, 빵집 | "So 눈, "snow," and 사람, "person," make 눈싸람, a snowman." | 두 단어가 합쳐졌다는 것이 뜻으로 보이는 예 [추정] | Ji 몫. 앞의 세 예는 Ji가 v2에서 정한 것이었다 |
+| 7 | 7부 절절하다 | "The exception is when the same Chinese character appears twice in a row, like 절 in 절절하다." | "같은 syllable이 두번 반복될 때 예외라는 점은 가르치지 않는다." | 말하지 않음 | 드문 예외로 지금 부담을 늘리지 않는다 [추정] | Ji 몫. v2에서는 Ji가 넣으라고 했다 |
+| 8 | 13부 N-insertion의 조건 | "When you put two words together like this, you often get an extra 니은 sound right where the two meet." | "뒤 음절이 이,야,여,요,유 일 때에는 Linking이 아니라 N-insertion이라는 현상이 일어난다." | "But when that next syllable starts with 이, 야, 여, 요, or 유, you get something called N-insertion instead." | 조건을 따지기보다 현상을 알아보게 [추정] | Ji 몫. 표준 발음법 제29항은 합성어와 파생어로 적어, 가진 근거가 Ji와 반대였다 |
+| 9 | Summary의 첫 말 | "So now you know why the exact same 악 can give you a 쌍기역 in 악기 and an "ng" sound in 악마." | "흐름 그대로 따른다. v3에서 이상하게 각색했음" | "So those are the sound changes that happen when one consonant meets another." | 새 예로 꾸미지 않고 배운 것을 바로 정리 [추정] | Agent 몫. v2에 같은 흐름이 적혀 있었다 |
+
+### v5를 쓰기 전 grilling (세션이 추천한 답을 Ji가 바로잡은 것)
+
+| # | 자리 | 고치기 전 | Ji가 한 말이나 고친 것 | FINAL | 수정의 의도 | 몫과 근거 |
+|---|---|---|---|---|---|---|
+| 10 | 13부 N-insertion의 조건 | 추천: "두 단어가 합쳐지고"라는 조건을 넣는다 | "N-insertion은 compound word에서만 일어나는 현상이 아니다. "담요"는 한 단어이다." | 조건 없음. "And this word, "blanket," is pronounced 담뇨, not 다묘." | 규칙은 알아만 두고 단어 발음을 통째로 외운다 [Ji] | Agent 몫. v4 메모가 이미 조건 없이 쓰고 담요를 예로 들었다 |
+| 11 | 13부 native Korean word | 추천: "원래 native에만"이라는 말을 뺀다 | "아니 위에처럼 보강한다." | "But in reality, that doesn't hold up at all." | 원칙과 실제가 다르다는 것을 보여 주어 예외를 받아들이게 [추정] | Agent 몫. v4 메모에 이미 적혀 있었다. 규정이 반대라는 이유로 다시 물었다 |
+| 12 | 8부 한국 [항국]의 근거 | 감기를 근거로 듦 | "네가 표준으로 인정하지 않는다고 한 "감기"는 ㄴ이 아니라 ㅁ이잖아." | 감기를 쓰지 않음 | 틀린 예로 판단하지 않게 [추정] | Agent 몫. 글자만 봐도 알 수 있는 사실 오류 |
+| 13 | 8부 방에와 mango | 추천: 방에와 잇는 말을 뺀다 | "그냥 [방에]로 발음이 됨. Mango처럼 [방게] 발음이 아님." 한국은 "(이때는 Mango처럼 발음이 됨.)" | "Well, THIS one does." | 앞에서 안 된다고 한 소리가 여기서는 난다는 대비 [추정] | Ji 몫. v4 메모의 문장이 중간에 끊겨 있었다 |
+| 14 | often | 추천: "often"을 넣는다. Ji가 v4에서 v3의 "often"을 뺀 것을 알면서 물었다 | "often쓰지마. AI 티 팍팍난다." (...) "대부분 most cases로 넣는다." | "In most cases, it doesn't matter which compound 받침 it is." | AI가 쓴 티가 나지 않게 [Ji] | Ji 몫. AI 티라는 이유는 처음 나왔다. 다음부터는 Agent 몫 |
+| 15 | 6부 불고기 | 추천: 반례를 가르치지 않는다. 다음에는 맨 뒤에 둔다 | ""불고기"는 예외로 별도로 레슨에서 언급해줘." "합성어 fortition의 예외로 둔다." | "One exception is 불고기." | 규칙을 들은 자리에서 바로 예외를 본다 [추정] | Ji 몫. 자리는 Ji가 처음 정했다 |
+| 16 | 4부 옮기다 | 추천: 말하지 않는다 | ""옮기다"는 compound 받침 뒤 fortition의 예외에서 다룬다." | "One exception is 옮기다, which means "to move" something." | 예외도 그 규칙의 자리에서 [추정] | Agent 몫. 같은 대화의 불고기 답에서 미루어 알 수 있었다 |
+| 17 | 8부 신고 [싱꼬] | 추천: 신고도 실제로는 [싱꼬]로 들린다고 말한다 | "한국"은 둘 다 아님. 앉고는 겹받침 뒤, 신고는 동사 변화의 fortition | 말하지 않음 | 같은 ㄴ + ㄱ이라도 까닭이 다르면 섞지 않는다 [Ji] | Agent 몫. 근거 없이 넓힌 추정이었다. 추정이라고 밝히고 물었다 |
+| 18 | 6부 콩기름 | 예외로 셈 | "콩기름"은 예외가 아니다 실제로는 "콩끼름, 콩기름" 둘 다 발음이 된다. | 말하지 않음 | 틀린 예외를 가르치지 않게 [추정] | Ji 몫. 원어민의 귀로만 알 수 있었다 |
+| 19 | 13부 예외의 순서 | 추천: 맛있다와 같이를 금융 뒤에 한 문장으로 | 맛있다를 "가장 첫 예외로" 두고, N-insertion과 palatalization을 "대립시키는 구도로" | "And THIS is why I told you to just accept the pronunciation of each word as it is, instead of only trying to memorize the rules." | 어느 규칙이 걸릴지 단어마다 다르다는 것이 Intro의 "받아들여라"를 증명한다 [Ji] | Ji 몫. 레슨을 하나로 묶는 논리를 Ji가 새로 짰다 |
+| 20 | 12부 곧이어 | 없음 | "곧이어 [고디어], not 고지어"를 예외로 추가 | "But it just links, and you get 고디어, not 고지어." | 규칙마다 예외가 있다는 흐름을 여기서도 지킨다 [추정] | Ji 몫. 새 예 |
+
+### v5를 Ji가 직접 고친 것 (v6. 이유는 말하지 않음)
+
+| # | 자리 | 고치기 전 | Ji가 한 말이나 고친 것 | FINAL | 수정의 의도 | 몫과 근거 |
+|---|---|---|---|---|---|---|
+| 21 | 14부 효꽈 | "But 효꽈 is so common that in 2017," | "But everyone pronounces it as 효꽈." | v6과 같음 | 실제로 모두 그렇게 말한다는 사실이 먼저 [추정] | Agent 몫. v2 메모에 "모두가 [효꽈]라고 발음을 함"이 있었다 |
+| 22 | 11부 ㅎ이 하는 일 | "that's where the extra air comes from, so you end up hearing the aspirated version." | "the 히읗 aspirates them" | "the 히읗 aspirates them and turns them into 키읔, 티읕, 피읖, and 치읓." | 무엇이 무엇을 바꾸는지 곧바로 말한다 [추정] | Agent 몫. v2 메모에 "이 자음들을 aspirate시킨다"가 있었다 |
+| 23 | 14부 물고기 | "The fish swimming around in an aquarium are 물고기" | "The fish you'd see in an aquarium are 물고기" | v6과 같음 | 학생이 보는 장면으로 [추정] | Agent 몫. v2 메모에 "수족관에서 관상용으로 보는 건"이 있었다 |
+| 24 | 1부, 3부 맛있다의 "따" | "And don't worry about why the 다 at the end sounds like 따. We'll get to that in a minute." | 뺌. 3부에서 답하던 문장도 뺌 | 없음 | 지금 배우는 소리에만 집중하게 [추정] | Agent 몫. 세션이 보탠 말이었다 |
+| 25 | 8부 한국의 조건 | "before a 기역 that stays plain" | "when a 니은 받침 comes before a 기역," | v6과 같음 | 조건을 따지는 말을 줄인다 [추정] | Agent 몫. 세션이 보탠 조건이었다 |
+| 26 | 12부 붙여 | "because the Y sound in 여 drops out after a 치읓." | 이유를 뺌 | "And with 여, this word is pronounced 부처." | 소리만 알면 되는 자리에서 이유를 더하지 않는다 [추정] | Agent 몫. 지워도 학생이 잃는 것이 없었다 |
+| 27 | 12부 영국식 발음 | "British speakers do this even more" | 뺌 | 없음 | education과 future로 충분하다 [추정] | Ji 몫. v2 메모에서 Ji가 넣은 내용이었다 |
+| 28 | 9부 리을의 힘 | "So because of the way 리을 is pronounced, it takes over the 니은." | 뺌 | 없음 | 앞 문장이 이미 까닭을 들려준다 [추정] | Ji 몫. v4 메모에서 Ji가 넣은 내용이었다 |
+| 29 | 13부 sh 모음 | "And these are the same vowels that turn a 시옷 into a "sh" sound" | 뺌 | 없음 | 새 규칙을 배우는 자리에서 다른 규칙을 부르지 않는다 [추정] | Ji 몫. v4 메모에서 Ji가 넣은 내용이었다 |
+| 30 | 6부 다섯 글자 | "a 기역, 디귿, 비읍, 시옷, or 지읒 at the start of the second word becomes tense" | "these five letters at the start of the second word become tense" | v6과 같음. 화면이 글자를 보여 줌 | 화면에 있는 것을 말로 늘어놓지 않는다 [추정] | Agent 몫. 미리 알 수 없었다는 것을 확인하지 못했다 |
+| 31 | 5부 문법이 하는 일 | "But this only happens when" | "But this mostly happens when" | v6과 같음 | 예외가 있을 수 있는 자리에서 단정하지 않는다 [추정] | Ji 몫. v4 메모는 "경우에만 생김"이었다 |
+| 32 | 2부 예외의 도입 | "In a few rare words, only the dominant letter moves over" | "But there are exceptions here, too, where only the dominant letter moves over" | v6과 같음 | 한 문장으로 잇는다 [추정] | Ji 몫. v4 메모에는 "아주 드물게"가 있었다 |
+| 33 | 8부 nasal sound | "are nasal sounds, the sounds you make through your nose." | "I told you that 니은 and 미음 are nasal sounds." | v6과 같음 | 이미 배운 것을 다시 설명하지 않는다 [추정] | Agent 몫. 세션이 보탠 말이었다. 다른 레슨에도 같은 사례가 있다(6절) |
+| 34 | 11부 ㅎ 받침의 디귿 소리 | "a 히읗 받침 works like a 디귿 sound, the way you learned in lesson two." "for the same reason it did in 합니다." | "a 히읗 받침 works like a 디귿 sound." "because of nasalization." | v6과 같음 | 앞 자리를 다시 부르지 않고 이름 하나로 말한다 [추정] | Agent 몫. 다른 레슨에도 같은 사례가 있다(6절) |
+| 35 | 13부 색연필 | "so 색연필 is a colored pencil. N-insertion gives you 색년필" | "And it's a Sino-Korean word. But the N-insertion still happens" | "And it's a Sino-Korean word. But N-insertion still happens" | 왜 이 단어가 예외인지 들려준다 [추정] | Agent 몫. 바로 뒤 서울역에는 Sino-Korean이라고 말하고 여기서는 빠뜨렸다 |
+| 36 | 13부 random | "So which rule applies to which word is pretty random here." | "So sometimes, it's pretty random as to which rule to apply to which word." | "So sometimes, it's pretty random which rule applies to which word." | 늘 그런 것은 아니라고 범위를 둔다 [추정] | Ji 몫. grilling 답은 "random하다"였다 |
+| 37 | 6부 빵집 | "literally means "bread house,"" | 앞의 세 예처럼 두 단어를 나눠 풂 | "And 빵찝 is 빵, "bread," and 집, "house," so it means "bakery."" | 네 예를 같은 모양으로 [추정] | Agent 몫. v4 메모에 "빵집 - Bread + house (bakery)"가 있었다 |
+| 38 | 여러 자리의 원래 단어 | "And that's how 있어 becomes 이써, and 앞으로 becomes 아프로." | "And this is pronounced 이써 and this is pronounced 아프로." | "And this is pronounced 이써, and this is pronounced 아프로." | AI voiceover가 같은 소리를 두 번 읽지 않게 [Ji, v7을 시킬 때 말함] | Ji 몫. 처음 나온 기준. 다음부터는 Agent 몫 |
+
+### v6에서 v7로 (Ji가 새로 준 기준)
+
+| # | 자리 | 고치기 전 | Ji가 한 말이나 고친 것 | FINAL | 수정의 의도 | 몫과 근거 |
+|---|---|---|---|---|---|---|
+| 39 | 9부 신라와 같은 모양 24곳 | "신라 becomes 실라" | "voiceover를 시키면 AI는 "실라 is pronounced 실라"라고 읽게 될 거야." | "this word becomes 할류, and this one becomes 실라." | 화면이 단어를 보여 주고, 귀에는 바뀐 소리만 들리게 [Ji] | Ji 몫. 처음 나온 기준. 다음부터는 Agent 몫 |
+
+### v7을 Ji가 직접 고친 것 (v8. 이유는 말하지 않음)
+
+| # | 자리 | 고치기 전 | Ji가 한 말이나 고친 것 | FINAL | 수정의 의도 | 몫과 근거 |
+|---|---|---|---|---|---|---|
+| 40 | 11부 겹받침의 ㅎ | "The same thing happens with a compound 받침 that has a 히읗 in it." | "And when a compound 받침 has a 히읗 in it," | v8과 같음 | 바로 뒤 문단도 "the same thing happens"로 시작한다 [추정] | Agent 몫. 이어 읽으면 되풀이가 들렸다. 첫 문장은 Ji가 v6에서 쓴 것이다 |
+| 41 | 12부 밭이 | "But if you add 이 to it, the 티읕 turns into a 치읓 on the way," | "But if you add 이 instead, the 티읕 turns into a 치읓," | v8과 같음 | 에와 이를 곧바로 맞댄다 [추정] | Agent 몫. "on the way"는 지워도 잃는 것이 없었다 |
+| 42 | 12부 굳히다 | "that 티읕 turns into a 치읓 before 이." | "that 티읕 turns into a 치읓." | v8과 같음 | 이미 말한 조건을 되풀이하지 않는다 [추정] | Agent 몫. 지워도 잃는 것이 없었다 |
+| 43 | 13부 겉이불 | "that exact same condition and get N-insertion instead." | "that exact same condition but get N-insertion instead." | v8과 같음 | 대립을 접속사로도 들려준다 [추정] | Agent 몫. Ji가 grilling에서 대립 구도라고 말했다 |
+| 44 | 14부 생선 | "at the seafood counter is 생선." | "at the supermarket is 생선." | v8과 같음 | 학생이 떠올리기 쉬운 장소 [추정] | Agent 몫. v4에는 "at the seafood counter at the supermarket"이 있었는데 세션이 v5에서 supermarket을 뺐다 |
+| 45 | Summary 규정의 범위 | "every official pronunciation rule there is." | "every single official pronunciation rule there is." | v8과 같음 | 힘주기 [추정] | Ji 몫. 취향 |
+| 46 | Summary 250쪽 | "and a lot of it wouldn't even make sense to you at this level. So in this lesson, I picked" | "since most of it wouldn't even make sense to you at this level. So I picked" | v8과 같음 | 다루지 않는 까닭을 한 문장으로 잇는다 [추정] | Ji 몫. 메모는 "내용도 많다"였다 |
+| 47 | Summary 규칙 | "there IS a pattern to how the sounds change." | "there IS a rule to how the sounds change." | v8과 같음 | 레슨 이름의 rule과 같은 말로 [추정] | Agent 몫. v4 메모에 "일정한 규칙이 있다"가 있었다 |
+
+### FINAL을 만들 때
+
+| # | 자리 | 고치기 전 | Ji가 한 말이나 고친 것 | FINAL | 수정의 의도 | 몫과 근거 |
+|---|---|---|---|---|---|---|
+| 48 | 13부 한자 | "독 (poison) + 약 (medicine, drug) → 독약 [도갹]." | ">화면: 에 실제 한자를 보여주는 것" | "독(毒) poison + 약(藥) medicine, drug → 독약(毒藥) [도갹]. 한자 강조." | Sino-Korean word라는 말을 눈으로 확인하게 [추정] | Agent 몫. 7부 화면은 이미 한자를 보여 주었고 v4 메모에도 한자가 있었다 |
+
+
+
+
+######## 4. Ji's outline notes for Hangul-6 ########
+
+---
+입력:
+  - "[Hangul-6_draft_v1_dwight_01.md](../../draft/Hangul-6_draft_v1_dwight_01.md)"
+  - "[Hangul-6_draft_v2_brian_01.md](../../draft/Hangul-6_draft_v2_brian_01.md)"
+메모: "현재까지 나온 draft v1, v2를 보고 Ji가 직접 작성한 피드백(2026-12-29). draft v3_dwight_02의 입력."
+---
+
+# Intro
+
+> 화면: 한국어 문장 한 줄. 띄어쓴 자리가 하나씩 깜빡인다.
+
+When you look at a Korean sentence, you can immediately notice that there are spaces between the words, just like in English. So you'd probably assume it's always been written that way. But Korean was written without spaces for more than 400 years after Hangul was created.
+
+Surprisingly, the first person to come up with the idea of putting spaces in Korean wasn't even Korean. It was a Scottish man named John Ross.
+
+Ji 설명
+  1) John Ross가 띄어쓰기를 도입한 이유 1 - 외국인 학습자의 가독성 향상.
+   > 1877년에 그가 집필한 Corean Primer는 역사상 영어로 쓰인 가장 첫번째 한국어 교재였음.
+   > 붙여 쓴 한글은 초보자가 단어의 경계를 파악하고 의미를 해석하기에 매우 어려웠음.
+
+  2) John Ross가 띄어쓰기를 도입한 이유 2 - 영어식 표기 및 대역의 편의성.
+   > Ross는 이 교재에 현재까지도 한국어 학습자들이 사용하는 "공식 romanization"을 만들어서 이 교재에 도입했음.
+   > 책의 구성상 한글 문장 아래에 로마자 발음 기호와 각 한국어 단어에 해당하는 영단어를 1:1로 나란히 대응시켜 표기해야 했음
+   > 영어가 단어 단위로 띄어쓰기를 하는 언어였기 때문에, 영어 대역과 줄을 맞추는 과정에서 자연스럽게 한글에도 띄어쓰기가 반영되었음.
+
+  3) 당시 Ross의 교재는 외국인용이었기 때문에 띄어쓰기가 당시 사회에 즉시 퍼지지는 못했으나, 이후 1896년에 처음으로 한글로 publish된 신문《독립신문》에서 띄어쓰기를 본격 도입하였음. And that led to 1933년도에 띄어쓰기가 공식적인 rule로 인정받게 되었음.
+
+  4) Ross의 150년 전 업적 덕분에 (Have this man to thank for) 네가 (학생이) 지금 한국어를 수월하게 배울 수 있는 기본 틀이 마련되었다고 볼 수 있음. (과언이 아님)
+  
+  5) 뿐만 아니라, 한국인들조차도 이 scottish man 덕분에 훨씬 더 가독성이 좋게 글을 읽고 쓸 수 있게 되었음.
+
+  6) 하지만 가독성과 학습 편의성 외에도 (besides readability, apart from readability) spacing이 필요한 이유가 있다. 바로 말의 의미가 변할 수 있다는 것이다.
+
+Ji 설명 (먼저 영어의 예시를 보여준다)
+ - 화면에 아래 세 가지 예시 표시: 이미 학생은 영어를 할 줄 알기 때문에 각 뜻을 굳이 대사로 서술할 필요는 
+  없음. (Man's laughter VS Manslaughter 예시는 선정적이기 때문에 버린다.)
+   - Nowhere VS Now here
+   - Together VS To get her
+   - Notable VS Not able VS No table
+
+ - 보이는대로 정확히 같은 spelling이지만 space의 위치가 변함에 따라 전혀 의미가 다른 말이 되어버렸음.
+ - 하지만 발음도 완전히 다르고 영어의 구조 상 이렇게 띄어쓰기에 따라 뜻이 달라지는 경우는 드뭄.
+ - 그러나 한국어는 syllable block 단위로 쓰이기 때문에 발음 또한 영어보다 규칙적임. 이로 인해 space의 위치에 따라 발음이 크게 바뀌지 않지만 뜻이 달라지는 경우가 영어보다 많음.
+ - 그러나 수백년동안 띄어쓰기가 한글에 쓰이지 않아서 그런지 몰라도 실생활에서는 띄어쓰기 규칙이 제대로 지켜지지 않는 경우들이 많다.
+ - 심지어 전 국립국어원 원장도 (The very institution in charge of these rules) 띄어쓰기가 자신없다고 말한 바가 있음.
+ - 그리고 한국인들 또한 굉장히 많이 틀림. 나(Ji) 또한 한국어를 가르치기 이전에는 많이 헷갈렸었음.
+ - 그러니 이번 레슨에서는 언제 띄어쓰기를 할 지와 언제 말을 붙여서 써야 하는지에 대한 rule을 알아보기는 하겠지만 저번 레슨과 마찬가지로 이 rule을 "외우려고" 하지 않길 바람. 한국어를 계속 배우다 보면 자연스럽게 패턴이 눈에 익게 될 것임. 그리고 띄어쓰기를 틀린다고 하더라도 말의 뜻이 통하는 게 중요함.
+ - 특히 가게 간판, 회사나 기관의 이름, 책이나 전문 서적 (academic papers) 제목, 심지어는 도로 표지판과 같은 공식 표기에서조차 잘 지켜지지 않는 경우가 허다함. (You'll see it everywhere)
+  > 이 대사를 다음 파트로 넘어가는 bridge로 쓴다.
+
+<!-- 의도: 역사를 듣고 난 학생에게 간판의 빈칸 하나가 왜 중요한지 먼저 들려준다(Why). / 근거: outline 3-1 끝(Ji 12-04), 실례집 6-1, V4-006. / 수정 의도 1: 미리보기는 역사 마지막에 뜻이 어디서 갈리는지로 연다. 읽기 어려움 외에 뭔가 있다는 말만 남기거나 별도 Intro를 더하지 않는다. -->
+
+# Main Lesson
+
+## 1. Same letters, different meaning
+
+<!-- 의도: 학생의 말에도 있는 일이라는 것으로 잇는다. / 근거: outline 3-2(Ji R1). -->
+
+> 화면: 할머니뼈해장국.png (식당 간판). 이어서 뼈해장국.png.
+
+Ji 설명 - 이 예시로 단어마다 띄어쓴다는 rule 설명한다.
+ - 할머니뼈해장국 예시 간판 사진 보여주면서 → This is the sign of a Korean restaurant, and it's written without any spaces, though there should be one technically. And depending on where that space goes, the sign can mean two completely different things.
+ - 각 단어 뜻 설명
+  > 여기서 "해장국" 뜻 설명하면서 compound word라는 점 명시. 그래서 저번 레슨에서 배운대로 "국"에 fortition이 생겨 "꾹"으로 발음된다는 점 다시 remind 시켜주기.
+  > 뼈해장국은 돼지뼈로 만든 해장국의 일종임. 그리고 이 또한 뼈 + 해장국 으로 이뤄진 compound word임.
+ - 띄어쓰기 개념이 영어에서 비롯됐기 때문에 영어와 마찬가지로 한국어 또한 "한 단어" 별로 띄어쓴다.
+  > compound word는 단어가 합쳐지긴 했어도 한 단어로 친다. 영어에서도 compound word는 toothbrush, sunflower처럼 붙여쓴다. 이것과 똑같다.
+  > 그래서 "해장국"은 붙여쓰고 (해장 띄고 국이 아님.) 뼈해장국 또한 (뼈 띄고 해장 띄고 국이 아니라) 붙여쓴다.
+  > 그러니 이 간판은 "할머니 space 뼈해장국"으로 쓰이는 게 맞는 표기이다.
+  >  만약에 "할머니뼈 해장국"이라고 쓰였다면 할머니 뼈로 만든 해장국이라는 뜻이 될 수도 있다 (COULD 강조), but I'm pretty not sure that's not what's on the menu.
+  > 게다가 "할머니뼈 해장국" 마저도 틀린 표기임. "할머니의 뼈"를 말하려면 "할머니"와 "뼈"는 띄어쓰는 게 맞음.
+
+Ji 설명 - 잘못된 띄어쓰기 추가 예시 - 여기서 동시흥분기점_before와 after를 선보인다. (유아인의 스캔들때문에 유아인성교육은 버린다.)
+ - 한국 정부는 제한된 공간에 정보를 담고 운전자가 짧은 순간에 글자를 한눈에 파악하도록 돕기 위해서 도로표지에 표기되는 한글은 띄어쓰기를 하지 않는다고 공식적으로 규정하고 있다고 한다.
+ - 내 생각에는 말도 안되는 이유 (absolutely ridiculous)라고 생각한다.
+ - 한국 정부 뿐만이 아니라 왜 모든 정부들은 다 하나같이 (universally) 이렇게 무능력하고 말도 안 되는 규정이 많은지 모르겠다. 한국어 선생이자 한 명의 운전자로서 오히려 띄어쓰기를 제대로 해야 정확한 정보 확인이 가능하다고 생각한다. 이건 상식이다 (common sense)
+ - 아무튼 정부는 자기가 스스로 규정한 띄어쓰기 금지 규칙을 어기면서까지 이 표지판을 교체했다.
+ - 표지만 교체 이유 설명: 인터넷으로 유명한 meme이 되었음.
+  > 동 (east) 시흥 (Siheung, name of a city) 분기점 (junction) 
+  > 동시 (simultaneous), 흥분 (arousal) 기점 (start point)
+  > 농담: Well, this example gives a whole other meaning to "Learn Korean like a grown-up."
+
+ - 원래 규칙대로 라면 인천국제공항도 "인천 국제 공항"으로 띄어써야 맞음.
+  > "인천"은 도시 이름으로 한 단어
+  > "국제"는 international이라는 뜻을 가진 한 단어
+  > "공항"은 airport라는 뜻을 가진 한 단어
+
+ - their stupid rule을 지키기 위해서 공항 표지판은 그대로 두고 "동시흥분기점"만 재미를 망치기 위해 (They just HAD to ruin the fun) 교체했다. 정말 쓸데없는 세금낭비가 아닐 수 없다. + hilarious 단어 써서 sarcasm 표현
+ - 점이 "쩜"으로 발음되는 것 side로 설명.
+  > 기에는 받침조차 없음. 그런데도 점은 "쩜"으로 발음됨. 전 레슨에서 많다고 한 exception 중 하나.
+
+Ji 설명 - 여기에서 particle은 붙여쓴다는 것 설명
+ - 영어의 띄어쓰기와 한 가지 다른 점이 있다면 바로 particle을 붙여쓴다는 것.
+ - particle이 뭔지 아주 간략히 설명
+ - 전 레슨에서 보여준 예시의 "에", "은", "는", "을"을 되짚는다.
+  > 영어의 preposition은 그 자체로 독립적인 하나의 "단어"로 치지만 한국어의 particle은 명사없이 그 자체로 "한 단어"로 치지 않는다.
+
+
+Ji 설명 - 여기서부터 compound word, 사이시옷, 찻집 & 새집, outline_v10의 3-5부터 3-9까지 흐름을 grilling으로 재정리. 아래는 언급 포인트 (순서와 논리흐름은 다시 재구성)
+ - compound word의 다양한 소리변화를 논리적으로 맥락적으로 흐름이 맞게 재정리한 후 사이시옷으로의 흐름이 자연스럽게
+ - 한글맞춤법 표준어규정 해설을 보고 다시 재구성한다.
+ - 아까 해장국 예시에서 봤듯 compound word는 붙여써야 한다는 걸 배움.
+ - fortition만 일어나는 게 아님, ㄴ insertion, nasalization, ㄴ turns in to ㄹ (칼날), 
+ - 앞말이 모음으로 끝날 경우 표기에 사이시옷(ㅅ)을 적는 것이 원칙
+ - 뼈해장국의 뼈와 해 사이에서는 소리변화가 안 일어남.
+
+Ji 설명 - Summary
+ - 재작성한 draft에 맞는 summary
+
+추가: 피자집의 "피자"는 외래어라서 글로 쓸때는 사이시옷을 쓰지 않지만 실제로 읽을 때는 사이시옷이 있는 것처럼 발음됨.
+
+
+######## 5. THE DRAFT TO REWRITE: Hangul-6 v6, with Ji direct edits and Ji feedback notes inline ########
+
+---
+날짜: 2026-12-29
+작성담당: Ji
+환경: 
+effort:
+모델:
+완료시간: 
+토큰소모량:
+토큰소모금액:
+입력:
+  - "[Hangul-6_draft_v5_dwight_04.md](Hangul-6_draft_v5_dwight_04.md)"
+메모: "Hangul-6_draft_v5_dwight_04.md 파일을 복사해서 Ji가 직접 수정 및 피드백"
+---
+<!--
+Hangul-6 Spacing & Special Rules (KWJ-L0009): 영어 대사 + 화면 메모
+상태: Ji 확인 전. v4에서 로마자 표기의 유래와 Ji 버전이라는 설명을 뺀 판이다(grilling Round 2 Q1). 부분과 순서는 v3 그대로다. 4~6부의 흐름(앞 단어에 받침이 있는지로 나눔)과 4부 첫머리의 끝이·밭일은 Ji 잠정 OK(2026-12-29).
+표기: # 섹션 / ## 소주제(화면 제목) / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거(낭독하지 않음). 대괄호 발음은 화면에만 쓴다. 한국어 예시 단어 옆에는 [Ji_romanization.md](../../Ji_romanization.md)에 따라 romanization을 붙이고, 소리 변화를 설명할 때는 바뀌기 전 → 바뀐 뒤를 함께 적는다.
+AI voiceover: 바뀐 소리를 설명하는 단어는 말하지 않고 뜻이나 this로 가리킨다. 중간 단계는 음절마다 마침표로 끊는다. 간판과 도로표지판의 띄어 쓴 두 읽기는 음성 생성 때 쉼을 확인한다.
+대사 분량: 2,365단어(제목, 화면 메모, 주석 제외), 150wpm 기준 약 15.8분. 발음 시범과 쉼은 넣지 않은 값이다.
+"Ji 원문" = Hangul-6_outline_ji나 grilling Round 1 답에서 Ji가 쓴 말.
+-->
+
+# Intro
+
+> 화면: 한국어 문장 한 줄. 띄어쓴 자리가 하나씩 깜빡인다.
+
+When you look at a Korean sentence, you'll immediately notice that there are spaces between the words, just like in English. So you'd probably assume it's always been written that way. But Korean was written without spaces for more than 400 years after 한글 was created.
+
+Surprisingly, the first person to come up with the idea of putting spaces in Korean wasn't even Korean. It was a Scottish man named John Ross.
+
+<!-- 의도: 당연하게 보이는 띄어쓰기에서 출발해 처음 쓴 사람이 한국인이 아니었다는 반전을 준다. / 근거: outline_ji Intro(Ji 영어). -->
+
+> 화면: John Ross, Corean Primer (1877). 이어서 책의 짜임: 한국어 문장 / 그 아래 로마자 발음 / 그 아래 단어마다 영어 뜻. 세 줄의 칸이 맞춰지면서 한국어 줄에 빈칸이 생긴다.
+
+In 1877, he wrote a book called the Corean Primer, which was the very first Korean textbook written in English.
+ - Ji 피드백
+   - Ross가 처음으로 띄어쓰기를 도입한 곳이 이 책이라는 점 명시
+  
+He pretty much had to because of the way the book was laid out. Under each Korean sentence, he wrote out the pronunciation in the English alphabet, and under that, he put the English meaning of each word. And since English has spaces between the words, the Korean ended up with spaces, too, once he lined everything up word by word.
+ - Ji 피드백
+   - spacing을 어떤식으로 썼는지에 대한 묘사이기 때문에 옮겼음.
+   - He pretty much had to → 그가 직접 쓴 책이기 때문에 "Had to"는 말이 안 됨 (그래야만 했다는 건 말이 안 됨). He laid out the book in such a way... 식과 같은 내용으로 수정 필요.
+
+It made Korean easier for beginners to read. If you're just starting out and all the words are stuck together, you can't even tell where one word ends and the next one begins, let alone what the sentence means.
+ - Ji 피드백
+   - And there were two reasons he put spaces in it. → reason이 아니라 띄어쓰기를 씀으로 인해 생긴 "효과" (나로서는 Ross가 어떤 생각과 무슨 목적으로 띄어쓰기를 넣었는지 알 수가 없음.)
+   - If you're just starting out → 학생은 실제 beginner임. 너 또한 beginner로서 한국어 문장에 space가 없다면.. 과 같은 문장으로 Make it personally relate to the student.
+
+
+<!-- 의도: 띄어쓰기가 왜 필요했는지를 학생과 같은 처지(외국인 학습자)의 책에서 듣게 한다. / 근거: outline_ji Intro 1), 2). -->
+
+> 화면: 연표. 1877 Corean Primer → 1896 독립신문 dong-nib-ssin-moon → 1933 공식 규칙.
+
+The book was meant for foreigners, though, so spacing didn't catch on in Korea right away. But in 1896, 독립신문, the first newspaper published in 한글, started using spaces, and that eventually led to spacing becoming an official rule in 1933.
+ - Ji 피드백
+   - for foreigners, though → But since the book was meant for foreigners → textbook이 외국인을 위한 것이었다는 건 당연함. "though" 필요없음.
+   - catch on 쓰지말고 "확산" "널리 쓰이다" 등을 가진 뜻이 정확한 동사를 쓴다.
+   - But in 1896 대신 "until"로 한 문장으로 묶는다.
+
+So you have this man to thank, because without what he did almost 150 years ago, learning Korean would be a whole lot harder for you today. And even Koreans can read and write their own language much more easily because of him.
+
+ - Ji 피드백
+   - without + harder 대신 Thanks to + easier로 문장구조 바꾸기.
+   - 게다가 learners like you 뿐만이 아니라 Koreans themselves 까지도 이 Scottish man덕분에 오늘날 글을 읽고 쓰는 것이...
+
+
+<!-- 의도: 먼 역사를 학생 자신이 지금 누리는 것으로 잇는다. / 근거: outline_ji Intro 3), 4), 5). 1877년부터 2026년까지 149년이라 almost. -->
+
+But making things easier to read isn't the only reason we need spaces. Where you put them can completely change the MEANING of what you're writing.
+
+ - Ji 피드백
+   - Readability 라는 단어 사용
+   - 가독성 뿐만이 아니라... + more at stake라는 표현 사용하여 curiosity loop을 만듦. (뜻이 변한다는 건 다음 줄에서 언급)
+
+> 화면: 세 묶음을 차례로. Nowhere / Now here. Together / To get her. Notable / Not able / No table. 빈칸 자리만 움직인다.
+
+It happens in English, too. The spelling is exactly the same in each of these, but depending on where the space is, you get something completely different.
+
+ - Ji 피드백
+   - 영어 예시는 한 묶음만 남긴다 (Notable VS Not able VS No table)
+   - "It happens in English, too" 쓰지 않는다 → As you can see, "notable", "not able" and "no table" have exactly the same spelling but spacing의 위치에 따라 뜻이 완전히 바뀐다.
+   
+They don't SOUND the same when you say them out loud, though. And the way English works, you don't run into this very often anyway.
+ - Ji 피드백
+   - 하지만 정확히 각 단어가 space로 구분되고 셋의 발음 또한 완전히 다르기 때문에 뜻이 헷갈리지는 않음.
+   
+Korean, on the other hand, is written in syllable blocks, so the pronunciation is a lot more consistent than in English. That means you can move a space and it'll still sound almost the same, but mean something else entirely. That's why this happens a lot more often in Korean.
+
+ - Ji 피드백
+   - pronunciation is a lot more consistent 삭제
+   - 한국어가 쓰이는 기본 단위는 syllable block → 때문에 space가 syllable block 사이에 밖에 못 들어감 → space를 옮기더라도 syllable block은 intact하게 유지됨 → 때문에 발음이 거의 그대로 유지됨. → 그러나 발음은 비슷한데도 완전히 뜻이 달라지는 경우가 많음.
+
+<!-- 의도: 학생이 아는 영어에서 뜻이 갈리는 것을 눈으로 보고, 한국어에서 왜 더 잦은지 까닭을 듣는다. 세 묶음의 뜻은 말하지 않는다(Ji). / 근거: outline_ji "먼저 영어의 예시를 보여준다". -->
+
+Now, maybe it's because Koreans went hundreds of years without using spaces, but a lot of people don't really follow the spacing rules in real life.
+ - Ji 피드백
+   - 그럼에도 불구하고 (윗 부분과 이어서 - 의미: 발음은 비슷하면서 뜻 자체가 달라지는데도 - 제대로 띄어쓰기를 하지 않으면 헷갈릴 텐데도) 한국인들은 띄어쓰기 rule을 잘 안 지킴.
+   - 순서 변경
+
+You'll see people breaking these rules everywhere: on store signs, in the names of companies and institutions, in the titles of books and academic papers, and even on something as official as a road sign.
+ - Ji 피드백
+   - People breaking these rules 어색하게 들림. 간판, 회사 및 기관명의 표기에 "사람들이 실제로" 규칙을 깨고 있는 장면이 눈에 보이는 것은 아님. People을 쓰는 게 어색함.
+
+Even a former director of the National Institute of Korean Language, the very institution in charge of these rules, once said he wasn't confident about his own spacing.
+ - Ji 피드백
+   - 순서 옮김.
+   - his own spacing 굉장히 어색함
+
+> 화면: 이상규_국립국어원장_기사.png (조선일보 2013-05-22). 제목의 "띄어쓰기, 나도 자신 없다"를 강조. 옆에 "I'm not confident about spacing, either."
+
+And regular Koreans get it wrong all the time. I used to get confused a lot myself before I started teaching Korean.
+ - Ji 피드백
+   - 문장 전체 삭제. 순서 상 필요없는 문장이라 삭제하지만 regular Koreans라는 표현 굉장히 이상함. 다음부터 이런 말 쓰지 않게 할 것.
+
+So in this lesson, I'll show you when to put a space and when to write things together. But just like in the last lesson, I don't want you to try and memorize the rules. You'll naturally get used to the patterns as you keep learning Korean. And even if you get the spacing wrong, what matters is that people understand what you're saying.
+
+ - Ji 피드백
+   - And even if~ 절 삭제
+   - "한국인들조차 항상 틀리는데 너도 좀 틀리면 어때?" 라는 느낌이 살게 수정
+
+<!-- 의도: 규칙을 듣기 전에 부담을 먼저 덜고, 어디서나 어긋난다는 말로 1부의 간판과 2부의 도로표지판을 연다. / 근거: outline_ji Intro 끝("이 대사를 다음 파트로 넘어가는 bridge로 쓴다"). -->
+
+# Main Lesson
+
+## 1. One word at a time
+
+> 화면: 할머니뼈해장국.png (식당 간판).
+
+This is the sign of a Korean restaurant, and it's written without any spaces, though technically, there should be one. And depending on where that space goes, the sign can mean two completely different things.
+
+- Ji 피드백
+   - 여는 문장을 "실제 예시를 통해 spacing rule을 설명하면서 spacing 위치에 따라 뜻이 어떻게 달라지는지 보여줄게"와 같은 메시지로 시작.
+
+> 화면: 할머니 hal-muh-ni (grandma) / 뼈 bbyuh (bone) / 해장 heh-jang (relief from a hangover) + 국 goog (soup) → 해장국 [해장꾹] heh-jang-goog → heh-jang-ggoog (hangover soup). 말하는 순서대로 강조.
+
+할머니 means "grandma," and 뼈 means "bone." And the rest of it is a compound word made up of 해장, which means "getting over a hangover," and 국, which means "soup." So it's a soup you eat when you're hungover. And you get fortition here, just like in the word for "bakery" from the last lesson, so it's pronounced 해장꾹.
+
+- Ji 피드백
+   - And the rest of it → And 해장국 is...로 다시 구성 → 내용: 해장국은 한국 음식의 일종인데 "해장"과 "국"으로 합쳐진 compound word임.
+   - 해장 means "hangover cure", and 국 means "soup," so 해장국 is a type of soup Koreans eat to recover from a hangover.
+   - By the way, as a reminder from the last lesson, it's pronounced 해장꾹 with fortition in 꾹 because it's a compound word.
+   - 전 레슨의 예를 보여주는 게 더 흐름이 좋을 것 같으면 bakery만 가져오지 말고 한국어 단어 "빵집"을 같이 가져와라.
+
+> 화면: 뼈해장국.png. 뼈 bbyuh + 해장국 heh-jang-ggoog → 뼈해장국 bbyuh-heh-jang-ggoog (hangover soup made with pork bones).
+
+And when you add 뼈 to it, you get 뼈해장국, which is a type of hangover soup made with pork bones. So that's a compound word, too.
+
+- Ji 피드백
+   - And 뼈해장국 is a type of 해장국 made with pork bones, which is another compound word with three words combined 뼈, 해장, and 국.
+   
+<!-- 의도: 간판을 먼저 보고 말뜻을 안 뒤, compound word라는 것을 규칙보다 앞에 세운다. / 근거: outline_ji 간판 부분(첫 두 문장은 Ji 영어), Hangul-5 FINAL 6부 빵집. -->
+
+Now, since the idea of using spaces came from English, the basic rule is the same as in English. You put a space between words.
+- Ji 피드백
+   - "You put a space between words."와 같이 fragmented sentence 없게 써라. 문장 전체 재작성
+
+> 화면: toothbrush / sunflower. 이어서 해장국, 뼈해장국이 한 덩어리로 묶인다.
+
+A compound word counts as ONE word, so there's no space between 해장 and 국, and there's no space between 뼈 and 해장국, either. It's just like how you write "toothbrush" and "sunflower" without a space.
+
+> 화면: "할머니 뼈해장국" hal-muh-ni bbyuh-heh-jang-ggoog. 할머니 뒤에 빈칸이 생긴다.
+
+So the only space you need on this sign is after 할머니. So the correct way to write it would be 할머니, SPACE 뼈해장국, which means "뼈해장국 made by grandma."
+
+> 화면: "할머니뼈 해장국" hal-muh-ni-bbyuh heh-jang-ggoog. 빈칸이 뼈 뒤로 옮겨 간다.
+
+But if you put the space after 뼈 instead, like "할머니뼈 해장국," now it means 해장국 made with Grandma's bones. And I'm pretty sure that isn't what's on the menu.
+
+> 화면: "할머니 뼈" hal-muh-ni bbyuh (Grandma's bones). 할머니와 뼈 사이 빈칸 강조.
+
+And even then, the spacing would still be wrong. 할머니 and 뼈 are two separate words, so if you really wanted to say "Grandma's bones," just for the sake of learning, you'd need a space between those two, as well.
+
+<!-- 의도: 단어마다 띄운다는 규칙 하나를 간판에 대어 바른 자리, 뜻이 바뀌는 자리, 그마저 틀린 표기까지 차례로 풀게 한다. / 근거: outline_ji 간판 부분, 한글 맞춤법 제2항. -->
+
+## 2. No spaces allowed
+
+> 화면: 동시흥분기점_before.png. 위쪽 작은 표지판의 동시흥분기점을 강조.
+
+And this is a road sign on a Korean highway. And as you can see, there aren't any spaces on it, either, but this time, it's on purpose. It turns out the road signs in Korea have to be written WITHOUT spaces BY LAW. And apparently, it's because there's only so much room on a sign, and drivers need to be able to read it at a glance, which I think is absolutely ridiculous.
+
+I don't know why governments around the world have to be so incompetent and have so many useless rules that make no sense whatsoever.
+
+If you ask me, as a Korean teacher AND a driver, you can't get the right information off a sign unless it's spaced properly. That's just common sense.
+- Ji 피드백 - If you ask me, ~ common sense 문장 재작성
+   - "Anyone with half a brain would know that "road sign이 틀린 punctuation으로 쓰인 게 운전자들에게 오히려 더 위험할 수 있다는 걸"
+   
+<!-- 의도: 간판은 사람들이 그냥 안 지킨 것이고, 도로표지판은 규정이 띄어쓰기를 막은 것임을 가른 뒤 Ji의 의견을 그대로 싣는다. / 근거: outline_ji "잘못된 띄어쓰기 추가 예시"("한국 정부 뿐만이 아니라 왜 모든 정부들은 다 하나같이"), 도로표지규칙 제7조 2항. 공간과 읽는 속도라는 이유는 Ji가 쓴 것이고 규정 원문에는 없어 Apparently를 둠. -->
+
+> 화면: 동시흥 dong-shi-heung (East Siheung) / 분기점 boon-gi-jjuhm (junction).
+
+This sign is the perfect example of why. What it's supposed to say is 동시흥 분기점. 동 means "east," 시흥 is the name of a city, and 분기점 means "junction." So it's "East Siheung Junction."
+
+- Ji 피드백 
+   - example of why → 논리 상 말이 안 맞음. (뒤에 오는 말이 정부가 멍청한 "이유"가 아님.) → The sign is actually supposed to be spelled... 아니면 supposed to be spaced... 아니면 What the sign is actually supposed to say is... 아니면 Here's a story about a road sign...
+   - 학생 입장에서 East와 Siheung은 띄는데 왜 "동시흥"은 붙이는지 의아할 수 있음. 이 점 address해야 함.   
+
+> 화면: 동시 dong-shi (simultaneous) / 흥분 heung-boon (arousal) / 기점 gi-jjuhm (starting point). 같은 글자에서 끊는 자리만 옮겨 간다. 이어서 Learn Korean like a grown-up.
+
+But without the space, you can also read it as 동시 흥분 기점. 동시 means "simultaneous," 흥분 means "arousal," and 기점 means "starting point."
+
+> 화면: 동시흥분기점_after.png. 동시흥과 분기점 사이 빈칸 강조.
+
+And together it means, "the point where everyone starts to get aroused at the same time." By the way, you ARE learning Korean like a grown-up, after all.
+ > 웹사이트 만들어지면 웹사이트 내 "Learn Korean like a grown-up" 보여주기
+
+So this of course went viral on the internet and I remember seeing some hilarious comments like "Bruh, that's not what the gear handle's for," "Why are all the cars bouncing all of a sudden?" and "Even my GPS started moaning on that junction."
+- Ji 피드백
+   - became such a famous meme 대신 went viral 이라는 표현을 쓰기.
+
+But then the government stepped up, broke their OWN rule and REPLACED the sign with one that does have a space in it, while keeping the one below exactly the way it was.
+
+> 화면: 같은 사진에서 큰 표지판의 인천국제공항을 강조. 인천 in-chuhn (Incheon) / 국제 goog-jjeh (international) / 공항 gong-hang (airport). 이어서 국제공항 goog-jjeh-gong-hang이 한 덩어리로 묶이고 인천 뒤에만 빈칸이 생긴다: 인천 국제공항.
+
+인천 is the name of a city, 국제 means "international," and 공항 means "airport." So you'd think there should be a space between all three of them. But 국제공항 is actually a compound word, so you don't put a space in it. But going by the rule, there SHOULD be a space after 인천 and 국제공항.
+
+So they stuck to their stupid rule with this one, and yet only replaced the funny one. And it's a shame how they just HAD to ruin the fun for everybody and waste taxpayers' money like that.
+
+Ji 피드백 - 문장 추가.
+ - 그리고 당연히 (of course - with sarcasm) 도로표지판에 띄어쓰기를 쓰지 않는다는 법은 아직도 개정되지 않았다. (They STILL didn't change the law...)
+
+<!-- 의도: 두 읽기, 농담, 교체, 그대로 둔 공항 순으로, 띄어쓰기 하나가 뜻을 바꾼다는 것과 공식 표기도 규칙과 어긋난다는 것을 웃으며 납득하게 한다. 국제와 공항이 각각 단어라서 띄어야 할 것 같다는 의문은 그 자리에서 푼다. / 근거: outline_ji, grilling Round 1 Q3("자기 규칙을 어겼다는 건 필수적으로"), Q4(국제공항은 사전에 실린 한 단어), 표준국어대사전 국제공항, 한국경제 2019-09-06(2017년 말 교체). / 참고: 도로표지규칙 제7조 2항에 "의미의 정확한 전달이 어려운 경우에는 한글맞춤법에 따른다"는 예외가 있다(2016년 시행본). 한글 맞춤법 제49항은 고유 명사를 붙여 쓰는 것도 허용한다. -->
+
+> 화면: 분기점 [분기쩜] boon-gi-juhm → boon-gi-jjuhm (junction) / 기점 [기쩜] gi-juhm → gi-jjuhm (starting point). 두 단어의 마지막 음절 강조.
+
+By the way, the last syllable in both of these words is pronounced 쩜, with a tense 쌍지읒, even though there isn't even a 받침 before it, let alone a tension-maker. That's another one of the many exceptions I told you about in the last lesson.
+
+<!-- 의도: 지난 레슨의 "예외가 많다"를 방금 본 단어에서 확인한다. 6부에서 이 두 단어를 다시 쓴다. / 근거: outline_ji "점이 쩜으로 발음되는 것 side로 설명". -->
+
+## 3. Particles
+
+> 화면: 옷은 od-eun → o-seun (clothes, topic), 꽃을 ggod-eul → ggo-cheul (flower, obj.), 닭이 dag-i → da-gi (chicken, subj.), 끝에 ggeud-eh → ggeu-teh (at the end). 은, 을, 이, 에와 topic, obj., subj.를 같은 색으로 강조.
+
+Now, there's one thing about spacing in Korean that's different from English, and that's particles. A particle is a little marker that goes right after a noun and shows what role that noun plays in the sentence. You already saw a few of them in the last lesson: 은, 을, 이, and 에. And those labels you saw next to them, like "topic" and "object," were there to tell you what that role is.
+
+> 화면: at the end의 at / 끝에의 에를 같은 색으로. at 뒤에는 빈칸, 에 앞에는 빈칸이 없다.
+
+For example, 에 is similar to a preposition like "at" in English. But an English preposition counts as its own word, so when you write "at the end," you do put a space after "at." A Korean particle, on the other hand, doesn't count as a word on its own. So you have to attach it to the noun with no space in between.
+
+<!-- 의도: 단어마다 띄운다는 규칙에서 영어와 갈리는 한 곳을, 무엇을 한 단어로 치느냐로 납득하게 한다. / 근거: outline_ji particle 부분, 한글 맞춤법 제2항 해설(조사는 독립성이 없어 앞말에 붙여 쓴다), 레슨 계획의 topic·obj.·subj. 이어받기. / Ji 원문의 예 "에, 은, 는, 을" 가운데 는은 Hangul-5에 나오지 않아 실제로 나온 은, 을, 이, 에로 씀. -->
+
+## 4. Why compound words matter
+
+Ji 설명
+ - 소제목 변경 필요 Why compound words matter가 아님. 
+ - Compound word를 구성하는 두 단어 사이와 particle과 noun사이에는 띄어쓰기 하지 않는다는 것을 배웠음.
+ - 여러개의 syllable block이 붙어있는 경우 지금 "한글"만 배운 네 레벨에서는 어떤 게 compound word이고 어떤 게 particle인지 구분이 안될 것.
+ - 어떤 게 둘 다 아니고 하나의 일반 단어인지 알려면 그 단어를 배우는 수 밖에 없음.
+ 
+ - 대부분의 경우 뭐가 됐든 저번 레슨에서 배웠던 sound change rule가 그대로 적용됨.
+ - "이"라는 particle이 있음. 영어에는 없는 개념임 (No equivalent concept). 지금은 역할에 신경쓰지 말고 소리 변화만 정리.
+   - 저번 레슨의 복습 차원도 할 겸 confusion도 clear 할 겸, 겸사겸사 "이"에 대한 소리 변화 정리해주겠다.
+ 
+ - "이"가 particle로 올 때는 ㄴ insertion 일어나지 않음 (이,야,여,요,유 5종 중 하나이지만)
+   - 대신 Linking 정상적으로 일어남.
+     > 꽃이 [꼬치] - Flower (sub)
+   - Palatalization: 조건에 맞으면 정상적으로 일어남 (ㄷ과 ㅌ받침 + 이)
+     > 밭이 [바치] Field (sub)
+
+ - Compound word 받침 + "이"
+    - Linking: 일어나지 않고 ㄴ insertion이 일어남.
+     > 옛이야기 → 옏니야기 (ㄴ insertion) → 옌니야기 (nasalization)
+        > 옛: old 이야기: story = Old story
+        > 영어의 old story는 합성어가 아니지만 한국어의 '옛이야기'는 한 단어로 굳어진 compound word이므로 붙여씀.
+
+    - Palatalization: 조건에 맞아도 (ㄷㅌ받침 + 이) ㄴ insertion이 일어남.
+     > 겉이불 → 걷니불 (ㄴ insertion) → 건니불 (nasalization), not 거치불.
+        > 겉: outside 이불: blanket = Outer blanket
+
+ - 이것만 알면 소리만 듣고 compound word인지 알 수 있는 건 아니다. 그냥 단어 그 자체로 익혀야 함. 그러나 "이"가 particle인지 아닌지는 어느 정도는 패턴으로 익힐 수 있을 것. 물론 예외는 있으니 100% 장담은 하지 말도록 당부.
+ - 그리고 두 단어를 맘대로 갖다 붙여서 네 맘대로 없는 compound word를 만들 수 있는 것도 아니다.
+ - 지금까지 배운 compound word는 모두 합쳐진 두 단어 중 전 단어가 받침으로 끝났고, 알맞는 sound change가 적용된 케이스만을 봐왔다.
+ - 그러나 끝 음절에 받침이 없는 단어들도 많다. ← 사이시옷으로 넘어가는 bridge로 쓴다.
+
+## 5. 사이시옷
+
+> 화면: 네 단어의 앞말 받침(빵의 ㅇ, 앞의 ㅍ, 꽃의 ㅊ, 칼의 ㄹ)이 차례로 켜진다. 이어서 차 cha + 집 jib. 차 아래 빈 받침 자리.
+
+Now, in all four of those, the first word ends in a 받침. But there's also a lot of words that don't end with a 받침. And when a word like that comes first in a compound word, and the sound changes where the two words meet, you'll usually see a 시옷 in that empty spot.
+
+Ji 피드백
+ - 위의 bridge에 맞게 사이시옷 파트 논리에 맞게 재작성.
+
+> 화면: 찻집. 가운데 ㅅ 강조. 사이 sa-i (between) + 시옷 shi-od (ㅅ) → 사이시옷 sa-i-shi-od.
+
+This is called 사이시옷. 사이 means "between," and 시옷 is the name of the letter, so it's literally the 시옷 between two words.
+
+Now, I'm not telling you this so you can go around making your own compound words and sticking a 시옷 in the middle. I just want you to be able to recognize a compound word when you see that 시옷, so you can split it in two and figure out how to pronounce it.
+
+<!-- 의도: 받침이 있느냐 하나로 지난 레슨의 단어와 사이시옷 단어를 이어 주고, 배우는 까닭을 만들기가 아니라 알아보기에 둔다. / 근거: outline_ji("앞말이 모음으로 끝날 경우 표기에 사이시옷을 적는 것이 원칙"), 한글 맞춤법 제30항 해설의 조건(합성어 + 소리 변화 + 앞말이 모음), 레슨 계획 꼭 이해시킬 것 2. -->
+
+> 화면: 차 cha (tea) + 집 jib (house) → 찻집 [차찝] chad-jib → cha-jjib (teahouse). 위에 빵집 [빵찝] bbang-jjib을 나란히.
+
+Ji 피드백 
+ - 빵집과의 비교: 빵은 이미 받침으로 끝나서 시옷이 들어갈 자리가 없지만 차는 받침이 없기 때문에 사이시옷이 들어간다.
+ - 차 tea 집 house → 둘이 합치면 차집이 아니라 사이시옷이 들어가서 찻집이 된다. 그리고 여태껏 배운대로 시옷은 받침 자리에 있을 때 디귿 소리가 나기 때문에 tension-maker임. 그래서 집에서 fortition이 일어나서 차찝으로 발음된다.
+ - 각 tense 자음 fortition 예시 하나씩 보여준다.
+  > 사이시옷 + ㄱ fortition: 김칫국 (김치 + ㅅ + 국)
+  > 사이시옷 + ㄷ forittion: 뒷다리 (뒤 + ㅅ + 다리)
+  > 사이시옷 + ㅂ fortition: 햇빛 (해 + ㅅ + 빛)
+  > 사이시옷 + ㅅ fortition: 빗소리 (비 + ㅅ + 소리)
+  > 사이시옷 + ㅈ fortition은 이미 찻집으로 예시를 보였으니 위 4개 예시를 보인다.
+
+ - 이렇듯 사이시옷이 들어가면 전 레슨에서 배운대로 그대로 똑같이 sound change를 적용하면 된다 ← 사이시옷 + ㄴ insertion + nasalization 으로 넘어가는 bridge
+ - 위 흐름에 맞게 아래 전체 재작성.
+
+This word, for example, is 차, "tea," and 집, "house," put together, so it means "teahouse."
+And just like in 빵집, the 지읒 becomes tense, so it's pronounced 차찝. And that makes sense, because 시옷 sounds like a 디귿 at the bottom, and 디귿 is a tension-maker. You don't have to pronounce the 디귿 itself, though.
+
+> 화면: 김치 gim-chi (kimchi) + 국 goog (soup) → 김칫국 [김치꾹] gim-chid-goog → gim-chi-ggoog (kimchi soup) / 고추 go-choo (chili pepper) + 가루 ga-roo (powder) → 고춧가루 [고추까루] go-chood-ga-roo → go-choo-gga-roo (chili powder).
+
+In the same way, "kimchi soup" is pronounced 김치꾹, and "chili powder" is pronounced 고추까루.
+
+> 화면: 비 bi (rain) + 물 mool (water) → 빗물 [빈물] bid-mool → bin-mool (rainwater). 위에 앞마당 [암마당] am-ma-dang을 나란히.
+
+But in "rainwater," which is 비, "rain," and 물, "water," the 디귿 sound comes right before a 미음. So you get nasalization, just like in "front yard," and it's pronounced 빈물.
+
+> 화면: 나무 na-moo (tree) + 잎 ib (leaf) → 나뭇잎 → 나묻닙 → [나문닙] na-mood-ib → na-moon-nib (tree leaf). 위에 꽃잎 → 꼳닙 → [꼰닙] ggon-nib을 나란히. 이어서 깨 ggeh + 잎 ib → 깻잎 [깬닙] ggehd-ib → ggehn-nib (perilla leaf).
+
+And 나무, "tree," and 잎, "leaf," make "tree leaf," which works just like "petal." 니은 insertion gives you 나. 묻. 닙. Then nasalization turns the 디귿 sound into a 니은, so you end up with 나문닙. And it's the same with "perilla leaf," which is pronounced 깬닙.
+
+So you're not really learning anything new here. These are the same sound changes from the last lesson, just with a 시옷 filling in for the missing 받침.
+
+<!-- 의도: 찻집은 빵집, 빗물은 앞마당, 나뭇잎은 꽃잎과 짝지어 새 규칙 없이 아는 규칙으로 읽게 한다. / 근거: outline v10 3-7·3-8, 표준 발음법 제30항 1·2·3. ㄷ을 함께 내는 [찯찝]도 허용 발음이라 "You don't have to"로 씀. 칼날과 짝이 되는 사이시옷 단어는 없다(ㅅ은 ㄷ 소리라 ㄴ → ㄹ이 생기지 않는다). -->
+
+> 화면: 나뭇잎에서 ㅅ이 떨어져 나가고 나무 na-moo / 잎 ib으로 갈라진다. 사전 검색창에 나무.
+
+If you ever come across a word like this and don't know what it means, you can just take out the 시옷 and split it in two. That gives you 나무 and 잎, and you can look those up in the dictionary.
+
+> 화면: 맛있다 ma-shid-dda (to taste good) = 맛 mad (taste) + 있다. 맛의 ㅅ 강조.
+
+Not every 시옷 you see in the middle of a word is a 사이시옷, though. In 맛있다, for example, the 시옷 was already there in 맛, which means "taste."
+
+<!-- 의도: 알아보고 나누기를 실제로 하는 방법을 준다. ㅅ을 떼면 안 되는 단어를 바로 붙여 잘못 떼지 않게 한다. / 근거: outline v10 3-6·3-8. -->
+
+## 6. When there's no 사이시옷
+
+> 화면: 뼈 bbyuh + 해장국 heh-jang-ggoog → 뼈해장국 bbyuh-heh-jang-ggoog. 뼈의 빈 받침 자리 강조, 뼈와 해 사이는 그대로.
+
+Now, going back to that restaurant sign, 뼈 doesn't have a 받침, either, but there's no 시옷 in 뼈해장국. That's because the sound doesn't change between 뼈 and 해장국. You just say one right after the other.
+
+> 화면: 새 seh (bird) + 집 jib (house) → 새집 [새집] seh-jib (birdhouse). 찻집 [차찝] cha-jjib과 나란히. 이어서 불고기 bool-go-gi.
+
+This one is 새, "bird," and 집, "house," so it means "birdhouse." You'd expect it to work just like "teahouse," but it's pronounced 새집, with a plain 지읒, so there's no 시옷 in it. It's just an exception, like 불고기 from the last lesson. And that's why you can't just stick a 시옷 between any two words you want.
+
+<!-- 의도: 소리가 바뀌지 않으면 ㅅ도 없다는 것으로 1부의 뼈해장국을 풀고, 새집으로 만들어 쓰는 규칙이 아니라는 것을 확인한다. / 근거: outline_ji("뼈해장국의 뼈와 해 사이에서는 소리변화가 안 일어남", 새집), 한글 맞춤법 제30항 해설 둘째 조건. -->
+
+> 화면: 피자 pi-ja (pizza) + 집 jib (house) → 피자집 [피자찝] pi-ja-jib → pi-ja-jjib (pizza place). 피자 = loanword.
+
+But sometimes, the sound DOES change, and there's still no 시옷. This one means "pizza place," and it's pronounced 피자찝, as if there were a 사이시옷 in it. But 피자 is a loanword, and when there's a loanword in a compound word, you don't write a 사이시옷.
+
+> 화면: 분기점 [분기쩜] boon-gi-juhm → boon-gi-jjuhm (junction) / 기점 [기쩜] gi-juhm → gi-jjuhm (starting point). Sino-Korean + Sino-Korean.
+
+You don't write one when both parts are Sino-Korean, either. That's why there's no 시옷 in "junction" or "starting point," even though you hear 쩜 in both of them.
+
+> 화면: 숫자(數字) [수짜] sood-ja → soo-jja (number, numeral) / 횟수(回數) [회쑤] hwehd-soo → hweh-ssoo (number of times). ㅅ 강조.
+
+There are only six words that are exceptions to this, and here are two of them. This one means "numeral," and it's pronounced 수짜. And this one means "number of times," and it's pronounced 회쑤.
+
+<!-- 의도: ㅅ이 바뀐 소리를 보여 준다고 들은 학생에게, 소리가 바뀌어도 ㅅ을 쓰지 않는 두 경우를 이미 본 단어로 준다. / 근거: outline_ji 맨 끝 "추가"(피자집), outline v10 3-9, 한글 맞춤법 제30항 3과 해설(한자어는 두 음절 단어 6개에만). -->
+
+# Summary
+
+> 화면: 할머니 뼈해장국 hal-muh-ni bbyuh-heh-jang-ggoog(빈칸 강조) / 끝에 ggeu-teh(에 강조) / 나뭇잎 na-moon-nib(ㅅ 강조).
+
+So spacing in Korean comes down to what counts as ONE word. A compound word is one word, so you write it together. And a particle isn't a word on its own, so you attach it to the noun before it.
+
+And when you see a 사이시옷, it tells you that two words were put together to make that one word, and that the sound changes where they meet.
+
+But like I said at the beginning, you don't need to memorize any of this. And if you ever get your spacing wrong, just remember that even a former director of the National Institute of Korean Language wasn't confident about his.
+
+> 화면: 다음 레슨 예고. How to practice 한글 han-geul.
+
+In the next lesson, which is the last one in this section, I'll show you how to practice 한글, just like I promised in the very first lesson.
+
+I'll see you in the next one.
+
+<!-- 의도: 띄어쓰기와 사이시옷을 "한 단어"로 묶고, 외우지 말라는 당부를 Intro의 원장 이야기로 닫는다. / 근거: outline_ji Summary("재작성한 draft에 맞는 summary"), Hangul-1 FINAL 3부의 약속. 4~6부의 흐름이 바뀌면 같이 고친다. -->
+

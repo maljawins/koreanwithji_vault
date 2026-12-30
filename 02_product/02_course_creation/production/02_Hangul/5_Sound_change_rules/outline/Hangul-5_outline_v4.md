@@ -7,7 +7,9 @@
 ---
 # Hangul-5 Sound Change Rules · outline v4
 
-KWJ-L0008. 2026-12-27. Ji 확인 2026-12-27. [영어 대사 최종본](../draft/Hangul-5_draft_FINAL.md)(Ji 확정 2026-12-27)의 논리에 맞췄다. [수정기록](../수정기록/Hangul-5_outline_v3tov4_수정기록.md)
+이 문서를 쓸 때의 FINAL은 지금의 [v9_ji_05](../draft/Hangul-5_draft_v9_ji_05.md)다. 지금 FINAL은 v12_ji_edit_05를 Ji가 2026-12-29에 확정한 것이다.
+
+KWJ-L0008. 2026-12-27. Ji 확인 2026-12-27. [대사 FINAL](../draft/Hangul-5_draft_FINAL.md)(Ji 확정 2026-12-27)의 논리에 맞췄다. [수정기록](../수정기록/Hangul-5_outline_v3tov4_수정기록.md)
 
 순서와 별도 출처가 없는 Ji의 선택은 [v4_ji_02](../draft/Hangul-5_draft_v4_ji_02.md)의 Ji 메모다. 2026-12-26 grilling 답은 (Ji R1), (Ji R2)로, 세션이 보탠 것은 (Agent)로, v6_ji_03에서 Ji가 정한 것은 (Ji v6)로 표시한다. 규칙의 근거는 [표준 발음법 발췌.md](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12~29항이다.
 

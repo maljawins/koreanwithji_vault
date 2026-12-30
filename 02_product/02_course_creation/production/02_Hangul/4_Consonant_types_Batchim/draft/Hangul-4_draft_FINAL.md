@@ -1,14 +1,21 @@
 ---
 날짜: 2026-12-19
 작성담당: Ji
+환경:
+effort:
+모델:
+시작시간:
+완료시간:
+토큰소모량:
+토큰소모금액:
 입력:
   - "[Hangul-4_draft_v8_ji_edit_03.md (맺음 두 줄만 Ji가 고침)](Hangul-4_draft_v8_ji_edit_03.md)"
-메모: "누가: Ji 확정 / v8_ji_edit_03에서 맺음 두 줄만 Ji가 고침 / 작업일시: Ji 확정 2026-12-19 22:01, 22:08 머리 줄 고침 (worklog 261219) / 작성log: v8에서 맺음 두 줄만 Ji가 고침."
+메모: "누가: Ji 확정 / v8_ji_edit_03에서 맺음 두 줄만 Ji가 고침 / 작업일시: Ji 확정 2026-12-19 22:01, 22:08 머리 줄 고침 (worklog 261219) / 작성log: v8에서 맺음 두 줄만 Ji가 고침. / FINAL 뒤 고침(Ji 지시): 자음 낱글자가 든 여섯 줄을 이름으로, 모음 낱글자 1곳을 소리로(2026-12-28), 화면 예시 단어에 Ji romanization을 붙임(2026-12-29)."
 ---
 <!--
 Hangul-4 Consonant types & 받침: 영어 대사 최종본 (영어 대사 + 화면 메모)
 상태: 다단계 FINAL, Ji 확정 2026-12-19.
-한 일: v8_ji_edit_03에서 Ji가 맺음 두 줄을 고침(복습 당부를 "going back over all the lessons in the Hangul section"에서 "reviewing everything you've learned so far"로, 작별 줄 앞으로 옮김). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자가 든 여섯 줄을 자음 이름으로, 모음 낱글자 1곳을 소리(이)로 바꿨다.
+한 일: v8_ji_edit_03에서 Ji가 맺음 두 줄을 고침(복습 당부를 "going back over all the lessons in the Hangul section"에서 "reviewing everything you've learned so far"로, 작별 줄 앞으로 옮김). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자가 든 여섯 줄을 자음 이름으로, 모음 낱글자 1곳을 소리(이)로 바꿨다. FINAL 뒤 고침(2026-12-29, Ji 지시): 화면에 뜨는 한국어 예시 단어 옆에 [Ji_romanization.md](../../Ji_romanization.md) 표기로 romanization을 붙였다. 음절 사이는 하이픈으로 나누고, 소리가 바뀌는 단어는 바뀌기 전과 바뀐 뒤를 둘 다 적는다(예: 악기 ag-gi → a-ggi). 받침은 대표음으로 적었다(앜, 앆도 ag).
 대사 분량: 1,099단어, 약 7.3분(150 wpm)
 em dash 0, en dash 0, curly quote 0
 -->
@@ -45,7 +52,7 @@ Another thing you might have noticed is that 시옷 is the only consonant that h
 
 ## 2. ㅅ VS ㅆ "Smooth" VS "Sound"
 
-> 화면: 살 vs 쌀(의미 Flesh/Rice).
+> 화면: 살 sal vs 쌀 ssal(의미 Flesh/Rice).
 
 If you're a native English speaker, you'll probably find these two sounds quite hard to distinguish.
 
@@ -61,7 +68,7 @@ So here it is again: 살, smooth, and 쌀, sound.
 
 <!-- 의도: 살 vs 쌀을 먼저 귀로 듣게 하고, 익숙한 쌀(sound의 s)에서 출발해 ㅅ도 영어 안에 있는 소리(자음 앞 s의 hissing)로 잇고, smooth의 s를 늘이는 시연으로 소리를 만들게 한다. / 근거: v7_ji_03 2부(Ji 영어), Ji_draft types_of_consonants 48행, outline 3-3. / v3: Ji 영어 그대로(you'll probably, Now, by adding a vowel 모두 Ji v3 문장). -->
 
-> 화면: 표 형태로 칼럼 = Plain | Aspirated, 값 = 사 | 샤 / 서 | 셔 / 소 | 쇼 / 수 | 슈 / 스 | 시
+> 화면: 표 형태로 칼럼 = Plain | Aspirated, 값 = 사 sa | 샤 sha / 서 suh | 셔 shuh / 소 so | 쇼 sho / 수 soo | 슈 shoo / 스 seu | 시 shi
 
 Also, when 시옷 meets 이 or vowels that have two strokes, it gets "aspirated" and turns into a "sh" sound, which is why there's no separate "aspirated" letter for 시옷.
 
@@ -96,15 +103,15 @@ And now we're left with 기역, 디귿, and 비읍.
 
 기역, 키읔, and 쌍기역 are all pronounced as 기역 when they're in the 받침 position. So these three all sound like 악.
 
-> 화면: "these three" 할 때 악, 앜, 앆 보여 주기
+> 화면: "these three" 할 때 악 ag, 앜 ag, 앆 ag 보여 주기
 
 And 디귿, 티읕, 시옷, 쌍시옷, 지읒, and 치읓 are all pronounced as 디귿. So these six all sound like 앋.
 
-> 화면: "these six" 할 때 앋, 앝, 앗, 았, 앚, 앛 보여 주기
+> 화면: "these six" 할 때 앋 ad, 앝 ad, 앗 ad, 았 ad, 앚 ad, 앛 ad 보여 주기
 
 And 비읍 and 피읖 are both pronounced as 비읍. So these two both sound like 압.
 
-> 화면: "these two" 할 때 압, 앞 보여 주기
+> 화면: "these two" 할 때 압 ab, 앞 ab 보여 주기
 
 <!-- 의도: 일곱 가운데 설명이 필요한 ㄱ ㄷ ㅂ 세 묶음을 보인다. 글자는 화면이, 대표음은 말이 맡는다. / 근거: v7_ji_03 3부, outline 3-4, 표준 발음법 제9항. / v3: Ji 영어 그대로. -->
 
@@ -116,7 +123,7 @@ And doing that should make you feel some tension in your mouth. And THIS tension
 
 ## 4. How to pronounce double (tense) consonants
 
-> 화면: 다섯 실단어 블록 분해(악+기, 닫+다, 압+박, 첫+사랑, 낮+잠). tension 느낌 아이콘.
+> 화면: 다섯 실단어 블록 분해(악+기 ag-gi → a-ggi, 닫+다 dad-da → da-dda, 압+박 ab-bag → a-bbag, 첫+사랑 chuhd-sa-rang → chuh-ssa-rang, 낮+잠 nad-jam → na-jjam). tension 느낌 아이콘.
 
 The trick is to maintain that tension while you move on to the next sound.
 
@@ -134,13 +141,13 @@ The trick is to maintain that tension while you move on to the next sound.
 
 But there are a lot of words that start with a double consonant right from the first syllable, like 꼬리, 따로, 빠르다, 싸다, and 짜다.
 
-> 화면: 꼬리: tail, 따로: separately, 빠르다: quick, 싸다: cheap, 짜다: salty
+> 화면: 꼬리 ggo-ri: tail, 따로 dda-ro: separately, 빠르다 bba-reu-da: quick, 싸다 ssa-da: cheap, 짜다 jja-da: salty
 
 These are probably harder to pronounce than the five before. So when you first practice them, imagine the plain version of the double consonant as a 받침 in front of the word, and keep that same tension as you say it.
 
 (옥)꼬리. (앋)따로. (압)빠르다. (앋)싸다. (앋)짜다.
 
-> 화면: imaginary 받침 시각화. (옥)꼬리, (앋)따로, (압)빠르다, (앋)싸다, (앋)짜다. 괄호 안 받침 글자는 흐리게.
+> 화면: imaginary 받침 시각화. (옥)꼬리 (og)ggo-ri, (앋)따로 (ad)dda-ro, (압)빠르다 (ab)bba-reu-da, (앋)싸다 (ad)ssa-da, (앋)짜다 (ad)jja-da. 괄호 안 받침 글자는 흐리게.
 
 Once you get used to the feeling of that tension in your mouth, you'll be able to pronounce double consonants a lot more easily.
 
@@ -166,7 +173,7 @@ and this is pronounced 할,
 and this is pronounced 일,
 and this is pronounced 갑.
 
-> 화면: "this" 할 때마다 차례로 넋, 앉, 않, 넓, 핥, 잃, 값을 하나씩 보여 주기. 첫째 글자(dominant) 색 강조.
+> 화면: "this" 할 때마다 차례로 넋 nuhg, 앉 an, 않 an, 넓 nuhl, 핥 hal, 잃 il, 값 gab을 하나씩 보여 주기. 첫째 글자(dominant) 색 강조.
 
 And in 리을기역, 리을미음, and 리을피읖, the second letter is the dominant one.
 
@@ -174,7 +181,7 @@ So, this is pronounced 익,
 this is pronounced 삼,
 and this is pronounced 읍.
 
-> 화면: "this" 할 때마다 차례로 읽, 삶, 읊을 하나씩 보여 주기. 둘째 글자(dominant) 색 강조.
+> 화면: "this" 할 때마다 차례로 읽 ig, 삶 sam, 읊 eub을 하나씩 보여 주기. 둘째 글자(dominant) 색 강조.
 
 <!-- 의도: 겹받침이 받침 자리에만 온다는 것, 어려워 보여도 dominant letter 하나만 3부의 일곱 소리 가운데 하나로 발음한다는 것, 일곱은 첫째 글자·셋은 둘째 글자가 dominant라는 것을 주고, 묶음마다 실제 글자가 어떻게 소리 나는지 바로 들려준다. 규칙 이름은 말이 읽고, 예 글자는 화면이 "this"에 맞춰 보인다. / 근거: v7_ji_03 5부(Ji 영어), outline 3-6, Ji_draft compound_받침 16~20행, 표준 발음법 제10~11항(넋[넉], 앉[안], 넓[널], 핥[할], 값[갑], 읽[익], 삶[삼], 읊[읍]), 제12항(않[안], 잃[일]). / v3: (1) 대사 안 괄호 "(화면으로 ㄽ)", "this(넋)" 등은 화면 메모로 옮겼다(대사에 남으면 읽힐 수 있다). (2) 할, 일 뒤 쉼표(목록이 이어짐). (3) "the second letter is the dominant one:" 뒤 콜론을 마침표로(다음 줄이 So로 새로 시작). 발음 열 개는 모두 맞아 내용은 손대지 않음. -->
 

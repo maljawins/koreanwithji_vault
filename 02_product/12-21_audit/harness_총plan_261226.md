@@ -90,6 +90,6 @@ Ji가 시작하라고 할 때 기획한다. 기획에서 정할 것은 다섯이
 
 | 알고 싶은 것 | 열 문서 |
 |---|---|
-| Ji가 왜 그렇게 정했나 | [grilling 기록](../02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261221_harness_파일정리_grilling.md) Round 1~16, [conversation_log](../../01_inbox/conversation_log/conversation_log.md) 2026-12-21 21:04부터 |
+| Ji가 왜 그렇게 정했나 | [grilling 기록](../02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261221_harness_파일정리_grilling.md) Round 1~16, [261221_log.md](../../00_daily_worklog/261221_log/261221_log.md) 2026-12-21 21:04부터 |
 | 옛 이름이 지금 어디 있나 | [이름_장부.md](../../_vault_setup/이름_장부.md), 또는 vault 맨 위에서 `python -I .claude/scripts/lesson-link-fix.py where 이름` |
 | 옛 기록의 "dwight v1" 같은 말이 어느 판인가 | [harness_대사작성파일체계_261226.html](harness_대사작성파일체계_261226.html) 부록 A |

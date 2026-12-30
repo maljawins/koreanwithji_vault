@@ -9,7 +9,7 @@
 > - 2026-12-18 Brian(Hangul-3 v1_dwight_01 수정, brian_guide B1 하는 것 3): §2에 Hangul-3에서 더한 방법(V4-006 미리보기 What, V4-008 placeholder 명시적 연결, V4-009 불필요한 안내 제거 패턴, V4-001 중복 romanization 제거, §5-3 약속 닫기 Summary).
 > - 옛 [재료] 절은 지웠다. 원문은 백업 [02_product/02_course_creation/instructions/05_self-improve/재료/revision_guide_v1_재료.md](../05_self-improve/재료/revision_guide_v1_재료.md)의 [재료] 절에 그대로 있다(예시 1-2 v9, Hangul-6 outline 1차에서 해 본 것, Ji의 영어도 검토하는 풀이 안, 레슨 계획에 미치는 영향, 다른 섹션 결정이 확인된 섹션에 닿을 때, 근거: Ji가 둔 문장과 Ji가 직접 고친 문장).
 
-레슨 제작 중에는 §1 [확정]만 따른다. 좋은 논리와 좋은 대사의 판단 기준은 담지 않는다(outline_guide, 대사_guide_v3, display_guide 소관).
+레슨 제작 중에는 §1 [확정]만 따른다. 좋은 논리와 좋은 대사의 판단 기준은 담지 않는다(outline_guide, 대사_guide_v4, display_guide 소관).
 
 ## 0. 맡는 것
 
@@ -60,7 +60,7 @@
 
 Brian이 2026-12-13 Hangul-1 `v2_dwight_02`, `v4_dwight_03`을 고치며 쓴 방법이다. §1로 올릴 안은 메인 세션이 낸다(Ji 2026-12-24). 이 절에서 예측 목록, 판정, 셈, 개선 안 재료에 닿는 줄은 Brian이 셀프 체크를 맡던 때의 기록이고, 지금 Brian의 일이 아니다. 실물: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v6_brian_03.md](../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v6_brian_03.md), [Hangul-1_draft_v5_brian_02.md](../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v5_brian_02.md), 예측 목록 [261213_Hangul-1_v2_dwight_02_예측.md](../../production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_v2_dwight_02_예측.md), [261213_Hangul-1_v4_dwight_03_예측.md](../../production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_v4_dwight_03_예측.md).
 
-- **판별 하나: 기준 줄을 댈 수 있는가.** 고칠 곳마다 대사_guide_v3의 절, outline의 칸, 레슨 계획의 행 가운데 하나를 댄다. 대지 못하면 고치지 않고 "두고 본 곳"에 이유를 적거나 Ji에게 올린다. 취향으로 고치면 Ji 판정에서 Brian 이해도와 취향이 섞인다.
+- **판별 하나: 기준 줄을 댈 수 있는가.** 고칠 곳마다 대사_guide_v4의 절, outline의 칸, 레슨 계획의 행 가운데 하나를 댄다. 대지 못하면 고치지 않고 "두고 본 곳"에 이유를 적거나 Ji에게 올린다. 취향으로 고치면 Ji 판정에서 Brian 이해도와 취향이 섞인다.
 - **최소 수정.** 대사 agent의 판을 Brian이 처음부터 쓴 판으로 갈아 끼우지 않는다. 대사 agent의 문장이 기준에 맞으면 Brian 판과 달라도 둔다. 여러 판에 같은 문제가 있으면 같은 결정과 같은 문구로 다룬다.
 - **고친 뒤 흐름 다시 듣기.** 주석, 제목, 화면 메모를 뺀 대사만 이어 읽는다. 고친 문장이 앞 문장과 겹치거나, 옮긴 문장의 연결어와 지시어가 새 자리에서 닿지 않는 곳이 여기서 나왔다(Hangul-1 V1-02, V1-08, V1-12와 V2-06의 문구).
 - **주석 모양.** 고친 곳 바로 뒤에 `<!-- Brian 수정 V{판}-NN: 전 "..." / 이유: ... / 기준: ... / 원인: ... / 출처: ... -->`. ID 하나에 이유 하나. 같은 ID를 예측 목록, 수정본 주석, 보고 표에서 1:1로 쓴다. 대사 agent의 의도 주석은 데이터라 그대로 두고, 수정으로 맞지 않게 된 것은 Brian 주석에서 짚는다. 수정본 머리에 원본 이름, 평가 기준, 예측 목록 위치를 적는다.
@@ -75,7 +75,7 @@ Hangul-2 `v1_dwight_01`(2026-12-15)에서 더한 것. 실물: [02_product/02_cou
 - **근거 칸**: 위 "기준 줄"을 가이드 절만이 아니라 프로필, 실례집 §11-4, v4 재료 행까지 넓혀 적는다(Hangul-2 바퀴 grilling Round 2 Q3). 레슨이 쌓이면 어느 근거로 고친 곳이 Ji에게 받아들여지는지 근거별로 셀 수 있게 하려는 것이다(brian_guide B3 기준별 표).
 - **렌즈 칸(V4-007 시험 중)**: 고친 곳이 4MAT·CLEAR 렌즈에 걸리면 빔(설명 기능이 비어 학생이 왜, 어디에 붙여, 무엇을 남길지 놓침) / 덧댐(렌즈를 채우려고 물음, 다시 짚기, 맺음, 안내를 더함)을 가르고, 걸리지 않으면 "걸리지 않음"으로 적는다. 일은 필요한데 안내 모양으로 한 자리는 "덧댐(모양)"으로 적고 내용만 남겼다(Hangul-2 V1-03).
 - **최고 예 옮김 표시**: 대사 agent 문장이 실례집 §11-4 예의 낱말과 문장 틀을 옮겼으면 예측 목록에 따로 적었다. Hangul-2에서는 첫 문장이 H1 L152 맺음 문구를 옮겼다.
-- **Ji의 선택과 v4 시험 행이 부딪히는 듯할 때**: outline "Ji의 선택"에 적힌 말을 v4 시험 행이나 outline의 (Agent) 줄을 근거로 빼지 않는다. Ji의 선택은 Ji가 확인한 outline의 결정이고, v4 시험 행은 대사_guide_v3보다 뒤에 서는 시험 원리다(v4 재료 머리). 판별: "이 문장을 빼는 근거가 시험 행이나 (Agent) 줄인데, Ji의 선택이 그 말을 적었는가? 그러면 말은 남기고 모양만 고친다." Hangul-2 V1-01(지난 레슨 짚기), V1-04(ㄹ은 R도 L도 아님)가 여기서 나왔다. Ji 판정 전이다.
+- **Ji의 선택과 v4 시험 행이 부딪히는 듯할 때**: outline "Ji의 선택"에 적힌 말을 v4 시험 행이나 outline의 (Agent) 줄을 근거로 빼지 않는다. Ji의 선택은 Ji가 확인한 outline의 결정이고, v4 시험 행은 대사_guide_v4보다 뒤에 서는 시험 원리다(v4 재료 머리). 판별: "이 문장을 빼는 근거가 시험 행이나 (Agent) 줄인데, Ji의 선택이 그 말을 적었는가? 그러면 말은 남기고 모양만 고친다." Hangul-2 V1-01(지난 레슨 짚기), V1-04(ㄹ은 R도 L도 아님)가 여기서 나왔다. Ji 판정 전이다.
 - **고친 문장 수**: dwight판 문장은 [판정사례표_셈.py](../05_self-improve/261224_brian-memory_before_audit/grilling/판정사례표_셈.py) `sentences()`로 나누고, Brian판의 어느 문장과도 difflib 유사도 0.9 미만이면 "고친 문장"으로 센다(brian_guide B2 운명 표와 같은 문턱). 0.9 이상이지만 손댄 문장(연결어 하나 등)은 따로 적는다.
 
 ## 3. [열림] 아직 정하지 않은 것

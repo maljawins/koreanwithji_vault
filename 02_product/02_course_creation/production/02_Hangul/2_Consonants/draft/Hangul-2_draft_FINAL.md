@@ -10,11 +10,11 @@ effort: high
 토큰소모금액: 3.1281
 입력:
   - "[Hangul-2_draft_v5_ji_02.md (대사 같음. 영어 네 곳과 주석만 정리)](Hangul-2_draft_v5_ji_02.md)"
-메모: "누가: 메인 세션(Claude), Ji 확정 / v5_ji_02와 대사가 같고 영어 네 곳과 주석만 정리 / 작성log: Ji 확정(v5를 FINAL로). 파일은 세션이 씀: 영어 네 곳과 주석 정리."
+메모: "누가: 메인 세션(Claude), Ji 확정 / v5_ji_02와 대사가 같고 영어 네 곳과 주석만 정리 / 작성log: Ji 확정(v5를 FINAL로). 파일은 세션이 씀: 영어 네 곳과 주석 정리. / FINAL 뒤 고침(Ji 지시): 자음 낱글자 6곳을 이름으로, 모음 낱글자 5곳을 소리로(2026-12-28), 화면 예시 단어에 Ji romanization을 붙임(2026-12-29)."
 ---
 <!--
 Hangul-2 Consonants: 대사 최종본 (영어 대사 + 화면 메모)
-상태: Ji 확정 2026-12-16("Hangul-2_draft_v1_ji_edit_완성_2.md를 Hangul-2 FINAL로 한다" [= Hangul-2_draft_v5_ji_02.md]). 다음 step은 conti(display_guide). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자 6곳을 자음 이름으로, 모음 낱글자 5곳을 소리(아, 에, 워)로 바꿨다. ㅅ, ㅎ 첫 문장은 이름이 겹치지 않게 다듬었다.
+상태: Ji 확정 2026-12-16("Hangul-2_draft_v1_ji_edit_완성_2.md를 Hangul-2 FINAL로 한다" [= Hangul-2_draft_v5_ji_02.md]). 다음 step은 conti(display_guide). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자 6곳을 자음 이름으로, 모음 낱글자 5곳을 소리(아, 에, 워)로 바꿨다. ㅅ, ㅎ 첫 문장은 이름이 겹치지 않게 다듬었다. FINAL 뒤 고침(2026-12-29, Ji 지시): 화면에 뜨는 한국어 예시 단어 옆에 [Ji_romanization.md](../../Ji_romanization.md) 표기로 romanization을 붙였다. 철자가 아니라 나는 소리를 적고, 음절 사이는 하이픈으로 나눈다. 캌, 탙, 팦은 받침의 기본 소리에 맞춰 kak, Tat, Pap에서 kag, Tad, Pab으로 바꿨다.
 바탕: Hangul-2_draft_v5_ji_02.md(Ji 2차 수정, 고치지 않음). 대사는 그 파일과 같고, Ji 확인(2026-12-16 질문 2 OK)으로 영어 네 곳만 고쳤다(3부 "So sometimes 네 can sound", "a stuffy nose", ㅂ "V from BTS is", 3부 "Korean learning"). 주석만 정리했다(메인 세션의 다듬음 E-01~E-26 주석은 뺐다. 원문은 [Hangul-2_draft_v4_ji_edit_01.md](Hangul-2_draft_v4_ji_edit_01.md). 의도 주석은 Ji 2차 문장에 맞췄다).
 흐름: dwight판 → Brian판 → Ji 1차 ji판([Hangul-2_draft_v3_ji_01.md](Hangul-2_draft_v3_ji_01.md)) → 메인 세션 완성본 → Ji 2차(완성_2) → 이 최종본. Brian 판정 안(B2)은 아직 없다.
 표기: # 섹션 / ## 소주제(화면 제목) / ### 자음(화면 제목) / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모(무엇을 보여 주는지만) / HTML 주석 = 의도와 근거(낭독하지 않음).
@@ -95,7 +95,7 @@ This is 비읍, and it looks like 'a bucket,' so this is 밥.
 
 By the way, Korean doesn't have a V sound, so it's "spelled" with 비읍 instead. For example, V from BTS is written 뷔.
 
-> 화면: V → 뷔. BTS의 V라는 말과 함께 글자만.
+> 화면: V → 뷔 bwi. BTS의 V라는 말과 함께 글자만.
 
 <!-- 의도: 영어 화자가 ㅂ을 B로만 보다가 V가 든 외래어에서 부딪히는 자리다. 이유(한국어에 V 소리가 없다)와 예 하나를 같이 준다. / 근거: outline 3-3 멈추는 자리 ㅂ, 레슨 계획 다루는 것(BTS의 뷔). -->
 
@@ -127,7 +127,7 @@ This is 지읒, and this one takes a little creativity: it looks like someone 'j
 
 And Korean doesn't have a 'Z' sound, so it's written with a 지읒 instead. For example, pizza is written as '피자'.
 
-> 화면: Pizza → 피자.
+> 화면: Pizza → 피자 pi-ja.
 
 > 화면: ㅈ(쓰는 순서). 그림 jumping person. 글자 잦 - Jad.
 
@@ -145,25 +145,25 @@ This is 치읓. It's the same guy jumping but now with his head up high, like 'a
 
 This is 키읔, and it looks like a gun with a finger on the trigger, about to 'kill' something. So it has a K sound, and this is 캌.
 
-> 화면: ㅋ(쓰는 순서). 그림 gun with a finger on the trigger, kill. 글자 캌 - kak.
+> 화면: ㅋ(쓰는 순서). 그림 gun with a finger on the trigger, kill. 글자 캌 - kag.
 
-<!-- 판단: ㅋ의 그림은 "방아쇠에 손가락을 건 gun, kill"(outline 3-3, Ji_draft 162행)이다. ㄱ과 짝이라는 말, 선 하나가 더해졌다는 말은 하지 않았다. 짝(plain, aspirated, tense)은 Hangul-4 내용이다(outline §4). 화면 romanization의 소문자 kak는 outline 표기 그대로다. -->
+<!-- 판단: ㅋ의 그림은 "방아쇠에 손가락을 건 gun, kill"(outline 3-3, Ji_draft 162행)이다. ㄱ과 짝이라는 말, 선 하나가 더해졌다는 말은 하지 않았다. 짝(plain, aspirated, tense)은 Hangul-4 내용이다(outline §4). 화면 romanization은 받침의 기본 소리로 적어 kag다(Ji 2026-12-29. outline에는 kak). -->
 
 ### ㅌ
 
 This is 티읕, and it looks like 'two doors'. So it has a T sound, and this is 탙.
 
-> 화면: ㅌ(쓰는 순서). 그림 two doors. 글자 탙 - Tat.
+> 화면: ㅌ(쓰는 순서). 그림 two doors. 글자 탙 - Tad.
 
 ### ㅍ
 
 This is 피읖, and it looks like pillars. It has a P sound, so this is 팦.
 
-> 화면: ㅍ(쓰는 순서). 그림 pillars. 글자 팦 - Pap.
+> 화면: ㅍ(쓰는 순서). 그림 pillars. 글자 팦 - Pab.
 
 Korean doesn't have an F sound either, so it's written with 피읖 instead. For example, "photo" becomes 포토 in Korean.
 
-> 화면: Photo → 포토.
+> 화면: Photo → 포토 po-to.
 
 <!-- 의도: ㅂ의 V와 같은 결의 어긋남이라 같은 모양(이유 + 예 하나)으로 말한다. "either"가 ㅂ의 V와 ㅈ의 Z에서 한 말을 받는다. / 근거: outline 3-3 멈추는 자리 ㅍ, 레슨 계획 다루는 것(Photo → 포토). -->
 
@@ -185,7 +185,7 @@ These are both very commonly used words, but apparently, to some people, 네 sou
 
 <!-- 의도: 방금 ㄴ은 N, ㅁ은 M이라고 배운 학생에게 모음 둘만 빌려 네와 뭐를 만들어 보이고, 실제 한국어에서 가장 먼저 부딪히는 어긋남을 흔한 질문으로 연다. / 근거: outline 3-4 주는 것·Ji의 선택("굉장히 흔한 질문", 예는 네/데), 레슨 계획 꼭 이해시킬 것 2. ㅔ = eh, ㅝ = wuh는 레슨 계획이 Hangul-3에 적은 Ji 표기(Hangul-3 다루는 것)와 같다. 뭐/붜는 Ji가 넣었다. -->
 
-> 화면: ㅔ "eh", ㄴ + ㅔ → 네 (Yes). ㅝ "wuh", ㅁ + ㅝ → 뭐 (What). 이어서 네 → 데, 뭐 → 붜.
+> 화면: ㅔ "eh", ㄴ + ㅔ → 네 neh (Yes). ㅝ "wuh", ㅁ + ㅝ → 뭐 mwuh (What). 이어서 네 neh → 데 deh, 뭐 mwuh → 붜 bwuh.
 
 Now, both N and M are nasal sounds: the sounds you make through your nose.
 In English, you give them a lot of that nasal hum, but Korean 니은 and 미음 have much less of it.
@@ -201,7 +201,7 @@ But most Koreans don't know that there is a difference at all. I, myself, wasn't
 
 Now for the five 'double' consonants, also known as 'tense consonants'. They're called tense because they're pronounced with a little more strength than the basic ones, and you can hear that in each pair: 가 까, 다 따, 바 빠, 사 싸, 자 짜. We'll learn how to pronounce them properly in lesson four.
 
-> 화면: ㄲ ㄸ ㅃ ㅆ ㅉ. 이어서 다섯 쌍(가 까 / 다 따 / 바 빠 / 사 싸 / 자 짜)이 한 쌍씩 뜨고, 각 쌍의 소리가 난다.
+> 화면: ㄲ ㄸ ㅃ ㅆ ㅉ. 이어서 다섯 쌍(가 ga 까 gga / 다 da 따 dda / 바 ba 빠 bba / 사 sa 싸 ssa / 자 ja 짜 jja)이 한 쌍씩 뜨고, 각 쌍의 소리가 난다.
 
 <!-- 의도: 열네 개를 다 들은 바로 뒤에, Intro가 약속한 다섯(기본 자음과 어떻게 다른가)을 채운다. 짝이 되는 기본 자음을 방금 들었으니 소리의 차이를 귀로 비교할 수 있다. 바르게 발음하는 법은 lesson four로 미룬다. / 근거: outline 3-5, 레슨 계획 다루는 것(쌍자음은 기본 자음보다 힘을 주어 발음), 레슨 사이 → Hangul-4, Ji_draft 214행("pronounced with a bit more strength than the basic consonants"). 용어는 Ji가 double consonants로 소개하고 코스 공통 용어 tense consonants(outline §5)로 잇는다. plain과 aspirated는 이 레슨에서 말하지 않는다(outline §4). -->
 

@@ -37,7 +37,7 @@ Now, this sign is supposed to be written as "할머니 뼈해장국", meaning �
 
 Korean does have rules for where the spaces go. But before we get into them, I don't want you to get hung up on memorizing every single one.
 
-Even Koreans don't know these rules all that well. A former head of the National Institute of the Korean Language, the very institution in charge of these rules, once admitted that he honestly isn't confident about his own spacing when he writes. I'm a native speaker, and I feel the same way.
+Even Koreans don't know these rules all that well. A former head of the National Institute of the Korean Language, once admitted that he honestly isn't confident about his own spacing when he writes. I'm a native speaker, and I feel the same way.
 
 As you move on to Level 1 and keep learning, you'll start to pick up where the spaces go as a pattern, without having to think about it. That doesn't mean spacing doesn't matter. You've just seen what one space can do to grandma. But what matters is that your meaning comes across, not whether every space is technically "correct."
 

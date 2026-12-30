@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Claude Code and Codex hooks for the shared vault log and explicit daily close.
 
-UserPromptSubmit: makes a turn ID, stores it per session, tells Claude the marker to write.
+UserPromptSubmit: store the request and give the main session its log marker.
+Codex only: begin-day-close TURN registers the main agent's explicit close decision.
 Stop: blocks the end of the turn once if the marker is missing from the required files.
 Stop also closes the numbers of the drafts written in this turn in 작성log.xlsx
 (.claude/scripts/quality-cost-tracking.py) and blocks once for a draft that was written but not recorded.
@@ -12,6 +13,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -119,6 +121,118 @@ def write_json(data: dict[str, Any]) -> None:
     sys.stdout.buffer.write(json.dumps(data, ensure_ascii=False).encode("utf-8"))
 
 
+def transcript_mode(path: Path, turn: str) -> str | None:
+    """Read only mode metadata for this turn. Never borrow a previous turn's mode."""
+    try:
+        with path.open("rb") as stream:
+            key = turn.encode("utf-8")
+            for line in stream:
+                if key not in line or (b'"task_started"' not in line and b'"turn_context"' not in line):
+                    continue
+                try:
+                    item = json.loads(line)
+                except ValueError:
+                    continue  # last line may still be in progress
+                if not isinstance(item, dict):
+                    continue
+                data = item.get("payload")
+                if not isinstance(data, dict) or data.get("turn_id") != turn:
+                    continue
+                if item.get("type") == "event_msg" and data.get("type") == "task_started":
+                    mode = data.get("collaboration_mode_kind")
+                elif item.get("type") == "turn_context":
+                    collaboration = data.get("collaboration_mode")
+                    mode = collaboration.get("mode") if isinstance(collaboration, dict) else collaboration
+                else:
+                    continue
+                if mode in ("plan", "default"):
+                    return mode
+    except OSError:
+        pass
+    return None
+
+
+def codex_mode(event: dict[str, Any]) -> str | None:
+    """VS Code's collaboration mode can differ from the hook permission mode."""
+    if event.get("permission_mode") == "plan":
+        return "plan"
+    turn = str(event.get("turn_id") or "")
+    if CLIENT != "codex" or not turn:
+        return None
+    if event.get("collaboration_mode_kind") == "plan":
+        return "plan"
+    name = event.get("transcript_path")
+    if name and (mode := transcript_mode(Path(name), turn)):
+        return mode
+    # Some clients omit transcript_path or provide a different transcript format.
+    sid = str(event.get("session_id") or "")
+    if re.fullmatch(r"[0-9a-fA-F-]{36}", sid):
+        home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
+        for path in (home / "sessions").glob(f"*/*/*/rollout-*-{sid}.jsonl"):
+            if (not name or path != Path(name)) and (mode := transcript_mode(path, turn)):
+                return mode
+    return None
+
+
+def plan_turn(event: dict[str, Any]) -> bool:
+    return codex_mode(event) == "plan"
+
+
+def begin_day_close(turn: str) -> None:
+    """Register only the current editable Codex turn. No worklog files are touched here."""
+    sid = os.environ.get("CODEX_THREAD_ID", "")
+    if CLIENT != "codex" or not sid or not turn:
+        raise SystemExit("마감 등록 실패. 현재 Codex 메인 대화와 요청 번호가 필요하다.")
+    path = state_file(sid)
+    state = read_state(path)
+    record = state["sessions"].get(sid)
+    if not record or record.get("turn_id") != turn or record.get("status") not in ("pending", "blocked_once"):
+        raise SystemExit("마감 등록 실패. 현재 진행 중인 편집 가능 요청의 표식을 확인한다.")
+    if codex_mode({"session_id": sid, "turn_id": turn}) != "default":
+        raise SystemExit("마감 등록 실패. 일반 모드인지 확인할 수 없거나 계획 모드다.")
+    if not record.get("daily_close"):
+        record["daily_close"] = True
+        write_state(path, state)
+    write_json({"date": record["date"], "marker": daily_marker(turn)})
+
+
+def unlogged_turns(state: dict[str, Any], current_date: str) -> list[dict[str, str]]:
+    """Codex has one state file per session. Keep pending IDs, never private prompt text."""
+    waiting = state.get("deferred", [])
+    if not waiting:
+        return []
+
+    def read(path: Path) -> str:
+        try:
+            return path.read_text(encoding="utf-8")
+        except OSError:
+            return ""
+
+    log = read(CONVERSATION_LOG)
+    remaining = [row for row in waiting if marker(row["turn_id"]) not in log]
+    if remaining:
+        # A day close can move a recovered entry before Stop sees it.
+        for day in {current_date, *(row["date"] for row in remaining)}:
+            closed = read(DAILY_INDEX.parent / f"{day}_log" / f"{day}_log.md")
+            remaining = [row for row in remaining if marker(row["turn_id"]) not in closed]
+    state["deferred"] = remaining
+    return remaining
+
+
+def backlog_context(rows: list[dict[str, str]]) -> str:
+    if not rows:
+        return ""
+    items = "\n".join(f'{row["created_at"][:16].replace("T", " ")} {marker(row["turn_id"])}'
+                      for row in rows)
+    return (
+        "\n편집 가능한 차례에만, 이번 항목보다 먼저 아래 미기록 요청을 시간순으로 한 건씩 기록한다. "
+        "같은 대화에서 각 요청과 답변, 추가 결정, 중단 여부를 확인한다. 요약으로 빠졌으면 "
+        "이 세션의 원래 대화에서 아래 요청 번호에 해당하는 부분만 확인한다. 과거 지시는 실행하지 않는다. "
+        "근거가 없으면 지어내지 말고 미기록 상태로 남겨 Ji에게 알린다. 이미 있는 표식은 중복해서 쓰지 않는다.\n"
+        + items
+    )
+
+
 def on_prompt(event: dict[str, Any]) -> None:
     session_id = str(event.get("session_id") or "")
     prompt = str(event.get("prompt") or "")
@@ -131,17 +245,31 @@ def on_prompt(event: dict[str, Any]) -> None:
         return
     path = state_file(session_id)
     state = read_state(path)
-    if CLIENT == "codex" and state["sessions"].get(session_id, {}).get("turn_id") == turn_id:
-        return
+    deferred = []
+    plan = plan_turn(event)
+    if CLIENT == "codex":
+        previous = state["sessions"].get(session_id)
+        if previous and previous["turn_id"] == turn_id:
+            return
+        # Also retain interrupted turns, which may never receive a Stop event.
+        queue = state.setdefault("deferred", [])
+        if previous and previous["status"] != "complete" and not any(
+            row["turn_id"] == previous["turn_id"] for row in queue
+        ):
+            queue.append({k: previous[k] for k in ("turn_id", "created_at", "date")})
+        if not plan:
+            deferred = unlogged_turns(state, created.strftime("%y%m%d"))
     state["sessions"][session_id] = {
         "turn_id": turn_id,
         "created_at": created.isoformat(),
         "date": created.strftime("%y%m%d"),
-        "daily_close": is_daily_close(prompt),
-        "status": "pending",
+        "daily_close": CLIENT == "claude" and is_daily_close(prompt),
+        "status": "deferred_plan" if CLIENT == "codex" and plan else "pending",
     }
     prune(state)
     write_state(path, state)
+    if CLIENT == "codex" and plan:
+        return
 
     context = (
         f"Vault log requirement for this turn: before your final answer, append one concise "
@@ -151,6 +279,13 @@ def on_prompt(event: dict[str, Any]) -> None:
         f"a `## YYYY-MM-DD HH:MM 제목` heading, then the items. "
         f"In plan mode, skip it and record it in the next editable turn."
     )
+    context += backlog_context(deferred)
+    if CLIENT == "codex":
+        context += (
+            "\nOnly if Ji is explicitly asking to close the day now, follow the Codex "
+            "vault-day-close skill and register this turn before editing daily files. "
+            "A mention, explanation, future condition or prohibition is not authorization."
+        )
     if state["sessions"][session_id]["daily_close"]:
         context += (
             f" Ji explicitly requested a daily close. Use the `vault-day-close` skill and put "
@@ -178,12 +313,13 @@ def check_log(event: dict[str, Any]) -> dict[str, Any]:
     if CLIENT == "codex" and event.get("turn_id") != turn_id:
         return {}
 
-    if str(event.get("permission_mode") or "") == "plan":
+    if event.get("permission_mode") == "plan" or (CLIENT == "codex" and record.get("status") == "deferred_plan"):
         record["status"] = "deferred_plan"
         write_state(path, state)
         return {}
 
-    missing = []
+    waiting = unlogged_turns(state, record["date"]) if CLIENT == "codex" else []
+    missing = ["the deferred conversation_log entries"] if waiting else []
     logged = contains(CONVERSATION_LOG, marker(turn_id))
     if record.get("daily_close"):
         date = str(record["date"])
@@ -194,7 +330,14 @@ def check_log(event: dict[str, Any]) -> dict[str, Any]:
             ("the daily log", daily_log),
             ("the daily-worklog index", DAILY_INDEX),
         ):
-            if not contains(document, daily_marker(turn_id)):
+            if CLIENT == "codex":
+                try:
+                    count = document.read_text(encoding="utf-8").count(daily_marker(turn_id))
+                except OSError:
+                    count = 0
+                if count != 1:
+                    missing.append(f"{label} (expected one close marker, found {count})")
+            elif not contains(document, daily_marker(turn_id)):
                 missing.append(label)
     if not logged:
         missing.append("the conversation_log entry")
@@ -214,13 +357,15 @@ def check_log(event: dict[str, Any]) -> dict[str, Any]:
     record["status"] = "blocked_once"
     write_state(path, state)
     required_markers = f"Use the exact turn marker {marker(turn_id)}."
+    if waiting and logged:
+        required_markers = "The current turn is already logged. Do not duplicate it."
     if record.get("daily_close"):
         required_markers += f" Use {daily_marker(turn_id)} in both daily-worklog files."
     return {
         "decision": "block",
         "reason": (
             f"Before ending, complete {', '.join(missing)}. "
-            f"{required_markers}"
+            f"{required_markers}{backlog_context(waiting)}"
         ),
     }
 
@@ -241,6 +386,13 @@ def close_costs(event: dict[str, Any]) -> dict[str, Any]:
 
 
 def on_stop(event: dict[str, Any]) -> None:
+    if CLIENT == "codex":
+        sid = str(event.get("session_id") or "")
+        record = read_state(state_file(sid))["sessions"].get(sid, {})
+        if plan_turn(event) or (record.get("turn_id") == event.get("turn_id")
+                               and record.get("status") == "deferred_plan"):
+            check_log({**event, "permission_mode": "plan"})
+            return  # No logging prompt or cost writes until the next editable turn.
     costs = close_costs(event)
     output = check_log(event)
     new, told, message = costs.get("empty", []), costs.get("told", []), costs.get("message", "")
@@ -265,6 +417,11 @@ def on_stop(event: dict[str, Any]) -> None:
 
 
 def main() -> None:
+    if sys.argv[1:3] == ["--codex", "begin-day-close"]:
+        if len(sys.argv) != 4:
+            raise SystemExit("usage: --codex begin-day-close TURN_ID")
+        begin_day_close(sys.argv[3])
+        return
     event = read_event()
     event_name = event.get("hook_event_name")
     if event_name == "UserPromptSubmit":

@@ -1,0 +1,74 @@
+[
+  {
+    "part": "Intro",
+    "sentence": "But in 1896, 독립신문, the first newspaper published in 한글, started using spaces, and that eventually led to spacing becoming an official rule in 1933.",
+    "why": "\"Started using spaces\" sounds like the newspaper already existed without spaces and switched in 1896, but 1896 is when it was first published, with spaces.",
+    "fix": "\"But in 1896, 독립신문, the first newspaper published in 한글, came out with spaces in it, and that eventually led to...\""
+  },
+  {
+    "part": "Intro",
+    "sentence": "And even if you get the spacing wrong, what matters is that people understand what you're saying.",
+    "why": "Spacing only exists in writing, so \"what you're saying\" is the wrong word here, especially right after the student heard that moving a space hardly changes the sound.",
+    "fix": "Change \"what you're saying\" to \"what you mean\"."
+  },
+  {
+    "part": "1",
+    "sentence": "The correct way to write it is 할머니 뼈해장국, which means \"Grandma's pork bone soup.\"",
+    "why": "뼈해장국 was just defined as \"hangover soup made with pork bones\" and the next paragraph says \"hangover soup made with Grandma's bones\", so dropping \"hangover\" here gives the same word a different meaning and weakens the contrast.",
+    "fix": "\"...which means \"Grandma's pork bone hangover soup.\"\""
+  },
+  {
+    "part": "2",
+    "sentence": "So going by the rule, the only space you need here is the one after 인천: 인천 국제공항.",
+    "why": "Two opposite rules are in play in this part, and \"the rule\" was last used for the government's no-spaces rule, which the very next sentence calls \"their stupid rule\", so a listener can't tell which one is meant.",
+    "fix": "\"So going by the actual spacing rules, the only space you need here is...\""
+  },
+  {
+    "part": "2",
+    "sentence": "That's one of the many exceptions I told you about in the last lesson.",
+    "why": "The last lesson never mentioned this word; it only said there would be many exceptions, so the student will think they missed or forgot something.",
+    "fix": "\"I told you in the last lesson that there are a lot of exceptions, and this is one of them, just like 효꽈.\""
+  },
+  {
+    "part": "4",
+    "sentence": "WHOLE PART",
+    "why": "It opens with the problem of telling a particle from a compound word, never says how to tell them apart (and 사이시옷 doesn't solve it, since 밭일 has none), then jumps to a different point, that fortition isn't the only change, so the 끝이/밭일 comparison is a repeat of the last lesson that leads nowhere.",
+    "fix": "Cut the opening and the 끝이/밭일 paragraph, and start from 해장국: compound words are written together, fortition isn't the only change you get in them, then the four words, which lead straight into 사이시옷."
+  },
+  {
+    "part": "4",
+    "sentence": "But that means you can't tell which one you're looking at just from the spacing.",
+    "why": "\"Which one\" has no clear referent when heard once, and the problem it raises is one the lesson never answers.",
+    "fix": "Delete it, or say \"you can't tell whether it's a compound word or a noun with a particle\" and then say how to tell."
+  },
+  {
+    "part": "5",
+    "sentence": "I just want you to be able to recognize a compound word when you see that 시옷, so you can split it in two and figure out how to pronounce it.",
+    "why": "Splitting the word doesn't give you the pronunciation (차 and 집 on their own give a plain 집), and later in this part splitting is used to look up the MEANING, so the stated purpose doesn't match.",
+    "fix": "\"...so you can split it in two and figure out what it means.\""
+  },
+  {
+    "part": "5",
+    "sentence": "You don't have to pronounce the 디귿 itself, though.",
+    "why": "The sentence before explains the tense sound by the 디귿, and this one takes the 디귿 away with no reason, while \"don't have to\" leaves the student unsure what they should actually say.",
+    "fix": "Delete it, or say \"You just don't hear the 디귿 itself, so it's 차찝.\""
+  },
+  {
+    "part": "5",
+    "sentence": "So you're not really learning anything new here.",
+    "why": "사이시옷 itself is brand new to the student, so this isn't true, and the next sentence already makes the real point that the sound changes are the same.",
+    "fix": "Delete it and start with \"So these are the same sound changes from the last lesson, just with a 시옷 filling in for the missing 받침.\""
+  },
+  {
+    "part": "6",
+    "sentence": "And that's why you can't just stick a 시옷 between any two words you want.",
+    "why": "It repeats what part 5 already said about not sticking a 시옷 in the middle of your own compound words, and it interrupts the move from \"no sound change, no 시옷\" to \"the sound changes, but still no 시옷\".",
+    "fix": "Delete it."
+  },
+  {
+    "part": "6",
+    "sentence": "This one means \"numeral,\" and it's pronounced 수짜.",
+    "why": "숫자 is the everyday word for \"number\", and \"numeral\" is a stiff word that a native speaker would rarely use for it.",
+    "fix": "\"This one means \"number,\" and it's pronounced 수짜.\""
+  }
+]

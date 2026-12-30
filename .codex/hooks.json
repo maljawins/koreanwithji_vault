@@ -11,8 +11,8 @@
           },
           {
             "type": "command",
-            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/essence_check.py\"",
-            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/essence_check.py')\"",
+            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/essence_check.py\" --codex",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/essence_check.py') --codex\"",
             "timeout": 5
           }
         ]
@@ -42,8 +42,9 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/essence_check.py\" SubagentStart",
-            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& py -3 -B (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/essence_check.py') SubagentStart\"",
+            "command": "python3 -B \"$(git rev-parse --show-toplevel)/.claude/hooks/essence_check.py\" --codex SubagentStart",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"& (Join-Path (git rev-parse --show-toplevel) '.venv/Scripts/python.exe') -B -I (Join-Path (git rev-parse --show-toplevel) '.claude/hooks/essence_check.py') --codex SubagentStart\"",
+            "additionalContextLimit": 0,
             "timeout": 5
           }
         ]

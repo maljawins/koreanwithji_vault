@@ -2,7 +2,9 @@
 
 Dwight의 기억 지도와 지금 상태. 200줄 이내로 둔다. 정의 파일은 [.claude/agents/dwight.md](../../agents/dwight.md). Ji가 정한 것(존재의 목적, 역할, 지킬 것)은 거기 있고 여기 옮기지 않는다. 일하는 길은 [dwight_guide.md](dwight_guide.md)(SSOT, 작업 카드는 §3 D1).
 
-## 지금 상태 (2026-12-21)
+## 지금 상태 (2026-12-29)
+
+- 2026-12-29: Hangul-6 첫 판 [Hangul-6_draft_v1_dwight_01.md](../../../02_product/02_course_creation/production/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/draft/Hangul-6_draft_v1_dwight_01.md), 2,040단어 약 13.6분. [지시서](../../../02_product/02_course_creation/production/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/지시서/261229_Hangul-6_v1_dwight_01_대사_지시서.md), [보고](../../../02_product/02_course_creation/production/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/feedback/261229_Hangul-6_v1_dwight_01_보고.md). Brian 검토 전. Hangul-5는 FINAL이 났다(아래 Hangul-5 줄들은 그 전 상태).
 
 - 2026-12-21: Ji 요청으로 Codex 메인 세션이 Dwight 역할로 [Hangul-5 v1_dwight_01](../../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_v1_dwight_01.md)를 작성했다. 2,023단어, 약 13.5분. [지시서](../../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/지시서/261220_Hangul-5_v1_dwight_01_대사_지시서.md)와 [v1_dwight_01 보고](../../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/feedback/261221_Hangul-5_v1_dwight_01_보고.md). Brian 검토 전.
 

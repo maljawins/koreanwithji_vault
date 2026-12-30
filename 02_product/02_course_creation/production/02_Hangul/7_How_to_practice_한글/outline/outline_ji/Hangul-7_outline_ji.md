@@ -9,15 +9,13 @@ Hangul 섹션 커리큘럼 업데이트 이전 Hangul-05_how_to_memorize_한글_
 
 No matter what you're learning, the best way to retain that new knowledge is to USE it.
 
-Right now, you're learning Korean online using technology, right?
+Right now, you're learning Korean online using technology.
 
 Which means you'll probably be using a computer or mobile device more than handwriting.
 
 So the first thing you need to learn is how to type in 한글.
 
-Think about it: Dictionary searches. Pronunciation checks. Research. All of these require you to type in 한글.
-
-And here's the huge advantage:
+Dictionary searches. Pronunciation checks. Research. All of these require you to type in 한글.
 
 Once you learn Korean typing, your fingers will remember 한글 for you.
 

@@ -1,8 +1,9 @@
-# 업무 기억은 vault의 공동 기록과 역할별 메모리에서 읽는다.
+# 공통 규칙 전문과 Codex 전용 절차를 마지막 절까지 전달한다.
+project_doc_max_bytes = 65536
+
 [features]
 memories = false
+omit_skill_descriptions = false
 
-# 개인용 humanizer와 이 vault의 대사 검토용 humanizer는 판이 다르다.
-[[skills.config]]
-path = 'C:\Users\Jigyo\.agents\skills\humanizer\SKILL.md'
-enabled = false
+[skills]
+max_context_tokens = 10000

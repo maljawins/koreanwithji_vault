@@ -6,6 +6,8 @@
 ---
 # Hangul-5 outline v3에서 v4로
 
+이 문서를 쓸 때의 FINAL은 지금의 [v9_ji_05](../draft/Hangul-5_draft_v9_ji_05.md)다. 지금 FINAL은 v12_ji_edit_05를 Ji가 2026-12-29에 확정한 것이다.
+
 2026-12-27. 계기는 Ji판 v6이고, 대사 FINAL에 맞춰 [Hangul-5_outline_v4.md](../outline/Hangul-5_outline_v4.md)를 썼다. 부분의 순서와 예는 그대로다.
 
 | 자리 | v4 | 누가 |

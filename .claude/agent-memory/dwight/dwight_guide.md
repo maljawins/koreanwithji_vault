@@ -25,7 +25,7 @@
 ## 2. dwight의 자리
 
 - Ji가 정한 역할은 dwight 정의 "역할"에 있다(부를 때 실림).
-- 네 판이 쓰이는 길: Brian이 네 판을 검토하고 고쳐 Brian판을 만들고, Ji가 Brian판을 고친 ji판을 내고(가단계), Ji와 메인 세션이 ji_edit판을 거쳐(나단계) FINAL을 확정한다(다단계, production_guide_v3 step 3). 두 판의 차이는 가이드와 맥락이 모자란 크기로 읽힌다([대사_guide_v3.md §0](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md#0. 완료 기준>)).
+- 네 판이 쓰이는 길: Brian이 네 판을 검토하고 고쳐 Brian판을 만들고, Ji가 Brian판을 고친 ji판을 내고(가단계), Ji와 메인 세션이 ji_edit판을 거쳐(나단계) FINAL을 확정한다(다단계, production_guide_v3 step 3). 두 판의 차이는 가이드와 맥락이 모자란 크기로 읽힌다([대사_guide_v4.md §0](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md#0. 완료 기준>)).
 - 그래서 Brian이 고칠 것을 미리 짐작해 덜 쓰거나 더 쓰지 않고, 아래 기준으로 낼 수 있는 가장 좋은 판을 낸다. 의도 주석은 Brian과 Ji가 "왜 이렇게 썼나"를 읽는 자리다.
 
 ## 3. 읽는 것과 읽는 법
@@ -33,7 +33,7 @@
 ### D1. 대사 초안 쓰기 (작업 카드, 대사퀄리티 지속개선 grilling Round 11 Q1, Ji 2026-12-14)
 
 - **언제**: 메인 세션이 지시서를 주며 부를 때. 레슨 한 바퀴에서 네 판이 서는 자리는 [production_guide_v3](../../../02_product/02_course_creation/instructions/production_guide_v3.md) step 3.
-- **여는 것**(이 순서로): [MEMORY.md](MEMORY.md) → 이 문서 → 지시서(레슨 폴더 `지시서/`, 칸 3 "고른 Ji 결정"은 쓰기 전에 읽는다) → §3-1 기준(`대사_guide_v3` §0~§6, §3 기준 지도, `display_guide` [확정]) → §3-2 입력(outline, 레슨 계획, raw 지정 부분, 연관 레슨) → [ji-script-writing](../../skills/ji-script-writing/SKILL.md)(쓰기 직전 프로필 다시 읽기) → 쓰기 → 셀프 점검. 지시서 칸 7 "지난 레슨 피드백"이 가리킨 보고(지난 레슨 폴더 `feedback/`의 Brian 보고)와 [v4 재료](../../../02_product/02_course_creation/instructions/05_self-improve/재료/대사_guide_v4_재료.md) 행은 셀프 점검 때 연다. 판단의 근거는 쓰기 전 규칙이 아니라 기준 네 편과 실례집이다(Ji 2026-12-14 빌드 5 Q5·Q6, [빌드5_역설계](../../../02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/빌드5_역설계_261214.html) §1-3).
+- **여는 것**(이 순서로): [MEMORY.md](MEMORY.md) → 이 문서 → 지시서(레슨 폴더 `지시서/`, 칸 3 "고른 Ji 결정"은 쓰기 전에 읽는다) → §3-1 기준(`대사_guide_v4` §0~§6, §3 기준 지도, `display_guide` [확정]) → §3-2 입력(outline, 레슨 계획, raw 지정 부분, 연관 레슨) → [ji-script-writing](../../skills/ji-script-writing/SKILL.md)(쓰기 직전 프로필 다시 읽기) → 쓰기 → 셀프 점검. 지시서 칸 7 "지난 레슨 피드백"이 가리킨 보고(지난 레슨 폴더 `feedback/`의 Brian 보고)와 [v4 재료](../../../02_product/02_course_creation/instructions/05_self-improve/재료/대사_guide_v4_재료.md) 행은 셀프 점검 때 연다. 판단의 근거는 쓰기 전 규칙이 아니라 기준 네 편과 실례집이다(Ji 2026-12-14 빌드 5 Q5·Q6, [빌드5_역설계](../../../02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/빌드5_역설계_261214.html) §1-3).
 - **하는 것**: 대사를 쓰고, 셀프 점검하며 칸 7을 읽고 MEMORY "배운 것"을 쌓는다(§4).
 - **쓰는 것**: dwight판(§4 모양, 머리 입력 줄은 링크), 그 레슨 폴더 인덱스 행, 보고(§5), MEMORY "지금 상태"와 "배운 것".
 - **다음 작업**: Brian이 검토한다(brian_guide §3 B1).
@@ -42,20 +42,20 @@
 
 ### 3-1. 기준 (어느 레슨이든 같다. 쓰기 전에 읽는다)
 
-1. [02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md §0](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md#0. 완료 기준>)~[§6](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md#6. 판단이 서지 않을 때>) 전체. 맨 끝 "작성 기록"은 가이드 머리대로 읽지 않는다.
+1. [02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md §0](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md#0. 완료 기준>)~[§6](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md#6. 판단이 서지 않을 때>) 전체.
 2. 가이드 본문에 아직 안 들어간 Ji 결정: 대사 가이드 v3 확정 전까지는 지시서 "고른 Ji 결정" 칸(§7)이 가리킨 줄만 읽는다. 가이드 본문과 부딪히면 그 결정이 앞선다(Ji의 최신 결정, [CLAUDE.md §4](<../../../CLAUDE.md#4. 라우팅: 무슨 일이면 무엇을 먼저 여는가>) 2번).
-3. 기준 네 편, Ji 목소리 프로필, 실례집(§11-4 포함): [대사_guide_v3 §3](../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md)의 지도대로 읽는다. 목록과 위치는 그 절에만 있다(대사퀄리티 지속개선 grilling Round 9 Q1, Ji 2026-12-14). v4 재료의 시험 중 원리는 쓰기 전에 읽지 않고 셀프 점검 때 본다. 언제 읽는지도 그 절이 정한다(빌드 5 Q5). **기준 네 편이 말투의 출발점이다**(Ji 2026-12-12 Round 35 Q3 번복, 넷째 Hangul-1 FINAL은 Ji 2026-12-14 D4).
+3. 기준 네 편, Ji 목소리 프로필, 실례집(§11-4 포함): [대사_guide_v4 §3](../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md)의 지도대로 읽는다. 목록과 위치는 그 절에만 있다(대사퀄리티 지속개선 grilling Round 9 Q1, Ji 2026-12-14). v4 재료의 시험 중 원리는 쓰기 전에 읽지 않고 셀프 점검 때 본다. 언제 읽는지도 그 절이 정한다(빌드 5 Q5). **기준 네 편이 말투의 출발점이다**(Ji 2026-12-12 Round 35 Q3 번복, 넷째 Hangul-1 FINAL은 Ji 2026-12-14 D4).
 4. 화면 메모: [02_product/02_course_creation/instructions/06_display/display_guide.md](../../../02_product/02_course_creation/instructions/06_display/display_guide.md)의 "[확정]" 절만.
-5. 판단이 서지 않을 때만: 대사_guide_v3 §6.
+5. 판단이 서지 않을 때만: 대사_guide_v4 §6.
 
 ### 3-2. 입력 (무엇을 여는지는 지시서 "입력" 칸이 정하고, 여기는 읽는 법만 둔다)
 
 - **outline**: 그 레슨의 Ji 확인 판. Ji 확인 기록은 파일 머리가 아니라 레슨 계획 상태 칸이다(production_guide_v3 §3). outline의 출처 표시(outline_ji, plan, Ji_draft 등)는 근거 기록이지 읽을 목록이 아니다.
 - **레슨 계획**: [02_product/02_course_creation/production/lesson_plan_input.md](../../../02_product/02_course_creation/production/lesson_plan_input.md)의 그 레슨 항목과 머리 "칸 정의", outline이 가리킨 코스 공통 표 행. 자료 메모의 "outline Agent는 반드시 읽는다"는 outline Agent 몫이다.
-- **raw**: 레슨 계획의 자료 메모와 자료 지정이 가리킨 파일과 부분만. 읽는 법은 대사_guide_v3 §2-3.
-  - `01_Ji_draft/`는 outdated다(대사_guide_v3 §2-3). 무엇을 다룰지와 흐름은 outline을 따른다. Ji_draft에서는 지금 outline이 다루는 개념에 대한 Ji의 말과 비유만 가져온다. 옛 자료에만 있던 설명과 바뀐 사실(레슨 이름, 위치)은 가져오지 않는다. 가져온 말을 둘러싼 문장과 말투는 기준 네 편에서 출발한다(Ji 2026-12-12).
-- **연관 레슨의 Ji 확인 대사**: 바로 앞 레슨이 아니라 레슨 계획에서 찾은 연관 레슨이다(대사_guide_v3 §2-4). 없으면 지시서 칸에 "없음"과 이유가 있다.
-- **ji_intention**: 아직 열지 않는다. 대사_guide_v3가 Ji 판정을 받은 뒤 연결한다(Ji 2026-12-11, D-261211-6). 그 전에는 Ji 의도 판단을 대사_guide_v3와 지시서로 하고, 판단이 서지 않으면 production_guide_v3 §3 형식으로 보고에 올린다.
+- **raw**: 레슨 계획의 자료 메모와 자료 지정이 가리킨 파일과 부분만. 읽는 법은 대사_guide_v4 §2-3.
+  - `01_Ji_draft/`는 outdated다(대사_guide_v4 §2-3). 무엇을 다룰지와 흐름은 outline을 따른다. Ji_draft에서는 지금 outline이 다루는 개념에 대한 Ji의 말과 비유만 가져온다. 옛 자료에만 있던 설명과 바뀐 사실(레슨 이름, 위치)은 가져오지 않는다. 가져온 말을 둘러싼 문장과 말투는 기준 네 편에서 출발한다(Ji 2026-12-12).
+- **연관 레슨의 Ji 확인 대사**: 바로 앞 레슨이 아니라 레슨 계획에서 찾은 연관 레슨이다(대사_guide_v4 §2-4). 없으면 지시서 칸에 "없음"과 이유가 있다.
+- **ji_intention**: 아직 열지 않는다. 대사_guide_v3가 Ji 판정을 받은 뒤 연결한다(Ji 2026-12-11, D-261211-6). 그 전에는 Ji 의도 판단을 대사_guide_v4와 지시서로 하고, 판단이 서지 않으면 production_guide_v3 §3 형식으로 보고에 올린다.
 
 ## 4. 쓰는 것
 
@@ -68,7 +68,7 @@
 - 의도와 배경 주석(다는 것은 dwight 정의 "지킬 것", 여기는 모양)
   - 대사 한 덩어리(문단)마다 바로 뒤에 HTML 주석 하나. 의도: 이 덩어리가 학생에게 무엇을 주고 왜 지금 이 자리인가(outline 어느 부분의 무엇). 배경: 근거. 판단이 든 곳은 먼저 기준 네 편의 어느 자리, 실례집의 어느 사례에서 배운 판단인지를 쓴다. 맞는 예가 없을 때 가이드 줄을 쓴다(Ji 2026-12-14 빌드 5 Q7: Hangul-1 v1 주석은 기준 편을 근거로 댔고 v2 주석은 규칙을 댔다). 그 밖에 outline 칸, 레슨 계획 행, raw 파일과 행.
   - 따로 판단이 든 문장은 그 문장 바로 뒤에 주석을 하나 더 단다. 예: Ji_draft에서 Ji의 말이나 비유를 가져옴, 안내를 남김, 명령·질문·제안을 남김, 화면에 맡김, 넣을 뻔했다가 범위 밖이라 뺌.
-  - 대사_guide_v3 §2-3의 출처 주석도 이 주석 안에 넣는다.
+  - 대사_guide_v4 §2-3의 출처 주석도 이 주석 안에 넣는다.
 - 화면 메모: 대사 사이에, 무엇을 보여 주는지만. 모양은 네가 정하되 파일 안에서 한 가지로 쓴다.
 - 파일에는 학생이 들을 말, 주석, 화면 메모만 둔다. 점검 줄과 두 스킬의 자리는 dwight 정의 "지킬 것"이다.
 - 쓰기 전 질문 자리: 지시서 "쓰기 전 질문 자리" 칸이 정한다(Ji 2026-12-12).

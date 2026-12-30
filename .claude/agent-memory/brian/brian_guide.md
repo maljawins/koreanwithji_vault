@@ -53,8 +53,8 @@
 - **여는 것**(3-1, 3-2 다음, 이 순서로):
   1. 지정된 Dwight판(파일명은 production_guide_v3 §5): 대사와 의도 주석을 같이 읽는다. 고치지 않는다.
   2. dwight 보고 레슨 폴더 `feedback/{YYMMDD}_{L}_v{N}_dwight_{NN}_보고.md`: 5(Ji에게 올릴 것)와 7(가이드에서 걸린 곳)은 항목마다 수정에서 다룬다.
-  3. 그 레슨 지시서(레슨 폴더 `지시서/`): 3-2의 읽는 법대로. 칸 3 "고른 Ji 결정"은 Brian 검토와 수정에서도 대사_guide_v3보다 앞선다(Ji의 최신 결정, [CLAUDE.md §4](<../../../CLAUDE.md#4. 라우팅: 무슨 일이면 무엇을 먼저 여는가>) 2번. Ji 2026-12-14 빌드 5 Q10. Hangul-1에서 다리 문장을 더한 것은 Brian 수정 V1-10·V1-15였다).
-  4. [대사_guide_v3 §3](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md#3. 쓰기 전에 읽는 것>) 기준 지도대로 읽는다. 무엇을 언제 읽는지는 그 절에만 있다.
+  3. 그 레슨 지시서(레슨 폴더 `지시서/`): 3-2의 읽는 법대로. 칸 3 "고른 Ji 결정"은 Brian 검토와 수정에서도 대사_guide_v4보다 앞선다(Ji의 최신 결정, [CLAUDE.md §4](<../../../CLAUDE.md#4. 라우팅: 무슨 일이면 무엇을 먼저 여는가>) 2번. Ji 2026-12-14 빌드 5 Q10. Hangul-1에서 다리 문장을 더한 것은 Brian 수정 V1-10·V1-15였다).
+  4. [대사_guide_v4 §3](<../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md#3. 쓰기 전에 읽는 것>) 기준 지도대로 읽는다. 무엇을 언제 읽는지는 그 절에만 있다.
   5. [ji-script-writing](../../skills/ji-script-writing/SKILL.md) "Brian이 검토할 때".
   6. ji_intention: 가이드로 Ji 의도 판단이 서지 않거나 둘로 갈릴 때만, 필요한 항목만 연다. 근거표는 갈릴 때 그 절만([CLAUDE.md §1-1](<../../../CLAUDE.md#1-1. 레슨 제작>) 2).
 - **하는 것**(이 순서로):

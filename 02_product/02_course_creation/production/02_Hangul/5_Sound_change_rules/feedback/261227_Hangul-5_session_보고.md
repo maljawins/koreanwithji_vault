@@ -6,6 +6,8 @@
 ---
 # Hangul-5 Sound Change Rules · 메인 세션 보고
 
+이 문서를 쓸 때의 FINAL은 지금의 [v9_ji_05](../draft/Hangul-5_draft_v9_ji_05.md)다. 지금 FINAL은 v12_ji_edit_05를 Ji가 2026-12-29에 확정한 것이다. 아래 단어 수는 그때 값이다.
+
 - 레슨 Hangul-5 Sound Change Rules (KWJ-L0008) · 2026-12-26~27
 - 쓴 이 메인 세션(Claude, opus 5.6). 다루는 판은 v5_ji_edit_02, v7_ji_edit_03, FINAL이다. v3_ji_edit_01은 앞선 Codex 세션이 썼고 여기서 다루지 않는다.
 - 상태 대사 FINAL Ji 확정 2026-12-27, outline v4 Ji 확인 2026-12-27. 이 보고는 Ji 확인 전
@@ -24,7 +26,7 @@
 
 - [v5](../draft/Hangul-5_draft_v5_ji_edit_02.md): 3,883단어, 약 25.9분
 - [v7](../draft/Hangul-5_draft_v7_ji_edit_03.md): 3,779단어, 약 25.2분
-- [FINAL](../draft/Hangul-5_draft_FINAL.md): 3,765단어, 약 25.1분
+- [Hangul-5_draft_FINAL.md](../draft/Hangul-5_draft_FINAL.md): 3,765단어, 약 25.1분
 - 같이 쓴 것: [outline v3](../outline/Hangul-5_outline_v3.md), [outline v4](../outline/Hangul-5_outline_v4.md), 수정기록 넷
 - 시간, 토큰, 금액: [작성log.xlsx](../../../../작성log.xlsx)
 

@@ -1,0 +1,241 @@
+# Intro
+
+> 화면: 한국어 문장 한 줄. 띄어쓴 자리가 하나씩 깜빡인다.
+
+When you look at a Korean sentence, you'll immediately notice that there are spaces between the words, just like in English. So you'd probably assume it's always been written that way. But Korean was written without spaces for more than 400 years after 한글 was created.
+
+Surprisingly, the first person to come up with the idea of putting spaces in Korean wasn't even Korean. It was a Scottish man named John Ross.
+
+> 화면: John Ross, Corean Primer (1877). 이어서 책의 짜임: 한국어 문장 / 그 아래 로마자 발음 / 그 아래 단어마다 영어 뜻. 세 줄의 칸이 맞춰지면서 한국어 줄에 빈칸이 생긴다.
+
+In 1877, he wrote a book called the Corean Primer, which was the very first Korean textbook written in English. And this is the book where he first put spaces in Korean.
+
+He laid out the book in such a way that under each Korean sentence, you had the pronunciation in the English alphabet, and under that, the English meaning of each word. And since English has spaces between the words, the Korean ended up with spaces, too, once everything was lined up word by word.
+
+And that did a lot for readability. As a beginner yourself, just imagine trying to read a Korean sentence with all the words stuck together. You wouldn't even be able to tell where one word ends and the next one begins, let alone what the sentence means.
+
+> 화면: 연표. 1877 Corean Primer → 1896 독립신문 dong-nib-ssin-moon → 1933 공식 규칙.
+
+But since the book was meant for foreigners, spacing didn't really spread among Koreans until 1896, when 독립신문, the first newspaper published in 한글, started using spaces. And that eventually led to spacing becoming an official rule in 1933.
+
+So thanks to what this man did almost 150 years ago, learning Korean is a whole lot easier for you today. And it's not just learners like you. Even Koreans themselves can read and write their own language much more easily because of this Scottish man.
+
+But there's more at stake here than just readability.
+
+> 화면: Notable / Not able / No table. 빈칸 자리만 움직인다.
+
+As you can see, "notable," "not able," and "no table" have exactly the same spelling, but the meaning completely changes depending on where the space goes.
+
+But since the words are clearly separated by spaces, and all three sound completely different, you're not going to get them mixed up.
+
+Korean, on the other hand, is written in syllable blocks, so a space can only go between two blocks. That means when you move a space, every block stays in one piece, so it still sounds almost the same. And yet, it can mean something completely different. That's why this happens a lot more often in Korean.
+
+And even though one space in the wrong place can change the whole meaning, a lot of Koreans don't really follow the spacing rules in real life. Maybe it's because they went hundreds of years without using any spaces.
+
+You'll see these rules broken everywhere: on store signs, in the names of companies and institutions, in the titles of books and academic papers, and even on something as official as a road sign.
+
+Even a former director of the National Institute of Korean Language, the very institution in charge of these rules, once said that he wasn't confident when it came to spacing.
+
+> 화면: 이상규_국립국어원장_기사.png (조선일보 2013-05-22). 제목의 "띄어쓰기, 나도 자신 없다"를 강조. 옆에 "I'm not confident about spacing, either."
+
+So in this lesson, I'll show you when to put a space and when to write things together. But just like in the last lesson, I don't want you to try and memorize the rules. You'll naturally get used to the patterns as you keep learning Korean. And hey, even Koreans get it wrong all the time, so who cares if you get it wrong every once in a while?
+
+# Main Lesson
+
+## 1. One word at a time
+
+> 화면: 할머니뼈해장국.png (식당 간판).
+
+Let me show you the basic spacing rule with a real example, and how the meaning can change along with the spacing.
+
+This is the sign of a Korean restaurant, and it's written without any spaces, though technically, there should be one. And depending on where that space goes, the sign can mean two completely different things.
+
+> 화면: 할머니 hal-muh-ni (grandma) / 뼈 bbyuh (bone) / 해장 heh-jang (hangover cure) + 국 goog (soup) → 해장국 [해장꾹] heh-jang-goog → heh-jang-ggoog (hangover soup). 말하는 순서대로 강조.
+
+할머니 means "grandma," and 뼈 means "bone." And 해장국 is a Korean dish. It's a compound word made up of 해장, which means "hangover cure," and 국, which means "soup." So 해장국 is a type of soup Koreans eat to recover from a hangover.
+
+By the way, as a reminder from the last lesson, it's pronounced 해장꾹, with fortition in 꾹, because it's a compound word.
+
+> 화면: 뼈해장국.png. 뼈 bbyuh + 해장 heh-jang + 국 goog → 뼈해장국 bbyuh-heh-jang-ggoog (hangover soup made with pork bones).
+
+And 뼈해장국 is a type of 해장국 made with pork bones. It's another compound word, this time with three words in it: 뼈, 해장, and 국.
+
+Now, since the idea of using spaces came from English, Korean follows the same basic rule as English, which is that you put a space between words.
+
+> 화면: toothbrush / sunflower. 이어서 해장국, 뼈해장국이 한 덩어리로 묶인다.
+
+A compound word counts as ONE word, so there's no space between 해장 and 국, and there's no space between 뼈 and 해장국, either. It's just like how you write "toothbrush" and "sunflower" without a space.
+
+> 화면: "할머니 뼈해장국" hal-muh-ni bbyuh-heh-jang-ggoog. 할머니 뒤에 빈칸이 생긴다.
+
+So the only space you need on this sign is after 할머니. So the correct way to write it would be 할머니, SPACE 뼈해장국, which means "뼈해장국 made by grandma."
+
+> 화면: "할머니뼈 해장국" hal-muh-ni-bbyuh heh-jang-ggoog. 빈칸이 뼈 뒤로 옮겨 간다.
+
+But if you put the space after 뼈 instead, like "할머니뼈 해장국," now it means 해장국 made with Grandma's bones. And I'm pretty sure that isn't what's on the menu.
+
+> 화면: "할머니 뼈" hal-muh-ni bbyuh (Grandma's bones). 할머니와 뼈 사이 빈칸 강조.
+
+And even then, the spacing would still be wrong. 할머니 and 뼈 are two separate words, so if you really wanted to say "Grandma's bones," just for the sake of learning, you'd need a space between those two, as well.
+
+## 2. No spaces allowed
+
+> 화면: 동시흥분기점_before.png. 위쪽 작은 표지판의 동시흥분기점을 강조.
+
+And this is a road sign on a Korean highway. And as you can see, there aren't any spaces on it, either, but this time, it's on purpose. It turns out the road signs in Korea have to be written WITHOUT spaces BY LAW. And apparently, it's because there's only so much room on a sign, and drivers need to be able to read it at a glance, which I think is absolutely ridiculous.
+
+I don't know why governments around the world have to be so incompetent and have so many useless rules that make no sense whatsoever.
+
+Anyone with half a brain would know that a road sign with the wrong spacing can actually be MORE dangerous for drivers.
+
+> 화면: 동시흥 dong-shi-heung (East Siheung) / 분기점 boon-gi-jjuhm (junction).
+
+What this sign is actually supposed to say is 동시흥 분기점. 동 means "east," 시흥 is the name of a city, and 분기점 means "junction." So it's "East Siheung Junction." And if you're wondering why there's no space between "east" and "Siheung," it's because "East Siheung" is the name of a place, so the whole thing counts as one word.
+
+> 화면: 동시 dong-shi (simultaneous) / 흥분 heung-boon (arousal) / 기점 gi-jjuhm (starting point). 같은 글자에서 끊는 자리만 옮겨 간다. 이어서 Learn Korean like a grown-up.
+
+But without the space, you can also read it as 동시 흥분 기점. 동시 means "simultaneous," 흥분 means "arousal," and 기점 means "starting point."
+
+> 화면: 동시흥분기점_after.png. 동시흥과 분기점 사이 빈칸 강조.
+
+And together it means, "the point where everyone starts to get aroused at the same time." By the way, you ARE learning Korean like a grown-up, after all.
+
+> 화면: 웹사이트가 만들어지면 웹사이트 안의 "Learn Korean like a grown-up" 보여 주기.
+
+So this of course went viral on the internet and I remember seeing some hilarious comments like "Bruh, that's not what the gear handle's for," "Why are all the cars bouncing all of a sudden?" and "Even my GPS started moaning on that junction."
+
+But then the government stepped up, broke their OWN rule and REPLACED the sign with one that does have a space in it, while keeping the one below exactly the way it was.
+
+> 화면: 같은 사진에서 큰 표지판의 인천국제공항을 강조. 인천 in-chuhn (Incheon) / 국제 goog-jjeh (international) / 공항 gong-hang (airport). 이어서 국제공항 goog-jjeh-gong-hang이 한 덩어리로 묶이고 인천 뒤에만 빈칸이 생긴다: 인천 국제공항.
+
+인천 is the name of a city, 국제 means "international," and 공항 means "airport." So you'd think there should be a space between all three of them. But 국제공항 is actually a compound word, so you don't put a space in it. But going by the rule, there SHOULD be a space after 인천 and 국제공항.
+
+So they stuck to their stupid rule with this one, and yet only replaced the funny one. And it's a shame how they just HAD to ruin the fun for everybody and waste taxpayers' money like that. And of course, they STILL haven't changed the law that says road signs can't have spaces.
+
+> 화면: 분기점 [분기쩜] boon-gi-juhm → boon-gi-jjuhm (junction) / 기점 [기쩜] gi-juhm → gi-jjuhm (starting point). 두 단어의 마지막 음절 강조.
+
+By the way, the last syllable in both of these words is pronounced 쩜, with a tense 쌍지읒, even though there isn't even a 받침 before it, let alone a tension-maker. That's another one of the many exceptions I told you about in the last lesson.
+
+## 3. Particles
+
+> 화면: 옷은 od-eun → o-seun (clothes, topic), 꽃을 ggod-eul → ggo-cheul (flower, obj.), 닭이 dag-i → da-gi (chicken, subj.), 끝에 ggeud-eh → ggeu-teh (at the end). 은, 을, 이, 에와 topic, obj., subj.를 같은 색으로 강조.
+
+Now, there's one thing about spacing in Korean that's different from English, and that's particles. A particle is a little marker that goes right after a noun and shows what role that noun plays in the sentence. You already saw a few of them in the last lesson: 은, 을, 이, and 에. And those labels you saw next to them, like "topic" and "object," were there to tell you what that role is.
+
+> 화면: at the end의 at / 끝에의 에를 같은 색으로. at 뒤에는 빈칸, 에 앞에는 빈칸이 없다.
+
+For example, 에 is similar to a preposition like "at" in English. But an English preposition counts as its own word, so when you write "at the end," you do put a space after "at." A Korean particle, on the other hand, doesn't count as a word on its own. So you have to attach it to the noun with no space in between.
+
+## 4. Particle or compound word?
+
+> 화면: compound word (단어 + 단어) / noun + particle. 둘 다 빈칸 없이 붙는다. 옆에 one word.
+
+So now you know that you don't put a space between the two words in a compound word, or between a noun and its particle. But when you see a bunch of syllable blocks stuck together, you're not going to be able to tell which one you're looking at, since all you've learned so far is 한글. It might not even be either one. It could just be one ordinary word. And the only way to know for sure is to learn the word.
+
+The good news is that in most cases, whichever it is, the sound change rules from the last lesson still apply.
+
+> 화면: particle 이 (subj.). 이, 야, 여, 요, 유 중 이 강조.
+
+Take 이, for example. It can be a particle, and there's nothing like it in English. Don't worry about what it does for now. We're just going to look at the sounds, partly to review the last lesson and partly to clear up some confusion.
+
+> 화면: 꽃이 [꼬치] ggod-i → ggo-chi (flower, subj.). 꼰니 X.
+
+When 이 is a particle, you don't get 니은 insertion, even though 이 is one of the five syllables that can cause it: 이, 야, 여, 요, and 유. Instead, you get linking, just like normal. So when you add it to the word for "flower," you get 꼬치.
+
+> 화면: 밭이 [바치] bad-i → ba-chi (field, subj.). ㄷ, ㅌ 받침 + 이 = Palatalization.
+
+And palatalization works just like normal, too. So if there's a 디귿 or 티읕 받침 right before it, you get palatalization, and "field" with this particle is pronounced 바치.
+
+> 화면: compound word + 이 = ㄴ insertion. 옛 yehd (old) + 이야기 i-ya-gi (story) → 옛이야기 (old story) → 옏니야기 → [옌니야기] yehd-i-ya-gi → yehn-ni-ya-gi.
+
+But it's a different story when the second word in a compound word starts with 이. Then you don't get linking. You get 니은 insertion instead.
+
+For example, 옛 means "old," and 이야기 means "story." In English, "old story" is two words, but in Korean, this has become one compound word, so you write it without a space. 니은 insertion gives you 옏. 니. 야. 기. Then nasalization turns the 디귿 sound into a 니은, so it's pronounced 옌니야기.
+
+> 화면: 겉 guhd (outside) + 이불 i-bool (blanket) → 겉이불 (outer blanket) → 걷니불 → [건니불] guhd-i-bool → guhn-ni-bool. 거치불에 X.
+
+And you get 니은 insertion even when the conditions for palatalization are met. 겉 is "outside," and 이불 is "blanket," so this means "outer blanket." And it's pronounced 건니불, not 거치불.
+
+Now, that doesn't mean you can tell every compound word just by the way it sounds. You still have to learn the words themselves. But you can get a feel for whether an 이 is a particle or not, to some extent, by noticing these patterns. There are exceptions, though, so don't count on it 100 percent.
+
+And you can't just stick any two words together and make up a compound word that doesn't exist, either.
+
+Also, in all the compound words you saw in the last lesson, the first word ended in a 받침. But there are a lot of words that don't.
+
+## 5. 사이시옷
+
+> 화면: 차 cha + 집 jib. 차 아래 빈 받침 자리.
+
+So when a word like that comes first in a compound word, and the sound changes where the two words meet, you'll usually see a 시옷 in the empty 받침 spot.
+
+> 화면: 찻집. 가운데 ㅅ 강조. 사이 sa-i (between) + 시옷 shi-od (ㅅ) → 사이시옷 sa-i-shi-od.
+
+This is called 사이시옷. 사이 means "between," and 시옷 is the name of the letter, so it's literally the 시옷 between two words.
+
+Like I said, you can't just make up your own compound words, so I'm not telling you this so you can go around sticking a 시옷 in the middle of things. I just want you to be able to recognize a compound word when you see that 시옷, so you can split it in two and figure out how to pronounce it.
+
+> 화면: 빵 bbang (bread) + 집 jib (house) → 빵집 [빵찝] bbang-jib → bbang-jjib (bakery). 아래에 차 cha (tea) + 집 jib (house) → 찻집 [차찝] chad-jib → cha-jjib (teahouse). 빵의 ㅇ 받침과 차의 빈 받침 자리를 나란히 강조.
+
+Let's compare "teahouse" with "bakery." 빵, "bread," already ends in a 받침, so there's no room for a 시옷. But 차, "tea," doesn't have one. So when you put it together with 집, "house," to make "teahouse," a 사이시옷 goes in that empty spot.
+
+And as you've learned, a 시옷 sounds like a 디귿 in the 받침 position, which makes it a tension-maker. So you get fortition in 집, and it's pronounced 차찝. You don't have to pronounce the 디귿 itself, though.
+
+> 화면: 김치 gim-chi (kimchi) + 국 goog (soup) → 김칫국 [김치꾹] gim-chid-goog → gim-chi-ggoog (kimchi soup) / 뒤 dwi (back) + 다리 da-ri (leg) → 뒷다리 [뒤따리] dwid-da-ri → dwi-dda-ri (hind leg) / 해 heh (sun) + 빛 bid (light) → 햇빛 [해삗] hehd-bid → heh-bbid (sunlight) / 비 bi (rain) + 소리 so-ri (sound) → 빗소리 [비쏘리] bid-so-ri → bi-sso-ri (sound of rain). 하나씩 강조.
+
+It works the same way with the other consonants that have a tense version. 김치 and 국, "soup," make "kimchi soup," and it's pronounced 김치꾹. 뒤, "back," and 다리, "leg," make "hind leg," and it's pronounced 뒤따리. 해, "sun," and 빛, "light," make "sunlight," which is 해삗. And 비, "rain," and 소리, "sound," make "the sound of rain," which is 비쏘리.
+
+So once the 사이시옷 is in there, you just apply the same sound changes you learned in the last lesson.
+
+> 화면: 비 bi (rain) + 물 mool (water) → 빗물 [빈물] bid-mool → bin-mool (rainwater). 위에 앞마당 [암마당] am-ma-dang을 나란히.
+
+So in "rainwater," which is 비, "rain," and 물, "water," the 디귿 sound from the 시옷 comes right before a 미음. That means you get nasalization, just like in "front yard," and it's pronounced 빈물.
+
+> 화면: 나무 na-moo (tree) + 잎 ib (leaf) → 나뭇잎 → 나묻닙 → [나문닙] na-mood-ib → na-moon-nib (tree leaf). 위에 꽃잎 → 꼳닙 → [꼰닙] ggon-nib을 나란히. 이어서 깨 ggeh + 잎 ib → 깻잎 [깬닙] ggehd-ib → ggehn-nib (perilla leaf).
+
+And 나무, "tree," and 잎, "leaf," make "tree leaf," which works just like "petal." 니은 insertion gives you 나. 묻. 닙. Then nasalization turns the 디귿 sound into a 니은, so you end up with 나문닙. And it's the same with "perilla leaf," which is pronounced 깬닙.
+
+> 화면: 나뭇잎에서 ㅅ이 떨어져 나가고 나무 na-moo / 잎 ib으로 갈라진다. 사전 검색창에 나무.
+
+If you ever come across a word like this and don't know what it means, you can just take out the 시옷 and split it in two. That gives you 나무 and 잎, and you can look those up in the dictionary.
+
+> 화면: 맛있다 ma-shid-dda (to taste good) = 맛 mad (taste) + 있다. 맛의 ㅅ 강조.
+
+Not every 시옷 you see in the middle of a word is a 사이시옷, though. In 맛있다, for example, the 시옷 was already there in 맛, which means "taste."
+
+## 6. When there's no 사이시옷
+
+> 화면: 뼈 bbyuh + 해장국 heh-jang-ggoog → 뼈해장국 bbyuh-heh-jang-ggoog. 뼈의 빈 받침 자리 강조, 뼈와 해 사이는 그대로.
+
+Now, going back to that restaurant sign, 뼈 doesn't have a 받침, either, but there's no 시옷 in 뼈해장국. That's because the sound doesn't change between 뼈 and 해장국. You just say one right after the other.
+
+> 화면: 새 seh (bird) + 집 jib (house) → 새집 [새집] seh-jib (birdhouse). 찻집 [차찝] cha-jjib과 나란히. 이어서 불고기 bool-go-gi.
+
+This one is 새, "bird," and 집, "house," so it means "birdhouse." You'd expect it to work just like "teahouse," but it's pronounced 새집, with a plain 지읒, so there's no 시옷 in it. It's just an exception, like 불고기 from the last lesson. And that's why you can't just stick a 시옷 between any two words you want.
+
+> 화면: 피자 pi-ja (pizza) + 집 jib (house) → 피자집 [피자찝] pi-ja-jib → pi-ja-jjib (pizza place). 피자 = loanword.
+
+But sometimes, the sound DOES change, and there's still no 시옷. This one means "pizza place," and it's pronounced 피자찝, as if there were a 사이시옷 in it. But 피자 is a loanword, and when there's a loanword in a compound word, you don't write a 사이시옷.
+
+> 화면: 분기점 [분기쩜] boon-gi-juhm → boon-gi-jjuhm (junction) / 기점 [기쩜] gi-juhm → gi-jjuhm (starting point). Sino-Korean + Sino-Korean.
+
+You don't write one when both parts are Sino-Korean, either. That's why there's no 시옷 in "junction" or "starting point," even though you hear 쩜 in both of them.
+
+> 화면: 숫자(數字) [수짜] sood-ja → soo-jja (number, numeral) / 횟수(回數) [회쑤] hwehd-soo → hweh-ssoo (number of times). ㅅ 강조.
+
+There are only six words that are exceptions to this, and here are two of them. This one means "numeral," and it's pronounced 수짜. And this one means "number of times," and it's pronounced 회쑤.
+
+# Summary
+
+> 화면: 할머니 뼈해장국 hal-muh-ni bbyuh-heh-jang-ggoog(빈칸 강조) / 끝에 ggeu-teh(에 강조) / 나뭇잎 na-moon-nib(ㅅ 강조).
+
+So spacing in Korean comes down to what counts as ONE word. A compound word is one word, so you write it together. And a particle isn't a word on its own, so you attach it to the noun before it.
+
+And when you see a 사이시옷, it tells you that two words were put together to make that one word, and that the sound changes where they meet.
+
+But like I said at the beginning, you don't need to memorize any of this. And if you ever get your spacing wrong, just remember that even a former director of the National Institute of Korean Language wasn't confident when it came to spacing.
+
+> 화면: 다음 레슨 예고. How to practice 한글 han-geul.
+
+In the next lesson, which is the last one in this section, I'll show you how to practice 한글, just like I promised in the very first lesson.
+
+I'll see you in the next one.

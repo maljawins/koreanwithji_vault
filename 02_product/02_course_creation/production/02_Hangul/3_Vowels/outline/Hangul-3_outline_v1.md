@@ -154,7 +154,7 @@
 
 - 영어 용어: vowel, basic vowel, compound vowel, syllable block, main consonant, placeholder, diphthong, gliding, loanword, stroke(extra stroke).
 - 한국어 그대로: 한글, 모음 소리(아, 야, 어 …), 받침(맺음에서 예고만).
-- 표기: 표준 romanization이 아니라 Ji 표기를 쓴다(코스 공통 표, plan 다루는 것): 아 a, 야 ya, 어 uh, 여 yuh, 오 o, 요 yo, 우 u, 유 yu, 으 eu, 이 i, ㅐ·ㅔ eh, ㅒ·ㅖ yeh, ㅚ·ㅙ·ㅞ weh, 와 wa, 워 wuh, 위 wi, 의 ui.
+- 표기: 표준 romanization이 아니라 Ji 표기를 쓴다(코스 공통 표, plan 다루는 것): 아 a, 야 ya, 어 uh, 여 yuh, 오 o, 요 yo, 우 oo, 유 yoo, 으 eu, 이 i, ㅐ·ㅔ eh, ㅒ·ㅖ yeh, ㅚ·ㅙ·ㅞ weh, 와 wa, 워 wuh, 위 wi, 의 ui.
 
 ---
 

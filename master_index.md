@@ -20,9 +20,9 @@ vault 전체의 시작 지도다. 요청에 맞는 메인 폴더의 index를 열
 
 ## 공통 기준과 기록
 
-- 에이전트 행동 규칙·공통 응답 원칙·업무 기억의 관리 기준: [CLAUDE.md](CLAUDE.md).
+- 행동 규칙·응답 원칙·업무 기억은 Claude가 [CLAUDE.md](CLAUDE.md), Codex가 [AGENTS.md](AGENTS.md)에서 바로 읽는다.
 - 실시간 작업 기록과 날짜별 기록의 사용법: [01_inbox index](01_inbox/01_inbox.md)와 [00_daily_worklog index](00_daily_worklog/00_daily_worklog.md).
-- Codex는 [AGENTS.md](AGENTS.md)에서 시작해 공통 규칙서와 이 vault의 스킬·에이전트·기록에 연결한다.
+- 공통 규칙의 단방향 갱신과 스킬·역할 점검 방법은 [vault 운영 지도](_vault_setup/_vault_setup.md)에 있다.
 
 ## 지도 관리
 

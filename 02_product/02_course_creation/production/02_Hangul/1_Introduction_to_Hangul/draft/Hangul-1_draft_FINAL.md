@@ -11,11 +11,11 @@ effort: high
 입력:
   - "[Hangul-1_draft_v12_ji_03.md (Ji 3차. 원어민 검토 7곳을 더함)](Hangul-1_draft_v12_ji_03.md)"
   - "[261213_Hangul-1_ji_01_grilling.md (Ji 결정 기록)](../../../../instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261213_Hangul-1_ji_01_grilling.md)"
-메모: '누가: 메인 세션(Claude), Ji 확정 / Ji 3차(v12_ji_03)에 원어민 검토 7곳. Ji "전부 고치고 최종본으로 확정한다" / 작성log: Ji 확정. 파일은 세션이 씀: 원어민 검토(20:11)부터 FINAL 작성까지.'
+메모: '누가: 메인 세션(Claude), Ji 확정 / Ji 3차(v12_ji_03)에 원어민 검토 7곳. Ji "전부 고치고 최종본으로 확정한다" / 작성log: Ji 확정. 파일은 세션이 씀: 원어민 검토(20:11)부터 FINAL 작성까지. / FINAL 뒤 고침(Ji 지시): 모음 낱글자 1곳을 소리로, 화면 지시 2곳을 화면 메모로(2026-12-28), 화면 예시 단어에 Ji romanization을 붙임(2026-12-29).'
 ---
 <!--
 Hangul-1 Introduction to Hangul: 대사 최종본 (영어 대사 + 화면 메모)
-상태: Ji 확정 2026-12-13("전부 고치고 최종본으로 확정한다"). 같은 날 Ji 답으로 두 곳 더(Both 약 문장, ㅇ 화면 표기). 다음 step은 conti(display_guide). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 모음 낱글자 1곳을 소리(오)로 바꾸고, 대사에 섞인 화면 지시 2곳을 화면 메모로 옮겼다.
+상태: Ji 확정 2026-12-13("전부 고치고 최종본으로 확정한다"). 같은 날 Ji 답으로 두 곳 더(Both 약 문장, ㅇ 화면 표기). 다음 step은 conti(display_guide). FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 모음 낱글자 1곳을 소리(오)로 바꾸고, 대사에 섞인 화면 지시 2곳을 화면 메모로 옮겼다. FINAL 뒤 고침(2026-12-29, Ji 지시): 화면에 뜨는 한국어 예시 단어 옆에 [Ji_romanization.md](../../Ji_romanization.md) 표기로 romanization을 붙였다. 철자가 아니라 나는 소리를 적고, 음절 사이는 하이픈으로 나눈다. 책(chaeg / chaek)과 dad 옆의 닫은 대사가 그 표기를 두고 말하는 자리라 그대로 뒀다.
 바탕: Hangul-1_draft_v12_ji_03.md(Ji 3차 수정, 고치지 않음)에 메인 세션 원어민 검토 7곳(2026-12-13 20:11 보고)을 넣고 주석을 정리했다.
 흐름: Ji 1차 ji판 → 메인 세션 완성본 → Ji 2차 → 메인 세션 v11_ji_edit_02 → Ji 3차 → 이 최종본. Ji 결정 기록은 261213_Hangul-1_ji_01_grilling.md.
 표기: # 섹션 / ## 소주제(화면 제목) / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모(무엇을 보여 주는지만) / HTML 주석 = 의도와 근거(낭독하지 않음).
@@ -53,7 +53,7 @@ So in 1443, King Sejong created 한글, a new writing system specifically design
 
 As a quick side note, because Koreans used Chinese characters for such a long time, about 60% of Korean words used today are derived from Chinese. Those are called Sino-Korean words, or 한자어 in Korean, meaning "Chinese character words." And the words that are originally Korean, as opposed to borrowed from Chinese, are called native Korean words, or pure Korean. You'll hear both terms again later in the course.
 
-> 화면: 한자 = Chinese characters / 한자어 = Sino-Korean words / 60%와 40% 막대. 남은 쪽에 native Korean words (pure Korean).
+> 화면: 한자 han-jja = Chinese characters / 한자어 han-jja-uh = Sino-Korean words / 60%와 40% 막대. 남은 쪽에 native Korean words (pure Korean).
 
 <!-- 의도: 곁가지라고 먼저 밝히고, 1부의 "Chinese characters를 오래 썼다"에서 나오는 결과로 두 용어를 처음 소개한다. 끝 문장은 지금 외워야 하나 묻지 않게 뒤에서 다시 나온다고 알린다. / 근거: 레슨 계획 Hangul-1 다루는 것, 호출 1 Q1 Ji 답. -->
 
@@ -103,7 +103,7 @@ But if you practice exactly the way I show you in the last lesson of this sectio
 
 And a block can also have a consonant at the bottom, called 받침. So if you add this character at the 받침 position, which represents the 'n' sound, 데, 파, and 이 become 덴, 판, and 인.
 
-> 화면: "this character" 할 때 ㄴ 보여 주기. 데, 파, 이 아래로 ㄴ이 내려와 덴, 판, 인. ㄴ 아래 작은 글씨로 n. 받침 자리 강조.
+> 화면: "this character" 할 때 ㄴ 보여 주기. 데, 파, 이 아래로 ㄴ이 내려와 덴 dehn, 판 pan, 인 in. ㄴ 아래 작은 글씨로 n. 받침 자리 강조.
 
 <!-- 의도: 받침이 무엇인지 이름과 모양만 간략히. 같은 세 블록에 더해 새 글자 없이 받침 자리만 보게 한다. / 근거: Ji 2차 화면 메모("romanization으로 ㄴ: n 보여준다"), outline_ji 받침 예. / 최종 검토: "this block" → "a block". 바로 앞에 블록이 셋(데, 파, 이)이라 "this block" 하나가 무엇인지 뜬다 -->
 
@@ -123,7 +123,7 @@ And words like "day" and "pie" also count as one syllable each, even though both
 
 But that never happens in Korean, because a block only has room for one consonant before the vowel, plus the 받침 underneath, and it only allows one vowel sound per syllable, so "day" becomes 데이 and "pie" becomes 파이, two syllables each.
 
-> 화면: day → 데이, pie → 파이. 음절마다 블록 하나씩 떨어져 놓인다(4부의 데, 파, 이가 다시 와서 붙는다).
+> 화면: day → 데이 deh-i, pie → 파이 pa-i. 음절마다 블록 하나씩 떨어져 놓인다(4부의 데, 파, 이가 다시 와서 붙는다).
 
 <!-- 의도: 왜 한국어에선 strength나 day 같은 일이 없는지 블록의 자리로 이유를 주고, 4부에서 깐 데·파·이를 데이·파이로 거둔다. Hangul-3의 diphthong 설명(my, day)이 같은 예로 이어진다. / 근거: 호출 1 Q3 Ji 답 "둔다", 레슨 계획 303행. -->
 
@@ -141,7 +141,7 @@ For example, in English, you often slide your "o" leaving a slight "oo" sound at
 
 Another example is the English word "toy." Again, one syllable. But the Korean word 오이, meaning "cucumber," is pronounced as two separate syllables, where you enunciate "오," leaving barely any sound trailing off into "이."
 
-> 화면: toy 와 오이(cucumber) 나란히. 오이는 블록 둘.
+> 화면: toy 와 오이 o-i(cucumber) 나란히. 오이는 블록 둘.
 
 <!-- 의도: gliding의 둘째 예. 흘리는 영어와 끊는 한국어를 한 쌍으로 들려주고, 음절 수(하나 대 둘)도 같이 갈려 5부와 이어진다. / 근거: Ji 2차 메모("다른 예로 여기서 한국어 단어 오이과 영어의 toy 비교"), 레슨 계획 "Oy VS 오이"(Ji가 toy로 바꿈). / 최종 검토: "which is one syllable"을 다시 넣었다. 뒤 문장의 "two syllables"와 짝이 선다 -->
 

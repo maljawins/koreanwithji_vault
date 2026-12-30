@@ -2,7 +2,7 @@
 
 > 이 폴더는 **날짜별 작업 로그를 저장하고, 과거 작업을 빠르고 정확하게 추적하기 위한 색인**이다.
 > Ji가 하루 마감을 요청했을 때 이 파일의 인덱스 표와 해당 날짜 로그를 함께 갱신한다.
-> 최종 갱신: 2026-11-23 (11월 21~22일 기록 반영)
+> 최종 갱신: 2026-12-30 (12월 21~29일 기록 반영)
 
 ---
 
@@ -130,6 +130,15 @@
 | [261218](261218_log/261218_log.md) | Hangul-3 Brian판, ji_edit v1 영어 검토, FINAL 확정(Codex), 링크 보정, 출처표·B2·B4·B3. Hangul-4 outline v1·지시서, dwight v1, Brian B1 | Hangul-3 FINAL·셀프피드백 완료, Hangul-4 Brian판 1차 | dwight 생존율 18.6% → 7.8%, 두 레슨 연달아 하락. V4-010·011은 Ji 승인 전 |
 | [261219](261219_log/261219_log.md) | Hangul-4 Brian B1 최종, opu_chat v1~v3, FINAL 확정과 후속(outline v2, 레슨 계획, Hangul-5 outline 맞춤). Hangul-5 outline v1. Hangul-3 outline을 FINAL에서 거꾸로 작성, FINAL 오타·머리 줄 | Hangul-4 FINAL·outline v2 확정, Hangul-3 outline Ji 확인 | Hangul-3 FINAL 본문 em dash 11개는 보고만. Hangul-5 outline Ji 확인 기록 없음 |
 | [261220](261220_log/261220_log.md) | Hangul-4 셀프피드백(출처표, B2 판정 안), Hangul-5 지시서와 draft v1(dwight 대행) | B2 판정 안까지, Ji 확인 대기 | B4·B3 안 함. V4-008~011은 v4 재료 파일에 없어 지시서 규칙으로 안 씀 |
+| [261221](261221_log/261221_log.md) | Hangul-5 draft v1, Codex 기록 양식, 대사 작성 harness 파일 정리 audit 시작(grilling Round 1~5) | Hangul-5 v1 작성, audit 3단계까지 실행 | 4단계 고칠 안은 다음 날 다시 접근 |
+| [261222](261222_log/261222_log.md) | harness 파일 정리 Round 6~16 실행, 링크 점검 script·skill 기획과 구현 | 파일 정리 4단계 끝, 링크 체계는 계획 다시 접근 | 판 이름과 frontmatter 칸의 지금 규칙이 이날 정해짐 |
+| [261223](261223_log/261223_log.md) | 링크 모양 시험과 규칙, obsidian-cli 시험, 이름 장부와 turn 끝 감지, 장부 되채움 | 링크 체계 1~5단계 끝, 6단계 진행 | 미리보기의 한국어 제목 앵커는 VS Code 문제로 안 됨 |
+| [261224](261224_log/261224_log.md) | 링크 정리 7~9단계, Brian 메모리 옮기기와 역할 좁히기 | 8단계 끝, 9단계 진행 | 셀프 검토·셀프 개선은 spector로 새로 기획(Ji) |
+| [261225](261225_log/261225_log.md) | 링크 기준을 VS Code로, 링크 글자 하나로, Hangul-5 공동 수정 초안 | 링크 점검 체계 끝, push | 12-23의 Obsidian 기준 규칙은 이날 바뀜 |
+| [261226](261226_log/261226_log.md) | audit 문서 갱신, 작성log 자동 기록 스킬, Hangul-5 v5·v7 | audit 항목 1·2 끝, 항목 3(spector)은 시작 안 함 | Codex hook은 바뀔 때마다 다시 승인 |
+| [261227](261227_log/261227_log.md) | Hangul-5 FINAL 1차 저장과 수정 데이터, Hangul-6 outline v1 | push 완료 | 수정 48건 자료는 spector 재료 |
+| [261228](261228_log/261228_log.md) | Hangul FINAL 표기 고침, Hangul-5 Summary 다시 쓰기, Hangul-6 outline v2 재설계 | Hangul-5 outline v5, Hangul-6 outline v2 | Hangul-5 FINAL은 다음 날 다시 고쳐 확정 |
+| [261229](261229_log/261229_log.md) | Hangul-5 FINAL 확정, Hangul-6 outline v3~v10과 대사 v1~FINAL, Codex 시작 지침 | Hangul-5·6 FINAL Ji 확정 | Hangul-6 v1 작성부터 FINAL까지 약 21시간 30분. 22:08 항목의 v7 링크 하나가 v8로 감 |
 
 <!-- codex-day-close:260918 -->
 

@@ -1,0 +1,47 @@
+You are writing the English narration (대사) for one recorded lesson of Ji's Korean course: Hangul-7 "How to practice 한글". Ji is a Korean instructor who will read your script aloud on camera. The goal: a student hearing it could not tell it from a script Ji wrote, and every sentence is good enough that Ji edits it at most once.
+
+EVERYTHING YOU NEED IS IN ONE FILE. Read all of it, start to end, before writing (4,400 lines, so use the Read tool with offset/limit, in parts, with allow_large true):
+C:\Users\Jigyo\AppData\Local\Temp\claude\s\659826981258\scratchpad\Hangul-7_v1_bundle.txt
+Its 20 sections are marked with ########. Do not open other vault files. Do not call the advisor, do not start other agents, and do not write to any log: this is a test of what one writer does with this material. Links inside the bundle are not meant to be opened.
+
+How the sections work together
+- Section 1 is the outline Ji confirmed. Its Korean says what the student must get and why. Its English in "대사 전체" (3-2 to 3-7) and "핵심 대사" (3-1) was seen and confirmed by Ji: use those sentences as they are, unless reading the whole script aloud shows a real problem (awkward English, a broken link to the sentence before or after, something literally untrue, a word repeated too much). If you change one, say what and why in the comment there. Do not change its content, its facts, or Ji's meaning. The key positions described there are correct.
+- Section 5 (대사_guide_v4) is the standard. Sections 16 to 19 and 20 show Ji's voice: that is the starting point for how it sounds. Section 14 shows how Ji judged earlier attempts. Sections 12 and 13 hold the reasons Ji gave for past corrections: a correction Ji has already made once must not be needed again. Learn the judgment, do not copy sentences, and do not write by dodging a list.
+- Sections 7 to 11 and 19 are what the student has already heard. Use them for what the student knows, for terms, and for promises made earlier.
+- Section 2 is Ji's own writing for this lesson. Where the outline has no English (most of 3-1), Ji's words and thoughts there come first, smoothed into natural spoken English.
+
+The student: an adult with a good education who hears this once. The narrator: a native English speaker giving a college-level intro lecture, talking to one person. The lesson summary file is assumed to exist.
+
+Work order
+1. Read the bundle. Re-read section 20 and section 19 or 16 right before writing.
+2. Write the whole script in one go, following the outline's order and weights.
+3. Read ONLY the narration from start to end as a first-time listener. Fix awkward sentences, breaks in the flow, claims that are not literally true, and anything the student can't follow by ear. Pay attention to 3-2: key positions are being described out loud, so check that each one can be followed with the keyboard on screen, and that the paragraph doesn't sound like a list being read.
+4. Run the check in section 15 (humanizer, the part on lecture scripts included). Ignore a suggestion that would hurt meaning, flow, or Ji's voice.
+5. Read the narration once more from the top.
+
+Write the file here (create it with the Write tool, UTF-8):
+C:\vault\koreanwithji_vault\02_product\02_course_creation\production\02_Hangul\7_How_to_practice_한글\draft\Hangul-7_draft_v1_dwight_01.md
+
+File format
+- Start with exactly this frontmatter, leaving the empty fields empty:
+---
+날짜:
+작성담당:
+환경:
+effort:
+모델:
+시작시간:
+완료시간:
+토큰소모량:
+토큰소모금액:
+입력:
+  - "[Hangul-7_outline_v3.md](../outline/Hangul-7_outline_v3.md)"
+메모: "새 방식 시험(v1 퀄리티 grilling). 자료를 한 파일로 묶어 agent 하나가 한 번에 썼다. dwight와 Brian은 부르지 않았고 다른 agent의 검토도 받지 않았다."
+---
+- Then one HTML comment block: lesson name (KWJ-L0010), status "Ji 확인 전", the notation line (# 섹션 / ## 소주제 / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거), and the word count of narration only with minutes at 150 wpm. Count the words with a small script, not by eye.
+- Then the script: "# Intro", "# Main Lesson" with "## 1. ..." subheads (short English screen titles), "# Closure".
+- Screen notes in Korean as "> 화면: ..." between the lines: only what is shown. Use the Ji captures named in the outline where they fit (file names only, as plain text, no links). Korean example words on screen get romanization following section 6. The narration does not read out what the screen shows; the screen does not carry an explanation the narration skips.
+- After each chunk, a short Korean HTML comment: 의도 and 근거 (which outline part or whose words). Where you changed a confirmed sentence, say so there.
+- No em dashes or en dashes and no curly quotes in the narration.
+
+When done, reply in Korean with only: the word count and minutes; each confirmed outline sentence you changed (before, after, why); anything you were unsure about that Ji should decide; how many places your own checks fixed and the biggest one. Do not paste the script.

@@ -1,6 +1,16 @@
 ---
 name: vault-day-close
-description: Ji가 하루 마감이나 daily worklog 작성을 명시했을 때만 사용한다.
+description: "Ji가 지금 하루 마감이나 날짜 worklog 작성을 명시적으로 요청할 때만 사용한다. ‘오늘 마감’, ‘오늘은 마감해 줘’, ‘작업 로그 정리’ 등. 금지·인용·설명·미래 조건은 제외한다. 실행 전에 Codex 마감 시작을 등록한다."
 ---
 
-[공통 vault-day-close 원본](../../../.claude/skills/vault-day-close/SKILL.md)을 끝까지 읽고 그 절차를 따른다. 참조 파일과 스크립트의 상대 경로는 원본 폴더에서 해석한다.
+## Codex에서 마감을 시작할 때
+
+1. 메인이 Ji의 이번 요청 전체에서 지금 마감을 실행하라는 뜻을 확인한다. 금지, 인용, 사용법 질문, 미래 조건은 실행하지 않는다. 분명한 요청에는 다시 묻지 않는다. 계획 모드에서는 실행을 예약하지 않는다.
+2. [공통 vault-day-close 원본](../../../.claude/skills/vault-day-close/SKILL.md)을 끝까지 읽는다. 참조 경로는 원본 폴더 기준이다. 아래 등록을 마친 뒤 원본 절차를 따른다.
+3. 날짜 기록이나 인덱스를 쓰기 전에 vault 루트에서 아래 명령을 한 번 실행한다. TURN_ID는 이번 요청의 `<!-- codex-turn:TURN_ID -->`에서 번호만 가져온다. 다른 요청의 표식이나 대기 항목은 쓰지 않는다.
+
+```powershell
+.venv/Scripts/python.exe -B -I -X utf8 .claude/hooks/vault_logging.py --codex begin-day-close TURN_ID
+```
+
+4. 등록 실패나 표식 누락 시 마감 파일을 바꾸지 않고 이유를 알린다. 성공하면 반환된 서울 날짜와 마감 표식을 쓴다. 원본 4단계에서 날짜 기록과 인덱스에 같은 표식이 각각 한 번만 있는지 확인한다. 재시도하면 같은 표식이 나온다. 이미 옮긴 항목과 기존 표식은 중복하지 않는다.

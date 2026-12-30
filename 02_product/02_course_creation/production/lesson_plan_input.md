@@ -79,8 +79,8 @@
 | KWJ-L0006 | Hangul-3 | Vowels | 확정 근거 2026-12-03 | 모음 21개(기본 10, compound 11)의 소리와 쓰는 자리를 익히고, 외래어를 읽게 해 주는 ㅡ의 역할과, 영어 diphthong과 다른 compound vowel(같은 소리로 나는 묶음 포함)을 이해한다. | Hangul-3 outline_ji |
 | KWJ-L0007 | Hangul-4 | Consonant types & Batchim | 확정 근거 2026-12-03 | 자음의 세 종류와 짝, 받침이 무엇이고 뒤에 음절이 없을 때 받침 자리에서 나는 7개 소리, 받침의 긴장으로 쌍자음을 발음하는 법, 겹받침에서 소리 나는 자음을 이해한다. | V8 Hangul-4 brainstorm·비고, Hangul-4 outline_ji |
 | KWJ-L0008 | Hangul-5 | Sound Change rules | 확정 근거 2026-12-03 | 받침과 다음 음절이 만나 소리가 바뀌는 규칙(연음, 자음동화, 비음화 등)과 예외를, 한글을 어렵게 하는 것이 아니라 발음을 편하게 하려는 현상으로 이해한다. | V8 Hangul-5 brainstorm, Hangul-5 outline_ji 1 |
-| KWJ-L0009 | Hangul-6 | Spacing & Special Rules: 띄어쓰기 & 사이시옷 | 확정 근거 2026-12-03 | 띄어쓰기의 기본 규칙과, 합성어 사이에 ㅅ이 들어가는 사이시옷이 무엇이고 어떻게 소리 나는지 안다. | V8 Hangul-6 Title·brainstorm을 Agent가 한 문장으로 정리 |
-| KWJ-L0010 | Hangul-7 | How to memorize 한글 | 확정 근거 2026-12-03 | 한글을 억지로 외우지 않고 타자 연습으로 손가락이 기억하게 하는 Ji의 방법과 연습 순서를 알고, 컴퓨터로 공부하라는 권장을 받는다. | Hangul-7 outline_ji, V8 Hangul-7 brainstorm |
+| KWJ-L0009 | Hangul-6 | Spacing & Special Rules: 띄어쓰기 & 사이시옷 | 확정 근거 2026-12-29 | 띄어쓰기는 어디까지가 한 단어인지 보여 준다는 것과, 한국인도 자주 틀리니 외우지 않아도 된다는 것을 이해한다. 사이시옷을 보고 compound word를 알아차려 나눠 이해하고 바르게 소리 낸다. | V8 Hangul-6 Title·brainstorm, Hangul-6 대사 FINAL |
+| KWJ-L0010 | Hangul-7 | How to practice 한글 | 확정 근거 2026-12-03 | 한글을 억지로 외우지 않고 타자 연습으로 손가락이 기억하게 하는 Ji의 방법과 연습 순서를 알고, 컴퓨터로 공부하라는 권장을 받는다. | Hangul-7 outline_ji, V8 Hangul-7 brainstorm |
 | KWJ-L0011 | Numbers-1 | 2 Number systems | | | |
 | KWJ-L0012 | Numbers-2 | Sino-Korean numbers | | | |
 | KWJ-L0013 | Numbers-3 | Native Korean numbers | | | |
@@ -270,9 +270,11 @@
 | 전 코스 | 수강생 공통 전제: 영어로 배운다. 국적과 문화를 모른다. 한국에 살지 않을 수 있고, 아는 한국 사람이 없을 수 있다 | Ji 확정 log 2026-12-02 20:40~22:45(outline Agent 필요사항 인터뷰, 수강생 공통 전제), 근거 ji_intention 논리-5 | 전 코스: 확정 근거 2026-12-02 |
 | Hangul, Numbers, Level 1~12 | Romanization은 코스 전체에서 Hangul 섹션에서만 쓴다. Numbers 섹션과 Level 1부터는 쓰지 않는다 | Hangul-1 outline_ji Romanization, Ji 별도지정(2026-12-03), Ji 별도지정(2026-12-13): Numbers에도 쓰지 않는다, 코스 전체에서 Hangul 섹션 하나뿐 | Hangul: 확정 근거 2026-12-03 / Numbers, Level 1~12: 확정 근거 2026-12-13 |
 | Hangul 전체 | 표준 romanization 대신 영어 화자가 읽는 대로 쓴 Ji의 표기를 쓴다(예: 어 = uh. 모음 표기 목록은 Hangul-3 항목). Hangul-4 outline_ji의 서(seo), 스(seu) 같은 표준 표기도 이 방식으로 맞춘다 | Hangul-3 outline_ji 어·기타 instruction, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
+| Hangul 전체 | Hangul-1~7은 화면에 뜨는 한국어 예시 단어마다 Ji 표기로 romanization을 붙인다. 소리 변화 규칙을 설명할 때는 바뀌기 전과 바뀐 뒤를 둘 다 붙인다. 적는 법은 [Ji_romanization.md](02_Hangul/Ji_romanization.md) | Hangul-1 FINAL의 약속(romanization은 이 섹션에서만 본다), Ji 별도지정(2026-12-29) | Hangul: 확정 근거 2026-12-29 |
 | Hangul 전체 | Hangul 레슨은 한국어를 처음 시작하는 생초보자를 위한 것이다 | Ji 별도지정(2026-12-03, Hangul-6 레벨 확인) | Hangul: 확정 근거 2026-12-03 |
 | Hangul 전체 | 자음 세 종류는 Plain, tense, aspirated로 통일한다. Hangul-4 outline_ji의 Basic, Aspirated, Tense (Double)와 Hangul-2 outline_ji의 double consonants도 이 용어로 맞춘다 | V8 Hangul-4 brainstorm, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
-| Hangul-5, Level 1~12 | 동사가 활용할 때 생기는 fortition(신고 → 신꼬, 갈 거예요 → 갈 꺼예요, 남도록 → 남또록)은 Hangul-5에서 소리만 들려준다. 그 문법을 가르치는 레슨에서 발음도 같이 가르친다 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인). 예 남도록은 Hangul-5 draft FINAL(Ji 2026-12-28 확인) | Hangul: 확정 근거 2026-12-28 / Level 1~12: 확인 전 |
+| Hangul-5, Level 1~12 | 동사가 활용할 때 생기는 fortition(신고 → 신꼬, 갈 거예요 → 갈 꺼예요, 남도록 → 남또록)은 Hangul-5에서 소리만 들려준다. 그 문법을 가르치는 레슨에서 발음도 같이 가르친다 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인). 예 남도록은 Hangul-5 draft FINAL(Ji 2026-12-29 확정) | Hangul: 확정 근거 2026-12-28 / Level 1~12: 확인 전 |
+| Hangul-5, Hangul-6, Level 1~12 | particle은 문장에서 단어의 역할을 나타낸다. Hangul-5는 화면에 obj., subj., topic으로 표시만 하고, Hangul-6는 그 표시가 역할을 나타낸 것이라는 데까지만 말한다. 정확히 어떻게 나타내는지는 Level 1부터 가르친다 | Ji 별도지정(2026-12-29), Hangul-5 draft FINAL | Hangul: 확정 근거 2026-12-29 / Level 1~12: 확인 전 |
 
 ---
 
@@ -314,7 +316,7 @@
 | 레슨 사이 | 확정 근거 2026-12-03 | → Hangul-7: 한글을 빠르게 익히는 연습 방법은 섹션 마지막 레슨에 있으니 꼭 보고 그대로 연습하라고 말한다 | outline_ji Romanization |
 | 레슨 사이 | 확정 근거 2026-12-03 | → Hangul-3: 이 레슨의 day, pie(영어는 모음 소리 둘을 한 음절로 침)와 Hangul-3의 "compound vowel은 영어 diphthong과 다르다(my, day)"가 같은 예로 이어진다 | Agent 추론. Hangul-1·3 outline_ji |
 | 레슨 사이 | 확정 근거 2026-12-19 | → Hangul-4: unreleased 받침의 Dad VS 닫은 이 레슨에서 들려준다(닫은 뜻 없이 소리만). Hangul-4는 Dad VS 닫과 unreleased라는 이름을 다시 부르지 않고, 받침에서 끝소리를 막을 때 생기는 긴장으로 이어받는다 | Ji 별도지정(2026-12-03), Hangul-1 draft FINAL(Ji 2026-12-13, ji_01 grilling Round 1 Q3). Hangul-4 쪽은 Hangul-4 draft FINAL(Ji 2026-12-19) |
-| 레슨 사이 | 확정 근거 2026-12-04 | → Hangul-6: Hangul-6은 사이시옷 조건에서 native Korean word, Sino-Korean word를 다시 설명하지 않고 쓴다(가르는 방법인 사전 검색만 준다) | Ji 별도지정(2026-12-04, Hangul-6 outline2 v3 피드백) |
+| 레슨 사이 | 확정 근거 2026-12-29 | → Hangul-6: Hangul-6은 native Korean word, Sino-Korean word를 다시 설명하지 않고 쓴다. Sino-Korean word인지 사전으로 안다는 것은 Hangul-5에서 들었으니 그 방법도 다시 설명하지 않는다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v3 피드백), Hangul-6 outline v10 |
 | 자료 지정 | 확정 근거 2026-12-03 | Ji_draft는 outdated(지금 기준이 아님)다. 참고로만 쓴다 | raw `01_Ji_draft` 첫머리 Ji 메모(중간에 끊김), Ji 별도지정(2026-12-03) |
 | 자료 지정 | 확정 근거 2026-12-03 | Romanization과 한글의 관계는 Amira 자료의 Microsoft Edge / Safari VS Chrome browser 비유로 설명한다 | outline_ji Romanization |
 
@@ -399,20 +401,23 @@
 | 꼭 이해시킬 것 | 확정 근거 2026-12-03 | 학습자가 한글을 배울 때 가장 큰 장벽을 느끼는 구간이다. 이해하기 쉽고 organized된 방법으로 알려 준다 | outline_ji 2 |
 | 다루는 것 | 확정 근거 2026-12-03 | 닭이는 실생활에서 [다기]로 발음된다. 이 발음을 기준으로 한다. 표준 발음법 제14항 해설은 [달기]라고 적는다 | Ji 별도지정(2026-12-03, 원어민 확인), worklog 2026-09-27 |
 | 다루는 것 | 확정 근거 2026-12-03 | V8의 "ㅂ sound change"는 ㅂ 받침의 비음화(합니다 → 함니다)다. ㅂ 불규칙 활용은 1-12 Irregular Verbs #1에서 다룬다 | V8 Hangul-5 brainstorm, Ji 별도지정(2026-12-03) |
-| 다루는 것 | 확정 근거 2026-12-03 | 받침 rules, Consonant Assimilation(자음동화), linking(연음), nasalization, ㅂ sound change, Exceptions to the rule(맛없다, 효과 등) | V8 brainstorm |
-| 다루는 것 | 확정 근거 2026-12-27 | ㄹ 뒤 된소리(실수 → 실쑤)와, 앞말이 받침으로 끝나 사이시옷을 쓸 수 없는 합성어의 된소리(물고기 → 물꼬기)를 여기서 다룬다. Hangul-6은 사이시옷과 무관해 언급하지 않는다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v1·v2 피드백). 예에서 해장국을 뺌은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
-| 다루는 것 | 확정 근거 2026-12-04 | ㄴ insertion(표준 발음법 제29항, 예: 깻잎 → 깬닙처럼 ㄴ이 덧나는 소리)을 다룬다. Hangul-6이 사이시옷 뒤 ㄴㄴ 소리를 "Hangul-5에서 배운 대로 읽는다"고만 안내하기 때문이다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v4 갱신안) |
+| 다루는 것 | 확정 근거 2026-12-29 | 받침 rules, Consonant Assimilation(자음동화), linking(연음), nasalization, ㅂ sound change, Exceptions to the rule(맛없다, 효과 등). FINAL에서 이것을 linking, fortition, nasalization, ㄴ과 ㄹ의 변화, ㅎ, palatalization, ㄴ insertion으로 나눠 다룬다. Consonant Assimilation이라는 이름은 쓰지 않는다 | V8 brainstorm, Hangul-5 draft FINAL(Ji 2026-12-29 확정) |
+| 다루는 것 | 확정 근거 2026-12-29 | Sino-Korean word의 ㄹ 뒤 된소리(실수 → 실쑤)와, 앞말이 받침으로 끝나 사이시옷을 쓸 수 없는 합성어의 된소리(물고기 → 물꼬기)를 여기서 다룬다. Hangul-6에서는 빵집, 해장국처럼 짝이나 예로만 부르고 원리는 다시 설명하지 않는다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v1·v2 피드백). 예에서 해장국을 뺌은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인). Hangul-6에서 부르는 범위는 Hangul-6 outline v10 |
+| 다루는 것 | 확정 근거 2026-12-29 | ㄴ insertion(표준 발음법 제29항, 예: 꽃잎 → 꼰닙처럼 ㄴ이 덧나는 소리)을 다룬다. Hangul-6이 여기서 배운 ㄴ insertion으로 나뭇잎을 설명하기 때문이다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v4 갱신안). 예 꽃잎은 Hangul-5 draft FINAL(깻잎은 Hangul-6에서 다룬다). 까닭은 Hangul-6 대사 FINAL |
+| 다루는 것 | 확정 근거 2026-12-29 | palatalization의 조건(ㄷ, ㅌ 받침 + 이, 여, 히, 혀)을 충족해도 compound word이면 ㄴ insertion이 일어난다(겉이불 [건니불], 밭일 [반닐]). compound word가 아니면 그대로 palatalization이다(같이 [가치], 끝이 [끄치]) | Ji 별도지정(2026-12-29), Hangul-5 draft FINAL |
 | 다루는 것 | 참고 | Ji의 예전 자료(Ji_draft, Amira 수업)는 받침을 Amplifier(ㄱ ㄷ ㅂ), Nasal(ㄴ ㄹ ㅁ ㅇ), ㅎ으로 나눠 규칙을 설명했다. 아래 자료 지정(설명 방식은 raw 우선)의 후보다. Ji가 참고로 두기로 했다(2026-12-03) | raw Ji-Hangul-5-2, Amira-Hangul-5-2·5-3 |
 | 레슨 사이 | 확정 근거 2026-12-27 | ← Hangul-4: 받침과 발음법을 recap한다. 쌍자음 발음법에서 본, 받침과 뒤 음절이 서로 영향을 주는 현상을 sound change rules라고 부르며 시작하고, Hangul-4의 맥락을 그대로 이어간다 | outline_ji 1, 2. 부르는 이름은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-1, Hangul-2: 받침 소리 심화를 Hangul-4와 나눠 맡는다 | Hangul-1 raw Ji 메모, V8 Hangul-2 brainstorm |
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-4: 겹받침 뒤에 모음이나 자음이 올 때의 발음은 여기서 다룬다(표준 발음법 제14항, 이 레슨 raw 발췌) | Ji 별도지정(2026-12-03) |
 | 레슨 사이 | 확정 근거 2026-12-03 | → Hangul-6: 사이시옷 뒤의 된소리와 ㄴ 소리(빗물 → 빈물, 깻잎 → 깬닙)는 여기서 다루지 않고 Hangul-6에서 가르친다. 사이시옷 개념을 먼저 배워야 설명할 수 있기 때문이다 | Ji 별도지정(2026-12-03) |
+| 레슨 사이 | 확정 근거 2026-12-29 | → Hangul-6: particle이 붙은 말은 여기서 화면에 obj., subj., topic이라고 표시만 한다(꽃을, 닭이, 옷은). 이 표시가 문장에서 단어의 역할을 나타낸 것이라는 설명은 Hangul-6에서 하고, 정확히 어떻게 나타내는지는 Level 1부터 배운다 | Ji 별도지정(2026-12-29), Hangul-5 draft FINAL |
+| 레슨 사이 | 확정 근거 2026-12-29 | → Hangul-6: compound word인지에 따라 소리가 갈린다는 논리를 Hangul-6가 꽃이 [꼬치]와 옛이야기 [옌니야기], 밭이 [바치]와 겉이불 [건니불]로 이어받는다 | Ji 별도지정(2026-12-29), Hangul-6 대사 FINAL |
 | 레슨 사이 | 확정 근거 2026-12-27 | ← Intro-2: Sino-Korean word인지 사전에서 찾아보는 법은 여기서 설명하지 않는다. 자세히 다룬 Intro-2로 돌아가 보라고 안내한다. 영향: Intro-2 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 | 자료 지정 | 확정 근거 2026-12-03 | 가르칠 sound change rule의 종류는 국립국어원 표준 발음법(raw `06_ext_sources/표준 발음법 발췌.md`, 제12~29항)을 기준으로 정한다. 그 규칙을 설명하는 방식은 raw(Ji_draft, YouTube, Amira)를 우선한다 | outline_ji 2, Ji 별도지정(2026-12-03) |
 | 자료 지정 | 확정 근거 2026-12-27 | Ji_draft의 영어 예 Kindness → Kain nis, Did you → D' Jew를 보여 준다 | outline_ji 1. I don't know → I dunno를 뺌은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
 
 - 자료 메모: `outline_ji` [02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/outline/outline_ji/Hangul-5_outline_ji.md](02_Hangul/5_Sound_change_rules/outline/outline_ji/Hangul-5_outline_ji.md)(파일 날짜 2026-11-16). 레슨의 틀과 자료 지정이 있고 규칙 목록은 없다(규칙은 V8 brainstorm과 기준 자료). outline Agent는 반드시 읽는다. raw [02_Hangul/5_Sound_change_rules/](02_Hangul/5_Sound_change_rules/): 01_Ji_draft 2개(batchim sound change rules, compound 받침. 옛 번호, 참고), 02_yt_md 7개, 03_Amira 7개, 06_ext_sources `표준 발음법 발췌.md`(표준 발음법 제12~16항 받침의 발음, 제17~22항 음의 동화, 제23~28항 경음화, 제29항 ㄴ 첨가). V8의 "효과"는 raw 어디에도 없다.
-- 상태: Ji 확인 2026-12-03. 영어 대사 최종본 Ji 확정 2026-12-27, 마지막 수정 Ji 확인 2026-12-28 ([production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md](02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)). outline v5(FINAL의 논리를 옮김) Ji 확인 2026-12-28 ([Hangul-5_outline_v5.md](02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v5.md))
+- 상태: Ji 확인 2026-12-03. 영어 대사 최종본 Ji 확정 2026-12-29([Hangul-5_draft_FINAL.md](02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)). outline은 [Hangul-5_outline_v7.md](02_Hangul/5_Sound_change_rules/outline/Hangul-5_outline_v7.md)(Ji 지시로 FINAL에 맞춤 2026-12-29)
 
 #### Hangul-6 Spacing & Special Rules: 띄어쓰기 & 사이시옷
 
@@ -421,18 +426,20 @@
 | 꼭 이해시킬 것 | 확정 근거 2026-12-03 | 띄어쓰기는 뜻을 바꿀 수 있다. Hangul 레슨은 생초보자를 위한 것이라(코스 공통 표), 이것을 가장 직관적이고 짧은 예시로 보인다 | Ji 별도지정(2026-12-03), raw YT-Hangul-6-1, 6-3 |
 | 꼭 이해시킬 것 | 확정 근거 2026-12-03 | 사이시옷은 새 단어를 만드는 규칙이 아니다. 이미 있는 단어를 나눠 이해하고 바르게 발음하는 데 쓴다 | raw YT-Hangul-6-2 |
 | 다루는 것 | 확정 근거 2026-12-03 | 사이시옷은 소유격과 다른 개념이다. "squished version of 의"라고 설명하지 않는다 | Ji 별도지정(2026-12-03) |
-| 다루는 것 | 확정 근거 2026-12-04 | 사이시옷 뒤의 된소리와 ㄴ 소리(빗물 → 빈물, 깻잎 → 깬닙)를 여기서 다룬다. 사이시옷 개념을 먼저 배워야 설명할 수 있어서 Hangul-5에서 옮겨 왔다. 읽는 법은 Hangul-4·5의 받침 규칙 그대로라, 배운 대로 읽으면 된다고 짧게 안내만 하고 규칙을 다시 설명하지 않는다 | Ji 별도지정(2026-12-03), raw HTSK-Hangul-6-1, 표준 발음법 제30항, Hangul-6 outline2 v4(Ji 2차 v3 피드백 2026-12-04) |
-| 다루는 것 | 확정 근거 2026-12-04 | Ji가 이 레슨 raw로 따로 복사해 온 사이시옷 블록의 조건과 예(김칫국, 찻집, 고춧가루). 조건은 학생이 글자로 볼 수 있는 모양으로 가르친다: 앞말이 모음으로 끝남, 적어도 한쪽이 고유어, 외래어가 아님, 뒷말이 ㄱ ㄷ ㅂ ㅅ ㅈ·ㄴ·ㅁ·이로 시작. 블록의 물고기(받침이 있어 ㅅ을 안 써도 된소리)는 사이시옷과 무관해 다루지 않는다(Hangul-5). 이 블록의 "의" 설명은 쓰지 않는다(위 행) | raw YT-Hangul-6-2 끝 "Ji가 별도로 복사해 옴" 블록, Hangul-6 outline2 v2·v3(Ji 2차 v1·v2 피드백 2026-12-04) |
-| 다루는 것 | 확정 근거 2026-12-04 | 띄어쓰기 기본 규칙(단어마다 띄움)과 띄어쓰기가 생긴 역사. 조사는 언급하지 않는다(1-1에서 처음 다룬다) | raw YT-Hangul-6-1, 6-3, Hangul-6 outline1 v4(Ji v3 피드백 2026-12-04) |
-| 다루는 것 | 확정 근거 2026-12-04 | 사이시옷 표기 조건의 예외(외래어, 한자어끼리). 한자어끼리는 숫자, 횟수만 보인다 | raw HTSK-Hangul-6-1, Hangul-6 outline2 v2(Ji 2차 v1 피드백 2026-12-04) |
+| 다루는 것 | 확정 근거 2026-12-29 | 사이시옷 뒤의 소리를 여기서 다룬다. 사이시옷 개념을 먼저 배워야 설명할 수 있어서 Hangul-5에서 옮겨 왔다. ㅅ 뒤의 소리는 fortition 하나가 아니다. 만나는 글자에 따라 nasalization(빗물 → 빈물)이나 ㄴ insertion(나뭇잎 → 나문닙, 깻잎 → 깬닙)이 된다는 것을 찻집에 이어서 설명한다. 새 규칙은 주지 않는다 | Ji 별도지정(2026-12-03), raw HTSK-Hangul-6-1, 표준 발음법 제30항, Hangul-6 대사 FINAL |
+| 다루는 것 | 확정 근거 2026-12-29 | Ji가 이 레슨 raw로 따로 복사해 온 사이시옷 블록의 예(김칫국, 찻집). 조건은 목록으로 주지 않고 단어로 보인다(찻집, 뒷다리, 햇빛, 빗소리, 빗물, 나뭇잎, 깻잎, 새집, 피자집, 맥주병). 받침이 있는 compound word는 빵집만 찻집의 짝으로 다시 부른다. 블록의 물고기는 다루지 않는다(Hangul-5). 이 블록의 "의" 설명은 쓰지 않는다(위 행) | raw YT-Hangul-6-2 끝 "Ji가 별도로 복사해 옴" 블록, Hangul-6 대사 FINAL |
+| 다루는 것 | 확정 근거 2026-12-29 | 띄어쓰기 기본 규칙(단어마다 띄움)과 띄어쓰기가 생긴 역사. particle은 앞말에 붙여 쓰고, 문장에서 단어의 역할을 나타낸다는 데까지만 말한다. 자세한 것은 Level 1부터 가르친다 | raw YT-Hangul-6-1, 6-3, Hangul-6 outline v10 |
+| 다루는 것 | 확정 근거 2026-12-29 | 사이시옷 표기 조건의 예외(외래어, Sino-Korean끼리). Sino-Korean끼리는 소리가 바뀌어도 ㅅ을 쓰지 않는다(맥주병). ㅅ을 쓰는 예외 여섯 가운데 숫자, 횟수만 보인다 | raw HTSK-Hangul-6-1, Hangul-6 대사 FINAL |
 | 다루는 것 | 확정 근거 2026-12-03 | raw의 띄어쓰기 규칙 예는 상당수가 아직 배우지 않은 문법(조사, 이다/아니다, 하다 동사, 보조 동사)을 전제한다 | Agent 추론. raw YT-Hangul-6-1 |
+| 레슨 사이 | 확정 근거 2026-12-29 | ← Hangul-5: 이 앞의 받침 소리가 particle이면 linking이나 palatalization, compound word면 ㄴ insertion으로 갈린다는 것을 꽃이 [꼬치]와 옛이야기 [옌니야기], 밭이 [바치]와 겉이불 [건니불]로 이어받는다 | Ji 별도지정(2026-12-29), Hangul-6 대사 FINAL |
+| 레슨 사이 | 확정 근거 2026-12-29 | ← Hangul-5: Hangul-5 화면에 obj., subj., topic이라고 표시만 한 것(꽃을, 닭이, 옷은)을 이어받아, particle이 문장에서 단어의 역할을 나타낸다고 설명한다 | Ji 별도지정(2026-12-29), Hangul-6 outline v10 |
 | 레슨 사이 | 확정 근거 2026-12-27 | ← Hangul-4, Hangul-5: 사이시옷 뒤 된소리는 Hangul-4에서 미리 본 받침 뒤 된소리와 Hangul-5의 sound change rules(fortition)를, ㄴ 소리는 Hangul-5의 소리 변화를 전제한다 | Agent 추론, Hangul-6 outline2 v2(Ji 2차 v1 피드백 2026-12-04). 부르는 이름은 Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인) |
-| 레슨 사이 | 확정 근거 2026-12-04 | ← Hangul-1: native Korean word와 Sino-Korean word가 무엇인지는 Hangul-1에서 배웠다. 여기서는 다시 설명하지 않고 가르는 방법(사전 검색)만 준다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v3 피드백) |
+| 레슨 사이 | 확정 근거 2026-12-29 | ← Hangul-1: native Korean word와 Sino-Korean word가 무엇인지는 Hangul-1에서 배웠다. 여기서는 다시 설명하지 않는다. Sino-Korean word인지 사전으로 안다는 것은 Hangul-5에서 들었으니 그 방법도 다시 설명하지 않는다 | Ji 별도지정(2026-12-04, Hangul-6 outline2 v3 피드백), Hangul-6 outline v10 |
 
-- 자료 메모: `outline_ji` 없음. Ji의 판단은 V8 brainstorm, raw YT-Hangul-6-2 끝 블록, 레벨 확인(2026-12-03) 때 Ji가 정한 것이다. Ji의 자료 지정은 없다. raw [02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/): `02_yt_md` 3개(띄어쓰기 가이드, 사이시옷, 띄어쓰기 역사), `04_HTSK` 1개(사이시옷 규칙이 가장 자세함), `06_ext_sources` 2개(`표준 발음법 발췌.md`: 제28항, 제30항 사이시옷 발음. [한글 맞춤법 발췌.md](<../../01_raw/01_by_level_lesson/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/06_ext_sources/한글 맞춤법 발췌.md>): 제2항, 제30항 사이시옷 표기, 제5장 띄어쓰기 제41~50항).
-- 상태: Ji 확인 2026-12-03. 산출물 폐기 2026-12-08: 옛 산출물(outline1 v8, outline2 v4, outline v4, draft v1~v4)로 나온 대사는 쓰레기였다. 앞으로 나올 결과물이 오염되지 않게 [_archive/261208_Hangul-6_초기화/](../../../_archive/261208_Hangul-6_초기화/)로 폐기했다. 출발점이나 참고로 쓰지 않고, 실패 사례를 분석하는 용도로만 쓴다(Ji 2026-12-08, production_guide_v3 §0). 커리큘럼 순서가 오면 새로 만든다.
+- 자료 메모: `outline_ji` 있음: [Hangul-6_outline_ji.md](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/outline/outline_ji/Hangul-6_outline_ji.md)(Ji가 draft v1, v2를 보고 직접 쓴 피드백, 2026-12-29). Ji의 판단은 V8 brainstorm, raw YT-Hangul-6-2 끝 블록, 레벨 확인(2026-12-03) 때 Ji가 정한 것이다. Ji의 자료 지정은 없다. raw [02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/): `02_yt_md` 3개(띄어쓰기 가이드, 사이시옷, 띄어쓰기 역사), `04_HTSK` 1개(사이시옷 규칙이 가장 자세함), `06_ext_sources` 2개(`표준 발음법 발췌.md`: 제28항, 제30항 사이시옷 발음. [한글 맞춤법 발췌.md](<../../01_raw/01_by_level_lesson/02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/06_ext_sources/한글 맞춤법 발췌.md>): 제2항, 제30항 사이시옷 표기, 제5장 띄어쓰기 제41~50항).
+- 상태: Ji 확인 2026-12-03. 산출물 폐기 2026-12-08: 옛 산출물(outline1 v8, outline2 v4, outline v4, draft v1~v4)로 나온 대사는 쓰레기였다. 앞으로 나올 결과물이 오염되지 않게 [_archive/261208_Hangul-6_초기화/](../../../_archive/261208_Hangul-6_초기화/)로 폐기했다. 출발점이나 참고로 쓰지 않고, 실패 사례를 분석하는 용도로만 쓴다(Ji 2026-12-08, production_guide_v3 §0). 영어 대사 최종본 Ji 확정 2026-12-29([Hangul-6_draft_FINAL.md](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/draft/Hangul-6_draft_FINAL.md)). outline은 [Hangul-6_outline_v11.md](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/outline/Hangul-6_outline_v11.md)(Ji 지시로 FINAL에 맞춤 2026-12-30)
 
-#### Hangul-7 How to memorize 한글
+#### Hangul-7 How to practice 한글
 
 | 칸 | 구분 | 내용 | 출처 |
 |---|---|---|---|
@@ -442,11 +449,11 @@
 | 다루는 것 | 확정 근거 2026-12-03 | Typing 게임 웹사이트 주소 공유, 한글 키보드와 자판 스티커 Amazon Affiliate link 공유 | V8 brainstorm |
 | 레슨 사이 | 확정 근거 2026-12-03 | 다음에 무엇을 배운다고 예고하지 않는다. 학생은 한글을 배운 뒤 Numbers로 가도 되고 Level 1로 바로 가도 된다. "start learning the Korean language for real"은 Level 1에서 시작하는 말이라 여기서 쓰지 않는다. Closure는 outline Agent가 기획한다 | Hangul-7 outline_ji Closure(Ji 수정), Ji 별도지정(2026-12-03) |
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-1: Hangul-1이 빠른 연습 방법은 섹션 마지막 레슨에 있다고 예고한다 | Hangul-1 outline_ji Romanization |
-| 자료 지정 | 확정 근거 2026-12-03 | `outline_ji` 지정대로 커리큘럼 업데이트 이전의 [Hangul-05_how_to_memorize_한글_ji_draft.md](../../01_raw/01_by_level_lesson/02_Hangul/7_How_to_memorize_한글/01_Ji_draft/Hangul-05_how_to_memorize_한글_ji_draft.md)를 polish한다. 이 레슨에서는 이 Ji_draft가 base다(outline_ji 본문은 이 초안에서 끝 Closure만 다르다) | Hangul-7 outline_ji 첫머리, Ji 별도지정(2026-12-03) |
+| 자료 지정 | 확정 근거 2026-12-03 | `outline_ji` 지정대로 커리큘럼 업데이트 이전의 [Hangul-05_how_to_memorize_한글_ji_draft.md](../../01_raw/01_by_level_lesson/02_Hangul/7_How_to_practice_한글/01_Ji_draft/Hangul-05_how_to_memorize_한글_ji_draft.md)를 polish한다. 이 레슨에서는 이 Ji_draft가 base다(outline_ji 본문은 이 초안에서 끝 Closure만 다르다) | Hangul-7 outline_ji 첫머리, Ji 별도지정(2026-12-03) |
 | 자료 지정 | 확정 근거 2026-12-03 | 필요한 resource 링크는 별도 첨부 자료에 정리해 두었으니 내려받으라고 안내한다 | outline_ji 첫머리 |
 
-- 자료 메모: `outline_ji` [02_product/02_course_creation/production/02_Hangul/7_How_to_memorize_한글/outline/outline_ji/Hangul-7_outline_ji.md](02_Hangul/7_How_to_memorize_한글/outline/outline_ji/Hangul-7_outline_ji.md)(파일 날짜 2026-10-28). 첫머리 지시 아래 본문은 raw `Ji_draft`와 같은 글이고, 끝의 Moving Forward는 Ji가 Closure("outline agent가 기획한다")로 바꿨다(2026-12-03). outline Agent는 반드시 읽는다. [02_Hangul/](02_Hangul/) 레벨 폴더에 `How to Write Korean in 20 Minutes.mp4`. `outline_ji`가 말하는 "별도로 첨부한 자료"(resource 링크 정리)의 위치는 확인하지 못했다. raw [02_Hangul/7_How_to_memorize_한글/](02_Hangul/7_How_to_memorize_한글/): 01_Ji_draft 1개.
-- 상태: Ji 확인 2026-12-03
+- 자료 메모: `outline_ji` [02_product/02_course_creation/production/02_Hangul/7_How_to_practice_한글/outline/outline_ji/Hangul-7_outline_ji.md](02_Hangul/7_How_to_practice_한글/outline/outline_ji/Hangul-7_outline_ji.md)(파일 날짜 2026-10-28). 첫머리 지시 아래 본문은 raw `Ji_draft`와 같은 글이고, 끝의 Moving Forward는 Ji가 Closure("outline agent가 기획한다")로 바꿨다(2026-12-03). outline Agent는 반드시 읽는다. [02_Hangul/](02_Hangul/) 레벨 폴더에 `How to Write Korean in 20 Minutes.mp4`. `outline_ji`가 말하는 "별도로 첨부한 자료"(resource 링크 정리)의 위치는 확인하지 못했다. raw [7_How_to_practice_한글/](../../01_raw/01_by_level_lesson/02_Hangul/7_How_to_practice_한글/): 01_Ji_draft 1개.
+- 상태: Ji 확인 2026-12-03. outline v4 Ji 확인 2026-12-30 ([Hangul-7_outline_v4.md](02_Hangul/7_How_to_practice_한글/outline/Hangul-7_outline_v4.md)). 영어 대사 최종본 Ji 확정 2026-12-30 ([Hangul-7_draft_FINAL.md](02_Hangul/7_How_to_practice_한글/draft/Hangul-7_draft_FINAL.md))
 
 ### Level 1
 

@@ -15,9 +15,10 @@
 | Ji가 만든 한국어 용어·작업 용어 | [glossary](glossary.md) |
 | 브랜드·교육 철학 | [브랜드 정의서](../../_about/01_brand.md) |
 | 영상·음성 제작 도구 | [제작 도구 문서](course_tech_stack.md) |
-| agent(dwight, Brian, 메인 세션)가 레슨마다 읽는 대사 기준: 실례집, Ji 목소리 프로필, 대사_guide v4 재료. 어느 기준을 어떻게 읽는지는 대사_guide_v3 §3 | [instructions](instructions/) |
+| agent(dwight, Brian, 메인 세션)가 레슨마다 읽는 대사 기준: 실례집, Ji 목소리 프로필, 대사_guide v4 재료. 어느 기준을 어떻게 읽는지는 대사_guide_v4 §3 | [instructions](instructions/) |
 | 가이드를 쓸 때만 여는 재료: 대사_guide v3 재료(13), outline_guide v3 재료(14), revision_guide·self_check_system 재료 | [instructions/05_self-improve/재료](instructions/05_self-improve/재료/) |
 | 대사 퀄리티 세션(2026-12-08~)의 이해 단계 노트와 diff(실례집이 출처로 가리킴) | [instructions/05_self-improve/재료/이해과정_노트](instructions/05_self-improve/재료/이해과정_노트/) |
+| 대사 퀄리티 컨트롤 자료(모델 비교 시험, 평가 기준, 가이드 검토). 날짜별 폴더(Ji 2026-12-30) | [draft_qc](draft_qc/) |
 | 셀프 지속개선 체계 설계(grilling, 계획, audit, walkthru, 참고 자료) | [셀프지속개선계획](instructions/05_self-improve/셀프지속개선계획/) |
 | 옮기거나 이름을 바꾸거나 지운 파일의 옛 경로와 새 경로(2026-12-23부터 한 곳) | [이름_장부.md](../../_vault_setup/이름_장부.md) |
 

@@ -1,0 +1,74 @@
+[
+ {
+  "part": "Intro",
+  "sentence": "And even if you get the spacing wrong, what matters is that people understand what you're saying.",
+  "why": "Spacing is about writing, so \"what you're saying\" is the wrong word.",
+  "fix": "Change \"saying\" to \"writing\"."
+ },
+ {
+  "part": "Intro",
+  "sentence": "In fact, you'll see people breaking these rules everywhere: on store signs, in the names of companies and institutions, in the titles of books and academic papers, and even on something as official as a road sign.",
+  "why": "\"In fact\" does not follow from the previous sentence, which says that being understood is what matters, so the bridge to the signs breaks.",
+  "fix": "Replace \"In fact\" with a neutral opener such as \"And\"."
+ },
+ {
+  "part": "1",
+  "sentence": "And even then, the spacing would still be wrong.",
+  "why": "\"Even then\" has no clear meaning to a listener, since the intended point is \"even if that is what you meant\".",
+  "fix": "\"And even if that's what you meant, the spacing would still be wrong.\""
+ },
+ {
+  "part": "2",
+  "sentence": "By the way, the last syllable in both \"junction\" and \"starting point\" is pronounced 쩜, with a tense 쌍지읒, even though there isn't even a 받침 before it.",
+  "why": "\"Even though there isn't even\" repeats \"even\" and sounds clumsy.",
+  "fix": "Change \"even though there isn't even a 받침\" to \"even though there's no 받침\"."
+ },
+ {
+  "part": "4",
+  "sentence": "As you can see, fortition isn't the only thing that can happen in a compound word.",
+  "why": "The previous paragraph contrasts palatalization with 니은 insertion, so nothing seen there leads to a point about fortition, and the supporting examples only come afterwards.",
+  "fix": "\"You saw fortition in 해장국, but that isn't the only thing that can happen in a compound word.\""
+ },
+ {
+  "part": "4",
+  "sentence": "It depends on which sounds meet when you put the two words together.",
+  "why": "Part 6 shows that the same sounds can meet with different results (차 + 집 becomes tense, 새 + 집 does not), so the sounds alone do not decide it.",
+  "fix": "Change \"It depends on\" to \"It can depend on\"."
+ },
+ {
+  "part": "5",
+  "sentence": "I just want you to be able to recognize a compound word when you see that 시옷, so you can split it in two and figure out how to pronounce it.",
+  "why": "\"Split it in two\" is given here for working out pronunciation and then again a few paragraphs later for looking up the meaning, so the same advice is heard twice.",
+  "fix": "End this sentence at \"when you see that 시옷\" plus \"and know how to pronounce it\", leaving the splitting advice to the later paragraph."
+ },
+ {
+  "part": "5",
+  "sentence": "You don't have to pronounce the 디귿 itself, though.",
+  "why": "Right after saying the 디귿 sound is a tension-maker, whose tension the student learned to hold, this aside is confusing and the screen already shows 차찝.",
+  "fix": "Delete the sentence."
+ },
+ {
+  "part": "5",
+  "sentence": "And 나무, \"tree,\" and 잎, \"leaf,\" make \"tree leaf,\" which works just like \"petal.\"",
+  "why": "\"Tree leaf\" is not something a native speaker would normally say as the meaning of a word.",
+  "fix": "Say it means \"a leaf from a tree.\""
+ },
+ {
+  "part": "6",
+  "sentence": "Now, going back to that restaurant sign, 뼈 doesn't have a 받침, either, but there's no 시옷 in 뼈해장국.",
+  "why": "\"Either\" has nothing to connect to, because the sentence before it is about 맛있다, whose 시옷 comes from a 받침.",
+  "fix": "Delete \", either\"."
+ },
+ {
+  "part": "6",
+  "sentence": "And that's why you can't just stick a 시옷 between any two words you want.",
+  "why": "An unexplained exception is not the reason for this, and part 5 already told the student not to go around adding 시옷 to words.",
+  "fix": "Delete the sentence."
+ },
+ {
+  "part": "6",
+  "sentence": "This one means \"numeral,\" and it's pronounced 수짜.",
+  "why": "\"Numeral\" is a stiff, technical word where a beginner would expect \"number\".",
+  "fix": "Change \"numeral\" to \"number\"."
+ }
+]

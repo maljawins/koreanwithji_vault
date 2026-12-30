@@ -19,13 +19,13 @@
 | 가이드 | 맡는 일 | 상태 |
 |---|---|---|
 | [input_guide](01_input/input_guide.md) | step 0. 레슨 계획을 만드는 법: 출처(Ji의 판단이 남는 모양, 출처 확인, 위계), 칸 채우기, 여러 레슨에 걸리는 결정, Ji 레벨 확인, Curriculum Map과의 경계. 레슨 계획을 만드는 Agent만 읽는다. 칸과 구분의 뜻과 고치는 모양은 레슨 계획 머리에 있다 | 초안(2026-12-04), Ji 확인 전 |
-| [outline_guide_v3](02_outline/outline_guide_v3.md) | step 1. 레슨 논리와 흐름, Ji가 고른 설명 수단. 레슨 계획을 읽는 법, 넣을 것과 범위, 학생 위치. outline은 한국어 한 파일, Ji 확인 한 번 | v3(2026-12-08 초안으로 씀, 2026-12-15 Ji가 파일명에서 "_초안"을 뗌) |
+| [outline_guide_v3](02_outline/outline_guide_v3.md) | step 1. 레슨 논리와 흐름, Ji가 고른 설명 수단. 레슨 계획을 읽는 법, 넣을 것과 범위, 학생 위치. outline은 한국어 한 파일, Ji 확인 한 번. "핵심 대사"와 "대사 전체" 칸만 영어다(outline_guide_v3 §5) | v3(2026-12-08 초안으로 씀, 2026-12-15 Ji가 파일명에서 "_초안"을 뗌) |
 | [display_guide](06_display/display_guide.md) | 대사 step에서 대사와 함께 정하는 화면 메모(Show, don't tell), conti의 화면 지시(메모를 제작용으로) | 작성 전 |
-| [대사_guide_v3](03_draft/대사_guide_v3.md) | outline 확정 뒤 영어 대사와 화면 메모 | v3(2026-12-12), Ji 판정 전. 옛 초안(2026-12-08)은 _archive. Hangul-1 Brian판 뒤 보완 |
+| [대사_guide_v4](03_draft/대사_guide_v4.md) | outline 확정 뒤 영어 대사와 화면 메모 | v4(2026-12-30, Ji OK). 그 전 v3(2026-12-12)는 쓰지 않음. 옛 초안(2026-12-08)은 _archive |
 | [revision_guide](04_revision/revision_guide_v1.md) | Ji 확인에서 나온 수정과 피드백을 다루는 법. Brian이 dwight판을 고칠 때도 이 가이드로 고친다(§1-1) | v1(2026-12-13). §1 [확정]만 따른다. §2(Hangul-1에서 해 본 것)는 Ji 판정 전이라 기준이 아니다 |
 | [self_check_system](05_self-improve/self_check_system_v1.md) | Brian이 셀프 체크를 맡던 때의 셀프 검토 체계 | v1(2026-12-13). → 닫힘(Ji 2026-12-24): 따르지 않는다. 셀프 체크와 셀프 개선은 spector로 새로 기획하고, 이 문서는 그 재료다 |
 
-가이드 표의 옛 행(2026-12-08 대사 퀄리티 Round 33 Q1에 바꿈): [outline_guide_v2](../../../_archive/261214_셀프지속개선_옛가이드/outline_guide_v2.md)(초안 2026-12-04) → 닫힘(Round 13): 고치지 않고 v3를 새로 씀. [대사_guide_v2](../../../_archive/261214_셀프지속개선_옛가이드/대사_guide_v2.md)(초안 2026-12-07) → 닫힘(Round 11): 쓰지 않음. 지금은 outline_guide_v3와 대사_guide_v3를 쓴다.
+가이드 표의 옛 행(2026-12-08 대사 퀄리티 Round 33 Q1에 바꿈): [outline_guide_v2](../../../_archive/261214_셀프지속개선_옛가이드/outline_guide_v2.md)(초안 2026-12-04) → 닫힘(Round 13): 고치지 않고 v3를 새로 씀. [대사_guide_v2](../../../_archive/261214_셀프지속개선_옛가이드/대사_guide_v2.md)(초안 2026-12-07) → 닫힘(Round 11): 쓰지 않음. 지금은 outline_guide_v3와 대사_guide_v4를 쓴다.
 
 작성 전이거나 Ji 판정 전인 가이드가 맡는 step을 해야 하면, 그 가이드의 [확정](작성 전 가이드는 맥락 절, revision_guide_v1은 §1)만 따르고 정해지지 않은 것은 Ji에게 묻는다(Hard Stop 2).
 
@@ -35,7 +35,7 @@
 - 판별 질문: 내가 이 자료로 내리려는 판단에 이 자료를 쓰라고 가이드나 레슨 계획이 정해 두었는가?
 - **전 판**(Ji 2026-12-13): 같은 레슨의 판 가운데 지금 작업하는 판의 입력이 아닌 판이다. 지금 쓰는 입력은 Brian이 고칠 Dwight판, 나단계 작업의 바탕인 ji판이나 직전 ji_edit판 등이다. 전 판은 Ji가 열라고 할 때만 연다. 열 때는 레슨 폴더 인덱스(§5)로 그 판이 무엇이고 어떤 맥락에서 나왔는지 알고 읽는다.
 - 예: Hangul-1의 옛 draft(v1_dwight_01, ji판 등)는 2026-12-12 [_archive/261212_Hangul_draft/](../../../_archive/261212_Hangul_draft/)로 옮겼다가 Ji가 2026-12-13 레슨 폴더 `draft/`로 다시 꺼냈다(그 archive 폴더는 비었다). 판마다의 맥락은 레슨 폴더 인덱스 [production/02_Hangul/1_Introduction_to_Hangul/1_Introduction_to_Hangul.md](../production/02_Hangul/1_Introduction_to_Hangul/1_Introduction_to_Hangul.md)에 있다.
-- 예: 대사 Agent에게 outline_ji는 정해진 길 밖이다. 대사 입력은 Ji가 확인한 outline뿐이고, outline은 outline_ji와 다른 흐름을 골라 Ji 확인을 받았을 수 있다. → 닫힘(2026-12-08 대사 퀄리티 Round 29 Q2): 대사 입력은 Ji가 확인한 outline, 레슨 계획, 레슨 계획이 가리킨 raw, outline이 가리킨 연관 레슨(바로 앞 레슨이 아니라 레슨 계획에서 찾은 연관 레슨, Ji 2026-12-11·12-12)의 Ji 확인 대사(잠정, Round 33 Q3)다. raw 읽는 법은 대사_guide_v3 §2. outline_ji는 대사 Agent에게 여전히 길 밖이다(Ji의 선택은 outline에 옮겨 온다).
+- 예: 대사 Agent에게 outline_ji는 정해진 길 밖이다. 대사 입력은 Ji가 확인한 outline뿐이고, outline은 outline_ji와 다른 흐름을 골라 Ji 확인을 받았을 수 있다. → 닫힘(2026-12-08 대사 퀄리티 Round 29 Q2): 대사 입력은 Ji가 확인한 outline, 레슨 계획, 레슨 계획이 가리킨 raw, outline이 가리킨 연관 레슨(바로 앞 레슨이 아니라 레슨 계획에서 찾은 연관 레슨, Ji 2026-12-11·12-12)의 Ji 확인 대사(잠정, Round 33 Q3)다. raw 읽는 법은 대사_guide_v4 §2. outline_ji는 대사 Agent에게 여전히 길 밖이다(Ji의 선택은 outline에 옮겨 온다).
 - 예: [_archive/261208_Hangul-6_초기화/](../../../_archive/261208_Hangul-6_초기화/)(Hangul-6의 옛 outline과 draft v1~v4)는 폐기한 산출물이다. 그것으로 나온 대사가 쓰레기여서, 앞으로 나올 결과물이 오염되지 않게 Ji가 폐기했다(Ji 2026-12-08). 그 안의 outline은 Ji 확인을 받았어도 출발점이나 참고로 쓰지 않는다. Hangul-6를 새로 만들 때도 열지 않는다. 실패 사례를 분석하는 용도로만, 열람 사유를 붙여 Ji 승인을 받고 연다.
 
 ---
@@ -47,7 +47,7 @@ step 0 레슨 계획 (input_guide): 레벨마다 한 번, 그 레벨 제작 전 
 
 레슨마다
 step 1 outline (outline_guide_v3) → 셀프 검토 → Ji 확인(한 번)
-→ step 3 영어 대사 + 화면 메모 (대사_guide_v3, display_guide) → 셀프 검토 → Ji 확인(검수)
+→ step 3 영어 대사 + 화면 메모 (대사_guide_v4, display_guide) → 셀프 검토 → Ji 확인(검수)
 → step 4 conti (display_guide) → 셀프 검토 → Ji 확인 = 최종 conti
 
 Ji 확인에서 수정이 나오면 수정 고리(§4, revision_guide)
@@ -78,7 +78,8 @@ step마다 여섯 줄이다. 목적과 판별 질문 두 줄은 가이드가 생
 - 가이드: outline_guide_v3. 화면은 Ji가 고른 화면 재료(사진, 캡처, 클립 등)만 적는다. 화면 기획은 step 3에서 한다(Ji 2026-12-08)
 
 **step 3 영어 대사 + 화면 메모**
-- 목적과 판별 질문: [대사_guide_v3.md §0](<03_draft/대사_guide_v3.md#0. 완료 기준>)·[§1](<03_draft/대사_guide_v3.md#1. 대사의 자리와 목적>)
+- 목적과 판별 질문: [대사_guide_v4.md §0](<03_draft/대사_guide_v4.md#0. 완료 기준>)·[§1](<03_draft/대사_guide_v4.md#1. 대사의 자리와 목적>)
+- **Hangul-7 시험**(Ji 2026-12-30, v1 퀄리티 grilling Round 7 Q3): Hangul-7은 아래 흐름 대신 v1 → Ji가 전체를 읽고 한국어 메모 → 모델이 전체 다시 쓰기 → Ji가 영어를 한 번 고침으로 한다. Dwight와 Brian은 부르지 않는다. 해 본 뒤 이 흐름을 확정할지 Ji가 정한다.
 - 누가와 흐름: 메인 세션 지시서 → Dwight판 → Brian 검토와 Brian판 → 가단계: Ji의 ji판 → 나단계: Ji와 메인 세션이 만든 ji_edit판 → 다단계: Ji 확정, FINAL. FINAL 뒤 셀프 체크와 셀프 개선(출처표, 판정, 지표)은 spector로 새로 기획하고, 그 전까지 하지 않는다(Ji 2026-12-24). 일마다 여는 것과 쓰는 것(작업 카드)은 Dwight는 [dwight_guide §3](<../../../.claude/agent-memory/dwight/dwight_guide.md#3. 읽는 것과 읽는 법>) D1, Brian은 [brian_guide §3](<../../../.claude/agent-memory/brian/brian_guide.md#3. 작업 카드>)에 있다. Dwight와 Brian은 Ji가 메인 세션에서 부른다. FINAL 뒤 step 4 conti는 메인 세션이 한다.
 - Codex와 Claude Code의 Brian·Dwight는 이 흐름에서 같은 역할을 맡는다. 역할마다 지침·메모리·피드백을 함께 쓰고, frontmatter의 환경·모델 칸과 입력 링크로 어떤 환경의 판을 썼는지 남긴다(§5).
 - 메인 세션 몫:
@@ -91,7 +92,7 @@ step마다 여섯 줄이다. 목적과 판별 질문 두 줄은 가이드가 생
   - 출처표, 판정, 레슨 지표표는 셀프 체크 일이라 spector 기획에서 정한다(Ji 2026-12-24). 그 전 방법(출처표.py, 판정은 FINAL 기준, Ji 2026-12-16)은 [261224_brian-memory_before_audit/](05_self-improve/261224_brian-memory_before_audit/)에 있다.
 - 입력(2026-12-08 대사 퀄리티 Round 29 Q2, Round 33 Q3): Ji 확인을 받은 outline, 가이드, 레슨 계획, 레슨 계획이 가리킨 raw, outline이 가리킨 연관 레슨(레슨 계획에서 찾은 연관 레슨, Ji 2026-12-11·12-12)의 Ji 확인 대사(잠정). 앞선 대화 맥락은 근거가 아니다.
 - 산출물: `draft/`의 Dwight판과 Brian판(§5). 화면이 맡을 것은 대사 사이에 짧은 메모로 단다(무엇을 보여 주는지만).
-- 가이드: 대사_guide_v3. 대사를 쓰면서 무엇을 말로 하고 무엇을 화면에 맡길지 같이 정한다(Ji 2026-12-08). 이유: 말과 화면을 가르는 판단은 흐름을 쓰는 쪽만 제대로 할 수 있다. 대사 뒤에 다른 단계가 화면을 붙이면 화면이 할 일을 대사가 이미 말해 버리고(과정_기록 #8), 화면을 먼저 정하면 대사가 화면 칸에 끌려간다. 대사가 설명을 화면으로 떠넘겨 말을 줄이지 않았는지는 Ji의 대사 확인에서도 본다. 원칙은 display_guide
+- 가이드: 대사_guide_v4. 대사를 쓰면서 무엇을 말로 하고 무엇을 화면에 맡길지 같이 정한다(Ji 2026-12-08). 이유: 말과 화면을 가르는 판단은 흐름을 쓰는 쪽만 제대로 할 수 있다. 대사 뒤에 다른 단계가 화면을 붙이면 화면이 할 일을 대사가 이미 말해 버리고(과정_기록 #8), 화면을 먼저 정하면 대사가 화면 칸에 끌려간다. 대사가 설명을 화면으로 떠넘겨 말을 줄이지 않았는지는 Ji의 대사 확인에서도 본다. 원칙은 display_guide
 
 **step 4 conti**
 - 목적: 확정된 대사의 화면 메모를 제작용 화면 지시로 바꿔 영상 도구로 바로 만들 수 있게 한다. BEAT의 문구와 타이밍은 대사 단어에 묶이므로 대사가 확정된 뒤에 쓴다.
@@ -122,7 +123,7 @@ step마다 여섯 줄이다. 목적과 판별 질문 두 줄은 가이드가 생
 
 ## 4. 수정 고리
 
-Ji 확인에서 피드백이나 ji판이 나오면 revision_guide를 따른다. revision_guide는 수정을 논리, 대사, 화면으로 나누고, 논리는 outline_guide_v3, 대사는 대사_guide_v3, 화면은 display_guide로 보낸다. 나누는 판별 질문과 절차는 revision_guide에 있다.
+Ji 확인에서 피드백이나 ji판이 나오면 revision_guide를 따른다. revision_guide는 수정을 논리, 대사, 화면으로 나누고, 논리는 outline_guide_v3, 대사는 대사_guide_v4, 화면은 display_guide로 보낸다. 나누는 판별 질문과 절차는 revision_guide에 있다.
 
 **되돌아가는 길**
 - outline 판에 Ji가 준 피드백: 그 outline의 수정기록을 거쳐 다음 판으로 간다.
@@ -131,7 +132,7 @@ Ji 확인에서 피드백이나 ji판이 나오면 revision_guide를 따른다. 
 - conti에서 Ji가 화면을 고쳤을 때
   - 보여 주는 방식만 바뀌면: conti 다음 판으로 간다.
   - 화면이 맡는 일이 바뀌면: draft 새 판에서 화면 메모와 그에 걸린 대사를 고치고 conti 새 판을 같이 낸다. Ji가 고른 화면 재료가 바뀌면 outline 새 판에도 맞춘다.
-- 영어만 고친 수정: 대사_guide_v3으로 다룬다.
+- 영어만 고친 수정: 대사_guide_v4으로 다룬다.
 
 수정 고리 끝에 Agent가 근거표 갱신을 제안하고 Ji가 "응"하면 넣는다(§6).
 수정 고리 끝에 레슨 계획에 영향이 있는지도 본다. 경우와 절차는 `revision_guide`가 정한다. `revision_guide_v1`이 이것을 정하기 전에는(§3 [열림]) 재료 파일 [revision_guide_v1_재료.md](05_self-improve/재료/revision_guide_v1_재료.md)의 [재료] "레슨 계획에 미치는 영향"과 레슨 계획 머리의 "고칠 때"를 따른다(잠정).

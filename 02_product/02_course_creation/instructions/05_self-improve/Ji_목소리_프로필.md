@@ -1,14 +1,14 @@
 # Ji 목소리 프로필
 
-- 무엇: 기준 네 편에서 Ji가 학생에게 실제로 어떻게 말하는지 본 관찰이다. 규칙 목록이 아니다. 무엇이 좋은 대사인지는 [대사_guide_v3](../03_draft/대사_guide_v3.md)가 정하고, 이 문서와 부딪히면 그 가이드가 앞선다. 이 문서는 그 대사가 Ji 입에서 어떤 모양으로 나오는지만 적는다.
-- 입력(기준 네 편, `대사_guide_v3` §3): [1-1_draft_FINAL](../../production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md), [1-2_draft_v9_ji_03](../../production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md), [2-1_draft_ji_01](../../production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md)(대사만), [Hangul-1_draft_FINAL](../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md). 재료로만 본 것: [프로필 v0](261224_brian-memory_before_audit/reports/261213_Ji_목소리_프로필_v0.md)(raw와 ji판에서 본 관찰), [Hangul-1 협업보고_2 §1](<../../production/02_Hangul/1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#1. 자리마다 다시 가름>)(간 곳이 "프로필"인 #1, #4, #11, #12, #28).
+- 무엇: 기준 네 편에서 Ji가 학생에게 실제로 어떻게 말하는지 본 관찰이다. 규칙 목록이 아니다. 무엇이 좋은 대사인지는 [대사_guide_v4](../03_draft/대사_guide_v4.md)가 정하고, 이 문서와 부딪히면 그 가이드가 앞선다. 이 문서는 그 대사가 Ji 입에서 어떤 모양으로 나오는지만 적는다.
+- 입력(기준 네 편, `대사_guide_v4` §3): [1-1_draft_FINAL](../../production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md), [1-2_draft_v9_ji_03](../../production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md), [2-1_draft_ji_01](../../production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md)(대사만), [Hangul-1_draft_FINAL](../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md). 재료로만 본 것: [프로필 v0](261224_brian-memory_before_audit/reports/261213_Ji_목소리_프로필_v0.md)(raw와 ji판에서 본 관찰), [Hangul-1 협업보고_2 §1](<../../production/02_Hangul/1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#1. 자리마다 다시 가름>)(간 곳이 "프로필"인 #1, #4, #11, #12, #28).
 - 왜 네 편만: 말투 재료는 기준 네 편이고 raw는 뺀다(대사퀄리티 지속개선 grilling D3, Ji 2026-12-14). 그래서 v0의 Ji_draft, Amira 수업 대본, outline_ji 인용은 옮기지 않았다. v0가 raw에서 본 것이 네 편에도 있으면 네 편 문장으로 다시 적었다.
-- 누가 언제: dwight, Brian, 메인 세션이 같이 읽는다. 언제 읽는지는 [대사_guide_v3 §3](<../03_draft/대사_guide_v3.md#3. 쓰기 전에 읽는 것>)(쓰기 시작하기 바로 전에 전체를 한 번 더).
+- 누가 언제: dwight, Brian, 메인 세션이 같이 읽는다. 언제 읽는지는 [대사_guide_v4 §3](<../03_draft/대사_guide_v4.md#3. 쓰기 전에 읽는 것>)(쓰기 시작하기 바로 전에 전체를 한 번 더).
 - 읽는 법
   - 관찰마다 "레슨" 칸에 그 관찰이 나온 기준 편과 수(n/4)를 적었다. 두 편 이상이면 **여러 레슨**, 한 편이면 **한 레슨에만**이다.
   - **한 레슨에만**은 그 레슨에서 Ji가 한 선택이다. 규칙으로 키우지 않는다. 다음 레슨 Ji 판에서 같은 선택이 다시 나오면 여러 레슨으로 올린다(ji-system-design §9, 과정_기록 #3).
-  - Ji 문장은 판단을 보라고 붙인 예다. 옮겨 쓰지 않는다(대사_guide_v3 §3 "문장은 옮기지 않는다. 판단을 배운다").
-  - 질문, 명령, 안내를 얼마나 둘지는 대사_guide_v3 §5-1이 정한다. 여기 그 모양이 나오면 "Ji가 그 자리에서 그 모양을 썼다"는 관찰일 뿐이다.
+  - Ji 문장은 판단을 보라고 붙인 예다. 옮겨 쓰지 않는다(대사_guide_v4 §3 "문장은 옮기지 않는다. 판단을 배운다").
+  - 질문, 명령, 안내를 얼마나 둘지는 대사_guide_v4 §5-1이 정한다. 여기 그 모양이 나오면 "Ji가 그 자리에서 그 모양을 썼다"는 관찰일 뿐이다.
 - Hangul-1에서 인용한 것: FINAL에는 Ji 글자와 Ji가 고른 Agent 문장(`v1_dwight_01`, dwight, 메인 세션)이 섞여 있다. 그래서 Hangul-1 문장은 [협업보고_2 §5](<../../production/02_Hangul/1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#5. 문장 출처 표 (대리)>) 출처 표에서 "Ji"로 나온 문장만 인용하고, 레슨 수도 그 문장으로만 셌다. 1-1, 1-2, 2-1은 편 전체를 Ji의 글로 본다(Ji가 고치고 확인한 글, 15_실례집 §0 "누가 썼는지로 가르지 않는다").
 - 인용 표기: 「」 안은 원문 그대로다(마크다운 별표만 뺌). 괄호는 편과 원문 파일의 행이다. 행은 바뀔 수 있으니 문장으로 찾는다. 검증은 §12.
 - 상태: Ji 확인 전(Brian 2026-12-14, 셀프 지속개선 체계 빌드 2 묶음 3). 고치는 법: 갱신 안을 누가 언제 내는지는 셀프 개선 일이라 spector 기획에서 정한다(Ji 2026-12-24. 그 전은 Brian이 협업 보고에 냄). Ji "응" 뒤 고친다. §10(4MAT·CLEAR 관찰)은 이 길 밖에서 메인 세션이 Ji 승인으로 더했다(2026-12-14, 과정_기록 #95). 2026-12-15 총점검에서 §10 인용을 원문과 다시 대조해 고쳤다(§12).
@@ -20,7 +20,7 @@
 | 관찰 | 레슨 | 칸 | Ji 문장 예 |
 |---|---|---|---|
 | 첫 문장이 이 레슨이 코스의 어디에 있는지를 잡는다. 이 레슨이 무엇의 시작이거나 무엇의 끝인지 | 1-1, 1-2, 2-1, H1 (4/4) | 여러 레슨 | 「Welcome to the first lesson of Level One, where you'll finally start learning the Korean LANGUAGE.」(1-1 L22) / 「When you learn a new language, the first thing you usually learn after the alphabet is basic phrases like "hello," "bye," or "thank you."」(1-2 L14) / 「Congratulations on finishing Level one!」(2-1 L43) |
-| 그 자리에 인사 한 구절(Welcome, Congratulations)을 쓴다. 인사는 위 "자리 잡기"를 같은 문장에서 한다 | 1-1, 2-1, H1 (3/4). 1-2는 인사 없이 학생이 아는 것에서 연다 | 여러 레슨 | 「Welcome to the Hangul section of the course, where you'll begin your journey by learning the very first thing you need to know to learn Korean: 한글, the Korean alphabet.」(H1 L15). 인사를 넣을지는 레슨마다 Ji가 정한다(대사_guide_v3 §5-7, 2026-12-14). 이 관찰은 Ji가 인사를 정한 레슨에서 어떻게 하는지다 |
+| 그 자리에 인사 한 구절(Welcome, Congratulations)을 쓴다. 인사는 위 "자리 잡기"를 같은 문장에서 한다 | 1-1, 2-1, H1 (3/4). 1-2는 인사 없이 학생이 아는 것에서 연다 | 여러 레슨 | 「Welcome to the Hangul section of the course, where you'll begin your journey by learning the very first thing you need to know to learn Korean: 한글, the Korean alphabet.」(H1 L15). 인사를 넣을지는 레슨마다 Ji가 정한다(대사_guide_v4 §5-7, 2026-12-14). 이 관찰은 Ji가 인사를 정한 레슨에서 어떻게 하는지다 |
 | "왜 이것을 지금 먼저 하나"를 이유로 댄다. 이유가 앞 문장에서 나오고 that's why로 받는다 | 1-2, 2-1, H1 (3/4) | 여러 레슨 | 「That's why we're going to look at the different ways Koreans show respect in their speech BEFORE we learn any of those phrases.」(1-2 L18) / 「Levels two and three are where we'll learn all the different particles we didn't cover in Level one.」(2-1 L49) |
 | 이 레슨에서 하지 않을 것을 첫머리에서 밝혀 범위를 좁힌다 | 1-1, 1-2, 2-1, H1 (4/4) | 여러 레슨 | 「Just so you know, though, we're not going to cover how to change the ending in this lesson.」(1-2 L22) / 「Of course, I'll tell you what they mean, but this time I need you to focus only on the markers.」(2-1 L61) / 「So I'll keep my explanations simple, just enough for you to understand the basics without getting overwhelmed.」(1-1 L36) |
 | 헷갈릴 용어를 레슨 앞에서 하나로 정하고 간다 | 1-2, 2-1 (2/4) | 여러 레슨 | 「So in this lesson, we're going to settle on one set of terms and define each one clearly, so you'll know exactly what I mean whenever I use them in future lessons.」(1-2 L28) / 「First, we're going to establish clear terminology to avoid confusion.」(2-1 L71) |
@@ -65,7 +65,7 @@
 | 안심은 사실과 Ji의 확신으로 준다(Trust me, I promise, I'm sure, the good news is) | 1-1, 1-2, 2-1, H1 (4/4). 이런 말 3/1/3/1 | 여러 레슨 | 「Trust me, there's a huge difference between learning with this in mind and learning without it.」(1-1 L72) / 「But the good news is, you can forget about three of them, 'cause you're never going to use them in real life.」(1-2 L38) / 「I promise the rest will feel so much easier.」(2-1 L687) |
 | 당부는 명령보다 조건문과 확신, "I want you to / I need you to"로 한다. 명령 모양은 드물다 | 1-1, 2-1, H1 (3/4). I want/need you to 2/0/4/0, 명령으로 여는 문장 1/1/3/0 | 여러 레슨 | 「I want you to keep this lesson in mind as you work through the course, especially what you learned about context and word order, because you'll learn about particles and verbs in detail later.」(1-1 L281) / 「So, the very first thing I want you to do is forget about the concept of the grammar term "subject" as you know it.」(2-1 L225) / 「So if you practice exactly the way I show you there, I'm sure you'll have no problem keeping up when we move on to the next section.」(H1 L75, 협업보고_2 #11: 레슨 계획의 "꼭 보고 그대로 연습하라"를 Ji가 명령 대신 조건문과 확신으로) |
 | 어려움은 내용에 대해 인정하고 바로 사실이나 할 일로 넘어간다. 학생의 감정을 넘겨짚지 않는다 | 1-2, 2-1 (2/4) | 여러 레슨 | 「I know it's a lot.」(1-2 L38) 다음 「But the good news is, you can forget about three of them, 'cause you're never going to use them in real life.」(1-2 L38) / 「I know this sounds confusing, but I need you to bear with me here.」(2-1 L239) / 「I know this wasn't easy, so I hope you're not too taken aback.」(2-1 L683) |
-| 학생이 품을 물음을 인용하고 바로 답한다 | 1-2, 2-1 (2/4). 물음표로 끝나는 문장 1/3/12/0 | 여러 레슨 | 「But that might make you wonder "Why do I have to respect this cashier at the convenience store?"」(1-2 L76) / 「You might be thinking, "What does a topic have to do with contrast?"」(2-1 L533). H1에서는 Ji가 이 모양을 지우고 서술로 바꿨다(협업보고_2 #3). 둘지 말지는 대사_guide_v3 §5-1과 그 레슨의 판단이다 |
+| 학생이 품을 물음을 인용하고 바로 답한다 | 1-2, 2-1 (2/4). 물음표로 끝나는 문장 1/3/12/0 | 여러 레슨 | 「But that might make you wonder "Why do I have to respect this cashier at the convenience store?"」(1-2 L76) / 「You might be thinking, "What does a topic have to do with contrast?"」(2-1 L533). H1에서는 Ji가 이 모양을 지우고 서술로 바꿨다(협업보고_2 #3). 둘지 말지는 대사_guide_v4 §5-1과 그 레슨의 판단이다 |
 | 학생의 처지를 아는 사람으로서 말한다. 학생이 실제로 하게 될 일과 마주칠 반응을 짚는다 | 1-2, 2-1 (2/4) | 여러 레슨 | 「This might throw you off a little bit if you're from a country where it's considered rude to ask someone's age when you've just met them.」(1-2 L136) / 「And even if you use the wrong one, Koreans will still understand what you mean.」(2-1 L205) |
 
 ## 6. 강조와 리듬
@@ -106,14 +106,14 @@
 
 - 글말 이음 낱말 Furthermore, Moreover, Additionally, In conclusion, "It's worth noting", delve, crucial: 네 편에 0번. "essentially"만 1-1과 2-1에 한 번씩 있다.
 - 쌍반점(;): 1-2에 한 번(「So you can only be 친구 with someone born in the same year as you; that's called 동갑.」(1-2 L177)). 나머지 셋 0번.
-- 4MAT 식으로 청중에게 묻는 신호어("Have you ever ...", "Let me ask you ..."): 0번. 대사_guide_v3 §4와 같다.
+- 4MAT 식으로 청중에게 묻는 신호어("Have you ever ...", "Let me ask you ..."): 0번. 대사_guide_v4 §4와 같다.
 - 영상 밖으로 보내는 말(링크, 커뮤니티): 「But if you're curious, I'll leave a link to a short video so you can get a quick preview.」(1-1 L271), 「If you have any questions, leave a post in the community.」(2-1 L689). 두 편에 있지만 말투가 아니라 레슨마다 Ji가 정하는 장치라 관찰에 넣지 않았다.
 - 학생의 감정을 넘겨짚는 위로("I know this feels overwhelming" 같은 말): 0번. 어려움 인정은 §5처럼 내용에 대해서다(v0 §8 "위로 없음"은 raw 기준이었고, 네 편에는 "I know it's a lot" 같은 내용 인정이 있다).
 - **부딪히는 곳**: 대사_guide_v3 §5-7 "첫머리에 인사를 하지 않는다. 기준 1-1·1-2처럼 레슨의 첫 물음으로 바로 시작한다"와 달리, 1-1 FINAL(2026-11-21)은 「Welcome to the first lesson of Level One, ...」(1-1 L22)으로, 2-1은 「Congratulations on finishing Level one!」(2-1 L43)으로, Hangul-1 FINAL은 「Welcome to the Hangul section of the course, ...」(H1 L15)으로 연다. 기준 편 넷 중 인사 없이 여는 것은 1-2뿐이다. 이 문서는 관찰만 적고 가이드는 고치지 않았다. 대사를 쓸 때는 가이드가 앞선다(이 문서 머리). Ji 확인을 Brian 보고로 올렸다. (→ 풀림 2026-12-14: §5-7을 "레슨마다 Ji가 정한다"로 고쳤다, Ji 빌드 4 Q9)
 
 ## 10. 4MAT·CLEAR 관찰 (규칙이 아니라 관찰만)
 
-대사_guide_v3 §4가 설명 도구로 4MAT·CLEAR를 쓴다고 명시한다. 이 문서는 규칙이 아니라, 기준 네 편에서 Ji가 실제로 어떤 모양으로 썼는지 관찰만 적는다. 대사를 쓸 때는 대사_guide_v3 §4가 앞선다.
+대사_guide_v4 §4가 설명 도구로 4MAT·CLEAR를 쓴다고 명시한다. 이 문서는 규칙이 아니라, 기준 네 편에서 Ji가 실제로 어떤 모양으로 썼는지 관찰만 적는다. 대사를 쓸 때는 대사_guide_v4 §4가 앞선다.
 
 ### 10-1. 각 요소별 관찰 (기준 네 편에서 찾은 실제 모양)
 
@@ -181,13 +181,13 @@
 
 ### 10-3. 4MAT 신호어·CLEAR 진단 질문 사용 현황
 
-- **4MAT 신호어("Have you ever...", "Let me ask you...", "Who here has experienced...", "How many of you have...")**: 기준 네 편 전체에서 **0번**. 녹화 레슨이라 라이브용 신호어는 쓰지 않는다(대사_guide_v3 §4).
+- **4MAT 신호어("Have you ever...", "Let me ask you...", "Who here has experienced...", "How many of you have...")**: 기준 네 편 전체에서 **0번**. 녹화 레슨이라 라이브용 신호어는 쓰지 않는다(대사_guide_v4 §4).
 - **CLEAR Calibrate 진단 질문("How familiar are you with this topic?", "Where would you say most of the audience sits?")**: 대사에 직접 안 심음. 학생이 이미 아는 것을 자연스럽게 끌어오거나(「If you're a K-drama or K-pop fan...」), 앞 레슨 내용을 복습하거나(「As you already know...」), 레슨 계획·연관 대사로 대체한다.
 - **CLEAR Envision "그려 보세요" 지시**: 대사에 직접 안 심음. 화면 메모(Motion Graphic, B-roll, Image)로 위임한다(display_guide).
 
 ## 11. 다른 문서와 겹치는 곳 (포인터)
 
-- 무엇을 말하고 무엇을 말하지 않는지, 질문·명령·안내의 양: [대사_guide_v3 §1](<../03_draft/대사_guide_v3.md#1. 대사의 자리와 목적>), [§5](<../03_draft/대사_guide_v3.md#5. 정한 것>). 이 문서는 모양만 본다.
+- 무엇을 말하고 무엇을 말하지 않는지, 질문·명령·안내의 양: [대사_guide_v4 §1](<../03_draft/대사_guide_v4.md#1. 대사의 자리와 목적>), [§5](<../03_draft/대사_guide_v4.md#5. 정한 것>). 이 문서는 모양만 본다.
 - 기능별로 Ji가 그 자리에서 한 일과 최고 예: [15_실례집 §11-1](<15_실례집.md#11-1. 자리에서 하는 일>)~[§11-4](<15_실례집.md#11-4. 기능별 최고 예 (잣대)>). §11-3 "목소리"는 2026-12-08 세 편 표본이고, 이 문서가 네 편 전체로 다시 본 것이다.
 - Ji가 반복해서 원한 것과 그 이유: [ji_intention](ji_intention.md)(여는 때는 [CLAUDE.md §1-1](<../../../../CLAUDE.md#1-1. 레슨 제작>) 2).
 - raw에서 본 Ji 말투(`Ji_draft`, Amira 수업 대본): [프로필 v0](261224_brian-memory_before_audit/reports/261213_Ji_목소리_프로필_v0.md). 기준이 아니다(D3).

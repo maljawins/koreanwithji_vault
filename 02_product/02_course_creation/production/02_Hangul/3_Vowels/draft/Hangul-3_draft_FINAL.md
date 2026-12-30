@@ -1,10 +1,17 @@
 ---
 날짜: 2026-12-18
 작성담당: Ji
+환경:
+effort:
+모델:
+시작시간:
+완료시간:
+토큰소모량:
+토큰소모금액:
 입력:
   - "[Hangul-3_draft_v3_ji_01.md (Ji가 고른 판. 17:15 영어 다듬기 전 상태로 복원)](Hangul-3_draft_v3_ji_01.md)"
   - "[Hangul-3_draft_v5_ji_edit_02.md (검토 뒤 Ji가 쓰지 않음)](Hangul-3_draft_v5_ji_edit_02.md)"
-메모: "누가: Ji 확정 / ji판 v3_ji_01에서 Ji가 고른 판. 17:15에 영어 다듬기 전 상태로 복원 / 작업일시: Ji 확정 2026-12-18 17:12, 12-19 23:35·23:45 오타와 머리 줄 고침 (worklog 261218, 261219)"
+메모: "누가: Ji 확정 / ji판 v3_ji_01에서 Ji가 고른 판. 17:15에 영어 다듬기 전 상태로 복원 / 작업일시: Ji 확정 2026-12-18 17:12, 12-19 23:35·23:45 오타와 머리 줄 고침 (worklog 261218, 261219) / FINAL 뒤 고침(Ji 지시): 자음 낱글자 2곳을 이름으로, 모음 낱글자가 든 여덟 줄을 소리로, 읽지 않을 글 3곳을 화면 메모로(2026-12-28), 화면 예시 단어에 Ji romanization을 붙임(2026-12-29)."
 ---
 <!--
 Hangul-3 Vowels: 영어 대사 최종본 (영어 대사 + 화면 메모)
@@ -12,7 +19,7 @@ Hangul-3 Vowels: 영어 대사 최종본 (영어 대사 + 화면 메모)
 outline: [Hangul-3 outline v1](../outline/Hangul-3_outline_v1.md)(FINAL에서 거꾸로 씀, Ji 확인 2026-12-19). 대사를 쓸 때는 Hangul-3 outline이 없었고, dwight 지시서가 Hangul-2 outline v2를 제작 outline으로 적었다.
 dwight 지시서: [261217_Hangul-3_v1_dwight_01_대사_지시서.md](../지시서/261217_Hangul-3_v1_dwight_01_대사_지시서.md)
 대사 분량: 약 1,053단어(주석, 화면 메모, 제목 제외. 2026-12-28 수정 반영), 150wpm 기준 약 7.0분
-FINAL 뒤 고침(2026-12-19): 메인 세션이 Ji 승인으로 ㅚ "pronouned" 두 번 → "pronounced", 화면 메모 2곳(Basic vowels 가로·세로 묶음, 기본 모음 romanization의 "야 yeo" → "여 yuh")을 고쳤다. ㅑ 문장과 나머지 오타는 Ji가 직접 고쳤다. 대사 뜻은 그대로. FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자 2곳을 자음 이름으로, 모음 낱글자가 든 여덟 줄을 소리로 바꾸고, 대사에 섞인 읽지 않을 글 3곳을 화면 메모로 옮겼다.
+FINAL 뒤 고침(2026-12-19): 메인 세션이 Ji 승인으로 ㅚ "pronouned" 두 번 → "pronounced", 화면 메모 2곳(Basic vowels 가로·세로 묶음, 기본 모음 romanization의 "야 yeo" → "여 yuh")을 고쳤다. ㅑ 문장과 나머지 오타는 Ji가 직접 고쳤다. 대사 뜻은 그대로. FINAL 뒤 고침(2026-12-28, Ji 지시, audio 생성용): 대사 속 자음 낱글자 2곳을 자음 이름으로, 모음 낱글자가 든 여덟 줄을 소리로 바꾸고, 대사에 섞인 읽지 않을 글 3곳을 화면 메모로 옮겼다. FINAL 뒤 고침(2026-12-29, Ji 지시): 화면에 뜨는 한국어 예시 단어 옆에 [Ji_romanization.md](../../Ji_romanization.md) 표기로 romanization을 붙였다. 철자가 아니라 나는 소리를 적고, 음절 사이는 하이픈으로 나눈다. 우, 유의 표기 u, yu를 표에 맞춰 oo, yoo로 바꿨다.
 -->
 
 # Intro
@@ -39,7 +46,7 @@ If the vowel has a long vertical part, it goes on the right of the main consonan
 Since every syllable block needs at least one consonant and one vowel, we'll start each block with 이응.
 That way, you can hear the vowel on its own and see where it goes in writing.
 
-> 화면: ㅇ + 모음 → 아, 야, 어, 여, 오, 요, 우, 유, 으, 이. 각 블록 아래에 Ji식 romanization(아 a, 야 ya, 어 uh, 여 yuh, 오 o, 요 yo, 우 u, 유 yu, 으 eu, 이 i). ㅇ 위는 "no sound".
+> 화면: ㅇ + 모음 → 아, 야, 어, 여, 오, 요, 우, 유, 으, 이. 각 블록 아래에 Ji식 romanization(아 a, 야 ya, 어 uh, 여 yuh, 오 o, 요 yo, 우 oo, 유 yoo, 으 eu, 이 i). ㅇ 위는 "no sound".
 
 
 <!-- 의도: outline_ji "Vowel position in writing"을 따른다. / 근거: outline_ji Basic vowels ### Vowel position in writing**. -->
@@ -95,13 +102,13 @@ And this is 요.
 
 This is 우.
 
-> 화면: ㅇ + ㅜ → 우. 아래 "u".
+> 화면: ㅇ + ㅜ → 우. 아래 "oo".
 
 ### ㅠ
 
 And this is 유.
 
-> 화면: ㅇ + ㅠ → 유. 아래 "yu".
+> 화면: ㅇ + ㅠ → 유. 아래 "yoo".
 
 ### ㅡ
 
@@ -121,7 +128,7 @@ Then the last basic vowel: 이.
 
 Now, you probably noticed a pattern with the ones that have two strokes.
 
-> 화면: 야, 여, 요, 유 네 글자 강조. "Two strokes on the main line = Y".
+> 화면: 야 ya, 여 yuh, 요 yo, 유 yoo 네 글자 강조. "Two strokes on the main line = Y".
 
 Basically, when a vowel has two lines like 야, 여, 요, 유, you can just think "Y."
 
@@ -144,7 +151,7 @@ But we still need room for the other consonants. That's where 으 comes in as a 
 
 So "stress" becomes 스트레스 in Korean, with four syllables.
 
-> 화면: s-t-r-e-s-s → ㅅ+ㅡ(스) + ㅌ+ㅡ(트) + ㄹ+ㅔ(레) + ㅅ+ㅡ(스) = 스트레스. 각 음절 블록 강조.
+> 화면: s-t-r-e-s-s → ㅅ+ㅡ(스 seu) + ㅌ+ㅡ(트 teu) + ㄹ+ㅔ(레 reh) + ㅅ+ㅡ(스 seu) = 스트레스 seu-teu-reh-seu. 각 음절 블록 강조.
 
 <!-- 의도: Hangul-1에서 "block마다 자음 하나와 모음 하나"를 배웠고, Hangul-2에서 ㅇ이 placeholder consonant 역할을 배웠다. 여기서 ㅡ가 placeholder vowel 역할을 설명한다. Hangul-1의 stress 예(5음절)와 연결된다. / 근거: outline_ji Importance of ㅡ, Hangul-1 FINAL L116~L128(strength/day/pie), Hangul-2 FINAL L118~L120(placeholder consonant). V4-008: placeholder 설명을 미루지 않고 여기서 바로 연결. -->
 
@@ -170,7 +177,7 @@ You could **kind of** hear it in words like "optimi**sm**" or "doe**sn**'t" — 
 
 To pronounce it, say "우." Then flatten your lips while you keep making the sound. You'll get "으, 으."
 
-> 화면: 입술 동그랗게(우) → 입술 평평하게(으). 화살표로 변화 표시.
+> 화면: 입술 동그랗게(우 oo) → 입술 평평하게(으 eu). 화살표로 변화 표시.
 
 It's also pretty close to the sound you make when you're grossed out, like this.
 
@@ -196,7 +203,7 @@ You might see some resources referring to them as "diphthongs," but that's not e
 
 So a Korean compound vowel ends as **one** syllable with one stable mouth position and **no gliding**.
 
-> 화면: ㅔ(에) → 입 모양 고정, 소리 하나. "no gliding" 표시.
+> 화면: ㅔ(에 eh) → 입 모양 고정, 소리 하나. "no gliding" 표시.
 
 <!-- 의도: outline_ji "compound vowel ≠ diphthong, 글라이딩 없이 한 음절로 끝남"을 정확히 푼다. 영어 my/day 예로 글라이딩이 무엇인지 먼저 보이고, 한국어는 다르다는 것을 대비시킨다. / 근거: outline_ji Compound vowels, 레슨 계획 꼭 이해시킬 것 2. -->
 
@@ -225,7 +232,7 @@ Now, you would think the first one is pronounced like oi. But it's still pronoun
 <!-- 의도: outline_ji "ㅐ/ㅔ, ㅒ/ㅖ, ㅚ/ㅙ/ㅞ = 같은 소리"를 세 그룹으로 묶어 설명한다. 각각의 짜임(그래픽 결합)도 같이 보여 준다. / 근거: outline_ji Compound vowels, 레슨 계획 다루는 것, 기타 instruction. -->
 
 Technically though, each vowel in these groups was supposed to have a very slight difference. And apparently, some people could tell them apart thirty or forty years ago. But these days, even native speakers can't really hear the differences. For example, if your name was "재호", people would ask you "Which 'EH' is it? 아이 or 어이?" So you can practically treat the ones grouped together as the same sound.
-> 화면: "재호" 할 때 재호, 제호 나란히 보여 주기.
+> 화면: "재호" 할 때 재호 jeh-ho, 제호 jeh-ho 나란히 보여 주기.
 
 And as for which one to use when writing, you'll have to learn that word by word, just like you did in English.
 > 화면: English 철자 비교 — Here / Hear, Peace / Piece, Sight / Cite.
@@ -241,7 +248,7 @@ Now, the rest of the compound vowels are pretty straightforward.
 
 ### ㅘ — "wa"
 
-> 화면: ㅗ + ㅏ = ㅘ. "오아" 빨리 말하면 "와" 됨 표시. 아래 "wa".
+> 화면: ㅗ + ㅏ = ㅘ. "오아 o-a" 빨리 말하면 "와" 됨 표시. 아래 "wa".
 
 This is 와, 오 plus 아.
 
@@ -263,7 +270,7 @@ This is 위, 우 plus 이.
 
 This is 의, 으 plus 이. You pronounce it by taking the 으 sound you just learned and then going straight into 이, and say "의." This one will take some practice to get it right. I'll let you hear it a few more times. 의, 의, 의.
 
-> 화면: 입술 평평하게(으) → 입술 벌리며(이). 화살표로 빠른 연결 표시.
+> 화면: 입술 평평하게(으 eu) → 입술 벌리며(이 i). 화살표로 빠른 연결 표시.
 
 <!-- 의도: outline_ji 기타 instruction "의 발음법은 아까 설명해준 ㅡ 발음법에 ㅣ를 빠르게 이어붙인 거라고 설명"을 따른다. / 근거: outline_ji 기타 instruction, 레슨 계획 다루는 것(의 = ui, romanization 믿지 말 것). -->
 

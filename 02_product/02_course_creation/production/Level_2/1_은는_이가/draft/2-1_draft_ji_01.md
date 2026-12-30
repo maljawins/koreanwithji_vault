@@ -697,7 +697,7 @@ And that's all I have on 은/는 and 이/가.
 
 I know this wasn't easy, so I hope you're not too taken aback. I explained them in as much detail and as logically as I could, but there's no way to cover everything about how to use them in just one lesson.
 
-So you'll need to see a lot of examples in context before you really get a feel for each one. And these markers will keep showing up in the lessons ahead, so you'll get plenty of those examples, and it'll get easier over time.
+So you'll need to see a lot of examples in context before choosing between them really comes naturally. And these markers will keep showing up in the lessons ahead, so you'll get plenty of those examples, and it'll get easier over time.
 
 But hey, you've already gotten through the hardest particles in this level. So, congratulations. I promise the rest will feel so much easier.
 

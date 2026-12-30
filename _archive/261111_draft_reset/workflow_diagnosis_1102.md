@@ -503,7 +503,7 @@ Hangul에서는 **실제 철자 / 소리 시범 표기 / 표준과 현실 발음
 - [Hangul-04_compound_받침_ji_draft.md](../../02_product/01_raw/01_by_level_lesson/02_Hangul/4_Consonant_types_Batchim/01_Ji_draft/Hangul-04_compound_받침_ji_draft.md): 151줄.
 - [Hangul-03_batchim_sound_change_rules_ji_draft.md](../../02_product/01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-03_batchim_sound_change_rules_ji_draft.md): 305줄.
 - [Hangul-04_compound_받침_ji_draft.md](../../02_product/01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-04_compound_받침_ji_draft.md): 151줄.
-- [Hangul-05_how_to_memorize_한글_ji_draft.md](../../02_product/01_raw/01_by_level_lesson/02_Hangul/7_How_to_memorize_한글/01_Ji_draft/Hangul-05_how_to_memorize_한글_ji_draft.md): 101줄.
+- [Hangul-05_how_to_memorize_한글_ji_draft.md](../../02_product/01_raw/01_by_level_lesson/02_Hangul/7_How_to_practice_한글/01_Ji_draft/Hangul-05_how_to_memorize_한글_ji_draft.md): 101줄.
 - 06-01_verb_adjective_1_intro_to_modifier_present_tense_ji_draft.md(지금 없는 파일: `02_product/01_raw/01_by_level_lesson/Level_6/1_Verb_→_Adjective_1_-_Intro_to_Modifier_(Present_Tense`))/01_Ji_draft/06-01_verb_adjective_1_intro_to_modifier_present_tense_ji_draft.md: 56줄.
 - [01-13_honorific_humble_speech_ji_draft_02.md](../../02_product/01_raw/01_by_level_lesson/Level_1/13_Honorific_Humble_Speech/01_Ji_draft/01-13_honorific_humble_speech_ji_draft_02.md): 28줄.
 - [02-09_also_even_ji_draft.md](../../02_product/01_raw/01_by_level_lesson/Level_2/9_Also_Even/01_Ji_draft/02-09_also_even_ji_draft.md): 55줄.
