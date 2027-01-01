@@ -206,11 +206,11 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 
 ### 9. Stacked qualifiers
 
-**Watch for:** to be fair, it's also possible, could potentially, might arguably, in some cases it may, this is an inference, a single *can* in front of something that is simply true (*can cause* for *causes*), *often* with no sign of when or which ones
+**Watch for:** to be fair, it's also possible, could potentially, might arguably, in some cases it may, this is an inference, a single *can* or *might* in front of something that is simply true (*can cause* for *causes*, *you might say* for *people say*), *often* with no sign of when or which ones
 
 **Problem:** Repeated editing adds one qualifier after another until every claim sounds uncertain, usually to repair an earlier overstatement rather than to report real doubt. Keep a qualifier only when the source supports it and the meaning needs it. Keep scope statements, legal and safety notices, and real corrections. Ordinary hedges such as *perhaps* or *tends to* are human habits and not tells. *Weak alone.*
 
-*Can* and *often* need checking even on one sighting. They turn a fact into a possibility, so the reader never learns what is true or when. Take the word out and read the sentence again. If it is still true, leave the word out. If it is not, name the limit: which ones, when, or *in most cases*. Keep *can* for ability, permission, or something that happens only some of the time.
+*Can*, *might*, and *often* need checking even on one sighting. They turn a fact into a possibility, so the reader never learns what is true or when. Take the word out and read the sentence again. If it is still true, leave the word out. If it is not, name the limit: which ones, when, or *in most cases*. Keep *can* for ability, permission, or something that happens only some of the time, and *might* for something that really is uncertain.
 
 **Before:**
 > It could potentially possibly be argued that the policy might have some effect on outcomes.

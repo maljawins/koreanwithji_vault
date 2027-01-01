@@ -23,7 +23,7 @@
 
 | 파일 | 누가 언제 | 기준과 입력 | Ji 확인 | 지금 쓰임 | 읽을 때 알아야 할 것 |
 |---|---|---|---|---|---|
-| [outline/outline_ji/Numbers-4_outline_ji.md](outline/outline_ji/Numbers-4_outline_ji.md) | Ji, 파일 날짜 2026-11-03 | Ji가 직접 설계 | Ji가 씀 | outline Agent가 레슨 계획 자료 메모로 읽는다. 대사 Agent에게는 길 밖(production_guide_v3 §0) | 레슨 계획 항목이 아직 없다. 레슨 계획을 만들 때 기록 근거로 읽는다(input_guide §3). Ji가 계속 고치는 문서라 지금 판을 따른다 |
+| [outline/outline_ji/Numbers-4_outline_ji.md](outline/outline_ji/Numbers-4_outline_ji.md) | Ji, 파일 날짜 2026-11-03 | Ji가 직접 설계 | Ji가 씀 | outline Agent가 레슨 계획 자료 메모로 읽는다. 대사 Agent에게는 길 밖(production_guide_v3 §0) | 레슨 계획에 이 레슨 항목이 있다. outline_ji와 다른 확정 근거 행이 있으면 그 행이 앞선다. Ji가 계속 고치는 문서라 지금 판을 따른다 |
 
 ## 하위 폴더와 바깥 자료
 
@@ -31,4 +31,4 @@
 - [feedback/](feedback/): dwight 보고와 Brian 보고. 지금은 비어 있다.
 - [self-check/](self-check/): 셀프 체크 자료. 폴더 체계는 spector 기획에서 정한다(Ji 2026-12-24). 지금은 비어 있다.
 - [display/](display/): 영상 편집 때 붙일 자료. 입력이 아니다. 지금은 비어 있다.
-- 레슨 계획: 이 레슨 항목은 아직 없다([production/lesson_plan_input.md](../../lesson_plan_input.md)).
+- 레슨 계획: 이 레슨 항목이 있다. Ji 확인 2026-12-30이다([production/lesson_plan_input.md](../../lesson_plan_input.md)).

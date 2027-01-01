@@ -2,7 +2,7 @@
 
 이 폴더의 파일마다 무엇인지와 맥락이다(production_guide_v3 §5). 전 판(지금 작업하는 판의 입력이 아닌 판)은 Ji가 열라고 할 때만 연다(production_guide_v3 §0). 열 때는 이 표로 그 판이 무엇인지 알고 읽는다.
 
-**지금 정본**: 대사는 [draft/Hangul-1_draft_FINAL.md](draft/Hangul-1_draft_FINAL.md)(Ji 확정 2026-12-13). outline은 [outline/Hangul-1_outline_v3.md](outline/Hangul-1_outline_v3.md)(대사 최종본에 맞춘 판, Ji 확인 2026-12-13). 다음 step은 conti(display_guide).
+**지금 정본**: 대사는 [draft/Hangul-1_draft_FINAL.md](draft/Hangul-1_draft_FINAL.md)(Ji 확정 2026-12-13). outline은 [outline/Hangul-1_outline_v3.md](outline/Hangul-1_outline_v3.md)(대사 최종본에 맞춘 판, Ji 확인 2026-12-13). 다음 step은 conti가 아니라 남은 레슨들의 대사 작업이다(Ji 2027-01-01).
 
 ## 폴더 구조
 

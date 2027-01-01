@@ -1,6 +1,6 @@
 # 레슨 계획 (lesson_plan_input)
 
-상태: 2026-12-03 형식 초안, 2026-12-04 머리 정리. 코스 개요 표의 식별자, 레슨, Title은 Curriculum Map V8에서 옮겼고, 레슨 핵심은 1-2, 1-3, 1-10과 Hangul-1~7을 채웠다. 코스 공통 표에 한글 섹션에서 정한 행을 썼다. 레슨 항목은 한글 섹션(Hangul-1~7, Ji 확인 2026-12-03)과 형식을 보이려고 쓴 Level 1 예시(1-2, 1-3, 1-10, Ji 확인 전)다.
+상태: 2026-12-03 형식 초안, 2026-12-04 머리 정리. 코스 개요 표의 식별자, 레슨, Title은 Curriculum Map V8에서 옮겼고, 레슨 핵심은 1-2, 1-3, 1-10, Hangul-1~7, Numbers-1~7을 채웠다. 코스 공통 표에 한글 섹션에서 정한 행을 썼다. 레슨 항목은 한글 섹션(Hangul-1~7, Ji 확인 2026-12-03), Numbers 섹션(Numbers-1~7, Ji 확인 2026-12-30)과 형식을 보이려고 쓴 Level 1 예시(1-2, 1-3, 1-10, Ji 확인 전)다.
 형식(칸, 구분, 짜임)은 초안이다. 섹션마다 채우면서 Ji와 검토해 고친다(input_guide §2). 2026-12-04 머리를 정리했다: 만드는 절차는 input_guide로 옮기고, 읽는 법과 고치는 모양만 남겼다.
 
 ## 이 파일
@@ -81,13 +81,13 @@
 | KWJ-L0008 | Hangul-5 | Sound Change rules | 확정 근거 2026-12-03 | 받침과 다음 음절이 만나 소리가 바뀌는 규칙(연음, 자음동화, 비음화 등)과 예외를, 한글을 어렵게 하는 것이 아니라 발음을 편하게 하려는 현상으로 이해한다. | V8 Hangul-5 brainstorm, Hangul-5 outline_ji 1 |
 | KWJ-L0009 | Hangul-6 | Spacing & Special Rules: 띄어쓰기 & 사이시옷 | 확정 근거 2026-12-29 | 띄어쓰기는 어디까지가 한 단어인지 보여 준다는 것과, 한국인도 자주 틀리니 외우지 않아도 된다는 것을 이해한다. 사이시옷을 보고 compound word를 알아차려 나눠 이해하고 바르게 소리 낸다. | V8 Hangul-6 Title·brainstorm, Hangul-6 대사 FINAL |
 | KWJ-L0010 | Hangul-7 | How to practice 한글 | 확정 근거 2026-12-03 | 한글을 억지로 외우지 않고 타자 연습으로 손가락이 기억하게 하는 Ji의 방법과 연습 순서를 알고, 컴퓨터로 공부하라는 권장을 받는다. | Hangul-7 outline_ji, V8 Hangul-7 brainstorm |
-| KWJ-L0011 | Numbers-1 | 2 Number systems | | | |
-| KWJ-L0012 | Numbers-2 | Sino-Korean numbers | | | |
-| KWJ-L0013 | Numbers-3 | Native Korean numbers | | | |
-| KWJ-L0014 | Numbers-4 | How to count | | | |
-| KWJ-L0015 | Numbers-5 | Dates & Time | | | |
-| KWJ-L0016 | Numbers-6 | Doing Math in Korean | | | |
-| KWJ-L0017 | Numbers-7 | Age | | | |
+| KWJ-L0011 | Numbers-1 | 2 Number systems | 확정 근거 2026-12-30 | 한국어에 숫자 체계가 둘인 까닭을 숫자의 세 용도(cardinal, ordinal, nominal)로 이해하고, 어느 용도에 Sino-Korean과 Native-Korean을 쓰는지 안다. | Numbers-1 outline_ji, Ji 별도지정(2026-12-30) |
+| KWJ-L0012 | Numbers-2 | Sino-Korean numbers | 확정 근거 2026-12-30 | 일부터 십까지로 큰 수까지 만드는 logic과 네 자리씩 끊는 법, 0과 음수를 익히고, Sino-Korean 숫자를 번호(nominal)뿐 아니라 영어로는 cardinal 같은 돈, 점수, 온도에도 쓴다는 것을 안다. | Numbers-2 outline_ji, Ji 별도지정(2026-12-30), Numbers-2 draft FINAL(분·초를 점수로 바꿈, 2027-01-01) |
+| KWJ-L0013 | Numbers-3 | Native Korean numbers | 확정 근거 2026-12-30 | 세는 데 쓰는 Native-Korean 숫자를 하나부터 아흔아홉까지 익히고, 어디에, 어디까지 쓰는지 안다. | Numbers-3 outline_ji, Ji 별도지정(2026-12-30) |
+| KWJ-L0014 | Numbers-4 | How to count | 확정 근거 2026-12-30 | 명사 + 숫자 + counter 순서로 사물, 사람, 동물을 구별해 세고, 한두 개 같은 어림수와 몇 개예요? 같은 질문, 서수(첫 번째, 두 번째 / 일등, 일 위, 일 학년)를 말할 줄 안다. | Numbers-4 outline_ji, Ji 별도지정(2026-12-30) |
+| KWJ-L0015 | Numbers-5 | Dates & Time | 확정 근거 2026-12-30 | 연, 월, 일과 시, 분, 초를 말하고, 날과 달의 길이를 세고, 며칠을 바르게 쓴다. | V8 Numbers-5 brainstorm |
+| KWJ-L0016 | Numbers-6 | Doing Math in Korean | 확정 근거 2026-12-30 | 더하기, 빼기, 곱하기, 나누기와 배, 분수를 한국어로 말할 줄 안다. | V8 Numbers-6 brainstorm |
+| KWJ-L0017 | Numbers-7 | Age | 확정 근거 2026-12-30 | Korean age와 international age의 차이, 살과 세의 차이, 빠른 년생이 무엇인지 이해한다. | V8 Numbers-7 brainstorm |
 | KWJ-L0018 | 1-1 | How Korean works | | | |
 | KWJ-L0019 | 1-2 | Showing Respect | 기록 근거 | Speech level의 전체 그림(Formal/Informal × High/Low)과 용어를 잡고, 어떤 관계에서 어느 speech level을 쓰는지 사회·문화적으로 이해한다. | V8 1-2 brainstorm |
 | KWJ-L0020 | 1-3 | Yes & No | 기록 근거 | Yes와 No를 한 단어 번역이 아니라 존댓말(네/예, 아니요)과 반말(응/어, 아니)로 나눠, 상황에 따라 어떻게 쓰이는지 이해한다. | 1-3 outline_ji 1) |
@@ -275,6 +275,9 @@
 | Hangul 전체 | 자음 세 종류는 Plain, tense, aspirated로 통일한다. Hangul-4 outline_ji의 Basic, Aspirated, Tense (Double)와 Hangul-2 outline_ji의 double consonants도 이 용어로 맞춘다 | V8 Hangul-4 brainstorm, Ji 별도지정(2026-12-03) | Hangul: 확정 근거 2026-12-03 |
 | Hangul-5, Level 1~12 | 동사가 활용할 때 생기는 fortition(신고 → 신꼬, 갈 거예요 → 갈 꺼예요, 남도록 → 남또록)은 Hangul-5에서 소리만 들려준다. 그 문법을 가르치는 레슨에서 발음도 같이 가르친다 | Hangul-5 draft v4_ji_02(Ji 2026-12-27 확인). 예 남도록은 Hangul-5 draft FINAL(Ji 2026-12-29 확정) | Hangul: 확정 근거 2026-12-28 / Level 1~12: 확인 전 |
 | Hangul-5, Hangul-6, Level 1~12 | particle은 문장에서 단어의 역할을 나타낸다. Hangul-5는 화면에 obj., subj., topic으로 표시만 하고, Hangul-6는 그 표시가 역할을 나타낸 것이라는 데까지만 말한다. 정확히 어떻게 나타내는지는 Level 1부터 가르친다 | Ji 별도지정(2026-12-29), Hangul-5 draft FINAL | Hangul: 확정 근거 2026-12-29 / Level 1~12: 확인 전 |
+| Numbers 전체 | 어떤 쓰임에 왜 Sino-Korean이나 Native-Korean을 쓰는지 확인된 이유가 없으면, 이유를 만들지 않고 "그냥 이렇게 쓴다"고 말한다. 돈과 온도에 Sino-Korean을 쓰는 확정된 이유는 조사에서 찾지 못했다 | Ji 별도지정(2026-12-30). 조사: [국립국어원 온라인가나다](https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=333297&searchCondition=&searchKeyword=)(수를 읽는 방법은 규정으로 일률적으로 정해진 바가 없다), [우형식, 새국어생활 2006 가을](https://www.korean.go.kr/nkview/nklife/2006_3/2006_0313.pdf) 166~168쪽(경향만 있고 반례가 있다) | Numbers: 확정 근거 2026-12-30 |
+| Numbers 전체 | 대사에서 영어로 읽는 숫자는 아라비아 숫자가 아니라 eleven, twenty처럼 영어 스펠링으로 적는다. 한국어로 읽는 숫자는 한글로, 화면에 띄우는 숫자는 아라비아 숫자로 적는다 | Numbers-2 outline v5, Ji 승인(2027-01-01): Numbers 전체로 넓힘 | Numbers: 확정 근거 2027-01-01 |
+| 전 코스 | lesson summary file은 레슨마다 하나씩 만든다. 만드는 때는 코스 영상이 다 완성된 뒤 한 번에다 | Ji 별도지정(2026-12-30) | 전 코스: 확정 근거 2026-12-30 |
 
 ---
 
@@ -447,13 +450,238 @@
 | 꼭 이해시킬 것 | 확정 근거 2026-12-03 | 모바일보다 컴퓨터를 쓴다. 제대로 공부할 거면 이 코스도 컴퓨터로 듣는다 | V8 brainstorm, outline_ji Use a Computer |
 | 다루는 것 | 확정 근거 2026-12-03 | 범위는 outline_ji의 타자 연습이다. V8 brainstorm 첫 줄(Mnemonics, practice drills, writing practice, Stroke order, Pronunciation Tips)은 다루지 않는다. 자음 visual 연상과 stroke order는 Hangul-2가 다룬다 | V8 Hangul-7 brainstorm, Hangul-7 outline_ji, Ji 별도지정(2026-12-03) |
 | 다루는 것 | 확정 근거 2026-12-03 | Typing 게임 웹사이트 주소 공유, 한글 키보드와 자판 스티커 Amazon Affiliate link 공유 | V8 brainstorm |
+| 다루는 것 | 확정 근거 2026-12-30 | 타자 연습 사이트 안내에 QR 코드는 넣지 않는다. 링크는 lesson summary file에 있다고 말한다 | Ji 별도지정(2026-12-30) |
 | 레슨 사이 | 확정 근거 2026-12-03 | 다음에 무엇을 배운다고 예고하지 않는다. 학생은 한글을 배운 뒤 Numbers로 가도 되고 Level 1로 바로 가도 된다. "start learning the Korean language for real"은 Level 1에서 시작하는 말이라 여기서 쓰지 않는다. Closure는 outline Agent가 기획한다 | Hangul-7 outline_ji Closure(Ji 수정), Ji 별도지정(2026-12-03) |
 | 레슨 사이 | 확정 근거 2026-12-03 | ← Hangul-1: Hangul-1이 빠른 연습 방법은 섹션 마지막 레슨에 있다고 예고한다 | Hangul-1 outline_ji Romanization |
 | 자료 지정 | 확정 근거 2026-12-03 | `outline_ji` 지정대로 커리큘럼 업데이트 이전의 [Hangul-05_how_to_memorize_한글_ji_draft.md](../../01_raw/01_by_level_lesson/02_Hangul/7_How_to_practice_한글/01_Ji_draft/Hangul-05_how_to_memorize_한글_ji_draft.md)를 polish한다. 이 레슨에서는 이 Ji_draft가 base다(outline_ji 본문은 이 초안에서 끝 Closure만 다르다) | Hangul-7 outline_ji 첫머리, Ji 별도지정(2026-12-03) |
 | 자료 지정 | 확정 근거 2026-12-03 | 필요한 resource 링크는 별도 첨부 자료에 정리해 두었으니 내려받으라고 안내한다 | outline_ji 첫머리 |
 
 - 자료 메모: `outline_ji` [02_product/02_course_creation/production/02_Hangul/7_How_to_practice_한글/outline/outline_ji/Hangul-7_outline_ji.md](02_Hangul/7_How_to_practice_한글/outline/outline_ji/Hangul-7_outline_ji.md)(파일 날짜 2026-10-28). 첫머리 지시 아래 본문은 raw `Ji_draft`와 같은 글이고, 끝의 Moving Forward는 Ji가 Closure("outline agent가 기획한다")로 바꿨다(2026-12-03). outline Agent는 반드시 읽는다. [02_Hangul/](02_Hangul/) 레벨 폴더에 `How to Write Korean in 20 Minutes.mp4`. `outline_ji`가 말하는 "별도로 첨부한 자료"(resource 링크 정리)의 위치는 확인하지 못했다. raw [7_How_to_practice_한글/](../../01_raw/01_by_level_lesson/02_Hangul/7_How_to_practice_한글/): 01_Ji_draft 1개.
-- 상태: Ji 확인 2026-12-03. outline v4 Ji 확인 2026-12-30 ([Hangul-7_outline_v4.md](02_Hangul/7_How_to_practice_한글/outline/Hangul-7_outline_v4.md)). 영어 대사 최종본 Ji 확정 2026-12-30 ([Hangul-7_draft_FINAL.md](02_Hangul/7_How_to_practice_한글/draft/Hangul-7_draft_FINAL.md))
+- 상태: Ji 확인 2026-12-03. outline v4 Ji 확인 2026-12-30 ([Hangul-7_outline_v4.md](02_Hangul/7_How_to_practice_한글/outline/Hangul-7_outline_v4.md)). 영어 대사 최종본 Ji 확정 2026-12-30 ([Hangul-7_draft_FINAL.md](02_Hangul/7_How_to_practice_한글/draft/Hangul-7_draft_FINAL.md)). outline v5(QR 코드를 뺌, Ji 지시 2026-12-30, Ji 확인 전) ([Hangul-7_outline_v5.md](02_Hangul/7_How_to_practice_한글/outline/Hangul-7_outline_v5.md))
+
+### Numbers
+
+레벨 상태: Ji 확인 2026-12-30. 그 뒤 Ji가 다시 검토하는 중이다. 확인 필요 행은 없다. golden sample 없음.
+
+- 섹션 자료: Olleh rebelz의 Two Number Systems 영상은 Numbers-1, 2, 3, 6에, HTSK Lesson 10은 Numbers-2, 3, 4, 6에, Go Billy의 Korean Numbers (Sino & Pure)는 Numbers-1, 2, 3에 같은 글이 통째로 들어 있다. 잘라 둔 사본이 없어서, 어느 부분이 어느 레슨 몫인지는 자료가 아니라 표의 확정 행, outline_ji, V8로 가른다.
+- 출처의 "9월 피드백": 2026-09-30의 range_set feedback. 디스크에는 없고 git `0836c806^`의 `_archive/course제작_streamline/2026-10-18/02_product/02_course_creation/01_lesson_spec/01_range_set/03_Numbers/`에 있다. 파일 번호는 옛 번호다(옛 4 = Dates & Time, 옛 5 = How to count).
+- Ji_draft의 "다음 레슨" 예고는 How to count와 Dates & Time의 순서를 바꾸기 전 것이다(2026-11-03에 바꿈). 따르지 않는다.
+
+#### Numbers-1 2 Number systems
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 한국어에 숫자가 두 가지라고 어려워하지만, 영어도 한 가지만 쓰지 않는다(one, two, three / once, twice, thrice / first, second, third). 한국어도 용도에 따라 쓰는 숫자가 달라질 뿐이다 | outline_ji 1. 묶음의 순서는 Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 숫자의 용도를 먼저 알아야 한다. 이것을 모르고 경우마다 어떤 숫자를 쓰는지 무작위로 배우면 골치 아파진다. 이 레슨은 숫자를 익히기 전에 기초 개념을 짚는 시간이다 | outline_ji 2 |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 그래서 한국어에는 number system이 2개다. cardinal에는 Native-Korean, nominal에는 Sino-Korean을 쓴다. ordinal은 Native-Korean이라고만 가르치지 않는다. 여기서 배운 것이 Numbers-4에서도 맞아야 한다 | outline_ji 2, Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | Cardinal, Ordinal, Nominal이 각각 무엇인지. 영어는 cardinal에 one, two, three와 once, twice, thrice(횟수)를, ordinal에 first, second, third를, nominal에 다시 one, two, three를 쓴다 | outline_ji 2, Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-31 | 영어의 숫자 묶음과 세 용도는 cardinal, ordinal, nominal 순서로 말한다. once, twice가 어느 용도인지 헷갈리는 것을 이 순서로 푼다. 한국어의 숫자는 cardinal, nominal을 먼저 말하고 ordinal을 뒤에 둔다 | Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30), Agent 제안, Ji 승인(2026-12-31, Numbers-1 draft v3 보고 Q3) |
+| 다루는 것 | 확정 근거 2026-12-30 | nominal의 뜻: 양이나 순서를 나타내지 않고, 대상을 구별하거나 식별하는 이름(label) 역할만 하는 숫자다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-31 | 번호와 숫자의 차이를 짧은 side note로 설명한다. 숫자는 수를 적는 글자 자체다. 번호는 이름표로 붙이는 숫자라서 nominal에만 쓴다. phone number는 전화번호이고 전화 숫자가 아니다 | Ji 별도지정(2026-12-30), Ji 대사 피드백(Numbers-1 draft v2_ji_01, 2026-12-31), Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31) |
+| 다루는 것 | 확정 근거 2026-12-31 | 한국어는 cardinal에 Native-Korean, nominal에 Sino-Korean을 쓴다. 여기서는 용도만 말하고, 한국어 숫자는 일과 하나만 보여 준다. 실제 숫자는 다음 레슨부터라고 예고한다 | outline_ji 2, Ji 대사 피드백(Numbers-1 draft v2_ji_01, 2026-12-31) |
+| 다루는 것 | 확정 근거 2026-12-31 | 용도마다 드는 예: cardinal은 사물의 수(one apple, two apples)와 횟수(once, twice)로만 든다. nominal은 전화번호, zip code, 손흥민의 등번호 7. jersey number 대신 shirt number, soccer 대신 football이라고 한다 | Ji 별도지정(2026-12-30), Ji 대사 피드백(Numbers-1 draft v2_ji_01, 2026-12-31), Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31), raw YT-Numbers-1-5 |
+| 다루는 것 | 확정 근거 2026-12-30 | 경계: Numbers-1은 개념만 다룬다. 답하는 질문은 "왜 숫자가 둘이고, 용도마다 어느 쪽을 쓰나"다. 숫자를 하나도 못 읽는 학생이 이해할 수 없는 것은 다루지 않는다. 잠정: 실제로 나온 outline을 보고 바꿀 수 있다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2027-01-01 | ordinal을 Numbers-4와 맞게 말하는 문구: ordinal에는 둘 다 쓴다. Native-Korean으로 만드는 것도 Sino-Korean으로 만드는 것도 있다. 예는 들지 않는다 | Numbers-1 outline v2(Ji 확인 2026-12-30), Ji 확인(2026-12-31, Numbers-1 draft v5 보고 Q1), Ji 대사 확정(Numbers-1 draft FINAL, 2027-01-01) |
+| 다루는 것 | 확정 근거 2026-12-31 | 뜻이 같은 단어가 둘인 것에서 숫자로 넘어간다. 사다(Native-Korean)는 buy와, 구매하다(Sino-Korean)는 purchase와 짝지어 설명하고, 같은 숫자도 일과 하나 둘이라고 잇는다 | Ji 대사 피드백(Numbers-1 draft v2_ji_01, 2026-12-31), Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31) |
+| 다루는 것 | 확정 근거 2027-01-01 | 영어는 cardinal, ordinal, nominal이 다 one, two, three이거나 그것을 살짝 바꾼 것이다. three times, four times는 기본 숫자에 times를 붙인 것이고, fourth, fifth는 살짝 바뀐 것이다. 한국어는 용도에 따라 native Korean이나 Sino-Korean을 쓰는 것과 대비한다 | Ji 대사 피드백(Numbers-1 draft v2_ji_01, 2026-12-31), Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31), Ji 대사 확정(Numbers-1 draft FINAL, 2027-01-01) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Hangul-1: Sino-Korean word와 native Korean word가 무엇인지 배웠다. 여기서는 숫자도 그 둘이 있다고 잇는다 | Hangul-1 draft FINAL 2부 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Hangul-6: 숫자는 수 + 자, a character that represents a number라고 배웠다. 여기서 그 뜻을 다시 짚으며 번호와의 차이를 설명한다 | Ji 별도지정(2026-12-30)(Hangul-5라고 했지만 그 설명은 Hangul-6 대사에 있다), Hangul-6 draft FINAL |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-2: 다음 시간에 Sino-Korean numbers와 그 쓰임을 배운다고 예고한다 | outline_ji 3 |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-4: ordinal을 어떻게 만드는지는 how to count를 배울 때 자세히 알려 준다고 예고한다. outline_ji 2의 "Numbers-3에서"를 대신한다 | Ji 별도지정(2026-12-30), Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-31 | → Numbers-7: Olleh rebelz 영상은 내용이 많고 설명이 빨라서 Numbers 섹션을 끝낸 뒤 복습으로 보라고 권한다. 링크는 Numbers-7의 lesson summary file에 있다고 말한다 | Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31) |
+| 자료 지정 | 확정 근거 2026-12-31 | Olleh rebelz 영상(YT-Numbers-1-5)을 뼈대로 쓴다. 대사에서는 그 영상에서 inspiration을 받았다고 밝힌다(똑같이 설명하는 것은 아니다). 02_yt_md의 다른 자료에서 가져올 수 있는 것은 가져온다 | outline_ji 2, 9월 피드백, Ji 별도지정(2026-12-30), Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31) |
+| 자료 지정 | 확정 근거 2026-12-30 | Ji_draft(Ji-Numbers-1-1)는 쓰지 않는다. 완성도가 심히 낮다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+
+- 자료 메모: `outline_ji` [Numbers-1_outline_ji.md](03_Numbers/1_2_Number_systems/outline/outline_ji/Numbers-1_outline_ji.md)(Ji, 2026-11-03). 레슨 흐름이 있다. outline Agent는 반드시 읽는다. raw [1_2_Number_systems/](../../01_raw/01_by_level_lesson/03_Numbers/1_2_Number_systems/): 01_Ji_draft 1개(쓰지 않음), 02_yt_md 4개. Olleh rebelz 영상은 YT-Numbers-1-5다.
+- 상태: Ji 확인 2026-12-30. outline v2 Ji 확인 2026-12-30 ([Numbers-1_outline_v2.md](03_Numbers/1_2_Number_systems/outline/Numbers-1_outline_v2.md)). 영어 대사 최종본 Ji 확정 2027-01-01 ([Numbers-1_draft_FINAL.md](03_Numbers/1_2_Number_systems/draft/Numbers-1_draft_FINAL.md)). outline v7(FINAL에 맞춤, 맞추는 것은 Ji 승인 2027-01-01) ([Numbers-1_outline_v7.md](03_Numbers/1_2_Number_systems/outline/Numbers-1_outline_v7.md))
+
+#### Numbers-2 Sino-Korean numbers
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | Sino-Korean은 Chinese characters에서 온 숫자다. 저번 시간에 배운 nominal numbers에 쓰이고, 영어로는 cardinal 같은 돈, 온도, 분·초에도 쓰인다 | outline_ji 1, 2, Ji 별도지정(2026-12-30) |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 11은 십 뒤에 일(Ten one), 20은 십 앞에 이(Two tens)만 붙이면 된다. eleven, twelve처럼 따로 외울 단어가 없다 | outline_ji 4 |
+| 다루는 것 | 확정 근거 2026-12-30 | 범위는 큰 수, 0, 음수, 온도, 돈(통화)까지다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 두음법칙 자체는 다루지 않는다. 받침이 없는 숫자 뒤에서 육이 륙으로 바뀌는 것은 넣는다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 일부터 십, 십일부터 백까지의 logic, Large Numbers and the Four-Digit Chunking Rule, Zero and Negatives, When to use Sino-Korean numbers | outline_ji 3~7 |
+| 다루는 것 | 확정 근거 2026-12-30 | outline_ji 5(큰 수): 만 단위로 네 자리씩 끊기. outline_ji 6(0과 음수): 음수는 숫자 앞에 마이너스. 0은 영과 공 둘이고, 전화번호·우편번호는 공, 수학·온도·점수는 영. 주소의 숫자는 하나씩 읽지 않아 공의 예로 쓰지 않는다(2027-01-01 바꿈) | raw YT-Numbers-2-4 Teaching Points, Numbers-2 outline v5 |
+| 다루는 것 | 확정 근거 2026-12-30 | 쓰임의 후보: 전화번호, 주소, 돈, 온도, 날짜, 분·초, 길이와 무게 같은 측정값 | raw Ji-Numbers-2-1, YT-Numbers-1-3, YT-Numbers-4-8, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 경계: Numbers-2는 Sino-Korean 심화다. 답하는 질문은 "Sino-Korean 숫자는 어떻게 만들고, 어디에 쓰나"다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 돈, 온도, 분·초를 설명하는 순서: (1) 저번에 cardinal은 Native-Korean이라고 배웠다. (2) 그러면 돈, 온도, 분·초도 영어로 생각하면 cardinal이니 Native-Korean일 것 같다. (3) 그런데 한국어는 Sino-Korean을 쓴다. 특별한 이유가 있는 게 아니라 그냥 이렇게 쓴다 | Ji 별도지정(2026-12-30). 쓰임은 raw Ji-Numbers-2-1, YT-Numbers-1-3, YT-Numbers-4-8 |
+| 다루는 것 | 확정 근거 2026-12-30 | (3)을 납득시키는 영어 예 하나: 영어도 똑같이 II라고 쓰고 World War Two, Elizabeth the Second로 다르게 읽는다. 왜 그런지 따지지 않는다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | (3)을 납득시키는 영어 예 둘: 영어의 돈도 100 dollars, 20 euros, pesos에는 s를 붙이는데 won, yen, yuan에는 붙이지 않는다(10,000 won). 왜 그런지 따지지 않고 그냥 그렇게 말한다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 학생이 걸릴 만한 곳: 100, 1,000, 10,000에는 보통 일을 붙이지 않는데(백, 천, 만) 억은 일억이라고 한다. 십육 [심뉵]은 Hangul-5에서 배운 소리 변화와 coherent하게 가르친다 | raw Ji-Numbers-2-1, YT-Numbers-4-1, YT-Numbers-4-7, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2027-01-01 | 점수에는 점을 붙인다. 1부터 9까지는 점 앞에 받침이 있으면 쩜이고(일쩜, 육쩜, 칠쩜, 팔쩜), 삼점만 예외다. 백쩜, 영쩜, 빵쩜도 쩜이다 | Numbers-2 outline v5 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-1: nominal은 Sino-Korean이고 번호는 nominal이라고 배웠다. 여기서 전화번호와 주소를 그 숫자로 읽는다 | outline_ji 2, Numbers-1 outline_ji 2, Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-1: cardinal은 Native-Korean이라고 배웠다. 여기서 영어로는 cardinal 같은 돈, 점수, 온도에 한국어는 Sino-Korean을 쓴다고 넓힌다 | Ji 별도지정(2026-12-30), Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-1: 영어 숫자는 거의 다 one, two, three이거나 그것을 살짝 바꾼 것이라고 배웠다. 여기서 World War Two와 Elizabeth the Second, dollars와 won은 이유 없이 그냥 그렇게 말하는 예로만 쓴다. "영어도 숫자를 한 가지만 쓰지 않는다"를 떠올리게 하는 데는 쓰지 않는다 | Ji 별도지정(2026-12-30), Agent 제안, Ji 승인(2027-01-01), Numbers-1 draft FINAL |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Hangul-5: 받침과 다음 음절이 만나 소리가 바뀌는 것을 배웠다. 여기서 십육 [심뉵]을 그 ㄴ insertion과 nasalization으로 설명한다 | Agent 추론, Hangul-5 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Hangul-5: tension-maker 뒤와, Sino-Korean 단어의 ㄹ 받침 뒤 ㄷ, ㅅ, ㅈ에서 fortition이 일어난다고 배웠다. 여기서 점수의 점을 그 두 규칙으로 설명한다(육쩜, 백쩜 / 일쩜, 칠쩜, 팔쩜). 영쩜만 예외라고 하고, Hangul-6의 기쩜은 꺼내지 않는다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-3: 다음은 Native-Korean numbers라고 Closure에서 예고한다 | outline_ji 8 |
+| 레슨 사이 | 확정 근거 2027-01-01 | → Numbers-3: native Korean 숫자는 99까지만 있어서 100부터는 물건을 세도 Sino-Korean이 필요하다고 일이백 명에서 한 번 말한다. 자세한 것은 Numbers-3에서 배운다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | → Numbers-3: 십팔이 욕과 소리가 비슷해서 native Korean으로 바꿔 말할 때가 많다고 말하고, 그 말은 다음 레슨에서 가르친다고 예고한다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | → Numbers-4: 일이백 명에서 명이 사람을 세는 unit이고 그런 말을 counter라고 한다는 것까지 말한다. 자세한 것은 Numbers-4에서 배운다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | → Numbers-6: 0.15를 영쩜일오로 읽는 것을 먼저 본다. 소수를 읽는 법은 Numbers-6에서 배운다 | Numbers-2 draft FINAL |
+| 자료 지정 | 확정 근거 2026-12-30 | 02_yt_md에서 쓸 수 있는 설명은 다 쓴다(Olleh 영상의 Sino-Korean 부분 YT-Numbers-2-4 포함). 어떻게 쓸지는 Numbers-2 작업 중에 정한다. 뺀 것(2027-01-01): 쩔어 가사, Instagram의 113백만, 중국어 숫자 비교, 영상(above zero), 경 이상의 단위 | 9월 피드백, Ji 별도지정(2026-12-30), Numbers-2 outline v5 |
+
+- 자료 메모: `outline_ji` [Numbers-2_outline_ji.md](03_Numbers/2_Sino-Korean_numbers/outline/outline_ji/Numbers-2_outline_ji.md)(Ji, 2026-11-03). 짧은 순서표다. outline Agent는 반드시 읽는다. raw [2_Sino-Korean_numbers/](../../01_raw/01_by_level_lesson/03_Numbers/2_Sino-Korean_numbers/): 01_Ji_draft 1개(참고. 온도, 돈, 수학까지 들어 있다), 02_yt_md 4개, 04_HTSK 2개.
+- 상태: Ji 확인 2026-12-30. outline v5 Ji 확인 2027-01-01 ([Numbers-2_outline_v5.md](03_Numbers/2_Sino-Korean_numbers/outline/Numbers-2_outline_v5.md)). 영어 대사 최종본 Ji 확정 2027-01-01 ([Numbers-2_draft_FINAL.md](03_Numbers/2_Sino-Korean_numbers/draft/Numbers-2_draft_FINAL.md)). outline v10 Ji 확인 2027-01-01 ([Numbers-2_outline_v10.md](03_Numbers/2_Sino-Korean_numbers/outline/Numbers-2_outline_v10.md))
+
+#### Numbers-3 Native Korean numbers
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2027-01-01 | Native-Korean은 Cardinal numbers, 곧 뭘 세는 용도로 쓴다. 순 우리말, "pure" Korean이라는 뜻은 Hangul-1과 Numbers-1에서 배웠으니 여기서 다시 말하지 않는다 | outline_ji 1, 2, Numbers-3 draft v2_ji_01에서 Ji가 뺌(2027-01-01) |
+| 꼭 이해시킬 것 | 확정 근거 2027-01-01 | Native-Korean은 아흔아홉까지밖에 없다. 백부터는 Sino-Korean이 필요하다. 101마리를 세는 법은 Numbers-4에서 가르친다 | outline_ji 4, Numbers-2 draft FINAL, Numbers-3 outline v1에 대한 Ji 피드백(2027-01-01) |
+| 다루는 것 | 확정 근거 2026-12-30 | 서수는 다루지 않는다. outline_ji 5, 6에 남아 있지만 뺐다 | Ji 별도지정(2026-12-30): 같은 날 Round 20 Q1의 답(Numbers-3)을 바꿈 |
+| 다루는 것 | 확정 근거 2026-12-30 | 하나부터 열, 그리고 열, 스물, 서른, 마흔, 쉰, 예순, 일흔, 여든, 아흔 | outline_ji 3, 4 |
+| 다루는 것 | 확정 근거 2026-12-30 | 경계: Numbers-3은 Native-Korean 심화다. 답하는 질문은 "Native-Korean 숫자는 어떻게 세고, 어디에, 어디까지 쓰나"다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2027-01-01 | Native-Korean을 어디에 쓰는지 말한다: Numbers-2에서 본 돈, 점수, 온도 같은 몇 가지 예외를 빼고 세는 것은 Native-Korean을 쓴다. 사람, 물건, 나이, 횟수는 이름만 댄다. 맛보기만 하고 다섯 명, 여든 살 같은 예는 들지 않는다 | Ji 별도지정(2026-12-30), Numbers-3 draft v4_ji_02에 적은 Ji 피드백(2027-01-01), raw YT-Numbers-1-3, YT-Numbers-4-8 |
+| 다루는 것 | 확정 근거 2027-01-01 | 시간에 Native-Korean과 Sino-Korean이 같이 쓰인다는 것은 여기서 말하지 않는다. Numbers-4에서 예고한다 | Numbers-3 draft v4_ji_02에 적은 Ji 피드백(2027-01-01) |
+| 레슨 사이 | 확정 근거 2026-12-31 | ← Numbers-1: cardinal은 Native-Korean이라고 배웠고, 숫자는 하나만 봤다. 여기서 그 숫자를 실제로 배운다 | Ji 별도지정(2026-12-30), Ji 대사 피드백(Numbers-1 draft v2_ji_01, 2026-12-31) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 이십은 십 앞에 이를 붙인 two tens라고 배웠다. 여기서는 그렇게 만들지 않고 스물, 서른을 따로 외운다고 비교한다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), Numbers-2 outline_ji 4 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 백을 배웠다. 여기서 아흔아홉 다음은 그 백을 쓴다고 잇는다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), outline_ji 4 |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-2: native Korean 숫자는 99까지만 있어서 100부터는 물건을 세도 Sino-Korean이 필요하다고 한 번 들었다. 여기서는 새것처럼 말하지 않는다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-2: 십팔이 욕과 소리가 비슷해서 native Korean으로 바꿔 말할 때가 많고, 그 말은 다음 레슨에서 배운다고 들었다. 여기서 열여덟을 가르치며 그 약속을 닫는다 | Numbers-2 draft FINAL |
+| 다루는 것 | 확정 근거 2027-01-01 | 발음은 규칙을 하나씩 짚지 않는다. 앞서 배운 sound change rule의 예외가 있다고만 알리고 숫자마다 발음을 들려준다. 일곱은 ㄴ insertion이 생기지 않는다: 열일곱 [여릴곱], 스물일곱 [스무릴곱], 서른일곱 [서르닐곱], 아흔일곱 [아흐닐곱] | Numbers-3 outline v1과 draft v2_ji_01에 대한 Ji 피드백(2027-01-01) |
+| 다루는 것 | 확정 근거 2027-01-01 | 전화번호 같은 nominal number를 읽을 때 일과 이가 비슷하게 들려 일을 하나, 이를 둘이라고 말하기도 한다 | Numbers-3 outline v1에 대한 Ji 피드백(2027-01-01), Numbers-3 draft v2_ji_01(2027-01-01), Numbers-3 draft v6_ji_03(2027-01-01), raw YT-Numbers-3-4 |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-4: 실제로 세는 방법은 다음 레슨에서 배운다고 예고한다 | outline_ji 6 |
+| 레슨 사이 | 확정 근거 2027-01-01 | → Numbers-4: 세려면 counter가 필요하고, 숫자 몇 개는 counter 앞에서 조금 바뀐다고 예고한다. 어느 숫자인지는 말하지 않는다 | Numbers-3 draft v4_ji_02에 적은 Ji 피드백(2027-01-01), Numbers-3 draft v6_ji_03(2027-01-01) |
+| 자료 지정 | 확정 근거 2026-12-30 | raw에서 쓸 수 있는 설명은 다 쓴다. Ji_draft는 뺀다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+
+- 자료 메모: `outline_ji` [Numbers-3_outline_ji.md](03_Numbers/3_Native_Korean_numbers/outline/outline_ji/Numbers-3_outline_ji.md)(Ji, 2026-11-03). 레슨 흐름이 있다. outline Agent는 반드시 읽는다. 5(Ordinal)와 6의 ordinal 설명은 Numbers-4로 갔으니 표의 확정 행을 따른다. raw [3_Native_Korean_numbers/](../../01_raw/01_by_level_lesson/03_Numbers/3_Native_Korean_numbers/): 01_Ji_draft 1개(쓰지 않음), 02_yt_md 4개, 04_HTSK 1개. YT-Numbers-3-4(Olleh rebelz)의 Native Korean 절은 50을 "신", 70을 "이른"으로 잘못 적었다. 맞는 말은 쉰, 일흔이고, 같은 영상의 Numbers-2 사본(YT-Numbers-2-4)에는 바르게 적혀 있다.
+- 상태: Ji 확인 2026-12-30. outline v2 Ji 확인 2027-01-01 ([Numbers-3_outline_v2.md](03_Numbers/3_Native_Korean_numbers/outline/Numbers-3_outline_v2.md)). 영어 대사 최종본 Ji 확정 2027-01-01 ([Numbers-3_draft_FINAL.md](03_Numbers/3_Native_Korean_numbers/draft/Numbers-3_draft_FINAL.md)). outline v5 Ji 확인 2027-01-01 ([Numbers-3_outline_v5.md](03_Numbers/3_Native_Korean_numbers/outline/Numbers-3_outline_v5.md))
+
+#### Numbers-4 How to count
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | Counting할 때는 Native-Korean을 쓰고, 숫자 뒤에 counter를 붙인다. 영어의 Two cups of water, One piece of paper와 같은 생각이다 | outline_ji 1 |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 올바른 순서는 Noun + 숫자 + counter다(연필 세 개). 영어는 숫자 + noun이다(Three pencils) | outline_ji 3 |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 중요한 것은 사물(개), 사람(명/분), 동물(마리)을 구별하는 것이다. 사람한테 개나 마리를 쓰면 굉장히 disrespectful하다 | outline_ji 4 |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 사물인데 counter를 모르면 "개"라고 하면 다 통한다. 책을 셀 때 권이 기억나지 않아 개라고 해도 틀린 것은 아니다 | outline_ji 4 |
+| 다루는 것 | 확정 근거 2026-12-30 | 기간을 말하는 말(시간, 분, 초, 달, 개월, 년)은 여기서 가르치지 않는다. Numbers-5에서 가르친다. 여기서는 몇 시예요?로 예고만 한다 | Ji 별도지정(2026-12-30): Round 20 Q2 |
+| 다루는 것 | 확정 근거 2026-12-30 | 서수를 여기서 자세히 가르친다. Native-Korean으로 만드는 번째(첫 번째, 두 번째)와 Sino-Korean으로 만드는 등(일등, 이등, 삼등), 위(일 위), 학년(일 학년)을 다 다룬다 | Ji 별도지정(2026-12-30), Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 번째와 등의 차이를 여기서 설명한다 | Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 살은 여기서 가르친다. 세는 Numbers-7에서 가르친다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | counter는 종류가 많아 전부 가르치지 않는다. 종류를 조사해 레슨에서 가르칠 것을 고르고, 나머지는 lesson summary file로 넘긴다. 대사에는 나머지 counter는 summary file을 참조하라는 안내를 넣는다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | counter 앞에서 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. 첫 예시는 가장 흔한 개로 든다 | outline_ji 2 |
+| 다루는 것 | 확정 근거 2027-01-01 | 20부터는 Sino-Korean으로도 센다. 열아홉 개 다음부터는 스무 개와 이십 개, 스무 마리와 이십 마리를 둘 다 쓴다. 나이는 큰 수도 Native-Korean 그대로 쓴다 | Ji 별도지정(2026-12-30), Numbers-3 outline v1에 대한 Ji 피드백(2027-01-01), raw YT-Numbers-4-8, YT-Numbers-1-3 |
+| 다루는 것 | 확정 근거 2027-01-01 | 101마리는 백한 마리와 백일 마리 둘 다 된다. 영화 제목 백한마리 달마시안은 백한마리로 굳어졌다 | Numbers-3 outline v1에 대한 Ji 피드백(2027-01-01) |
+| 다루는 것 | 확정 근거 2026-12-30 | counter의 뜻을 여기서 설명한다. 영어의 Two cups of water, One piece of paper와 비교한다 | outline_ji 1, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 지폐를 셀 때는 만 원짜리 두 장, 금액을 말할 때는 이만 원이라고 한다. 예로만 보여 준다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 개, 명(분), 마리, 살, 장, 권 등. 사람을 셀 때 명과 분의 구분(Honorific은 간략히) | outline_ji 4 |
+| 다루는 것 | 확정 근거 2026-12-30 | 가르칠 counter에 횟수를 세는 번(한 번, 두 번)도 넣는다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), raw 02_yt_md, 04_HTSK |
+| 다루는 것 | 확정 근거 2026-12-30 | One or two부터 Eight or nine까지 다 가르친다: 한두, 두세, 서너 혹은 세네, 네다섯, 대여섯(special case), 여서일곱, 일고여덟, 여덟아홉[여덜아홉]. 서너와 세네는 둘 다 쓰이고 interchangeable이지만, 현대에는 세네가 더 흔하다. 예닐곱이라는 말이 있지만 거의 쓰이지 않는다. 아홉열부터는 쓰이지 않는다 | outline_ji 5, 6, Ji 별도지정(2026-12-30): 서너를 더함 |
+| 다루는 것 | 확정 근거 2026-12-30 | How many: 몇 + counter + 이에요/예요. 몇 개예요?는 일단 통째로 외우고, 받침 뒤 이에요, 받침이 없으면 예요를 설명한다. 몇 살이에요?, 몇 시예요?까지 | outline_ji 끝 절(How many) |
+| 다루는 것 | 확정 근거 2026-12-30 | Ordinal numbers(first, second, third): 첫번째, 두번째, 세번째, 네번째. 다섯번째부터는 Native-Korean 그대로다 | Numbers-3 outline_ji 5 |
+| 다루는 것 | 확정 근거 2026-12-30 | 선별 후보 목록(전부 가르치는 것이 아니고, 가르칠 것은 아직 다 정하지 않았다). 이 레슨 raw에 나오는 counter(기간 제외): 개, 명, 분, 마리, 살, 장, 권, 잔, 병, 대, 자루, 번. Ji_draft에만 있는 것: 채, 그릇, 벌, 켤레, 군데, 곳 | raw 02_yt_md, 04_HTSK, Ji-Numbers-4-1 |
+| 다루는 것 | 확정 근거 2026-12-30 | 단위를 띄어 쓰는 규칙(차 한 대)은 Hangul-6에서 다루지 않고 이 레슨으로 넘겼다 | [Hangul-6_outline_v12.md](02_Hangul/6_Spacing_Special_Rules_띄어쓰기_사이시옷/outline/Hangul-6_outline_v12.md) "다루지 않음(Ji)" 줄 |
+| 다루는 것 | 확정 근거 2026-12-30 | "다섯번째부터 그대로"에 걸리는 수: 스무 번째, 그리고 열한 번째처럼 끝이 1~4인 수(열한, 열두, 열세, 열네) | raw Ji-Numbers-3-1, YT-Numbers-3-2 |
+| 다루는 것 | 확정 근거 2026-12-30 | 째(첫째, 둘째)와 번째의 차이는 raw에 있고 Numbers-3 outline_ji에는 번째만 있다 | raw YT-Numbers-3-2, Numbers-3 outline_ji 5와 대조 |
+| 다루는 것 | 참고 | 번째와 등의 차이를 설명할 후보: 차례는 번째, 등수는 등. 등과 위의 차이는 raw에도 없어 outline 때 조사한다 | Agent 추론 |
+| 다루는 것 | 참고 | raw의 예문은 상당수가 Level 1 문법(particle, 있어요, past tense)을 전제한다 | Agent 추론, raw YT-Numbers-4-3, YT-Numbers-4-7 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-1: ordinal이 무엇인지 배웠고, 만드는 법은 여기서 배운다고 들었다. 여기서 번째는 Native-Korean으로, 등, 위, 학년은 Sino-Korean으로 만든다고 보여 준다 | Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-1: ordinal은 Native-Korean으로도 Sino-Korean으로도 만든다고만 들었고, 첫 번째, 두 번째는 아직 보지 못했다. 여기서 counter 앞의 두 개, 세 개를 먼저 가르치고 두 번째, 세 번째도 같은 두, 세라고 잇는다. 하나만 다르다(첫 번째, 한 개) | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan. 2026-12-31, Numbers-1 draft v3 보고 Q3, draft v5 보고 Q1), Ji 대사 확정(Numbers-1 draft FINAL, 2027-01-01) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-1: thrice라는 말이 있지만 거의 쓰지 않는다고 들었다. 여기서 예닐곱도 그렇다고 설명한다 | outline_ji 6, Numbers-1 outline_ji 1 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 이십을 배웠다. 여기서 스무 개를 이십 개라고도 센다고 잇는다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-2: 일이백 명에서 명이 사람을 세는 counter라는 것을 들었다. 여기서는 새것처럼 말하지 않고, counter가 무엇인지 자세히 배운다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 일, 이, 삼을 배웠다. 여기서 그 숫자로 일등, 일 위, 일 학년을 말한다 | Numbers-1 outline v1에 대한 Ji 피드백(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 돈에는 Sino-Korean을 쓴다고 배웠다. 여기서 금액 이만 원과, 지폐를 세는 만 원짜리 두 장을 비교한다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-3: 사람, 물건, 횟수, 나이를 셀 때 Native-Korean을 쓴다고 배웠다. 여기서 명, 개, 번, 살을 붙여 실제로 센다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), Numbers-3 outline_ji 6 |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-3: 세려면 counter가 필요하고 숫자 몇 개가 counter 앞에서 조금 바뀐다는 예고만 들었다. 어느 숫자인지는 듣지 않았다. Numbers-3에서는 명, 살을 붙인 예를 들지 않았다. 여기서 한, 두, 세, 네, 스무를 가르친다 | Numbers-3 outline v1에 대한 Ji 피드백(2027-01-01), Numbers-3 draft v4_ji_02에 적은 Ji 피드백(2027-01-01), Numbers-3 draft v6_ji_03(2027-01-01) |
+| 다루는 것 | 확정 근거 2027-01-01 | 사진을 찍을 때 일, 이, 삼이 아니라 하나, 둘, 셋이라고 세는 것을 여기서 다룬다. Numbers-3에서 넘어왔고, Numbers-3에서는 말하지 않았다 | Numbers-3 draft v6_ji_03에 적은 Ji 피드백(2027-01-01) |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-5: 몇 시예요?를 가르치면서 다음 레슨 Dates & Time을 예고하고 마무리한다 | outline_ji 끝 절(How many) |
+| 레슨 사이 | 확정 근거 2027-01-01 | → Numbers-5: 시간은 Native-Korean과 Sino-Korean을 같이 쓰는 special case라고 여기서 처음 말하고, 자세한 것은 Dates & Time에서 배운다고 예고한다. Numbers-3에서는 말하지 않았다. 분·초에 Sino-Korean을 쓴다는 것도 아직 배우지 않았다 | Numbers-3 draft v4_ji_02에 적은 Ji 피드백(2027-01-01), Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-7: 살을 가르칠 때 한국의 나이는 Numbers-7에서 자세히 배운다고 예고한다 | outline_ji 4 |
+| 레슨 사이 | 확정 근거 2026-12-30 | → 1-13: 명과 분을 구분할 때 Honorific은 1-13에서 배운다고 예고한다. 영향: 1-13(확인 필요 행) | outline_ji 4, V8 1-13 Title |
+| 레슨 사이 | 확정 근거 2026-12-30 | → 1-5: 이에요/예요를 받침에 따라 나누는 규칙을 여기서 먼저 설명한다. 영향: 1-5(확인 필요 행) | outline_ji 끝 절(How many), 1-5 outline_ji "이에요 & 예요" |
+| 자료 지정 | 확정 근거 2026-12-30 | YT-Numbers-4-4의 "Pure Korean Number Ranges: 5 to 9"는 outline_ji와 충돌한다. Ji의 teaching을 우선한다 | outline_ji 6 AGENT 필독 |
+| 자료 지정 | 확정 근거 2026-12-30 | 충돌은 5 to 9 밖에도 있다. 같은 자료는 서너가 표준이고 세네는 비표준이라 격식 있는 글에서는 피하라고 한다. Ji의 teaching을 따라 둘 다 가르치고 세네가 더 흔하다고 말한다 | raw YT-Numbers-4-4 "1 to 4", Ji 별도지정(2026-12-30) |
+
+- 자료 메모: `outline_ji` [Numbers-4_outline_ji.md](03_Numbers/4_How_to_count/outline/outline_ji/Numbers-4_outline_ji.md)(Ji, 2026-11-03). 레슨 흐름 전체가 있다. outline Agent는 반드시 읽는다. 번호 6이 두 번 나온다(Five or six and beyond, How many). raw [4_How_to_count/](../../01_raw/01_by_level_lesson/03_Numbers/4_How_to_count/): 01_Ji_draft 1개(참고), 서수 자료는 [3_Native_Korean_numbers/](../../01_raw/01_by_level_lesson/03_Numbers/3_Native_Korean_numbers/)의 YT-Numbers-3-2(째와 번째), 02_yt_md 7개, 04_HTSK 2개.
+- 상태: Ji 확인 2026-12-30
+
+#### Numbers-5 Dates & Time
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 시는 Native-Korean, 분과 초는 Sino-Korean을 쓴다. 날짜는 모두 Sino-Korean이다 | raw Ji-Numbers-5-1, YT-Numbers-5-1, YT-Numbers-5-2 |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 시는 시각(세 시), 시간은 길이(세 시간)다. 월은 달 이름(삼월), 개월과 달은 길이(삼 개월, 세 달)다 | raw YT-Numbers-5-1 |
+| 다루는 것 | 확정 근거 2026-12-30 | 기간을 말하는 말(시간, 분, 초, 달, 개월, 년)을 여기서 가르친다 | Ji 별도지정(2026-12-30): Round 20 Q2 |
+| 다루는 것 | 확정 근거 2026-12-30 | 요일, 오전/오후, 반, 주(week)도 여기서 가르친다 | Ji 별도지정(2026-12-30): Round 20 Q3. 내용의 단서는 raw YT-Numbers-5-1, YT-Numbers-5-2 |
+| 다루는 것 | 확정 근거 2026-12-30 | 시, 시간, 분, 초 | V8 Numbers-5 brainstorm, 9월 피드백 |
+| 다루는 것 | 확정 근거 2026-12-30 | 몇일 VS 며칠: 왜 며칠로 쓰는지 여기서 설명한다. Hangul-6에서는 설명하지 않는다 | V8 Numbers-5 brainstorm, 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 5월 = 5월달. informal하게 5월달도 자주 쓴다는 것만 간략히 말한다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | Year/month/day, hours, minutes | V8 Numbers-5 brainstorm |
+| 다루는 것 | 확정 근거 2026-12-30 | How to count dates, months. Ji가 Korean Days(하루, 이틀, 사흘)와 Korean Months(한 달, 두 달) 자료를 이 레슨으로 옮겼다 | V8 Numbers-5 brainstorm, [261103_log.md](../../../00_daily_worklog/261103_log/261103_log.md), [260930_log.md](../../../00_daily_worklog/260930_log/260930_log.md) 3행(며칠·월달. 옛 Numbers-4가 지금의 Numbers-5) |
+| 다루는 것 | 확정 근거 2026-12-30 | 날짜는 year, month, day 순서로 쓴다. 달은 이름이 따로 없이 숫자 + 월이고, 6월은 유월, 10월은 시월이다 | raw Ji-Numbers-5-1, YT-Numbers-5-5 |
+| 다루는 것 | 확정 근거 2026-12-30 | 학생이 걸릴 만한 곳: 이십일이 20일인지 21인지, 사흘을 4일로 아는 것 | raw Ji-Numbers-5-1, YT-Numbers-5-6 |
+| 다루는 것 | 확정 근거 2026-12-30 | 하루부터 나흘, 그리고 열흘은 자주 쓰고 닷새부터 아흐레는 드물다. 이 말은 길이에만 쓰고 달력 날짜에는 쓰지 않는다 | raw YT-Numbers-5-6 |
+| 다루는 것 | 확정 근거 2026-12-30 | 달은 Native-Korean(한 달, 두 달), 개월과 년은 Sino-Korean(일 개월, 일 년)과 짝이다 | Ji 별도지정(2026-12-30), raw YT-Numbers-5-1 |
+| 다루는 것 | 확정 근거 2026-12-30 | 24시간: 시간(hours)은 한 시간, 두 시간처럼 Native-Korean을 쓴다. 그런데 24시간은 "스물네 시간"보다 "이십사 시간"이 더 흔하다. 한국에는 24시간 영업하는 가게가 많아서 "이십사 시간"이 하나의 표현으로 굳어졌다고 설명한다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 24시간제(군대 시간)는 Sino-Korean으로 읽는다고 간략히 알려 준다. 오전 한 시는 공일시, 오후 한 시는 십삼시다. 일상생활에서는 흔히 쓰지 않는다고 말한다 | Ji 별도지정(2026-12-30), raw Ji-Numbers-5-1 |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-2: Sino-Korean 숫자를 배웠고, 날짜에 쓴다는 것과 이 레슨에서 배운다는 것만 들었다. 분·초에 Sino-Korean을 쓴다는 것은 여기서 처음 배운다. 연, 월, 일도 그 숫자로 말한다 | Ji 별도지정(2026-12-30), Numbers-2 draft FINAL, raw YT-Numbers-5-1, YT-Numbers-5-2 |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-4: 시간에는 Native-Korean과 Sino-Korean이 같이 쓰인다고 들었다. 여기서 시와 시간은 Native-Korean, 분·초는 Sino-Korean이라고 나눠 보여 준다 | Ji 별도지정(2026-12-30), Numbers-3 draft v4_ji_02에 적은 Ji 피드백(2027-01-01) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-4: 몇 시예요?를 배웠다. 여기서 세 시 삼십 분처럼 대답한다 | Ji 별도지정(2026-12-30), Numbers-4 outline_ji 끝 절(How many) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-4: 20부터는 Sino-Korean으로도 센다고 배웠다(스무 개, 이십 개). 여기서 이십사 시간을 그것과 연결한다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 0을 공 또는 영으로 읽는다고 배웠다. 여기서 공일시를 그것과 연결한다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-6: 다음은 한국어로 수학을 말하는 법이라고 예고한다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 참고 | → 3-1, 3-3: 시간에 붙는 에, 부터, 까지는 Time & Place 레슨에서 다룬다 | V8 3-1 Title, 3-3 brainstorm, raw YT-Numbers-5-2 |
+
+- 자료 메모: `outline_ji` 없음. Ji의 판단은 V8 brainstorm, worklog, 9월 피드백, 2026-12-30 답에 있다. raw [5_Dates_Time/](../../01_raw/01_by_level_lesson/03_Numbers/5_Dates_Time/): 01_Ji_draft 1개(참고. "다음 레슨은 counter words"는 옛 순서다), 02_yt_md 7개.
+- 상태: Ji 확인 2026-12-30
+
+#### Numbers-6 Doing Math in Korean
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 수학에는 Sino-Korean을 쓴다. 배 앞에서만 Native-Korean을 쓴다(두 배, 세 배) | raw YT-Numbers-6-1, HTSK-Numbers-6-3 |
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | 분수는 영어와 반대로 분모를 먼저 읽는다(이분의 일). "둘로 나눈 것 가운데 하나"라는 뜻이다 | raw Ji-Numbers-2-1 Math, YT-Numbers-6-1, HTSK-Numbers-6-3 |
+| 다루는 것 | 확정 근거 2026-12-30 | 사칙연산은 간략히, 이름과 식 하나씩: 삼 더하기 오는 팔, 십 빼기 사는 육, 이 곱하기 삼은 육, 십 나누기 이는 오. V8의 etc에는 소수점과 마이너스만 넣고, 루트와 제곱은 다루지 않는다 | Ji 별도지정(2026-12-30): Round 20 Q4. raw에는 사칙연산을 읽는 말이 없다 |
+| 다루는 것 | 확정 근거 2026-12-30 | 배와 분수(분의)는 직접 설명한다. 배는 Olleh 영상에 없어 HTSK-Numbers-6-3을 쓴다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | "분의"의 발음 [부네]도 곁들여 다룬다 | Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 더하기, 빼기, 나누기, 곱하기, 배, 분의, etc | V8 Numbers-6 brainstorm |
+| 다루는 것 | 확정 근거 2026-12-30 | 소수점은 점으로 읽고 점 뒤는 숫자를 하나씩 읽는다(삼 점 일사). 0은 점 앞에서 영, 점 뒤에서 보통 공이다 | raw Ji-Numbers-2-1 Math, YT-Numbers-6-1 |
+| 다루는 것 | 확정 근거 2026-12-30 | 2분의 1은 보통 반이라고 한다 | raw HTSK-Numbers-6-3 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 마이너스와 영을 배웠다. 여기서 그 말로 음수와 소수점 앞의 0을 읽는다 | Numbers-2 outline_ji 6 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2: 전화번호에서 0을 공이라고 읽었다. 여기서 소수점 뒤의 0도 보통 공이라고 잇는다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), raw Ji-Numbers-2-1 Math |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-2: 0.15를 영쩜일오로 읽는 것을 봤다. 여기서 소수를 읽는 법으로 넓힌다 | Numbers-2 draft FINAL |
+| 레슨 사이 | 확정 근거 2027-01-01 | ← Numbers-2: 점수의 점은 앞 글자의 받침에 따라 점이나 쩜이라고 배웠다(삼점). 여기서 소수점의 점은 앞 숫자와 상관없이 쩜이라고 짚어 준다(3.14 = 삼쩜일사) | Agent 제안, Ji 승인(2027-01-01) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-4: 두 개, 세 개처럼 둘이 두, 셋이 세로 바뀌는 것을 배웠다. 여기서 두 배, 세 배도 같다고 잇는다 | raw HTSK-Numbers-6-3 |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-5: 세 시 반의 반을 배웠다. 여기서 2분의 1도 보통 반이라고 한다고 잇는다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), raw HTSK-Numbers-6-3 |
+| 레슨 사이 | 확정 근거 2026-12-30 | → Numbers-7: 다음은 나이라고 예고한다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 참고 | → 5-11, 5-12: 두 배 더 강해요처럼 비교하는 문장(보다, 만큼, 에 비해서)은 Comparison 레슨의 문법이다 | V8 5-11, 5-12 brainstorm, raw HTSK-Numbers-6-3 |
+| 자료 지정 | 확정 근거 2026-12-30 | YT-Numbers-6-1(Olleh rebelz)의 수학 부분을 전부 가져온다. 루트와 제곱은 뺀다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+
+- 자료 메모: `outline_ji`와 Ji_draft가 없다. Numbers-2의 Ji_draft(Ji-Numbers-2-1)에 Math 절이 있다(참고). raw [6_Doing_Math_in_Korean/](../../01_raw/01_by_level_lesson/03_Numbers/6_Doing_Math_in_Korean/): 02_yt_md 1개, 04_HTSK 2개. YT-Numbers-6-1은 제곱을 "제국"으로 잘못 적었다. HTSK-Numbers-6-1은 Numbers-2, 3, 4에 있는 것과 같은 글이고, 수학은 Sino-Korean을 쓴다는 말만 있다.
+- 상태: Ji 확인 2026-12-30
+
+#### Numbers-7 Age
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 꼭 이해시킬 것 | 확정 근거 2026-12-30 | international age(만 나이)는 0살에서 시작해 생일마다, Korean age(세는 나이)는 1살에서 시작해 1월 1일마다 한 살을 먹는다. 계산은 올해 - 태어난 해 + 1 | raw Ji-Numbers-7-1, YT-Numbers-7-3 |
+| 다루는 것 | 확정 근거 2026-12-30 | 살 vs 세: 세는 여기서 가르친다. 가르칠 때 Numbers-4에서 가르친 살을 remind 시킨다 | V8 Numbers-7 brainstorm, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 빠른 년생 | V8 Numbers-7 brainstorm, 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 제도 설명보다 나이 표현의 언어, 문화 차이에 집중한다 | 9월 피드백, Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | Korean age vs international | V8 Numbers-7 brainstorm |
+| 다루는 것 | 확정 근거 2026-12-30 | 만 나이 법은 한 번만 말한다: 법은 만 나이로 바뀌었지만, 일상 인간관계, 사회, 문화에서는 사실상 바뀐 것이 없다 | Ji 별도지정(2026-12-30): 조사 결과를 보고 A |
+| 다루는 것 | 확정 근거 2026-12-30 | 살은 Native-Korean, 세는 Sino-Korean과 짝이다(팔십오 세). 세는 격식 있는 자리나 어르신의 나이에 쓴다 | raw YT-Numbers-4-2 "Formal Age Counting with 세", Ji 별도지정(2026-12-30) |
+| 다루는 것 | 확정 근거 2026-12-30 | 태어난 해로 나이를 말하는 년생(구십년생, 구공년생) | raw Ji-Numbers-7-1, YT-Numbers-7-2 |
+| 다루는 것 | 확정 근거 2026-12-30 | 빠른 년생은 1월부터 3월 초에 태어나 한 해 일찍 입학한 사람이다. 2009년에 입학 기준일이 1월 1일로 바뀌어 새로 생기지 않는다 | raw Ji-Numbers-7-1, YT-Numbers-7-1 |
+| 다루는 것 | 확정 근거 2026-12-30 | 배경(레슨에는 위의 법 한 문장만 넣는다): 2023-06-28부터 행정·민사상 나이는 따로 정한 것이 없으면 만 나이다. 초등학교 입학, 술·담배, 병역, 공무원 시험은 태어난 해 기준이다(2023년 6월 법제처 설명 기준. 법 조문 원문은 확인하지 못함). Ji_draft의 음주 나이와 2025년 기준 계산은 outline 때 다시 본다 | [법제처: 바뀌는 것과 바뀌지 않는 것](https://moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=135757) |
+| 레슨 사이 | 확정 근거 2026-12-30 | 다음에 무엇을 배우는지 예고하지 않고 Numbers 섹션만 닫는다 | Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-4: 살과 몇 살이에요?를 배웠고, 한국의 나이는 여기서 자세히 배운다고 들었다. 여기서 살을 떠올리게 하고 세와 Korean age를 가르친다 | Numbers-4 outline_ji 4, 끝 절(How many), Ji 별도지정(2026-12-30) |
+| 레슨 사이 | 확정 근거 2026-12-30 | ← Numbers-2, Numbers-5: 0을 공이라고 읽는 것(2)과 년(5)을 배웠다. 여기서 구공년생을 읽는다 | Agent 제안, Ji 승인(2026-12-30, Numbers 수정 plan), raw Ji-Numbers-7-1 |
+| 레슨 사이 | 확정 근거 2026-12-31 | ← Numbers-1: Olleh rebelz의 Korea's Two Number Systems Explained 영상 링크가 이 레슨의 lesson summary file에 있고, 섹션을 끝낸 뒤 복습으로 보라고 들었다. summary file에 그 링크를 넣는다(YT-Numbers-1-5) | Ji 대사 피드백(Numbers-1 draft v4_ji_02, 2026-12-31) |
+| 레슨 사이 | 참고 | → 1-2, 1-8: 1-2는 동갑과 나이에 따른 말투를, 1-8은 첫 만남에 나이를 묻는 까닭을 다룬다. 형, 누나, 오빠, 언니 같은 호칭은 Ji_draft가 Level 1의 대명사 레슨으로 미룬다 | 1-2 draft v10_ji_04, 1-8 outline_ji, raw Ji-Numbers-7-1 |
+| 레슨 사이 | 참고 | → 1-5: 나이가 어떻게 되세요?는 1-5에서 통째로 외우게 한다 | [261114_log.md](../../../00_daily_worklog/261114_log/261114_log.md) 243행(Ji 요청 2026-11-14) |
+| 레슨 사이 | 참고 | → 1-2: 지금 1-2 판은 Korean age 계산법을 Numbers-7에서 배운 것으로 보고 다시 가르치지 않는다 | 1-2 draft v10_ji_04의 동갑 자리 주석 |
+| 자료 지정 | 확정 근거 2026-12-30 | 1-2의 나이 설명을 참고하고 1-2와 coherent하게 기획한다. 1-2 FINAL은 아직 없어 지금 최신 판은 [1-2_draft_v10_ji_04.md](Level_1/2_Showing_Respect/draft/1-2_draft_v10_ji_04.md)의 7, 9, 11절이다 | Ji 별도지정(2026-12-30) |
+
+- 자료 메모: `outline_ji` 없음. Ji의 판단은 V8 brainstorm, 9월 피드백, 2026-12-30 답이다. [260930_log.md](../../../00_daily_worklog/260930_log/260930_log.md) 3행에 Ji가 나이 문화의 경계를 정했다고 적혀 있고, 그 내용은 9월 피드백에 있다. raw [7_Age/](../../01_raw/01_by_level_lesson/03_Numbers/7_Age/): 01_Ji_draft 1개(참고. Ji 본인이 빠른 년생이라는 경험이 있다), 02_yt_md 3개(2018년, 2020년 영상).
+- 상태: Ji 확인 2026-12-30
 
 ### Level 1
 
@@ -487,6 +715,14 @@
 - 자료 메모: `outline_ji` [02_product/02_course_creation/production/Level_1/3_Yes_No/outline/outline_ji/1-3_outline_ji.md](Level_1/3_Yes_No/outline/outline_ji/1-3_outline_ji.md)(Ji, 2026-11-13). Ji가 원한 흐름과 꼭 넣을 것·피할 것(예문은 최대한 단순하게, 예문 앞 disclaimer, 4MAT·CLEAR)이 있다. outline Agent는 반드시 읽는다. 클립: 레슨 폴더 `display/`의 mp4 7개(`outline_ji`가 쓰는 Tressuni 클립 포함). raw [Level_1/3_Yes_No/](Level_1/3_Yes_No/): 01_Ji_draft, 02_yt_md, 03_Amira(참고).
 - 상태: 초안, Ji 확인 전
 
+#### 1-5 A is B - To be 이다
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 레슨 사이 | 확인 필요 | ← Numbers-4: Numbers-4가 이에요/예요를 받침에 따라 나누는 규칙을 먼저 설명한다. 학생은 Numbers를 듣지 않고 올 수 있다. 이 레슨에서 어떻게 다룰지 이 섹션 계획 때 확인한다 | Numbers-4 항목 레슨 사이 "→ 1-5" 행 |
+
+- 상태: 확인 요청만
+
 #### 1-10 Present & Past tense Conjugation
 
 | 칸 | 구분 | 내용 | 출처 |
@@ -502,3 +738,11 @@
 
 - 자료 메모: `outline_ji` [02_product/02_course_creation/production/Level_1/10_Present_Past_tense_Conjugation/outline/outline_ji/1-10_outline_ji.md](Level_1/10_Present_Past_tense_Conjugation/outline/outline_ji/1-10_outline_ji.md)(Ji, 419줄). 레슨 흐름 전체가 있다. outline Agent는 반드시 읽는다. V8 brainstorm은 "`outline_ji.md`로 대체"다. raw [Level_1/10_Present_Past_tense_Conjugation/](Level_1/10_Present_Past_tense_Conjugation/): 01_Ji_draft, 02_yt_md, 03_Amira, 04_HTSK(참고).
 - 상태: 초안, Ji 확인 전
+
+#### 1-13 Honorific & Humble Speech
+
+| 칸 | 구분 | 내용 | 출처 |
+|---|---|---|---|
+| 레슨 사이 | 확인 필요 | ← Numbers-4: Numbers-4가 사람을 셀 때 명과 분을 구분하며 Honorific은 1-13에서 배운다고 예고한다. 이 레슨에서 이어받을지 이 섹션 계획 때 확인한다 | Numbers-4 항목 레슨 사이 "→ 1-13" 행 |
+
+- 상태: 확인 요청만

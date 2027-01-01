@@ -6,21 +6,21 @@ Claude Code 메인 세션 2de3ff7a(2026-12-30 00:52~04시쯤)가 한 일과, 컴
 
 - Ji가 v1을 직접 고쳐 v2([Hangul-7_draft_v2_ji_01.md](../draft/Hangul-7_draft_v2_ji_01.md))를 만들었고, 메인 세션이 검토한 뒤 Ji 승인으로 v3([Hangul-7_draft_v3_ji_edit_01.md](../draft/Hangul-7_draft_v3_ji_edit_01.md))를 썼다. **Ji가 v3를 그대로 FINAL([Hangul-7_draft_FINAL.md](../draft/Hangul-7_draft_FINAL.md))로, outline v4([Hangul-7_outline_v4.md](../outline/Hangul-7_outline_v4.md))를 확정했다(2026-12-30).**
 - v1에 대한 Ji의 첫 말: "v1치고는 꽤 퀄리티가 나쁘지 않게 나왔어."
-- Round 15의 두 질문은 답이 끝났고 v3와 outline v4에 들어갔다. Q2는 2026-12-30 낮에 Ji가 새로 정한 것이 앞의 "QR 빼기"를 대신한다.
+- Round 15의 두 질문은 답이 끝났고 v3와 outline v4에 들어갔다. Q2는 2026-12-30 낮에 Ji가 새로 정한 것이 앞의 "QR 빼기"를 대신한다. → 2026-12-30 저녁에 Ji가 QR 코드를 빼기로 다시 정함(FINAL, outline v5).
 
 | 질문 | 지금 v1 | 확정(Ji OK) | 까닭 |
 |---|---|---|---|
 | Round 15 Q1. 이응에 aspirated 짝이 없다는 말을 뺄까 | "미음, 니은, 이응, and 리을, which don't have an aspirated or a tense version, and 히읗 is right next to them." | "Then in the middle row, you have 미음, 니은, 이응, 리을, and 히읗, which don't have a tense version." | Hangul-4 FINAL의 화면 표에 ㅎ이 ㅇ의 aspirated 자리에 있다. 이 설명은 메인 세션이 outline에 더한 것이다 |
 | Round 15 Q2. 사이트 안내에서 QR 코드를 뺄까 | "you can also scan the QR codes on your screen" | QR은 두고, 폰으로 찍으면 링크를 복사해 자기에게 보내고 컴퓨터에서 열라고 안내(Round 16 Q2) | QR은 폰에서 열리는데 두 사이트는 컴퓨터에서만 된다 |
 
-- vault의 변경은 커밋하지 않았다.
+- 2026-12-30 14:28에 post-Hangul-7으로 push함(mp4 제외).
 
 ## 2. 이어서 할 일
 
 1. (끝남) Ji의 v1 피드백: Ji가 v2에서 영어를 직접 고쳤다.
 2. (끝남, 잠정) 근거가 있던 곳 가리기: [Hangul-7_draft_v2tov3_수정기록.md](../수정기록/Hangul-7_draft_v2tov3_수정기록.md) 1절. 까닭이 대부분 추정이라 Ji 확인이 필요하다.
 3. (끝남) v3와 outline v4.
-4. (끝남) FINAL. 이 흐름을 확정할지 Ji가 정한다(production_guide_v3 step 3의 "Hangul-7 시험").
+4. (끝남) FINAL. Numbers-1도 같은 방식으로 하기로 했지만(Ji 2026-12-30) Numbers-1 v1은 다른 방법으로 썼고, 이 흐름은 확정하지 않았다(Ji 2026-12-31). Numbers-2부터 draft v1이 잘 나올 때까지 작업 흐름을 바꾼다(Ji 2027-01-01, [261231_작업흐름_기획_handoff.md](../../../../draft_qc/261231/261231_작업흐름_기획_handoff.md)). Ji의 평가는 [과정_기록.md](../../../../instructions/05_self-improve/과정_기록.md) #103에 있다.
 5. 다음 레슨은 커리큘럼 순서로 Numbers-1이다. Ji 글이 없는 첫 레슨은 Numbers-6이고, 이 방법의 진짜 확인은 거기서 된다. Hangul-7에는 Ji가 쓴 outline_ji가 있다.
 
 미뤄 둔 일(Ji가 시작하라고 할 때): spector 기획(고쳐 쓰지 않고 짚기만 함, 잠정 OK), router와 외부 API 조사(별도 세션), display_guide, 대사_guide_v3를 _archive로 옮길지, Hangul-6 outline v12 머리의 "Ji 확인 전" 문구.
@@ -45,6 +45,8 @@ Claude Code 메인 세션 2de3ff7a(2026-12-30 00:52~04시쯤)가 한 일과, 컴
 ## 4. 다음 레슨에 쓰기, 그리고 batch로 가는 길
 
 Ji의 방향(2026-12-30): 이 방법을 다음 레슨에서 더 쌓아 결국 여러 레슨을 batch로 쓴다. batch의 방법은 아직 정하지 않았다.
+
+**Numbers-2부터는 자료를 파일 하나로 묶지 않는다(Ji 2027-01-01).** 레슨 폴더의 지시서가 각 자료를 가리키고 읽을 곳과 용도를 적는다. 본보기: [270101_Numbers-2_대사_지시서.md](../../../03_Numbers/2_Sino-Korean_numbers/지시서/270101_Numbers-2_대사_지시서.md). 아래 묶음 표와 프로그램은 Hangul-7에서 한 방법의 기록이다.
 
 **묶음에서 레슨마다 바꿀 것과 그대로 둘 것**
 

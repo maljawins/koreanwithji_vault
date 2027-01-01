@@ -17,7 +17,7 @@ description: Korean With Ji 레슨의 영어 대사(학생이 들을 말과 화�
 
 ## 1. 읽기
 
-1. 지시서, 그 레슨 outline(Ji 확인 판), 레슨 계획 항목. dwight는 dwight_guide §3 순서대로.
+1. 지시서, 그 레슨의 가장 새 outline(v1을 쓸 때는 Ji 확인 전이다), 레슨 계획 항목. dwight는 dwight_guide §3 순서대로.
 2. 위 기준 문서. 대사_guide_v4는 §0~§6 전체.
 
 ## 2. 쓰기 바로 전: 목소리 다시 읽기
@@ -30,7 +30,7 @@ outline 부분마다 학생이 한 걸음씩 무엇을 얻는지(beat)를 순서
 
 - 판별 질문: **이 beat가 기대는 말(용어, 예, 앞 결론)을 학생이 이미 들었나?** 안 들었으면 그 말을 먼저 세우는 beat를 앞에 둔다.
   - 먼저 세우는 것은 학생이 아직 듣지 않은 말이다. 이미 들은 말이 멀리 있다고 다시 부르는 문장을 더하지 않는다. 그 자리가 어색하면 문장을 다시 쓴다(V4-001, Ji 2026-12-14 빌드 5 Q8. 예: Hangul-1 #14 "Earlier, I said"를 Ji가 지움).
-- 렌즈(4MAT·CLEAR, [v4 재료](../../../02_product/02_course_creation/instructions/05_self-improve/재료/대사_guide_v4_재료.md) V4-007 시험 중): beat마다 학생이 여기서 왜 듣는지(Why), 아는 것 어디에 붙는지(Link), 한 줄로 남길 것(Abstraction)이 **들리는가.** 이미 들리면 더하지 않는다. 모양은 실례집 §11-4 매핑 열과 프로필 §10에서 본다. 물음, 다시 짚기, 곱씹는 맺음, 안내로 채우지 않는다(Hangul-1 Agent 몫이 이 모양이었다).
+- 렌즈(4MAT·CLEAR, [v4 재료](../../../02_product/02_course_creation/instructions/05_self-improve/재료/대사_guide_v4_재료.md) V4-007 시험 중): beat마다 학생이 여기서 왜 듣는지(Why), 아는 것 어디에 붙는지(Link), 한 줄로 남길 것(Abstraction)이 **들리는가.** 이미 들리면 더하지 않는다. 모양은 실례집 §11-4 매핑 열에서 본다. 물음, 다시 짚기, 곱씹는 맺음, 안내로 채우지 않는다(Hangul-1 Agent 몫이 이 모양이었다).
 - outline의 내용과 뜻은 바꾸지 않는다. 순서를 다르게 엮는 법은 대사_guide_v4 §2의 1번을 따른다(Ji 2026-12-30).
 
 ## 4. 덩어리 단위로 쓰기

@@ -177,7 +177,7 @@ Whenever a sentence ends in 요, like 안녕하세요, which means "Hello", you 
 
 THIS is the one you'll be using most of the time, especially if you visit Korea, since most of the people you'll meet there will be strangers.
 
-And you want to sound polite to them, but without coming off too cold or distant, which exactly what this speech level lets you do. It's informal, so you sound warm and friendly, and it's high, so you still sound polite and respectful.
+And you want to sound polite to them, but without coming off too cold or distant, which is exactly what this speech level lets you do. It's informal, so you sound warm and friendly, and it's high, so you still sound polite and respectful.
 
 <!-- v2 결정 12, 15(잠정): 친해도 나이 많은 상대에게는 보통 요. 이유(나이 많은 쪽만 말을 놓는다)는 Informal Low에서 닫는다. 근거 YT-1-2-21 L36·L86, YT-1-2-4 L87~L89, YT-1-2-1 L82 -->
 
@@ -265,7 +265,7 @@ Honorific speech and speech levels are NOT the same thing. The speech level you 
 
 <!-- 4MAT How: 한 상황에서 반말(TO)과 honorific(ABOUT)을 함께 쓴다 -->
 
-Let's say you're talking to your best friend about your grandmother. The speech level you'd use would be of course be informal low, because it's your best friend you're talking TO. But you'd use honorific speech in your sentence to address your grandmother, because she's the one you're talking ABOUT.
+Let's say you're talking to your best friend about your grandmother. The speech level you'd use would of course be informal low, because it's your best friend you're talking TO. But you'd use honorific speech in your sentence to address your grandmother, because she's the one you're talking ABOUT.
 
 This is pretty much all you need to know about honorific speech for now. We'll learn it in more detail in lesson thirteen.
 
@@ -281,7 +281,7 @@ For example, there are two ways to say "I" in Korean: 나, and the humble versio
 
 One thing to remember is that you'd only use "나" for 반말, not "저". Using 저 sounds super weird in 반말, because it logically makes no sense to lower yourself when you speak in 반말.
 
-And you'd usually go with 저 when you speak in 존댓말, not 나. That's not to say you'll NEVER people use 나 in 존댓말. It usually happens when an older person speaks to someone younger than them. But they can only get away with it just because they're older.
+And you'd usually go with 저 when you speak in 존댓말, not 나. That's not to say you'll NEVER hear people use 나 in 존댓말. It usually happens when an older person speaks to someone younger than them. But they can only get away with it just because they're older.
 
 So unless you're clearly a lot older than the listener, it's better to stick with 저 whenever you speak in 존댓말 as a general rule of thumb.
 

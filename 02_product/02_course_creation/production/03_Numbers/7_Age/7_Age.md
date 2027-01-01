@@ -25,4 +25,4 @@
 - [feedback/](feedback/): dwight 보고와 Brian 보고. 지금은 비어 있다.
 - [self-check/](self-check/): 셀프 체크 자료. 폴더 체계는 spector 기획에서 정한다(Ji 2026-12-24). 지금은 비어 있다.
 - [display/](display/): 영상 편집 때 붙일 자료. 입력이 아니다. 지금은 비어 있다.
-- 레슨 계획: 이 레슨 항목은 아직 없다([production/lesson_plan_input.md](../../lesson_plan_input.md)).
+- 레슨 계획: 이 레슨 항목이 있다. Ji 확인 2026-12-30이다([production/lesson_plan_input.md](../../lesson_plan_input.md)).

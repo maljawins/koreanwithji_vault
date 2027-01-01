@@ -27,7 +27,7 @@ AI voiceover: 맞춤법대로 쓴 단어는 AI가 이미 바뀐 소리로 읽는
 
 In the last lesson, you learned that when you hold the tension from 악 and go straight into 기, you get a tense 쌍기역 sound, so it sounds like 아끼.
 
-But if you look at the actual spelling, there's no 쌍기역 in it. It's the 기역 받침 that changed the sound of the next one.
+But if you look at the actual spelling, there's no 쌍기역 in it. It's the 기역 받침 that changed the sound of the next syllable.
 
 So you've already learned ONE of the sound change rules, where one consonant affects the sound of the next one. And before we get into the rest of them, there are a couple of things you need to understand.
 

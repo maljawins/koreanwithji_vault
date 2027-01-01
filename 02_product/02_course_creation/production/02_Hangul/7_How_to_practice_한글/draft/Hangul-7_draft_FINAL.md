@@ -8,7 +8,7 @@ effort:
 토큰소모금액:
 입력:
   - "[Hangul-7_draft_v3_ji_edit_01.md](Hangul-7_draft_v3_ji_edit_01.md)"
-메모: "Ji가 v3_ji_edit_01을 그대로 FINAL로 확정"
+메모: "Ji가 v3_ji_edit_01을 그대로 FINAL로 확정. 그 후 일부 수정. 타자 연습 사이트 QR코드 빼기로 결정함."
 ---
 
 <!--
@@ -24,11 +24,9 @@ effort:
 
 You've now learned all 19 consonants and 21 vowels of 한글, but you're probably wondering how you're supposed to memorize them.
 
-No matter what you're learning, the best way to remember it is to USE it. And since you're learning Korean online, you're going to be typing 한글 a lot more than writing it by hand. Whether you're looking up a word in the dictionary, checking how it's pronounced, or searching for something in Korean, you'll obviously need to TYPE it in 한글.
+No matter what you're learning, the best way to remember it is to USE it. And since you're learning Korean online, you're going to be typing 한글 a lot more than writing it by hand. Whether you're looking up a word in the dictionary, checking how it's pronounced, or searching for something in Korean, you'll obviously need to TYPE it in 한글. And once you learn how to type 한글, you won't have to sit there trying to memorize it "manually" because your FINGERS will remember 한글 FOR you.
 
 > 화면: 사전 검색창, 발음 듣기 버튼, 검색 엔진 검색창이 말하는 순서대로 뜬다. 세 칸 모두에서 커서가 깜빡인다.
-
-That's why the first thing I want you to work on is typing. And once you learn how to type in Korean, your fingers will remember 한글 FOR you.
 
 > 화면: 한국어 자판 위의 두 손.
 
@@ -43,13 +41,13 @@ That's why the first thing I want you to work on is typing. And once you learn h
 
 Typing 한글 is not as difficult as you might think because it fits into the QWERTY layout almost perfectly. The English alphabet has 26 letters in total and 한글 has 24 basic letters, with 14 basic consonants and 10 basic vowels. Note that I said "basic." I'll get to double consonants and compound vowels in a minute.
 
-Now, with just two fewer letters, there's enough space on the keyboard for all 24 basic characters. And unlike the QWERTY English keyboard, where the letters are scattered all over the place, the Korean keyboard is neatly divided into two halves, with consonants on the left side and vowels on the right.
+Now, with just two fewer letters, there's enough space on the keyboard for all 24 basic characters. And unlike the English keyboard, where the letters are scattered all over the place, the Korean keyboard is neatly divided into two halves, with consonants on the left side and vowels on the right.
 
-So you type the consonants with your left hand and the vowels with your right. And as you learned, every block starts with a consonant, followed by a vowel. So for each block, you start with your left hand and then use your right, and if there's a 받침, you come back to your left.
+And as you learned, every syllable block starts with a consonant, followed by a vowel. So you start with your left hand and then use your right, and if there's a 받침, you come back to your left.
 
 > 화면: 자음 키와 모음 키를 다른 색으로 칠한 한국어 자판. 한 han을 치며 왼쪽(ㅎ), 오른쪽(ㅏ), 왼쪽(ㄴ)이 차례로 켜진다.
 
-For example, the word 한글 has two syllable blocks and each block is made up of one main consonant, a vowel, and a 받침. To type it, you press the keys for 히읗, 아, and 니은, in that order, and they come together as 한. Then you type 기역, 으, 리을, and they come together as 글.
+For example, to type 한글, you press the keys for 히읗, 아, and 니은, and get "한." Then you type 기역, 으, 리을, to get 글. The way it works is very straightforward.
 
 > 화면: 한글 han-geul. 아래 한국어 자판에서 ㅎ, ㅏ, ㄴ 키가 차례로 눌리며 한 han이 만들어지고, ㄱ, ㅡ, ㄹ 키가 차례로 눌리며 글 geul이 만들어진다.
 
@@ -58,7 +56,7 @@ For example, the word 한글 has two syllable blocks and each block is made up o
 근거: v2에서 Ji가 새로 쓴 도입과 순서. outline v4 3-2.
 -->
 
-There's also a pattern to the location of each key. Starting with the consonants, the five in the top row, 비읍, 지읒, 디귿, 기역, and 시옷, are the ones that have a tense version. So to type 쌍기역, for example, you hold down Shift and press 기역. CAPS LOCK doesn't work in Korean, so you always have to press SHIFT. And the four in the bottom row, 키읔, 티읕, 치읓, and 피읖, are the ASPIRATED versions of the first four in the top row, just in reverse order. Then in the middle row, you have 미음, 니은, 이응, 리을, and 히읗, which don't have a tense version.
+There's also a pattern to the location of each key. Starting with the consonants, the five in the top row, 비읍, 지읒, 디귿, 기역, and 시옷, are the ones that have a tense version. And to type 쌍기역, for example, you hold down Shift and press 기역. CAPS LOCK doesn't work in Korean, so you always have to press SHIFT. And the four in the bottom row, 키읔, 티읕, 치읓, and 피읖, are the ASPIRATED versions of the first four in the top row, just in reverse order. Then in the middle row, you have 미음, 니은, 이응, 리을, and 히읗, which don't have a tense version.
 
 > 화면: 자판의 왼쪽을 확대. 말하는 키가 그때그때 켜진다. Shift + ㄱ → ㄲ. 이어서 ㅂ과 ㅍ, ㅈ과 ㅊ, ㄷ과 ㅌ, ㄱ과 ㅋ을 잇는 선 네 개가 엇갈린다. 마지막에 가운뎃줄 ㅁ ㄴ ㅇ ㄹ ㅎ.
 
@@ -84,7 +82,7 @@ As for the compound vowels, the two that sound like "에," 아이 and 어이, ar
 근거: outline 3-2. 배열은 outline v2에 준 Ji 피드백, 아이, 어이, 야이, 여이라는 이름은 Hangul-3 FINAL. 문장은 v2에서 Ji가 다듬었다.
 -->
 
-There's no key for a whole block, so every time you type a word, you go through each letter in it, one by one. And after enough practice, your fingers will know where each letter is through muscle memory, before you even have to think about it.
+So every time you type a word, you go through each letter in it, one by one. And after enough practice, your fingers will know where each letter is through muscle memory, before you even have to think about it.
 
 > 화면: 자판 위에서 손가락이 단어를 이어 친다. 키의 글자가 점점 흐려져도 손은 멈추지 않는다.
 
@@ -95,11 +93,11 @@ There's no key for a whole block, so every time you type a word, you go through 
 
 ## 2. Two free websites
 
-There are two websites I recommend for this, and they're both free. The links are in the lesson summary file, and you can also scan the QR codes on your screen. But both websites only work on a computer, so if you scan them with your phone, you'll have to copy the links, send them to yourself, and open them on your computer.
+There are two websites I recommend for this, both of which are free. The links are in the lesson summary file. And both websites only work on a computer, so if you open them with your phone, you'll have to copy the links, send them to yourself, and open them on your computer.
 
-> 화면: 1. type.sam.today / 2. hancomtaja.com. 이름 아래 QR 코드 하나씩.
+> 화면: 1. type.sam.today / 2. hancomtaja.com.
 
-And I strongly recommend taking this whole course on a computer as well, whether it's a laptop or a desktop. You can't take notes quickly on a phone, and you'd have to keep switching back and forth between apps on that tiny screen. And on top of that, phones are full of distractions. So if you're serious about learning Korean, throw your phone in a corner somewhere and sit down at a computer.
+And I strongly recommend taking this whole course on a computer as well, whether it's a laptop or a desktop. You can't take notes quickly on a phone, and you'd have to keep switching back and forth between apps on that tiny screen. And on top of that, phones are full of distractions. So if you're serious about learning Korean, put your phone away and sit down at a computer.
 
 > 화면: 작은 폰 화면에서 강의, 메모, 사전 앱이 번갈아 뜨고 그 위로 알림이 쌓인다. 마지막 문장에서 폰이 구석으로 날아가고 노트북이 열린다.
 
@@ -125,11 +123,11 @@ You should have no problem finding your way around the first website. All you ha
 
 ## 4. The second website
 
-The second website has a lot of menus, though, so I'll show you where to go. When you first open it, everything might be in Korean. If it is, click the globe icon in the top right corner and change it to English. As you can see, there's Typing Practice, Typing Learning, and Typing Challenges. You'll start with Typing Practice, and the first thing you want to choose is "Key location."
+The second website has a lot more features, so I'll show you where to go. When you first open it, everything will be in Korean. So click the globe icon in the top right corner and change it to English. As you can see, there's Typing Practice, Typing Learning, and Typing Challenges. You'll start with Typing Practice, and the first thing you want to choose is "Key location."
 
 > 화면: 화면 녹화. hancomtaja_01.png(처음 들어간 한국어 화면, 오른쪽 위 지구본 강조) → 영어로 바꿈 → hancomtaja_02.png(메뉴 세 개가 말하는 순서대로 켜지고 Key location 강조).
 
-Now, the globe icon only changes the language of the MENUS. What you're typing is a separate setting, and if it's set to English, you'll end up practicing on an English keyboard. So before you start, look at the top right of the practice screen, and make sure it's switched to 한국어, which means "the Korean language."
+Now, the globe icon only changes the language of the MENUS. What you're typing is a separate setting, and if it's set to English, you'll end up practicing on an English keyboard. So before you start, look at the top right, and make sure it's switched to 한국어, which means "the Korean language."
 
 > 화면: hancomtaja_04.png(언어 단추가 ENG로 켜진 화면) → 단추를 눌러 hancomtaja_05.png(한국어로 켠 자리 연습). 단추 확대. 한국어 han-goog-uh → hang-goo-guh (the Korean language).
 

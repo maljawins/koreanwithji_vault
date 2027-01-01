@@ -68,7 +68,7 @@ This is 아.
 
 ### ㅑ
 
-And with one more stroke, and you get 야.
+And with one more stroke, you get 야.
 
 > 화면으로 extra stroke 표시: 화면: 아 + extra stroke → 야. 아래 "ya"
 

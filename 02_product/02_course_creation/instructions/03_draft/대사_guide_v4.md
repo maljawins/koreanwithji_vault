@@ -51,7 +51,7 @@
 
 ## 2. 입력
 
-1. **Ji가 확인한 outline.** outline은 흐름과 설명 수단(Ji가 고른 비유, 예, 경험, 어디서 선을 긋는지)까지 정한다. "핵심 대사"와 "대사 전체" 칸의 영어는 Ji가 확인한 문장이다. 그대로 쓰고, 앞뒤에 맞춰 바꾸면 무엇을 왜 바꿨는지 주석에 적는다. 나머지 칸은 전할 내용이고 문장 모양이 아니다. 물음이나 당부로 적혀 있어도 그 모양을 옮기지 않고, 학생에게 하는 설명으로 새로 쓴다.
+1. **이 레슨의 outline.** Ji 확인 전 판이다(production_guide_v3 §2 step 3 잠정 체계, Ji 2027-01-01). outline은 흐름과 설명 수단(Ji가 고른 비유, 예, 경험, 어디서 선을 긋는지)까지 정한다. 영어 대사는 여기서 처음 쓴다. outline의 칸은 전할 내용이고 문장 모양이 아니다. 물음이나 당부로 적혀 있어도 그 모양을 옮기지 않고, 학생에게 하는 설명으로 새로 쓴다.
    - Ji가 메모와 outline에 적은 것은 학생이 얻어야 할 내용과 그 까닭이다. 내용은 빠뜨리거나 뜻을 바꾸지 않는다. 어떤 순서와 문장으로 엮을지는 처음 듣는 학생이 가장 자연스럽게 따라오는 쪽으로 agent가 정한다. 적힌 순서와 다르게 엮을 때는 Ji가 왜 그 순서로 적었는지를 먼저 읽고, 무엇을 왜 바꿨는지 주석에 적는다.
    - 판별 질문: Ji가 이 내용으로 학생에게 주려던 이해가 그대로 남았는가? 학생이 이 자리에서 "이 말이 왜 지금 나오지?"라고 묻지 않는가?
 2. **레슨 계획**([02_product/02_course_creation/production/lesson_plan_input.md](../../production/lesson_plan_input.md))의 그 레슨 항목.
@@ -72,10 +72,10 @@
 
 - **기준 네 편을 통째로 읽는다. 말투의 출발점은 이 네 편이다.** 레슨 하나가 처음부터 끝까지 어떻게 흐르는지, 자리마다 Ji가 무엇을 말하고 무엇을 말하지 않는지, Ji의 목소리가 어떤지 본다. 문장은 옮기지 않는다. 판단을 배운다.
   - 1-1: [02_product/02_course_creation/production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md](../../production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md)
-  - 1-2: [02_product/02_course_creation/production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md](../../production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md)
+  - 1-2: [1-2_draft_v10_ji_04.md](../../production/Level_1/2_Showing_Respect/draft/1-2_draft_v10_ji_04.md) (Ji 2027-01-01. v9_ji_03에서 바꿈. Ji가 더 나중에 고친 판이다)
   - 2-1: [02_product/02_course_creation/production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md](../../production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md) (conti 형식이다. 대사만 읽는다)
   - Hangul-1: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md](../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md) (Ji 2026-12-13. 넷째로 더함, 대사퀄리티 지속개선 grilling D3·D4)
-- **Ji 목소리 프로필**: [Ji_목소리_프로필.md](../05_self-improve/Ji_목소리_프로필.md) 전체. 기준 네 편에서 Ji가 쓴 글자만으로 본 관찰이다. 규칙 목록이 아니다. 쓰기 시작하기 바로 전에 한 번 더 읽는다(목소리가 agent의 평균 영어로 돌아가지 않게).
+- **Ji 목소리 프로필**: [Ji_목소리_프로필.md](../05_self-improve/Ji_목소리_프로필.md) 전체. 1-1, 1-2, 2-1과 Hangul FINAL 1~7, 열 편에서 본 관찰이다. Ji가 직접 쓴 문장과 세션이 쓰고 Ji가 남긴 문장을 나눠 적었다(Ji 2027-01-01). 규칙 목록이 아니다. 쓰기 시작하기 바로 전에 한 번 더 읽는다(목소리가 agent의 평균 영어로 돌아가지 않게).
 - **실례집**: [02_product/02_course_creation/instructions/05_self-improve/15_실례집.md](../05_self-improve/15_실례집.md). §0 "읽는 법"을 먼저 읽는다. 사례마다 Agent가 어떻게 판단했고 Ji가 어떻게 판정했는지를 본다. §11-4 기능별 최고 예도 읽는다(Ji 2026-12-14). 옮겨 쓸 문장이 아니라, 같은 기능의 자리가 해야 할 일을 재는 잣대다.
 - **다른 레슨의 수정기록**: Ji가 말한 까닭과 기준을 가져온다. 그 자리에서만 맞는 결정과 문장 모양은 가져오지 않는다. 판별 질문: 이 판단의 근거가 이 레슨의 Ji 결정이나 이 가이드인가, 다른 레슨 한 자리의 모양인가?
 - **지난 지적을 머리에 걸고 문장 하나씩 피해 가며 쓰지 않는다.** 하지 말 것이 아니라 제대로 쓰인 글이 어떤지를 보고 쓴다. 기준 네 편과 실례집이 그 글이다.
@@ -85,7 +85,7 @@
 - **레슨 전체를 한 번에 쓴다.** 문단은 스스로 나눈다. 부분마다의 비중은 outline을 따르고, 얼마나 어떻게 싣는지는 Agent가 정한다.
 - **분량 목표는 없다.** outline의 비중대로 쓰고, 다 쓴 분량(단어 수, 150wpm 기준 분)을 보고에 적는다.
 - **설명 도구로 CLEAR와 4MAT을 쓴다.** outline이 고른 설명 수단을 문장으로 풀 때, 학생이 더 쉽게 이해하고 오래 기억하게 만드는 자리라면 자유롭게 쓴다. CLEAR는 Calibrate(학생이 지금 아는 것에 맞춰 시작하기. 녹화 레슨에서는 아래 신호어 줄대로 레슨 계획과 연관 레슨 대사로 안다), Link(아는 것에 잇기), Envision(그려 보이기), Abstraction(가장 단순한 한 줄로), Repeat(닫으며 묶기)다. 4MAT은 Why, What, How, What if다. 자료는 [05_teaching](../../../../05_teaching/05_teaching.md).
-  - 요소마다 기준 네 편에서 실제로 어떤 모양이었는지는 [Ji 목소리 프로필 §10](<../05_self-improve/Ji_목소리_프로필.md#10. 4MAT·CLEAR 관찰 (규칙이 아니라 관찰만)>), 자리(여는 말, 설명, 비유 등)마다 어느 요소가 일하는지는 [실례집 §11-4](<../05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) "4MAT·CLEAR 매핑" 열에 있다. 관찰이다. 채울 목록이 아니다.
+  - 자리(여는 말, 설명, 비유 등)마다 어느 요소가 일하는지는 [실례집 §11-4](<../05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) "4MAT·CLEAR 매핑" 열에 있다. 관찰이다. 채울 목록이 아니다.
   - Envision(그려 보이기)은 화면기획이 맡는다. 대사는 말로만 하고, 학생에게 그려 보라는 지시를 대사에 넣지 않는다(Ji 2026-12-15).
   - 요소의 순서와 개수는 정해져 있지 않다. 순서를 정해 두면 흐름이 어색해지는 자리가 생긴다.
   - 맥락을 이 요소 안에서만 찾지 않는다. 맥락은 §1이 정한다.

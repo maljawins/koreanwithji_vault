@@ -44,9 +44,9 @@ And that made Korean a lot easier for beginners to read. As a beginner yourself,
 
 > 화면: 연표. 1877 Corean Primer → 1896 독립신문 dong-nib-ssin-moon → 1933 공식 규칙.
 
-But since the book was meant for foreigners, spacing didn't begin to spread in Korea until 1896, when 독립신문, the first newspaper published in 한글, started using spaces. And that eventually led to spacing becoming an official rule in 1933.
+But since the book was meant for foreigners, spacing didn't begin to spread in Korea until 1896, when 독립신문, the first newspaper published in 한글, implemented spacing in its articles. And that eventually led to it becoming an official rule in 1933.
 
-Thanks to what this Scottish man did 150 years ago, learning Korean has become a whole lot easier for you. And it's not just learners like you, either. We Koreans have him to thank for how easily we can read and write our own language.
+Thanks to what this Scottish man did 150 years ago, it's become a whole lot easier not only for you to learn Korean, but also for us Koreans to read and write our own language.
 
 <!-- 의도: 먼 역사를 학생 자신이 지금 누리는 것으로 잇고, 한국인까지 넓힌다. / 근거: Ji 피드백(until로 한 문장, Thanks to + easier), Ji가 v8에서 한국인을 we로 바꿈. 1877년부터 2026년까지는 149년이다. -->
 
@@ -54,15 +54,15 @@ But there's a lot more at stake with spacing than just readability.
 
 > 화면: Notable / Not able / No table. 빈칸 자리만 움직인다.
 
-As you can see, "notable," "not able," and "no table" have exactly the same spelling, and yet the MEANING changes depending on where the space is. Of course, since each word is clearly separated by a space, and all three sound completely different, you'd never actually get them mixed up.
+As you can see, "notable," "not able," and "no table" have exactly the same spelling, and yet the MEANING changes depending on where the space is. But since all three words are clearly pronounced differently, you'd never actually get them mixed up.
 
 > 화면: 음절 블록 몇 개가 한 줄로. 빈칸이 블록 사이로만 옮겨 다니고 블록은 그대로다.
 
-Korean, on the other hand, is written in syllable blocks, so a space can only go BETWEEN the blocks. And no matter where you move it, the blocks themselves stay intact, so the pronunciation stays virtually identical, even though the meaning can turn into something completely different.
+Korean, on the other hand, is written in syllable blocks, so a space can only go BETWEEN the blocks and the blocks themselves stay intact no matter where you move it. And that means the pronunciation stays virtually identical, even when the meaning turns into something completely different.
 
 <!-- 의도: 가독성보다 큰 것이 걸려 있다는 말로 궁금하게 한 뒤, 영어에서는 띄어쓰기가 뜻을 바꿔도 헷갈리지 않는 까닭과 한국어에서는 헷갈릴 수 있는 까닭을 맞댄다. / 근거: Ji 피드백(more at stake, 영어 예는 한 묶음만, block 사이에만 space → 블록 유지 → 발음 거의 그대로 → 그런데 뜻은 달라짐). -->
 
-So you'd think Koreans would be careful with their spacing, since it can get confusing if they're not. I don't know if it's because they went hundreds of years without spaces, but you'll see incorrect spacing everywhere: on store signs, in the names of companies and institutions, in the titles of books and academic papers, and even on something as official as a road sign.
+So you'd think Koreans would be careful with their spacing. But in reality, you'll see incorrect spacing everywhere: on store signs, in the names of companies and institutions, in the titles of books and academic papers, and even on something as official as a road sign.
 
 > 화면: 이상규_국립국어원장_기사.png (조선일보 2013-05-22). 제목의 "띄어쓰기, 나도 자신 없다"를 강조. 옆에 "I'm not confident about spacing, either." 이어서 National Institute of Korean Language (NIKL) = 국립국어원 goong-nib-ggoo-guh-wuhn.
 
@@ -116,9 +116,7 @@ And even then, the spacing would still be wrong. 할머니 and 뼈 are two separ
 
 > 화면: 동시흥분기점_before.png. 위쪽 작은 표지판의 동시흥분기점을 강조.
 
-And this is a road sign on a Korean highway. As you can see, there aren't any spaces on it, either, but this time, it's on purpose. It turns out road signs in Korea have to be written WITHOUT spaces BY LAW. And apparently, it's because there's only so much room on a sign, and drivers need to be able to read it at a glance, which I think is absolutely ridiculous.
-
-I don't know why governments around the world have to be so incompetent and have so many useless rules that make no sense whatsoever. Anyone with half a brain would know that a road sign with the wrong spacing can actually be MORE dangerous for drivers.
+And this is a road sign on a Korean highway. As you can see, there aren't any spaces on it, either, but this time, it's on purpose. It turns out road signs in Korea have to be written WITHOUT spaces by LAW. And apparently, it's because there's only so much room on a sign, and drivers need to be able to read it at a glance, which I think is absolutely ridiculous. Anyone with half a brain would know that it could actually be MORE dangerous to show the sign with the wrong spacing.
 
 <!-- 의도: 간판은 사람들이 그냥 안 지킨 것이고, 도로표지판은 법이 띄어쓰기를 막은 것임을 가른 뒤 Ji의 의견을 그대로 싣는다. / 근거: Ji가 v6에서 고친 문장, Ji 피드백("Anyone with half a brain"), 도로표지규칙 제7조 2항. 공간과 읽는 속도라는 이유는 규정 원문에는 없어 apparently를 둠. -->
 
@@ -134,9 +132,9 @@ But without the space, you can also read it as 동시 흥분 기점. 동시 mean
 
 I mean, you ARE learning Korean like a grown-up, after all.
 
-> 화면: 인터넷 댓글 세 개가 하나씩 뜬다.
+> 화면: 인터넷 댓글 세 개가 하나씩 뜬다. 보여주는 한국어 댓글: "자기야, 기어를 왜 그렇게 잡아?" 밑에 영어 번역(의역) "Honey, that's not what the gear stick is for." "네비가 갑자기 신음소리를 냈습니다." 밑에 영어 번역 (의역) "My GPS started moaning all of a sudden." 하단에 조그맣게 "I couldn't find the original comments."
 
-So of course, this went viral on the internet, and I remember seeing some hilarious comments like "Bruh, that's not what the gear stick is for," "Why are all the cars bouncing?" and "My GPS started moaning all of a sudden."
+So of course, this went viral on the internet, and I remember seeing some hilarious comments like "Honey, that's not what the gear stick is for," and "My GPS started moaning all of a sudden."
 
 > 화면: 동시흥분기점_after.png. 동시흥과 분기점 사이 빈칸 강조. 이어서 아래 표지판은 그대로인 것을 보여 준다.
 
@@ -146,7 +144,7 @@ But then the government stepped up, broke their OWN rule, and REPLACED the sign 
 
 인천 is the name of a city, 국제 means "international," and 공항 means "airport." So you'd think there should be a space between all three of them. But 국제공항 is actually a compound word, so you don't put a space in it. Still, going by the rules, there SHOULD be a space between 인천 and 국제공항.
 
-So they only replaced the funny one and stuck to their stupid rule with this one. It's a shame how they just HAD to ruin the fun for everybody and waste taxpayers' money like that. And of course, they STILL haven't changed the law that says you can't use spaces on road signs.
+So they only replaced the funny one and stuck to their stupid rule with this one. It's a shame how they just HAD to waste taxpayers' money like that only to ruin the fun for everybody. And of course, they STILL haven't changed the law that says you can't use spaces on road signs.
 
 <!-- 의도: 두 읽기, 농담, 교체, 그대로 둔 공항, 아직도 그대로인 법 순으로, 띄어쓰기 하나가 뜻을 바꾼다는 것과 공식 표기도 규칙과 어긋난다는 것을 웃으며 납득하게 한다. East Siheung은 띄는데 동시흥은 붙이는 의문과, 국제와 공항을 띄어야 할 것 같다는 의문은 그 자리에서 푼다. / 근거: Ji가 v6에서 고친 문장과 피드백, grilling Round 1 Q3·Q4, 표준국어대사전 국제공항, 한국경제 2019-09-06(2017년 말 교체). 법이 그대로인 것: 도로표지규칙 제7조 2항, 2026-02-13 개정본(국토교통부령 제1560호)에서 2026-12-29 확인. / 참고: 같은 항에 "의미의 정확한 전달이 어려운 경우에는 한글맞춤법에 따른다"는 예외가 있다. 한글 맞춤법 제49항은 고유 명사를 붙여 쓰는 것도 허용한다. -->
 
@@ -190,7 +188,7 @@ And if the 받침 is a 디귿 or a 티읕, you get palatalization, just like you
 
 > 화면: 옛 yehd (old) + 이야기 i-ya-gi (story) → 옛이야기 (old story) → 옏니야기 → [옌니야기] yehd-i-ya-gi → yehn-ni-ya-gi. old story는 두 단어, 옛이야기는 한 덩어리.
 
-But in a compound word, it's the other way around. When the second word starts with 이, whicn ISN'T a particle, to be clear, you get 니은 insertion instead of linking. For example, 옛 means "old," and 이야기 means "story," so this one means "old story." In English, that's two words, but in Korean, it's become ONE word over time, so you write it without a space. 니은 insertion gives you 옏. 니. 야. 기. Then nasalization turns the 디귿 sound into a 니은, so it's pronounced 옌니야기.
+But in a compound word, it's the other way around. When the second word starts with 이, which ISN'T a particle, to be clear, you get 니은 insertion instead of linking. For example, 옛 means "old," and 이야기 means "story," so this one means "old story." In English, that's two words, but in Korean, it's become ONE word over time, so you write it without a space. 니은 insertion gives you 옏. 니. 야. 기. Then nasalization turns the 디귿 sound into a 니은, so it's pronounced 옌니야기.
 
 > 화면: 겉 guhd (outside) + 이불 i-bool (blanket) → 겉이불 (outer blanket) → 걷니불 → [건니불] guhd-i-bool → guhn-ni-bool. 거치불에 X. 위에 밭이 [바치] ba-chi를 나란히.
 

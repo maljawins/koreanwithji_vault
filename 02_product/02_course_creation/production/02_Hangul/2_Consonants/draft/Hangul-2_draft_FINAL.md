@@ -41,7 +41,7 @@ In 한글, there are 14 basic consonants and 5 double consonants, which, as you 
 
 ## 1. Consonants
 
-To show you what each letter sounds like in both places within one syllable block, I'm going to put the vowel 아 next to each consonant. Then I'll add the same consonant at the bottom. That way, you'll get a preview of how each letter sounds in the 받침 position before you properly learn about it in lesson four.
+To show you what each letter sounds like in both top AND bottom within one syllable block, I'm going to put the vowel 아 next to each consonant. Then I'll add the same consonant at the bottom. That way, you'll get a preview of how each letter sounds in the 받침 position before you properly learn about it in lesson four.
 
 <!-- 의도: 자음마다 ㅏ와 같은 자음 받침을 붙이는 틀을 한 번 세우고, 받침 소리는 맛보기로 밝혀 lesson four로 미룬다. / 근거: outline 3-2, 기준 Hangul-1 FINAL L166, 프로필 §7(미룰 것은 레슨 번호를 대고 미룸). -->
 
