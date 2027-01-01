@@ -26,7 +26,7 @@ effort: high
 
 In the last lesson, you heard what happens in 악기 when you hold the tension from the ㄱ 받침 and go straight into 기. You get a tense ㄲ at the start of the second syllable. That's one kind of consonant assimilation, where one consonant affects how you say the one next to it. It can look like an extra step when you're reading, but when you're speaking, it lets you go from one sound to the next more easily.
 
-<!-- 의도: §3-1. 앞 레슨에서 입으로 만든 긴장을 첫 예로 써서, 처음 듣는 consonant assimilation이 이미 들어 본 소리라는 것을 알린다. / 배경: [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>)와 맺음, [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명. 앞 레슨의 [아끼]에 가까운 시범에서 두 번째 소리만 떼어 설명해 ㄱ 받침이 사라진다는 오해를 피한다. 다른 네 예는 복습 화면으로. -->
+<!-- 의도: §3-1. 앞 레슨에서 입으로 만든 긴장을 첫 예로 써서, 처음 듣는 consonant assimilation이 이미 들어 본 소리라는 것을 알린다. / 배경: [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>)와 맺음, [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명. 앞 레슨의 [아끼]에 가까운 시범에서 두 번째 소리만 떼어 설명해 ㄱ 받침이 사라진다는 오해를 피한다. 다른 네 예는 복습 화면으로. -->
 
 > 화면: Kindness → Kain nis, I don't know → I dunno, Did you → D' Jew. 영어 예 아래에는 달라진 소리만 강조.
 
@@ -42,13 +42,13 @@ English does this too. In "kindness," the d can practically disappear. "I don't 
 
 On its own, 옷 ends in the same 받침 sound as 닫. But when you add 이, you get [오시]. That ㅇ at the top of 이 is a silent placeholder, so the ㅅ can come out at the start of the next syllable, where you can actually hear the s. When you add something like a particle or an ending that starts with a vowel, the 받침 normally moves into that empty spot and keeps its own sound. That's called linking.
 
-<!-- 의도: §3-2. 옷 한 글자로 배운 끝소리와 실제 ㅅ 소리의 차이를 듣고, ㅇ의 빈자리로 이유를 이해한다. / 배경: [Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md) ㅅ과 ㅇ, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명처럼 같은 글자로 조건만 바꿔 이름을 뒤에 준다. -->
+<!-- 의도: §3-2. 옷 한 글자로 배운 끝소리와 실제 ㅅ 소리의 차이를 듣고, ㅇ의 빈자리로 이유를 이해한다. / 배경: [Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md) ㅅ과 ㅇ, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명처럼 같은 글자로 조건만 바꿔 이름을 뒤에 준다. -->
 
 > 화면: 강에 [강에], 방에 [방에]의 받침 ㅇ. 좋아 [조아], 낳은 [나은]. 굳이 [구지], 밭이 [바치]. 부엌이 [부어키], 꽃이 [꼬치]의 ㅋ·ㅊ.
 
 A 받침 ㅇ, like the one in 강에, stays where it is, because Korean only has that "ng" sound at the end of a syllable. And a final ㅎ can drop out altogether, as in 좋아 [조아]. When the part you add is 이, a ㄷ moves over as ㅈ and a ㅌ moves over as ㅊ. That's why 굳이 comes out as [구지].
 
-<!-- 의도: §3-2. 같은 ㅇ이 위아래에서 하는 일을 나누고, ㅎ은 소리가 빠지고 ㄷ·ㅌ은 옮겨가며 바뀐다는 차이를 처음 듣는 자리에서 답한다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12항 4, 제13항 해설, 제17항. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 굳이의 원인 설명은 §3-6에서 영어 예와 함께 푼다. -->
+<!-- 의도: §3-2. 같은 ㅇ이 위아래에서 하는 일을 나누고, ㅎ은 소리가 빠지고 ㄷ·ㅌ은 옮겨가며 바뀐다는 차이를 처음 듣는 자리에서 답한다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12항 4, 제13항 해설, 제17항. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 굳이의 원인 설명은 §3-6에서 영어 예와 함께 푼다. -->
 
 > 화면: 밭 아래 [바다래]의 ㅌ → ㄷ → 아 첫소리. 꽃 위 [꼬뒤]. 겹받침 대조용 값어치 [가버치].
 
@@ -62,7 +62,7 @@ A vowel can also be the beginning of a word in its own right, like 아래 in 밭
 
 When 읊 stands on its own, it has just one final sound, [읍]. With the ending 어 attached, both letters have a place to be heard. The first, ㄹ, stays at the bottom, and the second, ㅍ, starts the next syllable, so you get [을퍼]. The same thing happens in 앉아, [안자], where the ㄴ still closes the first syllable and the ㅈ starts the next one.
 
-<!-- 의도: §3-3. dominant letter를 들은 학생이 두 번째 글자만 내기 전에 두 자음 자리를 각각 들려준다. / 배경: [Hangul-4 FINAL §5](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#5. Compound 받침>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 닭 예 자리에는 읊·앉을 썼다(지시서 칸 6). -->
+<!-- 의도: §3-3. dominant letter를 들은 학생이 두 번째 글자만 내기 전에 두 자음 자리를 각각 들려준다. / 배경: [Hangul-4 FINAL §5](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#5. Compound 받침>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 닭 예 자리에는 읊·앉을 썼다(지시서 칸 6). -->
 
 > 화면: 값 → [갑], 값을 → [갑쓸]. 넋이 [넉씨], 없어 [업써], 여덟이 [여덜비].
 
@@ -96,7 +96,7 @@ This works on the sound the 받침 actually makes. In 읽는, the compound 받�
 
 When ㄴ and ㄹ meet, the one you'll usually hear twice is ㄹ. That happens in 신라, [실라], where the ㄴ comes first, and in 칼날, [칼랄], where it comes second. But there are words like 생산량, [생산냥], where it's the ㄹ that turns into ㄴ.
 
-<!-- 의도: §3-5. 순서가 달라도 바뀌는 글자는 ㄴ이라는 것을 두 방향에서 들려주고, 반대 방향인 지정 예외는 바로 붙인다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제20항 815~870행. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. -->
+<!-- 의도: §3-5. 순서가 달라도 바뀌는 글자는 ㄴ이라는 것을 두 방향에서 들려주고, 반대 방향인 지정 예외는 바로 붙인다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제20항 815~870행. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. -->
 
 > 화면: 음료 [음뇨], 심리 [심니], 강릉 [강능], 장르 [장르]. 석류 → [석뉴] → [성뉴], 협력 → [협녁] → [혐녁].
 
@@ -186,7 +186,7 @@ In 문고리, a door handle, 문 tells you what the handle belongs to, and 고�
 
 In 솜이불, the first part ends in ㅁ and the second starts with 이. But what you actually hear between them is a ㄴ, so the word comes out as [솜니불]. In words like this, when the second part starts with 이, 야, 여, 요, or 유 after a consonant, Korean can put a ㄴ in front of that vowel. That's called N-insertion.
 
-<!-- 의도: §3-11. 옷이에서 ㅇ 빈자리로 원래 받침이 옮겨간 것과 달리 새 소리가 하나 생기는 것을 듣는다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제29항 1403~1469행. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명처럼 합쳐진 단어 하나로 현상을 먼저 들려주고 이름을 붙인다. -->
+<!-- 의도: §3-11. 옷이에서 ㅇ 빈자리로 원래 받침이 옮겨간 것과 달리 새 소리가 하나 생기는 것을 듣는다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제29항 1403~1469행. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명처럼 합쳐진 단어 하나로 현상을 먼저 들려주고 이름을 붙인다. -->
 
 > 화면: 서울역 [서울력], 한 일 [한닐], 옷 입다 [온닙따]. 옷 입다: ㄴ 첨가 → ㄷ 대표음의 비음화 → 뒤 ㅂ 받침의 경음화.
 
@@ -210,7 +210,7 @@ You can hear the regular pattern in 맛없다 [마덥따]. The ㅅ takes its usu
 
 Another place you may hear two versions is in the ending of 되어, which you can also say as [되여]. You can learn that pronunciation together with the word. For ㅂ, though, the change we've been hearing is the nasal sound in 합니다 [함니다]. There's also a different change in the form of verbs like 눕다, and we'll get to that when we learn irregular verbs in Level One, lesson twelve.
 
-<!-- 의도: §3-12. §4의 제22항은 허용 발음 예만 주고, ㅂ 비음화 소리와 뒤 레슨의 활용을 구별해 지금 기억해야 할 범위를 닫는다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제22항 957~1003행, [레슨 계획](../../../lesson_plan_input.md) Hangul-5 ㅂ 별도지정. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음의 다음 레슨으로 넘기는 방식. -->
+<!-- 의도: §3-12. §4의 제22항은 허용 발음 예만 주고, ㅂ 비음화 소리와 뒤 레슨의 활용을 구별해 지금 기억해야 할 범위를 닫는다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제22항 957~1003행, [레슨 계획](../../../lesson_plan_input.md) Hangul-5 ㅂ 별도지정. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음의 다음 레슨으로 넘기는 방식. -->
 
 ## A few words to listen for
 
@@ -232,7 +232,7 @@ In 옷감 [옫깜], the tense ㄲ comes from the ㄷ sound in the 받침, and yo
 
 As for sound change rules, if a word sounds different from the way it's spelled, the first thing I'd look at is what comes after the 받침. That's what can make it move or change so the two syllables are easier to say together. You'll start to recognize those changes as you hear them in more words.
 
-<!-- 의도: §3-14. 첫머리의 '왜 달라지나'에 학생이 다음 단어를 읽을 때 쓸 답을 주고, 영어 예에서 들은 자연스러운 연결을 한글에서 찾는 법으로 닫는다. / 배경: [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음, [Ji_draft](../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-03_batchim_sound_change_rules_ji_draft.md) 278~293행의 단어와 함께 배운다는 취지. 규칙 목록은 화면에서 찾게 한다. -->
+<!-- 의도: §3-14. 첫머리의 '왜 달라지나'에 학생이 다음 단어를 읽을 때 쓸 답을 주고, 영어 예에서 들은 자연스러운 연결을 한글에서 찾는 법으로 닫는다. / 배경: [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음, [Ji_draft](../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/01_Ji_draft/Hangul-03_batchim_sound_change_rules_ji_draft.md) 278~293행의 단어와 함께 배운다는 취지. 규칙 목록은 화면에서 찾게 한다. -->
 
 And now that you know what can happen when sounds meet, we'll look at how words are spaced in Korean and what 사이시옷 can tell you about pronunciation. I'll see you in the next one.
 

@@ -19,7 +19,7 @@
   - Show, don't tell 원칙 본문, 이유, 예시
   - conti의 화면 지시 형식: 옛 production_guide_v2 §3의 콘티 형식과 BEAT 규칙(BEAT 하나 = 대사 한 덩어리 = 화면 한 상태, 타이밍을 대사 단어에 묶기, 번호 매기기, 화면 텍스트, 소주제 제목 BEAT 등)
   - technical-video-script 스킬을 어디까지 쓰는지
-  - Ji가 화면 지시를 고쳤을 때의 판별(화면이 맡는 일이 바뀌었나, 보여 주는 방식만 바뀌었나). 수정 흐름 자체는 [revision_guide](../04_revision/revision_guide_v1.md)
+  - Ji가 화면 지시를 고쳤을 때의 판별(화면이 맡는 일이 바뀌었나, 보여 주는 방식만 바뀌었나). 수정 흐름 자체는 [revision_guide](../04_revision/revision_guide_v2.md)
 - **나누는 시점**: 대사 step에서 화면이 맡을 것과 대사가 맡을 것을 정한다(2026-12-08. 전에는 outline 2차). BEAT 문구, 타이밍, 형식은 대사 확정 뒤 conti에서 쓴다. BEAT 타이밍은 대사 단어에 묶여 대사 없이는 정할 수 없고, 대사가 바뀔 때마다 BEAT를 다 고치게 되기 때문이다.
 - **outline_guide·대사_guide와의 경계**(2026-12-08 화면 자리 변경에 맞춤): outline에는 Ji가 고른 화면 재료만 둔다. 대사_guide는 대사를 쓰며 화면 메모를 같이 단다는 것과 display_guide 포인터만 둔다. 원칙 본문은 display_guide 한 곳에 둔다([CLAUDE.md §5](<../../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)).
 - technical-video-script 스킬 파일은 고치지 않는다. 외부 스킬(MIT, 버전 관리됨, 개발자 screencast용)이라 업데이트되면 수정이 덮인다. display_guide가 스킬의 어느 부분을 쓰고, 어느 부분을 우리 기준으로 덮고, 어느 부분은 쓰지 않는지 적는다(Agent 제안, Ji가 반영하라고 함 2026-12-02). 세부는 아래 [재료].

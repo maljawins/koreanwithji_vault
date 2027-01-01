@@ -11,18 +11,18 @@
 ├─ 6_Doing_Math_in_Korean.md   이 인덱스
 ├─ outline/     outline 판
 │  └─ outline_ji/    Ji가 직접 쓴 outline. 레슨 계획 자료 메모로 outline Agent가 읽는다
-├─ draft/       대사 판(dwight, brian, ji, ji_edit)과 FINAL
+├─ draft/       대사 판(dwight = 새 agent가 쓴 v1, ji, ji_edit)과 FINAL
 ├─ 수정기록/   다음 판을 만들 때 거치는 수정기록(outline, draft)
-├─ 지시서/         메인 세션이 쓴 dwight 지시서
-├─ feedback/    dwight·Brian 보고
-├─ self-check/  셀프 체크 자료(폴더 체계는 spector 기획에서 정함)
+├─ 지시서/         메인 세션이 v1 agent에게 쓴 지시서
+├─ feedback/    지금은 쓰지 않음
+├─ self-check/  지금은 쓰지 않음
 └─ display/     영상 편집 때 붙일 영상·이미지. 입력이 아니다
 ```
 
 ## 하위 폴더와 바깥 자료
 
-- [지시서/](지시서/): 메인 세션이 쓴 dwight 지시서(판마다). 지금은 비어 있다.
-- [feedback/](feedback/): dwight 보고와 Brian 보고. 지금은 비어 있다.
-- [self-check/](self-check/): 셀프 체크 자료. 폴더 체계는 spector 기획에서 정한다(Ji 2026-12-24). 지금은 비어 있다.
+- [지시서/](지시서/): 메인 세션이 v1 agent에게 쓴 지시서. 지금은 비어 있다.
+- [feedback/](feedback/): 지금은 쓰지 않는다. 비어 있다.
+- [self-check/](self-check/): 지금은 쓰지 않는다. 비어 있다.
 - [display/](display/): 영상 편집 때 붙일 자료. 입력이 아니다. 지금은 비어 있다.
 - 레슨 계획: 이 레슨 항목이 있다. Ji 확인 2026-12-30이다([production/lesson_plan_input.md](../../lesson_plan_input.md)).

@@ -48,6 +48,6 @@ Hangul-2 Consonants (KWJ-L0005). 레슨 전체를 처음부터 한 번에 쓴다
 - 출처(Ji 판정): Hangul-1 [Brian 협업보고_2 §7](<../../1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#7. dwight 몫 (메인 세션이 Hangul-2 지시서 칸 7로 옮긴다)>) dwight 몫.
 - Brian 판정(Brian 보고 11 "dwight 결과물 평가"): 없음. Hangul-1 Brian 보고는 그 절이 생기기 전에 쓰였다. Brian 판정 출처의 배운 것은 Hangul-2부터 쌓인다(Ji 2026-12-15).
 - 놓친 쪽에 dwight가 든 [v4 재료](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md) 행(지금 "시험 중"만): V4-001, V4-002, V4-004, V4-005(모두 놓친 쪽 "둘 다"). V4-003은 Ji가 지웠다.
-- 이번 바퀴에서 같이 시험하는 행: V4-007(4MAT·CLEAR 렌즈, Ji 2026-12-15). 쓰는 법은 [ji-script-writing §3](<../../../../../../.claude/skills/ji-script-writing/SKILL.md#3. outline 부분을 beat로>) 렌즈와 §5 점검 3.
+- 이번 바퀴에서 같이 시험하는 행: V4-007(4MAT·CLEAR 렌즈, Ji 2026-12-15). 쓰는 법은 [ji-script-writing §3](<../../../../../../_archive/270102_파일체계_재구성/ji-script-writing_SKILL.md#3. outline 부분을 beat로>) 렌즈와 §5 점검 3.
 - dwight 지표: 없음(Hangul-1 대리, 협업보고_2 §7 표). 참고: dwight 자리 적중률 30.3%(Hangul-1 자리 단위 출발점, Ji 2026-12-14 빌드 4 Q6, Brian 폴더의 Hangul-1 자리셈). Hangul-2가 dwight 생존율, Brian이 고친 dwight 문장 수, dwight 의도 적중률의 첫 값이다.
 - 지킬 것: 없음(Hangul-1 협업 보고에는 기준별 남음 표가 없다). 참고로 Hangul-1에서 dwight가 맞았던 곳: Ji가 Brian 수정 대신 dwight 원문을 고른 자리가 네 곳 있었고, toy 예와, 데·파·이가 다시 나올 때 말로 밝히지 않고 화면에만 맡긴 판단이 남았다.

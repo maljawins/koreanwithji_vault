@@ -33,7 +33,7 @@
 ## 3. 연 것
 
 - Hangul-5의 v2, v3, v4, v6, v8과 outline, Hangul-1~4 FINAL, [레슨 계획](../../../lesson_plan_input.md)
-- [대사_guide_v3.md](../../../../instructions/03_draft/대사_guide_v3.md)와 기준 편, [Ji_목소리_프로필.md](../../../../instructions/05_self-improve/Ji_목소리_프로필.md), [revision_guide_v1.md](../../../../instructions/04_revision/revision_guide_v1.md)
+- [대사_guide_v3.md](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)와 기준 편, [Ji_목소리_프로필.md](../../../../instructions/03_draft/Ji_목소리_프로필.md), [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)
 - [표준 발음법 발췌.md](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>)
 - 스킬: ji-script-writing, humanizer, grilling, quality-cost-tracking
 

@@ -152,7 +152,7 @@ Ji가 2026-12-30에 "나머지 대사 퀄리티에 해당되는 grilling질문�
 - 뜻이 정확한 단어인가(catch on, get a feel)와 소리 내 읽으면 어색한가(his own spacing, regular Koreans)는 다른 기준이다.
 - AI voiceover라 바뀐 소리를 설명하는 단어는 말하지 않고 뜻이나 this로 가리킨다. 대괄호 발음은 화면에만 둔다.
 
-기준 문서는 [대사_guide_v3.md](../../instructions/03_draft/대사_guide_v3.md)와 [Ji_목소리_프로필.md](../../instructions/05_self-improve/Ji_목소리_프로필.md)다.
+기준 문서는 [대사_guide_v3.md](../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)와 [Ji_목소리_프로필.md](../../instructions/03_draft/Ji_목소리_프로필.md)다.
 
 ## 8. Round 1~5에서 오간 것
 

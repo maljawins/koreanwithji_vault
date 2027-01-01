@@ -23,7 +23,7 @@
 
 (재료 파일의 [확정] 줄을 앞에 그대로 두고, 2026-12-12 Ji 결정을 뒤에 더했다.)
 
-- selfcheck에서 Brian이 할 일은 대사 편집, 검토, 수정이다. 이해도로 Ji의 입맛에 맞춘다(Ji 2026-12-12). Brian이 대사 agent(dwight)의 판을 고쳐 Brian 수정본을 내고, Ji가 두 판을 함께 본다([261212_brian_dwight_계획.md](../../../../../../02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/261212_brian_dwight_계획.md)). 셀프 검토는 Brian이 직접 하거나, 메인 세션 agent가 Brian의 셀프 검토 체계를 그대로 써서 한다. 그때 쓰는 것은 두 가이드다. 고치는 법은 [revision_guide_v1](../../../../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md), 체계는 [self_check_system_v1](../../../../../../02_product/02_course_creation/instructions/05_self-improve/self_check_system_v1.md)다(Ji 2026-12-12). production_guide_v3 §3과 CLAUDE.md §1-1 2에 반영함.
+- selfcheck에서 Brian이 할 일은 대사 편집, 검토, 수정이다. 이해도로 Ji의 입맛에 맞춘다(Ji 2026-12-12). Brian이 대사 agent(dwight)의 판을 고쳐 Brian 수정본을 내고, Ji가 두 판을 함께 본다([261212_brian_dwight_계획.md](../../../../../../02_product/02_course_creation/instructions/05_self-improve/셀프지속개선계획/261212_brian_dwight_계획.md)). 셀프 검토는 Brian이 직접 하거나, 메인 세션 agent가 Brian의 셀프 검토 체계를 그대로 써서 한다. 그때 쓰는 것은 두 가이드다. 고치는 법은 [revision_guide_v1](../../../../../270102_파일체계_재구성/revision_guide_v1.md), 체계는 [self_check_system_v1](../../../../../../02_product/02_course_creation/instructions/05_self-improve/self_check_system_v1.md)다(Ji 2026-12-12). production_guide_v3 §3과 CLAUDE.md §1-1 2에 반영함.
 - 셀프 검토 자리는 outline 1차, outline 2차, 영어 대사, conti 뒤다(production_guide_v3 §3, Ji 2026-12-02). (→ 방향 바뀜 2026-12-08: outline은 한 번, production_guide_v3 §3.)
 - 셀프 점검 체계는 따로 기획해서 도입한다. 작업 중에 쌓인 feedback 기록을 분석해서 만든다(Ji 2026-12-04). 그 전까지는 잠정으로, 산출물을 내기 전에 그 step의 가이드대로 이행됐는지 확인한다. 무엇으로 확인하는지는 각 가이드가 정한다(production_guide_v3 §3, outline은 outline_guide §8).
 - 셀프 검토 때 ji_intention을 읽을지는 체계를 정할 때 정한다. 그때까지는 CLAUDE.md §1-1 2번 기준을 따른다(Ji 2026-12-02).
@@ -88,7 +88,7 @@
 - 체계와 세부: 청자(의도를 모르는 독자)의 위치와 입력, hook 같은 장치, 가이드를 따르게 하는 Skill화, subagent(Ji 2026-12-04 고려 중).
 - 점검이 형식만 채우는 대리물이 되지 않게 하는 법. 예: CLAUDE.md §6-5 본질 점검 줄이 형식만 채워질 위험(CLAUDE.md §6 "수단을 채운 상태를 완료 조건으로 삼지 않는다").
 - 셀프 검토에서 나온 수정까지 revision_guide가 다룰지. (→ 닫힘: 다룬다, Round 4 Q1 (나).)
-- 분석할 feedback 기록의 모양: 레슨 수정기록과 근거표. 수정기록을 분석할 수 있는 모양으로 남기는 것은 [revision_guide §3](<../../../../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md#3. [열림] 아직 정하지 않은 것>) [열림]에 있다.
+- 분석할 feedback 기록의 모양: 레슨 수정기록과 근거표. 수정기록을 분석할 수 있는 모양으로 남기는 것은 [revision_guide §3](<../../../../../270102_파일체계_재구성/revision_guide_v1.md#3. [열림] 아직 정하지 않은 것>) [열림]에 있다.
 - (2026-12-13 더함) **"두고 본 곳"을 셈에 어떻게 넣나.** Ji가 고치지 않은 "두고 본 곳"을 맞음으로 세어 판정 수에 넣을지, 빗나감만 셀지. D-261212-5는 빗나감만 말한다.
 - (2026-12-13 더함) **확신 등급을 셈에 쓸지.** 등급별 적중률을 따로 볼지.
 - (2026-12-13 더함) **판정 규칙 전체.** 적중의 정의와 판정어는 일부만 정해졌다(부분 0.5는 D-261211-1). 전체 채택은 Round 46 Q1에서 열림([.claude/agent-memory/brian/MEMORY.md](../../../../../../.claude/agent-memory/brian/MEMORY.md) "미정").

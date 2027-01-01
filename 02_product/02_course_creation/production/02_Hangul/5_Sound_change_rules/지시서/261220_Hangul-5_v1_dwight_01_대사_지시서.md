@@ -6,9 +6,9 @@
   - "[Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md)"
   - "[Hangul-3 FINAL](../../3_Vowels/draft/Hangul-3_draft_FINAL.md)"
   - "[Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md)"
-  - "[대사_guide_v3](../../../../instructions/03_draft/대사_guide_v3.md)"
-  - "[Ji 목소리 프로필](../../../../instructions/05_self-improve/Ji_목소리_프로필.md)"
-  - "[15_실례집](../../../../instructions/05_self-improve/15_실례집.md)"
+  - "[대사_guide_v3](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)"
+  - "[Ji 목소리 프로필](../../../../instructions/03_draft/Ji_목소리_프로필.md)"
+  - "[15_실례집](../../../../../../_archive/270102_파일체계_재구성/15_실례집.md)"
   - "[v4 재료](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md)"
 ---
 # Hangul-5 Sound Change Rules: 대사 지시서 (Dwight)

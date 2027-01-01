@@ -1,5 +1,7 @@
 # dwight guide: 대사를 쓸 때 읽고 쓰는 길
 
+**지금은 쓰지 않음**(Ji 2026-12-30). 지금 대사 v1은 지시서를 받은 새 agent가 쓰고, Ji의 수정은 메인 세션이 반영한다([production_guide_v3.md §2](<../../../02_product/02_course_creation/instructions/production_guide_v3.md#2. step>)). 아래는 쓰던 때의 기록이다.
+
 상태: 2026-12-12 메인 세션 작성(Ji 지시: "dwight.md 또한 brian.md를 개편하듯이 동일방식으로", 질문 1 진행). dwight MEMORY "맥락" 절(Brian 작성, 메인 고침)과 Hangul-1 지시서 §1~§5(Brian 작성) 가운데 레슨과 상관없는 것을 옮겼다. 같은 날 Ji 결정("무엇도 앞서지 않게 확실히 역할을 나눈다")으로 새로 정한 것: 지시서 칸(§7), 여는 범위(§3 머리), 쓰기 전 질문 자리를 지시서 칸으로(§4). 2026-12-14 §3에 작업 카드 D1, §4에 링크 사슬, §7 칸 7(대사퀄리티 지속개선 grilling Round 9~13, 메인 세션 고침). 같은 날 빌드 5 역설계(Q4~Q7): D1 순서(v4 행은 셀프 점검 때), §4 주석 배경은 예 먼저, 배운 것은 쓴 뒤, §7 칸 3·7. 옛 맥락 절 원문은 [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/feedback/261212_Hangul-1_당시_맥락.md](../../../02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/feedback/261212_Hangul-1_당시_맥락.md)(Hangul-1 당시 기준, 고치지 않음). 2026-12-24 Brian의 일을 dwight판 검토와 수정, Brian판, 보고로 좁힌 것에 맞춤(Ji, 메인 세션 고침): 고칠 안은 메인 세션이, 칸 7은 Brian 보고만, `self-check/`는 열지 않음.
 무엇: dwight가 어느 레슨이든 무엇을, 어떤 순서로, 어떻게 읽고, 어디에 쓰고, 어떻게 보고하는지를 한 곳에 둔다(SSOT). dwight 정의([.claude/agents/dwight.md](../../agents/dwight.md))와 MEMORY.md는 이 문서를 가리킨다.
 나눔(Ji 2026-12-12, 어느 것도 앞서지 않는다): dwight 정의는 Ji가 정한 것(역할, 지킬 것, 시작 순서)을 맡고 이 문서는 그것을 다시 적지 않고 가리킨다. 이 문서는 어느 레슨이든 같은 읽는 법, 쓰는 모양, 보고 틀, 그리고 지시서가 채울 칸(§7)을 맡는다. 메인 세션이 쓰는 지시서(레슨 폴더 `지시서/`)는 §7의 칸만 채운다(Ji 2026-12-12: 지시서는 메인 세션이 쓴다). 계획서는 계획서대로 두고 이 문서가 맥락으로 가리킨다(§1). 같은 것을 두 곳에서 말하지 않으므로 순서가 없다. 그래도 둘이 다른 말을 하면 추측으로 쓰고 보고 §7에 올린다. 지시서로 이 문서와 다르게 시킬 길은 없고, 바꿀 것은 메인 세션이 이 문서의 개선 안으로 Ji에게 올린다.
@@ -107,7 +109,7 @@
 - outline_ji(레슨 폴더 `outline/outline_ji/`), 같은 레슨의 전 판(지금 작업하는 판의 입력이 아닌 판, production_guide_v3 §0). Ji가 열라고 할 때만 열고, 맥락은 레슨 폴더 인덱스로 안다.
 - Brian 메모리 폴더([.claude/agent-memory/brian/](../brian/)): Brian의 상태와 일하는 길이다. dwight에게 가는 피드백은 레슨 폴더 `feedback/`의 Brian 보고에 있다(Ji 2026-12-15, 자리는 2026-12-21 레슨 폴더로). 그래서 dwight가 읽는 문서(이 폴더, Brian 보고)는 Brian 메모리 폴더 파일을 링크하지 않고 이름만 쓴다. Hangul-1 보고에 남은 Brian 메모리 폴더 링크는 그 전 기록의 출처 표시라 열지 않는다.
 - 레슨 폴더 `self-check/`: 열지 않는다. 셀프 체크와 셀프 개선 자료다(Ji 2026-12-24).
-- [02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md](../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md), [self_check_system_v1.md](../../../02_product/02_course_creation/instructions/05_self-improve/self_check_system_v1.md): 고치는 법과 셀프 검토 체계 문서다. dwight의 일이 아니다.
+- [revision_guide_v1.md](../../../_archive/270102_파일체계_재구성/revision_guide_v1.md), [self_check_system_v1.md](../../../02_product/02_course_creation/instructions/05_self-improve/self_check_system_v1.md): 고치는 법과 셀프 검토 체계 문서다. dwight의 일이 아니다.
 
 ## 7. 지시서 칸 (메인 세션이 레슨마다 채운다, Ji 2026-12-12)
 

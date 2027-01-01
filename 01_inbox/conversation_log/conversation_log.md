@@ -801,7 +801,7 @@
 - Ji가 시킨 것: 1-1, 1-2, 2-1의 가장 최근 판과 지금까지 나온 Hangul FINAL(Numbers-1 FINAL 제외)을 분석해 목소리 프로필 갱신안을 voice_profile_270101.html로 만든다. 지금 프로필이 어떤지, 고칠 것과 새로 넣을 것을 담는다.
 - 이해한 것: 프로필은 agent가 대사를 쓰기 바로 전에 읽고 "Ji라면 여기서 무엇을 말할까"를 맞히게 하는 문서다. 그래서 표현 모음에서 판단 기준으로 바꾸는 안을 낸다.
 - 이행: [voice_profile_270101.html](../../02_product/02_course_creation/draft_qc/270101/voice_profile_270101.html)을 만듦. 갱신안 13개(고침 5, 새로 5, 뺌 3), 지금 행 45개의 판정, 근거 문장 찾기, 새 프로필 전문. Chrome에서 탭, 버튼, 답 저장, 어두운 화면, 좁은 화면을 시험함.
-- 특이사항: [Ji_목소리_프로필.md](../../02_product/02_course_creation/instructions/05_self-improve/Ji_목소리_프로필.md)와 다른 문서는 고치지 않음. Ji의 답을 기다림. Ji가 꼭 정할 것은 C1(세션이 쓰고 Ji가 남긴 문장도 근거로 쓸지)과 C11(Ji가 승인했던 §10을 줄일지). 지금 프로필 인용 128개 중 31개가 지금 대사에 글자 그대로는 없음. Hangul-3, 6, 7과 1-2에서 오타 6개를 찾아 HTML에만 적음. 새 프로필로 쓴 대사가 나아지는지는 시험하지 않음. 커밋하지 않음.
+- 특이사항: [Ji_목소리_프로필.md](../../02_product/02_course_creation/instructions/03_draft/Ji_목소리_프로필.md)와 다른 문서는 고치지 않음. Ji의 답을 기다림. Ji가 꼭 정할 것은 C1(세션이 쓰고 Ji가 남긴 문장도 근거로 쓸지)과 C11(Ji가 승인했던 §10을 줄일지). 지금 프로필 인용 128개 중 31개가 지금 대사에 글자 그대로는 없음. Hangul-3, 6, 7과 1-2에서 오타 6개를 찾아 HTML에만 적음. 새 프로필로 쓴 대사가 나아지는지는 시험하지 않음. 커밋하지 않음.
 
 <!-- claude-turn:5a1087ab-270101171052 -->
 
@@ -858,7 +858,7 @@
 
 - Ji가 시킨 것: 갱신안 v2의 17개에 답함. 응 12개(C2, C3, C4, C6, C7, C8, C12~C17). C5 아니오(학생에게도 위트를 쓸 수 있음). C10 아니오(레슨 종류를 규정하지 않음, 매우 중요). C11은 갱신하지 말고 삭제. C1과 C9는 "아직"이고 행을 고치라는 메모를 적음.
 - 이해한 것: C1과 C9는 메모대로 고쳐서 적용하라는 뜻으로 봄. C1 메모는 1-5(서술이 원칙, 명령은 정말 필요한 당부에만, I want you to로 고정하지 않음)와 6-1(So, But, And는 Ji 목소리가 아님). C9 메모는 불평 행을 빼고, 학생이 할 만한 생각은 두고, Ji의 실제 경험을 붙이는 것은 빼라는 것.
-- 이행: [Ji_목소리_프로필.md](../../02_product/02_course_creation/instructions/05_self-improve/Ji_목소리_프로필.md)를 새로 씀(45KB에서 30KB). [대사_guide_v4.md](../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md) §3과 §4 한 줄씩, [15_실례집.md](../../02_product/02_course_creation/instructions/05_self-improve/15_실례집.md) §11의 안내 두 문장과 낡은 인용 네 개, [과정_기록.md](../../02_product/02_course_creation/instructions/05_self-improve/과정_기록.md) 105번 행과 79·95번 상태 칸을 고침. C1 메모에 맞춰 본보기에서 Let's와 명령 문장도 뺌. 레슨 종류는 표도, "나누지 말라"는 말도 넣지 않음(log 2026-12-05 19:55의 Ji 말).
+- 이행: [Ji_목소리_프로필.md](../../02_product/02_course_creation/instructions/03_draft/Ji_목소리_프로필.md)를 새로 씀(45KB에서 30KB). [대사_guide_v4.md](../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md) §3과 §4 한 줄씩, [15_실례집.md](../../_archive/270102_파일체계_재구성/15_실례집.md) §11의 안내 두 문장과 낡은 인용 네 개, [과정_기록.md](../../02_product/02_course_creation/instructions/05_self-improve/과정_기록.md) 105번 행과 79·95번 상태 칸을 고침. C1 메모에 맞춰 본보기에서 Let's와 명령 문장도 뺌. 레슨 종류는 표도, "나누지 말라"는 말도 넣지 않음(log 2026-12-05 19:55의 Ji 말).
 - 특이사항: 인용 66개와 고친 문장 9개가 지금 대사와 맞음을 확인함. 없앤 프로필 절을 가리키는 곳(대사_guide_v4_재료 V4-006·007, ji-script-writing 스킬, dwight 메모리, 옛 기록 셋)은 고치지 않고 Ji에게 올림. 실례집 §11-1~11-3의 12-08 표본에도 낡은 인용이 있음. 새 프로필로 쓴 대사는 아직 시험하지 않음. 커밋하지 않음.
 <!-- claude-turn:5a1087ab-270101190437 -->
 
@@ -996,3 +996,26 @@
 - 이행: 옮길 후보 98개를 살아 있는 문서와 script가 가리키는지 셈. Round 8 질문 셋과 전체 체계 한 장을 냄.
 - 특이사항: 판정사례표_셈.py는 [lesson-link-fix.py](../../.claude/scripts/lesson-link-fix.py)가 판 이름 규칙을 읽으려고 불러 쓴다. _archive가 아니라 scripts 폴더로 옮기는 안을 냄. 12-21_audit에 남은 항목은 spector와 마무리뿐이었다. 아직 문서를 고치거나 파일을 옮기지 않음. 커밋하지 않음.
 <!-- claude-turn:6b9e2d0e-270102000157 -->
+
+## 2027-01-02 00:45 파일 체계 재구성 계획과 1단계 실행
+- Ji가 시킨 것: Round 8 답. 파일을 옮기기만 하는 것은 땜질이다. 기존 자료의 내용을 본질의 목적에 맞게 재구성해 지금 체계에 맞는 새 파일로 만든다. PLAN 모드로 계획을 세운다. 그 계획을 승인함.
+- 이해한 것: Ji가 이미 한 말이 다음 대사에 닿게 하는 것이 목적이다. 그래서 누가 언제 읽는지로 내용을 다시 짠다.
+- 이행:
+  - 되돌릴 지점으로 로컬 커밋 a8fb3de8(push 안 함).
+  - 새로 만든 것: [실례집.md](../../02_product/02_course_creation/instructions/03_draft/실례집.md), [revision_guide_v2.md](../../02_product/02_course_creation/instructions/04_revision/revision_guide_v2.md), [지시서_틀.md](../../02_product/02_course_creation/instructions/03_draft/지시서_틀.md).
+  - 다시 쓴 것: production_guide_v3, 대사_guide_v4, outline_guide_v3, Ji_목소리_프로필(03_draft로 옮김), ji-script-writing 스킬. 한두 줄 고친 것: CLAUDE.md, AGENTS.md(codex_sync), ji_intention 논리-4, glossary, 과정_기록(#86, #107), 02_course_creation, display_guide, ji-system-design, dwight와 brian의 정의와 guide(지금은 쓰지 않음).
+  - 보관함 [270102_파일체계_재구성](../../_archive/270102_파일체계_재구성/)으로 옮긴 것: 15_실례집, revision_guide_v1, 대사_guide_v3. 옛 ji-script-writing 사본도 둠.
+  - 마지막 검토로 더 고친 것: production_guide_v3 §3의 어긋난 줄, v1 agent의 보고는 파일이 아니라 답으로, Numbers-4~7 레슨 폴더 인덱스의 옛 문구, 과정_기록 #67·#81·#88 상태, ji-system-design의 예. 실례집에서 Ji의 말이 따옴표로 없는 줄은 하나씩 근거를 찾아 맞춤(뺀 줄 없음).
+- 특이사항: Ji가 이유를 말하지 않은 수정(1-2 v9→ji_03 대부분, 이해과정_노트 08의 여섯 쌍, Hangul-6·7과 Numbers-1의 추정 행)은 새 실례집에 넣지 않음. 링크 조사는 옛 기록의 링크 글자에 옛 이름이 남은 35곳만 늘었고(링크는 열림) 고치지 않음. 계획의 "처음보다 나빠지지 않는다"를 이 항목은 못 지킴. 다른 레슨 22개의 폴더 인덱스에 "spector 기획에서 정한다"가 남아 있어 보고만 함. 2단계(안 쓰는 자료 103개 보관)와 빈 spector 파일 셋은 하지 않음. 실행한 뒤의 변경은 커밋하지 않음.
+<!-- claude-turn:6b9e2d0e-270102000743 -->
+
+## 2027-01-02 01:05 옛 이름 링크 35곳, 계획 파일 복사, Numbers-4 핸드오프, push
+- Ji가 시킨 것: 먼저 12-21_audit를 _archive로 옮겼으니 링크를 고치라고 했다가, 계획의 2단계 일이라 폴더를 원래 자리로 되돌렸다고 함. 옛 기록 35곳의 링크를 고치고, 계획 파일을 draft_qc/270101에 file-system-org_plan.md로 복사하고, 계획 실행의 맥락을 알 수 있게 관련 문서를 참조한 Numbers-4 핸드오프를 쓰고, post-Numbers-3 브랜치로 push.
+- 이해한 것: 새 세션이 새 방식의 맥락을 가진 채 Numbers-4를 바로 시작하게 한다. 2단계는 하지 않는다.
+- 이행:
+  - 폴더를 옮겼다 되돌리는 사이 VS Code가 고쳐 쓴 깨진 링크 13개(12-21_audit 안 세 파일)를 커밋된 판으로 되돌림. 세 파일의 바뀐 곳은 링크뿐이었다.
+  - 옛 이름이 남은 링크 글자 35곳(파일 21개)을 lesson-link-fix로 고침. 조사 수치는 1단계 전과 같음.
+  - [file-system-org_plan.md](../../02_product/02_course_creation/draft_qc/270101/file-system-org_plan.md)(그대로 복사), [270102_Numbers-4_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-4_handoff.md).
+  - 브랜치 post-Numbers-3을 만들어 커밋하고 push. mp4는 넣지 않음.
+- 특이사항: Numbers-4는 다룰 것이 많아 한 레슨에 다 들어가는지 재 본 적이 없다고 핸드오프에 적음. 전부터 있던 깨진 링크 43곳 등은 고치지 않음. 2단계는 하지 않음.
+<!-- claude-turn:6b9e2d0e-270102005120 -->

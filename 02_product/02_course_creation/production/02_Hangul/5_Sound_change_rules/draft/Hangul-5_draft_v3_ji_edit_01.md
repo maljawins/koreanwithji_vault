@@ -34,7 +34,7 @@ Now, I did name this lesson "Sound Change Rules." But before we get started, I n
 
 So I really don't want you to sit here and try to memorize every single one of them. What I DO want you to understand is why you can pronounce every syllable in a word perfectly on its own and still have a hard time recognizing that word when you hear it.
 
-<!-- 의도: Why. 혼자 읽은 음절은 맞는데 단어로 들으면 다른 이유가 이 수업의 범위다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro의 당부와 [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 맺음. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 여는 말. -->
+<!-- 의도: Why. 혼자 읽은 음절은 맞는데 단어로 들으면 다른 이유가 이 수업의 범위다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro의 당부와 [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 맺음. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 여는 말. -->
 
 > 화면: tough / though. t 뒤에 추가된 h와 두 단어에 공통으로 쓰인 ough.
 
@@ -128,7 +128,7 @@ So in 값을, once the 시옷 moves over to 을, you're left with a 비읍 받�
 
 With 넋이, it's the 기역 that gives you [넉씨]. And with 없어, it's the 비읍 again. [업써]
 
-<!-- 의도: 뜻을 먼저 주고 Ji의 이름을 붙인다. 옮긴 자음 바로 앞에 남은 소리를 학생이 직접 찾게 한다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Tension-maker 메모, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14·23항. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 다리. -->
+<!-- 의도: 뜻을 먼저 주고 Ji의 이름을 붙인다. 옮긴 자음 바로 앞에 남은 소리를 학생이 직접 찾게 한다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Tension-maker 메모, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14·23항. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 다리. -->
 
 ## Fortition
 
@@ -434,4 +434,4 @@ And when you do come across an exception, you can just go, "Oh, so THAT'S how yo
 
 In the next lesson, we're going to learn how words are spaced in Korean. I'll see you in the next one.
 
-<!-- 의도: Repeat. 악기와 악마를 한 번 더 맞대고 첫머리의 당부를 학생이 앞으로 단어를 만날 때 할 일로 닫는다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Summary, [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음. 쪽수는 [국립국어원 2018년 해설](<https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=&pageIndex=1&report_seq=944&searchOrder=>) 본문 끝 260쪽 기준이며 발음만의 분량이 아니다. -->
+<!-- 의도: Repeat. 악기와 악마를 한 번 더 맞대고 첫머리의 당부를 학생이 앞으로 단어를 만날 때 할 일로 닫는다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Summary, [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음. 쪽수는 [국립국어원 2018년 해설](<https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=&pageIndex=1&report_seq=944&searchOrder=>) 본문 끝 260쪽 기준이며 발음만의 분량이 아니다. -->

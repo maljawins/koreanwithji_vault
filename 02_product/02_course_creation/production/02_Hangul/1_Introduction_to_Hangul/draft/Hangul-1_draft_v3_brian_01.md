@@ -17,7 +17,7 @@ effort: high
   - "[1-1_draft_FINAL.md (기준 세 편)](../../../Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md)"
   - "[1-2_draft_v9_ji_03.md (기준 세 편)](../../../Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md)"
   - "[2-1_draft_ji_01.md (기준 세 편, 대사만)](../../../Level_2/1_은는_이가/draft/2-1_draft_ji_01.md)"
-  - "[15_실례집.md](../../../../instructions/05_self-improve/15_실례집.md)"
+  - "[15_실례집.md](../../../../../../_archive/270102_파일체계_재구성/15_실례집.md)"
 메모: "누가: Brian(subagent) / dwight판을 보지 않고 Brian이 처음부터 쓴 v3 테스트 판(D-261212-9). 고친 판이 아니라 새로 쓴 판. 1,188단어. v7_brian_04의 바탕 / 작성log: dwight판을 보지 않고 Brian이 처음부터 쓴 시험 판."
 ---
 <!--

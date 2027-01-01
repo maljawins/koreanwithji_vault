@@ -6,7 +6,7 @@
 > **최신화 (2026-12-14).** Ji 지시: "outdated한 내용이 없는지 먼저 검토하고 최신화시켜서 brian 폴더 내부로 이동한다."
 > - 이 문서는 2026-12-10 대사 퀄리티 세션이 Brian 세션에 넘긴 핸드오프다. 지금은 **Brian 목적의 원천**(§1 Ji 지시 원문)과 2026-12-10까지의 맥락 지도로 둔다. 할 일 목록(§0, §8, 맨 끝 재개 지시)은 다 끝났다.
 > - §1 Ji 원문은 한 글자도 고치지 않았다. 지금과 달라진 줄에는 "→ 바뀜/닫힘(2026-12-14 최신화)"을 달고 옛 문장은 지우지 않았다(`00_agenda` 결정 기록 규칙). 옮긴 파일 경로는 새 경로로 바꿨다(옛 경로는 [이름_장부.md](../../../../../_vault_setup/이름_장부.md)).
-> - 지금 상태의 정본: Brian [MEMORY.md](../../../../../.claude/agent-memory/brian/MEMORY.md) "지금 상태", 레슨 작업 길 [brian_guide.md](../../../../../.claude/agent-memory/brian/brian_guide.md), 대사 기준 [대사_guide_v3.md §0](<../../03_draft/대사_guide_v3.md#0. 완료 기준>)·[§3](<../../03_draft/대사_guide_v3.md#3. 쓰기 전에 읽는 것>).
+> - 지금 상태의 정본: Brian [MEMORY.md](../../../../../.claude/agent-memory/brian/MEMORY.md) "지금 상태", 레슨 작업 길 [brian_guide.md](../../../../../.claude/agent-memory/brian/brian_guide.md), 대사 기준 [대사_guide_v3.md §0](<../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>)·[§3](<../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#3. 쓰기 전에 읽는 것>).
 
 ---
 
@@ -16,9 +16,9 @@
 
 1. 이 문서를 끝까지 읽는다. 특히 §1 Ji 지시 원문은 한 글자도 바꾸지 않은 원문이다.
 2. [CLAUDE.md](../../../../../CLAUDE.md), [instructions/production_guide_v3.md](../../production_guide_v3.md), `instructions/대사_guide_v3_초안.md`, `instructions/outline_guide_v3_초안.md`를 전체 읽는다.
-   - → 바뀜(2026-12-14 최신화): 대사 기준은 [대사_guide_v3.md](../../03_draft/대사_guide_v3.md)(2026-12-12 확정). 초안은 [_archive/261212_대사가이드_v3초안/](../../../../../_archive/261212_대사가이드_v3초안/)로 갔다.
-3. 세션 폴더 `02_product/02_course_creation/대사_퀄리티_261208/`의 [00_agenda.md](../../../../../_archive/261214_세션기록정리/대사_퀄리티_261208/00_agenda.md), [13_대사_guide_v3_재료.md](../재료/13_대사_guide_v3_재료.md), [14_outline_guide_v3_재료.md](../재료/14_outline_guide_v3_재료.md), [15_실례집.md](../15_실례집.md)를 전부 읽는다. 결정은 13과 14에, 사례와 Ji 판정 원문은 15에, 진행은 agenda에 있다.
-   - → 바뀜(2026-12-14 최신화): 13·14는 [instructions/재료/](../재료/), 15는 [02_product/02_course_creation/instructions/05_self-improve/15_실례집.md](../15_실례집.md), `00_agenda`는 [_archive/261214_세션기록정리/대사_퀄리티_261208/](../../../../../_archive/261214_세션기록정리/대사_퀄리티_261208/)로 옮겼다. 세션 폴더는 없어졌다.
+   - → 바뀜(2026-12-14 최신화): 대사 기준은 [대사_guide_v3.md](../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)(2026-12-12 확정). 초안은 [_archive/261212_대사가이드_v3초안/](../../../../../_archive/261212_대사가이드_v3초안/)로 갔다.
+3. 세션 폴더 `02_product/02_course_creation/대사_퀄리티_261208/`의 [00_agenda.md](../../../../../_archive/261214_세션기록정리/대사_퀄리티_261208/00_agenda.md), [13_대사_guide_v3_재료.md](../재료/13_대사_guide_v3_재료.md), [14_outline_guide_v3_재료.md](../재료/14_outline_guide_v3_재료.md), [15_실례집.md](../../../../../_archive/270102_파일체계_재구성/15_실례집.md)를 전부 읽는다. 결정은 13과 14에, 사례와 Ji 판정 원문은 15에, 진행은 agenda에 있다.
+   - → 바뀜(2026-12-14 최신화): 13·14는 [instructions/재료/](../재료/), 15는 [15_실례집.md](../../../../../_archive/270102_파일체계_재구성/15_실례집.md), `00_agenda`는 [_archive/261214_세션기록정리/대사_퀄리티_261208/](../../../../../_archive/261214_세션기록정리/대사_퀄리티_261208/)로 옮겼다. 세션 폴더는 없어졌다.
 4. [00_daily_worklog/261208_log/261208_log.md](../../../../../00_daily_worklog/261208_log/261208_log.md)의 "2026-12-08 11:13" 항목부터 [261210_log/261210_log.md](../../../../../00_daily_worklog/261210_log/261210_log.md)의 "2026-12-10 18:00" 항목까지 읽는다(옛 `conversation_log` 395~끝 행, 2026-12-13 하루 마감으로 옮겨짐). 이 세션의 모든 turn(Round 1~35, 그 뒤 핸드오프)이 시각 순으로 있다. 2026-12-07 이전 맥락은 [과정_기록.md](../과정_기록.md) #30~#65.
 5. 기준 세 편(§4-2)을 통째로 읽는다.
    - → 바뀜(2026-12-14 최신화): 기준은 네 편이다. 넷째는 [Hangul-1_draft_FINAL.md](../../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md)(대사퀄리티 지속개선 grilling D3·D4). 목록의 정본은 대사_guide_v3 §3.
@@ -143,7 +143,7 @@
 
 ### 4-3. 지금 쓰는 가이드 (임시)
 
-→ 바뀜(2026-12-14 최신화): 대사_guide_v3_초안은 [대사_guide_v3.md](../../03_draft/대사_guide_v3.md)로 확정됐다(2026-12-12). outline_guide_v3_초안은 아직 초안이다.
+→ 바뀜(2026-12-14 최신화): 대사_guide_v3_초안은 [대사_guide_v3.md](../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)로 확정됐다(2026-12-12). outline_guide_v3_초안은 아직 초안이다.
 - `instructions/대사_guide_v3_초안.md`: 맨 끝 작성 기록에 줄마다 출처, "v3 확정 때 반영할 것"(Round 35), "Hangul-1 뒤 볼 것".
 - `instructions/outline_guide_v3_초안.md`: 작성 기록이 같은 모양.
 - production_guide_v3는 Round 33 Q2 (a)로 닫힘 줄만 달았다. 전면 개정은 v3 때.
@@ -170,7 +170,7 @@
 | 지난 날 기록 | [00_daily_worklog/](../../../../../00_daily_worklog/), [과정_기록.md](../과정_기록.md) #1~#65 | 12-05~12-12 worklog는 2026-12-13에 마감됨 |
 | 대사 결정 | [02_product/02_course_creation/instructions/05_self-improve/재료/13_대사_guide_v3_재료.md](../재료/13_대사_guide_v3_재료.md) | 닫힘/방향 바뀜 흔적 포함 |
 | outline 결정 | [02_product/02_course_creation/instructions/05_self-improve/재료/14_outline_guide_v3_재료.md](../재료/14_outline_guide_v3_재료.md) | §6 Hangul-6 outline 문제 분석 |
-| 사례와 Ji 판정 원문, 이해도 추이, 적중 수 | [02_product/02_course_creation/instructions/05_self-improve/15_실례집.md](../15_실례집.md) | Agent 판단과 Ji 판정이 짝으로 있음. 이해도 판단체계의 핵심 데이터 |
+| 사례와 Ji 판정 원문, 이해도 추이, 적중 수 | [15_실례집.md](../../../../../_archive/270102_파일체계_재구성/15_실례집.md) | Agent 판단과 Ji 판정이 짝으로 있음. 이해도 판단체계의 핵심 데이터 |
 | 진행과 결정 기록 규칙 | [_archive/261214_세션기록정리/대사_퀄리티_261208/00_agenda.md](../../../../../_archive/261214_세션기록정리/대사_퀄리티_261208/00_agenda.md) | 맨 위 결정 기록 규칙 |
 | 이해를 쌓은 과정 | [instructions/재료/이해과정_노트/](../재료/이해과정_노트/)(00, 01~06, 08, 12, diff 9개) | Round 1~10. 그때의 해석이라 지금 기준이 아님 |
 | Ji 의도 근거 | [02_product/02_course_creation/instructions/05_self-improve/ji_intention.md](../ji_intention.md), [ji_intention_근거표.md](../ji_intention_근거표.md) | 여는 때는 [CLAUDE.md §1-1](<../../../../../CLAUDE.md#1-1. 레슨 제작>) |

@@ -40,7 +40,7 @@ Ji 설명 - 윗부분 논리가 이렇게 흐르게 다듬기
  - Sound changes는 누군가 억지로 만들어낸 게 아니라 말할 때 보다 더 smooth하고 쉬운(easy) transition을 위해 자연스럽게 일어나는 현상임. 영어에서도 보다 더 자연스러운 발음을 위해 소리의 변화가 많이 일어난다. 예시로 kindness의 D는 silent, 혹은 did you의 D가 J소리로 변하는 것과 비슷하다.
  - "Sound change rules"의 "Rules"라고 하면 뭔가 거창하게 들리겠지만 사실은 이 "rules"는 이런식으로 소리가 어떻게 "자연스럽게" 변하는지 보여주기 위해 있을 뿐이다. 때문에 규칙을 무작정 외우려고 하기보다 이를("rules") 통해 쓰인것과 다르게 발음되는 단어를 들었을 때 왜, 그리고 어떻게 소리가 달라진건지 "이해"할 수 있게 되는 것이 중요하다.
 
-<!-- 의도: Why. 혼자 읽은 음절은 맞는데 단어로 들으면 다른 이유가 이 수업의 범위다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro의 당부와 [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 맺음. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 여는 말. -->
+<!-- 의도: Why. 혼자 읽은 음절은 맞는데 단어로 들으면 다른 이유가 이 수업의 범위다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Intro의 당부와 [Hangul-4 FINAL](../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md) 맺음. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 여는 말. -->
 
 > 화면: tough / though. t 뒤에 추가된 h와 두 단어에 공통으로 쓰인 ough.
 
@@ -389,4 +389,4 @@ And when you do come across an exception, you can just go, "Oh, so THAT'S how yo
 
 In the next lesson, we're going to learn how words are spaced in Korean. I'll see you in the next one.
 
-<!-- 의도: Repeat. 악기와 악마를 한 번 더 맞대고 첫머리의 당부를 학생이 앞으로 단어를 만날 때 할 일로 닫는다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Summary, [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음. 쪽수는 [국립국어원 2018년 해설](<https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=&pageIndex=1&report_seq=944&searchOrder=>) 본문 끝 260쪽 기준이며 발음만의 분량이 아니다. -->
+<!-- 의도: Repeat. 악기와 악마를 한 번 더 맞대고 첫머리의 당부를 학생이 앞으로 단어를 만날 때 할 일로 닫는다. / 배경: [Ji판](Hangul-5_draft_v2_ji_01.md) Summary, [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 맺음. 쪽수는 [국립국어원 2018년 해설](<https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=&pageIndex=1&report_seq=944&searchOrder=>) 본문 끝 260쪽 기준이며 발음만의 분량이 아니다. -->

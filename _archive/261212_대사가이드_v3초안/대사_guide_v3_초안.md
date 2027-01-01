@@ -2,7 +2,7 @@
 
 상태: 초안(2026-12-08, 대사 퀄리티 Round 30 Q3·Round 31 Q2). v3가 나오기 전까지 임시로 쓴다. Hangul-1 영어 대사를 이 초안으로 쓰고, 거기서 Ji가 고친 곳으로 모자란 곳을 채워 v3를 만든다. 대사_guide_v2는 쓰지 않는다(Round 11).
 대상: 레슨 제작 step 3에서 영어 대사와 화면 메모를 쓰는 Agent.
-자리: 전체 흐름과 Ji 확인 자리는 [production_guide_v3](../../02_product/02_course_creation/instructions/production_guide_v3.md), 화면은 [display_guide](../../02_product/02_course_creation/instructions/06_display/display_guide.md), Ji의 수정을 다루는 법은 [revision_guide](../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md)가 맡는다.
+자리: 전체 흐름과 Ji 확인 자리는 [production_guide_v3](../../02_product/02_course_creation/instructions/production_guide_v3.md), 화면은 [display_guide](../../02_product/02_course_creation/instructions/06_display/display_guide.md), Ji의 수정을 다루는 법은 [revision_guide](../270102_파일체계_재구성/revision_guide_v1.md)가 맡는다.
 맨 끝 "작성 기록"은 이 초안을 어떻게 썼는지의 기록이다. 대사를 쓰는 Agent는 읽지 않는다. 지시가 아니다.
 
 ---

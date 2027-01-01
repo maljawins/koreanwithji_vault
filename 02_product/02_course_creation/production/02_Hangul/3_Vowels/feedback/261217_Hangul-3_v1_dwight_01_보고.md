@@ -4,9 +4,9 @@
   - "[Hangul-2 outline v2](../../2_Consonants/outline/Hangul-2_outline_v2.md)"
   - "[Hangul-1 FINAL](../../1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md)"
   - "[Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md)"
-  - "[대사_guide_v3](../../../../instructions/03_draft/대사_guide_v3.md)"
-  - "[Ji 목소리 프로필](../../../../instructions/05_self-improve/Ji_목소리_프로필.md)"
-  - "[15_실례집](../../../../instructions/05_self-improve/15_실례집.md)"
+  - "[대사_guide_v3](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)"
+  - "[Ji 목소리 프로필](../../../../instructions/03_draft/Ji_목소리_프로필.md)"
+  - "[15_실례집](../../../../../../_archive/270102_파일체계_재구성/15_실례집.md)"
   - "[대사_guide_v4_재료 (V4-006, V4-007, V4-008, V4-009 시험 중)](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md)"
 ---
 # Hangul-3 Vowels: v1_dwight_01 보고
@@ -47,10 +47,10 @@
 | [.claude/agent-memory/dwight/MEMORY.md](../../../../../../.claude/agent-memory/dwight/MEMORY.md) | 전체 |
 | [.claude/agent-memory/dwight/dwight_guide.md](../../../../../../.claude/agent-memory/dwight/dwight_guide.md) | 전체 |
 | [02_product/02_course_creation/production/02_Hangul/3_Vowels/지시서/261217_Hangul-3_v1_dwight_01_대사_지시서.md](../지시서/261217_Hangul-3_v1_dwight_01_대사_지시서.md) | 전체 (칸 2·3·6·7 핵심) |
-| [02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md](../../../../instructions/03_draft/대사_guide_v3.md) | §0~§6 전체 |
+| [대사_guide_v3.md](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md) | §0~§6 전체 |
 | [02_product/02_course_creation/instructions/06_display/display_guide.md](../../../../instructions/06_display/display_guide.md) | [확정] 절만 |
-| [02_product/02_course_creation/instructions/05_self-improve/Ji_목소리_프로필.md](../../../../instructions/05_self-improve/Ji_목소리_프로필.md) | 전체 (쓰기 직전 다시 읽음) |
-| [02_product/02_course_creation/instructions/05_self-improve/15_실례집.md](../../../../instructions/05_self-improve/15_실례집.md) | §0, §11-4 기능별 최고 예 (잣대로 사용) |
+| [Ji_목소리_프로필.md](../../../../instructions/03_draft/Ji_목소리_프로필.md) | 전체 (쓰기 직전 다시 읽음) |
+| [15_실례집.md](../../../../../../_archive/270102_파일체계_재구성/15_실례집.md) | §0, §11-4 기능별 최고 예 (잣대로 사용) |
 | [대사_guide_v4_재료.md](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md) | V4-006, V4-007, V4-008, V4-009 (셀프 점검 때 적용) |
 | [production/02_Hangul/2_Consonants/outline/Hangul-2_outline_v2.md](../../2_Consonants/outline/Hangul-2_outline_v2.md) | 전체 (제작 outline) |
 | [production/lesson_plan_input.md](../../../lesson_plan_input.md) | Hangul-3 항목 + 코스 공통 표 |

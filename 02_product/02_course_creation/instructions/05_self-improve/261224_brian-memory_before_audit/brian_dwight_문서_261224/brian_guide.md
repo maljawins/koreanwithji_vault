@@ -4,7 +4,7 @@
 상태: 2026-12-12 메인 세션 작성(Ji 지시: "brian이 읽고 써야 할 폴더 및 파일트리 다시 기획", 기획안 방향과 질문 1~4 OK). 2026-12-13 §3-2 평가 기준을 최신 기준으로 바꿈(Ji, 메인 세션 고침). 2026-12-14 §3을 작업 카드 B1~B5로 다시 씀(대사퀄리티 지속개선 grilling Round 11~14, 메인 세션 고침). 같은 날 빌드 5 역설계 Q4: B3 기준별 표와 회귀 점검, B4 기준별 표. 2026-12-17 가·나·다 단계와 출처 표(빌드설계안_단계별출처표_261217, Ji "설계안 전부 Yes"): 판정은 FINAL 기준, B2는 FINAL 뒤 판정 안만(완성본은 없어짐, ji_session은 Ji와 메인 세션이 씀), 운명 후보는 출처 표에서, B4 칸(메인 세션 고침).
 무엇: Brian이 레슨 작업에서 무엇을, 어떤 순서로, 어떻게 읽고, 어디에 쓰는지를 한 곳에 둔다(SSOT). brian.md와 MEMORY.md는 이 문서를 가리키고 읽을 목록을 따로 두지 않는다. 옛 Brian용 dwight index(`dwight/dwight.md`)는 이 문서로 합쳤다(Ji 2026-12-12).
 나눔(Ji 2026-12-12, 어느 것도 앞서지 않는다): brian.md는 Ji가 정한 것(역할과 목적, 소통하는 법, 원칙, 메모리에 쌓는 것, 지킬 것)을 맡고 이 문서는 그것을 다시 적지 않고 가리킨다. 계획서는 계획서대로 두고 이 문서가 맥락으로 가리킨다. MEMORY는 상태와 데이터 색인을 맡는다. 같은 것을 두 곳에서 말하지 않으므로 순서가 없다. 그래도 다른 말을 하면 보고에 올린다.
-두지 않는 것: 다른 문서의 내용. 위치와 읽는 법만 둔다([CLAUDE.md §5](<../../../../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)). 고치는 법은 [revision_guide_v1.md](../../../04_revision/revision_guide_v1.md), 셀프 검토 체계는 [self_check_system_v1.md](../../self_check_system_v1.md)가 맡고 여기는 가리키기만 한다(Ji 2026-12-12).
+두지 않는 것: 다른 문서의 내용. 위치와 읽는 법만 둔다([CLAUDE.md §5](<../../../../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)). 고치는 법은 [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md), 셀프 검토 체계는 [self_check_system_v1.md](../../self_check_system_v1.md)가 맡고 여기는 가리키기만 한다(Ji 2026-12-12).
 고치는 법: Brian이나 메인이 고칠 안을 내고 Ji의 "응" 뒤에 고친다. 파일 경로는 모두 vault 맨 위 `c:\vault\koreanwithji_vault\` 기준이다. `{L}`은 레슨 식별자(예: Hangul-1)다.
 
 ---
@@ -72,13 +72,13 @@
   3. dwight 보고 레슨 폴더 `feedback/{YYMMDD}_{L}_v{N}_dwight_{NN}_보고.md`: 5(Ji에게 올릴 것)와 7(가이드에서 걸린 곳)은 항목마다 수정에서 다룬다.
   4. 그 레슨 지시서(레슨 폴더 `지시서/`): 3-2의 읽는 법대로. 칸 3 "고른 Ji 결정"은 Brian 검토와 수정에서도 대사_guide_v3보다 앞선다(Ji의 최신 결정, [CLAUDE.md §4](<../../../../../../CLAUDE.md#4. 라우팅: 무슨 일이면 무엇을 먼저 여는가>) 2번. Ji 2026-12-14 빌드 5 Q10. Hangul-1에서 다리 문장을 더한 것은 Brian 수정 V1-10·V1-15였다).
   5. 이해도: [baseline/baseline.md](../baseline/baseline.md)(읽는 법), [decisions.md](../../decisions.md), [MEMORY.md](../../../../../../.claude/agent-memory/brian/MEMORY.md) 데이터 색인의 판정 데이터. MEMORY "규칙 메모"의 빗나간 방향(Brian이 Ji보다 무르게 매긴 쪽)을 먼저 본다.
-  6. [대사_guide_v3 §3](<../../../03_draft/대사_guide_v3.md#3. 쓰기 전에 읽는 것>) 기준 지도대로: 기준 네 편, Ji 목소리 프로필, 실례집과 §11-4, [v4 재료](../../재료/대사_guide_v4_재료.md)의 시험 중 행.
+  6. [대사_guide_v3 §3](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#3. 쓰기 전에 읽는 것>) 기준 지도대로: 기준 네 편, Ji 목소리 프로필, 실례집과 §11-4, [v4 재료](../../재료/대사_guide_v4_재료.md)의 시험 중 행.
   7. [ji-script-writing](../../../../../../.claude/skills/ji-script-writing/SKILL.md) "Brian이 검토할 때".
   8. ji_intention: 가이드로 Ji 의도 판단이 서지 않거나 둘로 갈릴 때만, 필요한 항목만 연다. 근거표는 갈릴 때 그 절만([CLAUDE.md §1-1](<../../../../../../CLAUDE.md#1-1. 레슨 제작>) 2).
 - **하는 것**(이 순서로):
   1. **예측 목록**: dwight판을 본 뒤, 고치기 전에 레슨 폴더 `self-check/{YYMMDD}_{L}_v{N}_dwight_{NN}_예측.md`로 남긴다(D-261212-5, Round 3 Q5. 자리는 2026-12-21 레슨 폴더로). 모양은 self_check_system_v1을 쓰며 정한다(Round 4 Q1).
   2. **수정본**: `draft/`의 Brian판(production_guide_v3 §5)을 새로 쓴다. 고친 곳마다 수정 의도 주석. 대사 본문과 주석에 두 스킬을 쓰지 않는 것은 [brian.md](../../../../../../.claude/agents/brian.md) "Ji와 소통하는 법" 넷째 줄.
-  3. **두 v1 가이드**: 고치면서 [02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md](../../../04_revision/revision_guide_v1.md)(고치는 법)와 [self_check_system_v1.md](../../self_check_system_v1.md)(셀프 검토 체계)를 덮어쓴다.
+  3. **두 v1 가이드**: 고치면서 [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)(고치는 법)와 [self_check_system_v1.md](../../self_check_system_v1.md)(셀프 검토 체계)를 덮어쓴다.
      - 승인: Ji 2026-12-12(grilling Round 3 Q3, Round 4 Q1, 계획서 §3). [instructions/](../../../)는 [CLAUDE.md §1-1](<../../../../../../CLAUDE.md#1-1. 레슨 제작>) 3의 레슨 폴더 밖이지만 이 승인으로 쓴다.
      - 지금 상태는 각 파일 머리에 있다. 재료: 두 파일의 지금 내용(원본 백업은 [instructions/재료/](../../재료/)), dwight판과 수정, 이해도, 필요하면 과거 기록([CLAUDE.md §4](<../../../../../../CLAUDE.md#4. 라우팅: 무슨 일이면 무엇을 먼저 여는가>) 가이드 설계 세션 규칙. [_archive/261212_Hangul_draft/](../../../../../../_archive/261212_Hangul_draft/)와 잠정목록은 빼고, Round 2 Q3).
      - 범위: Ji가 확인한 기준만(Round 3 Q4), 레슨을 가리지 않고, 대사 step 먼저(Round 2 Q4, Round 4 Q3).
@@ -96,7 +96,7 @@
   2. FINAL과, 출처 표로 판단이 서지 않는 자리만 판 파일(dwight판, Brian판, ji판, ji_edit판). 출처 표 머리의 실제 입력 경로를 따른다. Hangul-2의 집계 범위는 production_guide_v3 step 3을 따른다.
   3. 그 레슨 `self-check/`의 예측 목록.
   4. [v4 재료](../../재료/대사_guide_v4_재료.md)의 시험 중 행.
-  5. [대사_guide_v3 §0](<../../../03_draft/대사_guide_v3.md#0. 완료 기준>): Agent 몫과 Ji 몫을 가르는 법.
+  5. [대사_guide_v3 §0](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>): Agent 몫과 Ji 몫을 가르는 법.
 - **하는 것**: 판정은 FINAL 기준이다. ji판에서 FINAL까지 문장이 온 경로(가·나·다 단계, 누가 썼든)는 출처 표가 잰다(Ji 2026-12-16. 옛 결정(첫 ji판으로만 판정, Round 14 Q1)을 바꿈).
   1. **문장 운명 표**: dwight판 문장마다 하나를 매긴다(Round 13 Q1). 출처 표 3절의 운명 후보(A~E, FINAL 기준)를 그대로 받고, Brian은 F(Ji 몫), 자리, 의도만 판단해 더한다. 후보를 바꾸는 행은 그 행에 이유를 적는다(운명 표를 출처 표에 합침, Ji 2026-12-17). 짝 문턱은 출처 표와 같은 0.95다. `shortcut: 0.95는 추정 문턱, Hangul-3 판정 뒤 다시 본다`. "Ji"는 FINAL까지의 Ji 결정이다(나단계의 메인 세션 판 포함).
 
@@ -120,7 +120,7 @@
 ### B3. 협업 보고
 
 - **언제**: B4 뒤(Ji가 FINAL(`production/{레벨}/{레슨}/draft/{L}_draft_FINAL.md`)을 확정하고 판정 안을 확인한 뒤).
-- **여는 것**(3-1, 3-2 다음, 이 순서로): FINAL, 그 레슨의 모든 agent 판(dwight판, Brian판)과 각 보고, 출처 표, Ji가 확인한 판정 안, [대사_guide_v3 §3](<../../../03_draft/대사_guide_v3.md#3. 쓰기 전에 읽는 것>) 지도의 Ji 목소리 프로필과 실례집 §11-4, [v4 재료](../../재료/대사_guide_v4_재료.md).
+- **여는 것**(3-1, 3-2 다음, 이 순서로): FINAL, 그 레슨의 모든 agent 판(dwight판, Brian판)과 각 보고, 출처 표, Ji가 확인한 판정 안, [대사_guide_v3 §3](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#3. 쓰기 전에 읽는 것>) 지도의 Ji 목소리 프로필과 실례집 §11-4, [v4 재료](../../재료/대사_guide_v4_재료.md).
 - **하는 것**: Ji의 수정을 원리로 묶고, 원리마다 Agent 몫 / Ji 몫과 놓친 쪽(dwight / Brian / 둘 다)을 가른다. 운명 표의 의도 칸으로 고칠 곳을 가른다: 의도 다름 → `대사_guide`·지시서·outline 쪽 v4 행, 의도 맞음·표현 빗나감 → 프로필·실례집 §11-4 후보(Round 15 Q1). 단, 이것은 빗나간 것이 말투(낱말, 리듬)일 때다. `대사_guide`가 다루는 것(모양 최소, 맺음, 문장 사이 관계)이 빗나갔으면 의도가 맞아도 v4 행이다(Ji 2026-12-14 빌드 4 Q12). 첫 예는 [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_협업보고_1.md](../../../../production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_협업보고_1.md).
 - **쓰는 것**:
   - 레슨 폴더 `self-check/{YYMMDD}_{L}_협업보고_N.md`(dwight도 읽는다. Brian 메모리 폴더 파일은 이름만, dwight_guide §6). 맨 앞에 B4 "맞은 곳 지도"(두 agent가 맞게 쓴 곳, 놓친 곳)와 "기준별 표"(셈.py `--lesson`이 함께 찍는다. 주석이 인용한 근거마다 남음 A+D / 고침 B+C+E). 기준별 표에서 남음이 몰린 근거는 "지킬 것" 한 줄로 "dwight 몫" 절에 넣고, 고침이 몰린 근거는 v4 재료 후보로 본다(Ji 2026-12-14 빌드 5 Q4). 끝에 "dwight 몫" 절: 놓친 쪽에 dwight가 든 v4 재료 행 ID와 dwight 지표(dwight 생존율, dwight 유지율(가·나·다), dwight 자리 적중률, Brian이 고친 dwight 문장 수, dwight 의도 적중률. 지난 레슨 값과 나란히)과 Ji가 dwight 원문을 고른 자리 목록(운명 D, FINAL 기준). 그리고 그 레슨 출처 표를 링크로 가리키며 1·3·4절의 dwight 행(어느 단계에서 걸러졌고 어떻게 고쳐졌는지)을 읽으라고 적는다. 옮겨 적지 않는다(Ji 2026-12-16 결정 4, 설계안 해야 6). dwight 판을 고치는 방식은 따로 제한하지 않는다(Ji 2026-12-14 빌드 4 Q13, 같은 날 정정). 다음 지시서 칸 7은 이 절과 Brian 보고 11을 링크로 가리킨다. 옮겨 적지 않는다([dwight_guide §7](<../../../../../../.claude/agent-memory/dwight/dwight_guide.md#7. 지시서 칸 (메인 세션이 레슨마다 채운다, Ji 2026-12-12)>), Ji 2026-12-15). dwight는 이 절에서 Ji 판정으로 배운다.

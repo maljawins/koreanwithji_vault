@@ -5,9 +5,9 @@
   - "[Hangul-1 FINAL](../../1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md)"
   - "[Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md)"
   - "[Hangul-3 FINAL](../../3_Vowels/draft/Hangul-3_draft_FINAL.md)"
-  - "[대사_guide_v3](../../../../instructions/03_draft/대사_guide_v3.md)"
-  - "[Ji 목소리 프로필](../../../../instructions/05_self-improve/Ji_목소리_프로필.md)"
-  - "[15_실례집](../../../../instructions/05_self-improve/15_실례집.md)"
+  - "[대사_guide_v3](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)"
+  - "[Ji 목소리 프로필](../../../../instructions/03_draft/Ji_목소리_프로필.md)"
+  - "[15_실례집](../../../../../../_archive/270102_파일체계_재구성/15_실례집.md)"
   - "[v4 재료](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md)"
   - "[Hangul-3 협업 보고 (있으면)](../../3_Vowels/self-check/261218_Hangul-3_협업보고_1.md)"
 ---

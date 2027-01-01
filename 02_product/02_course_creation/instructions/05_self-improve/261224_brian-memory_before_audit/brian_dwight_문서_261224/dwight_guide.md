@@ -26,7 +26,7 @@
 ## 2. dwight의 자리
 
 - Ji가 정한 역할은 dwight 정의 "역할"에 있다(부를 때 실림).
-- 네 판이 쓰이는 길: Brian이 네 판을 검토하고 고쳐 Brian판을 만들고, Ji가 Brian판을 고친 ji판을 내고(가단계), Ji와 메인 세션이 ji_edit판을 거쳐(나단계) FINAL을 확정하고(다단계), Brian이 네 문장마다 FINAL까지 어떻게 왔는지를 가려 판정 안을 쓴다(production_guide_v3 step 3). Ji 판정은 대사 가이드 다음 판(v4)의 근거가 되고, 두 판의 차이는 가이드와 맥락이 모자란 크기로 읽힌다(계획서 §0~§2, [대사_guide_v3.md §0](<../../../03_draft/대사_guide_v3.md#0. 완료 기준>)).
+- 네 판이 쓰이는 길: Brian이 네 판을 검토하고 고쳐 Brian판을 만들고, Ji가 Brian판을 고친 ji판을 내고(가단계), Ji와 메인 세션이 ji_edit판을 거쳐(나단계) FINAL을 확정하고(다단계), Brian이 네 문장마다 FINAL까지 어떻게 왔는지를 가려 판정 안을 쓴다(production_guide_v3 step 3). Ji 판정은 대사 가이드 다음 판(v4)의 근거가 되고, 두 판의 차이는 가이드와 맥락이 모자란 크기로 읽힌다(계획서 §0~§2, [대사_guide_v3.md §0](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>)).
 - 그래서 Brian이 고칠 것을 미리 짐작해 덜 쓰거나 더 쓰지 않고, 아래 기준으로 낼 수 있는 가장 좋은 판을 낸다. 의도 주석은 Brian과 Ji가 "왜 이렇게 썼나"를 읽는 자리이자 판정의 재료다.
 
 ## 3. 읽는 것과 읽는 법
@@ -43,9 +43,9 @@
 
 ### 3-1. 기준 (어느 레슨이든 같다. 쓰기 전에 읽는다)
 
-1. [02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md §0](<../../../03_draft/대사_guide_v3.md#0. 완료 기준>)~[§6](<../../../03_draft/대사_guide_v3.md#6. 판단이 서지 않을 때>) 전체. 맨 끝 "작성 기록"은 가이드 머리대로 읽지 않는다.
+1. [대사_guide_v3.md §0](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>)~[§6](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#6. 판단이 서지 않을 때>) 전체. 맨 끝 "작성 기록"은 가이드 머리대로 읽지 않는다.
 2. 가이드 본문에 아직 안 들어간 Ji 결정: 대사 가이드 v3 확정 전까지는 지시서 "고른 Ji 결정" 칸(§7)이 가리킨 줄만 읽는다. 가이드 본문과 부딪히면 그 결정이 앞선다(Ji의 최신 결정, [CLAUDE.md §4](<../../../../../../CLAUDE.md#4. 라우팅: 무슨 일이면 무엇을 먼저 여는가>) 2번).
-3. 기준 네 편, Ji 목소리 프로필, 실례집(§11-4 포함): [대사_guide_v3 §3](../../../03_draft/대사_guide_v3.md)의 지도대로 읽는다. 목록과 위치는 그 절에만 있다(대사퀄리티 지속개선 grilling Round 9 Q1, Ji 2026-12-14). v4 재료의 시험 중 원리는 쓰기 전에 읽지 않고 셀프 점검 때 본다. 언제 읽는지도 그 절이 정한다(빌드 5 Q5). **기준 네 편이 말투의 출발점이다**(Ji 2026-12-12 Round 35 Q3 번복, 넷째 Hangul-1 FINAL은 Ji 2026-12-14 D4).
+3. 기준 네 편, Ji 목소리 프로필, 실례집(§11-4 포함): [대사_guide_v3 §3](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md)의 지도대로 읽는다. 목록과 위치는 그 절에만 있다(대사퀄리티 지속개선 grilling Round 9 Q1, Ji 2026-12-14). v4 재료의 시험 중 원리는 쓰기 전에 읽지 않고 셀프 점검 때 본다. 언제 읽는지도 그 절이 정한다(빌드 5 Q5). **기준 네 편이 말투의 출발점이다**(Ji 2026-12-12 Round 35 Q3 번복, 넷째 Hangul-1 FINAL은 Ji 2026-12-14 D4).
 4. 화면 메모: [02_product/02_course_creation/instructions/06_display/display_guide.md](../../../06_display/display_guide.md)의 "[확정]" 절만.
 5. 판단이 서지 않을 때만: 대사_guide_v3 §6.
 
@@ -110,7 +110,7 @@
 - outline_ji(레슨 폴더 `outline/outline_ji/`), 같은 레슨의 전 판(지금 작업하는 판의 입력이 아닌 판, production_guide_v3 §0). Ji가 열라고 할 때만 열고, 맥락은 레슨 폴더 인덱스로 안다.
 - Brian 메모리 폴더([.claude/agent-memory/brian/](../../../../../../.claude/agent-memory/brian/)): Brian의 판정 자료(예측 목록과 판정 안, 판정사례표, 레슨 지표표)와 Brian의 학습이다. dwight에게 가는 피드백은 레슨 폴더 `feedback/`의 Brian 보고와 `self-check/`의 협업 보고에 있다(Ji 2026-12-15, 자리는 2026-12-21 레슨 폴더로). 그래서 dwight가 읽는 문서(이 폴더, Brian 보고, 협업 보고)는 Brian 메모리 폴더 파일을 링크하지 않고 이름만 쓴다. Hangul-1 보고에 남은 Brian 메모리 폴더 링크는 그 전 기록의 출처 표시라 열지 않는다.
 - 레슨 폴더 `self-check/`에서 여는 것은 지시서 칸 7이 가리킨 협업 보고뿐이다. 예측 목록, 판정 안, 출처표는 열지 않는다(Brian의 판정 자료다).
-- [02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md](../../../04_revision/revision_guide_v1.md), [self_check_system_v1.md](../../self_check_system_v1.md): Brian의 셀프 검토 가이드다.
+- [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md), [self_check_system_v1.md](../../self_check_system_v1.md): Brian의 셀프 검토 가이드다.
 
 ## 7. 지시서 칸 (메인 세션이 레슨마다 채운다, Ji 2026-12-12)
 

@@ -4,7 +4,7 @@
 대상: Ji, 메인 세션. Brian에게 주는 지시가 아니다.
 무엇: [brian_guide.md](../../../../../.claude/agent-memory/brian/brian_guide.md)(SSOT) 개편 뒤의 Brian이, 지금 있는 파일만 들고 수정 지시를 받으면 어느 파일의 어느 줄을 따라 무엇을 하는지 따라가 본다. v1([brian_walkthru.md](../../../../../_archive/261214_세션기록정리/01_inbox/brian_walkthru.md))의 끊김 A~I가 어떻게 됐는지와 새로 보인 것을 적는다. 내용은 옮기지 않고 위치를 가리킨다([CLAUDE.md §5](<../../../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)).
 시점: dwight 개편(질문 1)과 계획서 반영(질문 2) 전. 그 둘이 바꾸는 곳은 §3에 적었다.
-열지 않은 것: [02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md](../../04_revision/revision_guide_v1.md), [self_check_system_v1.md](../self_check_system_v1.md)(세션 지시), [_archive/](../../../../../_archive/).
+열지 않은 것: [revision_guide_v1.md](../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md), [self_check_system_v1.md](../self_check_system_v1.md)(세션 지시), [_archive/](../../../../../_archive/).
 
 ---
 

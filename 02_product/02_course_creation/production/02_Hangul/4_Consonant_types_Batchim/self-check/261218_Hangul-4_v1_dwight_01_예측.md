@@ -287,7 +287,7 @@ dwight 판에서 실례집 §11-4 최고 예의 낱말/문장 틀을 옮긴 자�
 
 ## 판정 안 (B2, 2026-12-20, Ji 확인 전)
 
-쓴 이: 메인 세션이 Brian의 B2 카드(`brian_guide` §3 B2)대로 씀(Ji 2026-12-20 "셀프피드백", Brian 호출 대신). 입력: [출처표](261220_Hangul-4_출처표.md), [FINAL](../draft/Hangul-4_draft_FINAL.md), 위 예측 목록, [v4 재료](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md) 시험 중 행, [대사_guide_v3 §0](<../../../../instructions/03_draft/대사_guide_v3.md#0. 완료 기준>).
+쓴 이: 메인 세션이 Brian의 B2 카드(`brian_guide` §3 B2)대로 씀(Ji 2026-12-20 "셀프피드백", Brian 호출 대신). 입력: [출처표](261220_Hangul-4_출처표.md), [FINAL](../draft/Hangul-4_draft_FINAL.md), 위 예측 목록, [v4 재료](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md) 시험 중 행, [대사_guide_v3 §0](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>).
 
 ### Ji 확인 필요
 

@@ -58,7 +58,7 @@ Ji, Hangul-1 대사 v1을 dwight판을 보지 않고 대사_guide_v3만으로 �
 
 **가이드와 레슨 계획**
 - [production_guide_v3.md](../../../../instructions/production_guide_v3.md): 1~122행(§0~§3), 142~173행(§5. 파일 이름 규칙을 보느라 연 것으로, 지시 범위 밖이야).
-- [대사_guide_v3.md](../../../../instructions/03_draft/대사_guide_v3.md): 전체가 실렸어(위 "작성 기록" 건).
+- [대사_guide_v3.md](../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md): 전체가 실렸어(위 "작성 기록" 건).
 - [lesson_plan_input.md](../../../lesson_plan_input.md): 1~70행(머리, 칸 정의, 고칠 때), 266~355행(코스 공통 표, Hangul-1 항목 전체, 그리고 그 범위에 든 Hangul-2·Hangul-3 항목 전체).
 - outline: [Hangul-1_outline_v2.md](../outline/Hangul-1_outline_v2.md) 전체.
 
@@ -70,7 +70,7 @@ Ji, Hangul-1 대사 v1을 dwight판을 보지 않고 대사_guide_v3만으로 �
 
 **기준 세 편, 실례집, 그 밖**
 - 1-1, 1-2, 2-1 conti: 전체.
-- [15_실례집.md](../../../../instructions/05_self-improve/15_실례집.md): 전체(1~534행).
+- [15_실례집.md](../../../../../../_archive/270102_파일체계_재구성/15_실례집.md): 전체(1~534행).
 - glossary: grep 한 번.
 - skill: humanizer.
 

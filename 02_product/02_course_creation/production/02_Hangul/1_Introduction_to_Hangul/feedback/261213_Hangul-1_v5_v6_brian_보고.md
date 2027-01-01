@@ -50,7 +50,7 @@ Ji, v2_dwight_02과 v2를 각각 고친 수정본 둘, 예측 목록 둘, 두 v1
 - production_guide_v3 30행: "맥락 절의 [확정]". → "[확정] 절"로.
 - production_guide_v3 139행: "레슨 계획에 미치는 영향"을 revision_guide 안에서 찾게 돼 있는데, 그 절은 이제 재료 파일에 있어. → 재료 파일을 가리키게.
 - production_guide_v3 15행: 두 가이드는 "§3 [열림]"을 가리키는 말을 더한다.
-- ji_intention 97행: "revision_guide_v1.md [= [revision_guide_v1.md](../../../../instructions/04_revision/revision_guide_v1.md)]의 맥락 절". → 재료 파일로.
+- ji_intention 97행: "revision_guide_v1.md [= [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)]의 맥락 절". → 재료 파일로.
 - 추천: 응.
 
 **알림(답 필요 없음)**
@@ -109,5 +109,5 @@ Ji, v2_dwight_02과 v2를 각각 고친 수정본 둘, 예측 목록 둘, 두 v1
 - v2 수정본: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v5_brian_02.md](../draft/Hangul-1_draft_v5_brian_02.md)
 - v1 예측: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_v2_dwight_02_예측.md](../self-check/261213_Hangul-1_v2_dwight_02_예측.md)
 - v2 예측: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/self-check/261213_Hangul-1_v4_dwight_03_예측.md](../self-check/261213_Hangul-1_v4_dwight_03_예측.md)
-- [02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md](../../../../instructions/04_revision/revision_guide_v1.md)
+- [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)
 - [02_product/02_course_creation/instructions/05_self-improve/self_check_system_v1.md](../../../../instructions/05_self-improve/self_check_system_v1.md)

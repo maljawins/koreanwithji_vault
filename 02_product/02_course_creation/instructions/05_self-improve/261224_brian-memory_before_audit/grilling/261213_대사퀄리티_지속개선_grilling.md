@@ -49,7 +49,7 @@
 
 ## Round 4
 
-### Q1. 다시 쓸 프로필의 정식 자리를 [02_product/02_course_creation/instructions/05_self-improve/Ji_목소리_프로필.md](../../Ji_목소리_프로필.md)로
+### Q1. 다시 쓸 프로필의 정식 자리를 [Ji_목소리_프로필.md](../../../03_draft/Ji_목소리_프로필.md)로
 - 의도: dwight와 Brian이 같은 자료를 같은 길로 찾게. G3·G4·G6이 가리킬 경로를 정함.
 - 추천: 응. 머리 첫 줄에 "확정 대사 네 편의 관찰, 규칙 아님, 기준은 대사_guide_v3". v0은 Brian reports에 기록으로 둠.
 - Ji 답: OK.
@@ -116,7 +116,7 @@ Brian이 낸 audit와 개선 제안([reports/261213_대사체계_audit_보고.md
 ## 예비 Round에서 정해진 것
 - D1 원리 1·2·3·5·6 OK, 4는 "같은 일을 다른 자리가 이미 하면 쓰지 않음"으로 다시 씀. 원리는 지시서만이 아니라 `instructions/대사_guide_v4_재료.md`에 모음(예비 R1 Q1, R2 Q1, R3 Q2).
 - D2 설득 문장·학생 물음 삭제 이유 = 인삿말이 이미 납득시킴 / 서술형이 흐름에 나음. "산 학생" 추정은 틀림(예비 R1 Q2).
-- D3 말투 재료 = 1-1, 1-2, 2-1, `Hangul-1_FINAL`. raw 제외. 프로필은 Brian이 네 편으로 다시 써서 [02_product/02_course_creation/instructions/05_self-improve/Ji_목소리_프로필.md](../../Ji_목소리_프로필.md)에(예비 R2 Q1, R3 Q1, R4 Q1).
+- D3 말투 재료 = 1-1, 1-2, 2-1, `Hangul-1_FINAL`. raw 제외. 프로필은 Brian이 네 편으로 다시 써서 [Ji_목소리_프로필.md](../../../03_draft/Ji_목소리_프로필.md)에(예비 R2 Q1, R3 Q1, R4 Q1).
 - D4 dwight 기준 세 편 → 네 편(+Hangul-1_FINAL)(예비 R5 Q1).
 - D5 기능별 최고 예 = 실례집 §11-4, dwight도 읽음(dwight 퀄리티도 대상), 머리에 "옮겨 쓰지 않는 잣대" 줄, Brian 검토에 베끼기 판별 질문(예비 R4 Q2, R5 Q2).
 - D6 레슨 계획 Hangul-1 "비교하는 데만"은 뺀 것. 292행과 Hangul-2 outline v1 3-2 근거를 FINAL에 맞춤(예비 R2 Q2, 아직 안 고침).

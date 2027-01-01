@@ -1,7 +1,7 @@
 # revision_guide v1: Brian 초안 (고치는 법)
 
 > **이 파일이 무엇인가 (2026-12-13, Brian 호출 2)**
-> - Brian이 audit로 낸 revision_guide_v1의 다음 안이다. 지금 [revision_guide_v1.md](../../../../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md)는 고치지 않았다. Ji가 정하면 메인 세션이나 Brian이 그 파일에 옮긴다(Round 4 Q4: 다음 안은 Ji 판정 뒤 근거를 붙여 내고, Ji "응" 뒤 고친다).
+> - Brian이 audit로 낸 revision_guide_v1의 다음 안이다. 지금 [revision_guide_v1.md](../../../../../270102_파일체계_재구성/revision_guide_v1.md)는 고치지 않았다. Ji가 정하면 메인 세션이나 Brian이 그 파일에 옮긴다(Round 4 Q4: 다음 안은 Ji 판정 뒤 근거를 붙여 내고, Ji "응" 뒤 고친다).
 > - audit 보고: [261213_대사체계_audit_보고.html](261213_대사체계_audit_보고.html). 아래 "A번호"는 그 보고 6절 문제 번호다.
 > - §0과 §1 [확정]은 지금 v1과 글자 하나 다르지 않게 옮겼다(바꾸고 싶은 [확정] 줄은 고치지 않고 아래 "Ji가 정할 것"에 올림).
 >

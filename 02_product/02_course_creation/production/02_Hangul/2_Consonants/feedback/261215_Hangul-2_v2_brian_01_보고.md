@@ -72,13 +72,13 @@ Ji가 할 일은 넷이다. 다 "응"이면 추천대로 간다.
   - 레슨 폴더 인덱스
   - 레슨 계획: 머리, 코스 공통 표, Hangul-1·Hangul-2 항목
 - 기준:
-  - [대사_guide_v3.md §0](<../../../../instructions/03_draft/대사_guide_v3.md#0. 완료 기준>)~[§6](<../../../../instructions/03_draft/대사_guide_v3.md#6. 판단이 서지 않을 때>)
-  - [Ji_목소리_프로필.md](../../../../instructions/05_self-improve/Ji_목소리_프로필.md) 전체
-  - [15_실례집.md §0](<../../../../instructions/05_self-improve/15_실례집.md#0. 읽는 법>), [§11](<../../../../instructions/05_self-improve/15_실례집.md#11. Ji 대사 표본 (기능별)>)(§11-4 포함)
+  - [대사_guide_v3.md §0](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>)~[§6](<../../../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#6. 판단이 서지 않을 때>)
+  - [Ji_목소리_프로필.md](../../../../instructions/03_draft/Ji_목소리_프로필.md) 전체
+  - [15_실례집.md §0](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#0. 읽는 법>), [§11](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11. Ji 대사 표본 (기능별)>)(§11-4 포함)
   - [대사_guide_v4_재료.md](../../../../instructions/05_self-improve/재료/대사_guide_v4_재료.md) V4-001~007
   - Hangul-1 FINAL
   - [production_guide_v3.md](../../../../instructions/production_guide_v3.md)
-  - [revision_guide_v1.md](../../../../instructions/04_revision/revision_guide_v1.md), [self_check_system_v1.md](../../../../instructions/05_self-improve/self_check_system_v1.md)
+  - [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md), [self_check_system_v1.md](../../../../instructions/05_self-improve/self_check_system_v1.md)
 - raw: Ji_draft 60~217행, Korean Linguist 1~60행. dwight가 읽은 범위와 같다. 근거를 맞춰 보려고 열었다.
 - 지난 레슨: Hangul-1 [협업보고_2 §0](<../../1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#0. 결론>)~[§1](<../../1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#1. 자리마다 다시 가름>), [§7](<../../1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#7. dwight 몫 (메인 세션이 Hangul-2 지시서 칸 7로 옮긴다)>)~[§8](<../../1_Introduction_to_Hangul/self-check/261214_Hangul-1_협업보고_2.md#8. Ji에게 물을 것>). Brian 폴더의 Hangul-1 예측 목록과 baseline 읽는 법도 열었다.
 - 여는 범위 밖: 없음. 같은 레슨의 전 판은 열지 않았다.
@@ -200,7 +200,7 @@ V1-04의 "R도 L도 아님"은 Ji_draft 말이 아니다. outline 3-3의 Ji의 �
 
 ### 10-3. 두 v1 가이드에 쓴 것 (brian_guide B1 하는 것 3, Ji 2026-12-12 사전 승인)
 
-- [revision_guide_v1.md](../../../../instructions/04_revision/revision_guide_v1.md)
+- [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)
   - 상태 줄. §1-1의 옛 가리킴 "brian_guide §3-4"를 "§3 B1"로 고쳤다.
   - §2에 "Hangul-2 v1_dwight_01에서 더한 것"을 넣었다:
     - Brian 수정 주석의 근거 칸과 렌즈 칸

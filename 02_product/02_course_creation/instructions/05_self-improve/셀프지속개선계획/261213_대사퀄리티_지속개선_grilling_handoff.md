@@ -54,7 +54,7 @@
 - Q3. 레슨 계획 Hangul-1 "꼭 이해시킬 것 3"의 앞 절반("비교하는 데만 쓴다")은 FINAL에서 뺀 것인가(추천: 뺀 것, 레슨 계획 행도 FINAL에 맞춤). 응이면 Hangul-2 outline v1 3-2 "헷갈릴 지점"의 근거를 Hangul-2 레슨 계획 321행("romanization 비교")으로 바꾼다.
 - Q4. 예측 대리 셈 63.8%를 판정사례표에 "Ji 1차 고르기(대리)"로 넣을까(추천: 응).
 - Q5. 기능별 최고 예를 실례집 §11-4에, dwight_guide에 "읽지 않음" 줄과 같이 넣을까(추천: 응, 둘을 꼭 같이).
-- Q6. 프로필 정식 자리를 [02_product/02_course_creation/instructions/05_self-improve/Ji_목소리_프로필.md](../Ji_목소리_프로필.md)로 할까(추천: 응).
+- Q6. 프로필 정식 자리를 [Ji_목소리_프로필.md](../../03_draft/Ji_목소리_프로필.md)로 할까(추천: 응).
 - Q7. raw Ji_draft나 outline_ji를 쓸 때 AI 도움을 받은 적이 있나(추천: 기억나는 파일만 짚기).
 - Q8. Brian MEMORY.md "지금 상태"에 두 보고와 Q1~Q7 한 줄을 더할까(추천: 응).
 

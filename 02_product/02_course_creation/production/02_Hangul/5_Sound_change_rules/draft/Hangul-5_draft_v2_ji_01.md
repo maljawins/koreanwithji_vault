@@ -33,7 +33,7 @@ Ji 설명
  - 내가 레슨의 이름을 "sound change rules"라고 하기는 했어도 이 레슨에서 배울 내용은 반드시 지켜야하는 "규칙"이라기 보다는 말할 때 자연스럽게 일어나는 소리의 변화 현상임.
  - disclaimer: 규칙을 일일이 무작정 하나씩 외우려고 하기보다는 쓰인 것과 다른 소리가 날 때 왜 그런지 알 수 있게 되는 것이 주목적이다. 게다가 어떤 단어들은 예외적으로 소리 변화가 "rule"대로 적용되지 않는 단어들도 있다. And obviously, I can't tell you every single one of those words in this lesson. 그럴 때 왜 이 단어는 규칙대로 발음이 되지 않나를 고민하기 보다는 그냥 "이 단어는 이렇게 발음되는구나."하고 있는 그대로 받아들여야 한다. 네가 영어 spelling을 배웠을 때와 똑같다. 예를 들어 "tough"와 "though"는 h한글자 밖에 차이가 나지 않음에도 발음이 완전히 다르다. 하지만 모든 영어 사용자가 이를 그냥 받아들이고 그대로 쓰고 발음한다. → bridge로 뒤의 대사와 연결 "그리고" 영어 또한 모든 글자 소리를 enunciate하는 것은 아니다.
 
-<!-- 의도: §3-1. 앞 레슨에서 입으로 만든 긴장을 첫 예로 써서, 처음 듣는 consonant assimilation이 이미 들어 본 소리라는 것을 알린다. / 배경: [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>)와 맺음, [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명. 앞 레슨의 [아끼]에 가까운 시범에서 두 번째 소리만 떼어 설명해 ㄱ 받침이 사라진다는 오해를 피한다. 다른 네 예는 복습 화면으로. -->
+<!-- 의도: §3-1. 앞 레슨에서 입으로 만든 긴장을 첫 예로 써서, 처음 듣는 consonant assimilation이 이미 들어 본 소리라는 것을 알린다. / 배경: [Hangul-4 FINAL §4](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#4. How to pronounce double (tense) consonants>)와 맺음, [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명. 앞 레슨의 [아끼]에 가까운 시범에서 두 번째 소리만 떼어 설명해 ㄱ 받침이 사라진다는 오해를 피한다. 다른 네 예는 복습 화면으로. -->
 
 > 화면: Kindness → Kain nis, Did you → Di Jew. 영어 예 아래에는 달라진 소리만 강조.
 
@@ -53,7 +53,7 @@ Ji 설명
  - '굳이'는 여기서 언급하지 않는다 (palatalization에서 가르친다)
  - particle 언급하지 않는다. (아직 학생은 particle이 뭔지도 모른다.)
 
-<!-- 의도: §3-2. 옷 한 글자로 배운 끝소리와 실제 ㅅ 소리의 차이를 듣고, ㅇ의 빈자리로 이유를 이해한다. / 배경: [Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md) ㅅ과 ㅇ, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명처럼 같은 글자로 조건만 바꿔 이름을 뒤에 준다. -->
+<!-- 의도: §3-2. 옷 한 글자로 배운 끝소리와 실제 ㅅ 소리의 차이를 듣고, ㅇ의 빈자리로 이유를 이해한다. / 배경: [Hangul-2 FINAL](../../2_Consonants/draft/Hangul-2_draft_FINAL.md) ㅅ과 ㅇ, [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제13항. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 설명처럼 같은 글자로 조건만 바꿔 이름을 뒤에 준다. -->
 
 > 화면: 강에 [강에], 방에 [방에]의 받침 ㅇ.
 
@@ -63,7 +63,7 @@ Ji 설명
  - ㅎ drop (예:좋아) 여기서 언급하지 않는다
  - 'ㄷ → ㅈ', 'ㅌ → ㅊ'도 여기서 언급하지 않는다. (palatalization 에서 언급한다.)
 
-<!-- 의도: §3-2. 같은 ㅇ이 위아래에서 하는 일을 나누고, ㅎ은 소리가 빠지고 ㄷ·ㅌ은 옮겨가며 바뀐다는 차이를 처음 듣는 자리에서 답한다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12항 4, 제13항 해설, 제17항. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 굳이의 원인 설명은 §3-6에서 영어 예와 함께 푼다. -->
+<!-- 의도: §3-2. 같은 ㅇ이 위아래에서 하는 일을 나누고, ㅎ은 소리가 빠지고 ㄷ·ㅌ은 옮겨가며 바뀐다는 차이를 처음 듣는 자리에서 답한다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제12항 4, 제13항 해설, 제17항. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 굳이의 원인 설명은 §3-6에서 영어 예와 함께 푼다. -->
 
 > 화면: 밭 아래 [바다래]의 ㅌ → ㄷ → 아 첫소리. 꽃 위 [꼬뒤]. 겹받침 대조용 값어치 [가버치].
 
@@ -82,7 +82,7 @@ Ji 설명
  - 전 음절이 Compound 받침으로 끝나고 두번째 음절이 'ㅇ'으로 시작할 때는 compound 받침의 두번째 자음이 뒤 음절로 옮겨간다. [읊어 → 을퍼, 앉아 → 안자]
  - 여기서 예외로 "값어치": [갑서치]가 아니라 [가버치], "여덟이": [여덜비]가 아니라 [여더리].를 보여준다.
 
-<!-- 의도: §3-3. dominant letter를 들은 학생이 두 번째 글자만 내기 전에 두 자음 자리를 각각 들려준다. / 배경: [Hangul-4 FINAL §5](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#5. Compound 받침>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 닭 예 자리에는 읊·앉을 썼다(지시서 칸 6). -->
+<!-- 의도: §3-3. dominant letter를 들은 학생이 두 번째 글자만 내기 전에 두 자음 자리를 각각 들려준다. / 배경: [Hangul-4 FINAL §5](<../../4_Consonant_types_Batchim/draft/Hangul-4_draft_FINAL.md#5. Compound 받침>), [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제14항, [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. 닭 예 자리에는 읊·앉을 썼다(지시서 칸 6). -->
 
 > 화면: 값을 → [갑쓸]. 넋이 [넉씨], 없어 [업써] 
 
@@ -174,7 +174,7 @@ Ji 설명
 
 When ㄴ and ㄹ meet, the one you'll usually hear twice is ㄹ. That happens in 신라, [실라], where the ㄴ comes first, and in 칼날, [칼랄], where it comes second. But there are words like 생산량, [생산냥], where it's the ㄹ that turns into ㄴ.
 
-<!-- 의도: §3-5. 순서가 달라도 바뀌는 글자는 ㄴ이라는 것을 두 방향에서 들려주고, 반대 방향인 지정 예외는 바로 붙인다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제20항 815~870행. [실례집 §11-4](<../../../../instructions/05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. -->
+<!-- 의도: §3-5. 순서가 달라도 바뀌는 글자는 ㄴ이라는 것을 두 방향에서 들려주고, 반대 방향인 지정 예외는 바로 붙인다. / 배경: [표준 발음법](<../../../../../01_raw/01_by_level_lesson/02_Hangul/5_Sound_change_rules/06_ext_sources/표준 발음법 발췌.md>) 제20항 815~870행. [실례집 §11-4](<../../../../../../_archive/270102_파일체계_재구성/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) 헷갈림 답. -->
 
 > 화면: 음료 [음뇨], 심리 [심니], 강릉 [강능], 석류 → [석뉴] → [성뉴], 협력 → [협녁] → [혐녁].
 

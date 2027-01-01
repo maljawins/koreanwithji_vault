@@ -1,9 +1,9 @@
 # 대사_guide v3
 
-상태: 쓰지 않음. 2026-12-30부터 [대사_guide_v4.md](대사_guide_v4.md)가 대신한다. v3 (2026-12-12, 메인 세션이 Ji와 grilling Round 1~4로 씀). Ji 판정 전. [대사_guide_v3_초안](../../../../_archive/261212_대사가이드_v3초안/대사_guide_v3_초안.md)을 대신한다(옛 초안은 Ji가 [_archive/261212_대사가이드_v3초안/](../../../../_archive/261212_대사가이드_v3초안/)로 옮김. Hangul-1 dwight판의 기준이다). 새 판 파일(v4, v5)은 레슨 대사 한 판이 바뀔 때 같이 낸다(Ji 2026-12-12, 2026-12-15 "v4는 대사의 한 판이 바뀔 때 같이 바뀐다"). 2026-12-14~15의 제자리 고침은 첫 판(Hangul-2)을 돌리기 전에 미리 정비한 것이다(Ji 2026-12-15, 그때마다 Ji 승인): §3 v4 재료 줄(빌드 5 Q5), §5-7 인사(빌드 4 Q9), §4 4MAT·CLEAR(과정_기록 #95, 12-15 총점검에서 관찰 목록을 프로필·실례집 포인터로 줄임, 12-15 Calibrate 정의에서 "진단"을 뺌), §2-3 outdated 자료 줄(12-15).
+상태: 쓰지 않음. 2026-12-30부터 [대사_guide_v4.md](../../02_product/02_course_creation/instructions/03_draft/대사_guide_v4.md)가 대신한다. v3 (2026-12-12, 메인 세션이 Ji와 grilling Round 1~4로 씀). Ji 판정 전. [대사_guide_v3_초안](../261212_대사가이드_v3초안/대사_guide_v3_초안.md)을 대신한다(옛 초안은 Ji가 [_archive/261212_대사가이드_v3초안/](../261212_대사가이드_v3초안/)로 옮김. Hangul-1 dwight판의 기준이다). 새 판 파일(v4, v5)은 레슨 대사 한 판이 바뀔 때 같이 낸다(Ji 2026-12-12, 2026-12-15 "v4는 대사의 한 판이 바뀔 때 같이 바뀐다"). 2026-12-14~15의 제자리 고침은 첫 판(Hangul-2)을 돌리기 전에 미리 정비한 것이다(Ji 2026-12-15, 그때마다 Ji 승인): §3 v4 재료 줄(빌드 5 Q5), §5-7 인사(빌드 4 Q9), §4 4MAT·CLEAR(과정_기록 #95, 12-15 총점검에서 관찰 목록을 프로필·실례집 포인터로 줄임, 12-15 Calibrate 정의에서 "진단"을 뺌), §2-3 outdated 자료 줄(12-15).
 대상: 레슨 제작 step 3에서 영어 대사와 화면 메모를 쓰는 Agent.
-자리: 전체 흐름과 Ji 확인 자리는 [production_guide_v3](../production_guide_v3.md), 화면은 [display_guide](../06_display/display_guide.md), Ji의 수정을 다루는 법은 [revision_guide](../04_revision/revision_guide_v1.md)가 맡는다.
-읽는 법: 원칙마다 왜와 판별 질문이 있다. 규칙 목록이 아니다. 예문은 이 가이드에 두지 않고 실례집에 둔다. 이 가이드를 어떻게 썼는지의 기록은 [대사_guide_v3_작성기록.md](../05_self-improve/재료/대사_guide_v3_작성기록.md)에 있다. 대사를 쓰는 Agent는 읽지 않는다.
+자리: 전체 흐름과 Ji 확인 자리는 [production_guide_v3](../../02_product/02_course_creation/instructions/production_guide_v3.md), 화면은 [display_guide](../../02_product/02_course_creation/instructions/06_display/display_guide.md), Ji의 수정을 다루는 법은 [revision_guide](revision_guide_v1.md)가 맡는다.
+읽는 법: 원칙마다 왜와 판별 질문이 있다. 규칙 목록이 아니다. 예문은 이 가이드에 두지 않고 실례집에 둔다. 이 가이드를 어떻게 썼는지의 기록은 [대사_guide_v3_작성기록.md](../../02_product/02_course_creation/instructions/05_self-improve/재료/대사_guide_v3_작성기록.md)에 있다. 대사를 쓰는 Agent는 읽지 않는다.
 
 ---
 
@@ -51,7 +51,7 @@
 ## 2. 입력
 
 1. **Ji가 확인한 outline.** outline은 흐름과 설명 수단(Ji가 고른 비유, 예, 경험, 어디서 선을 긋는지)까지 정한다. 문장 모양은 정하지 않는다. outline의 문구를 대사로 옮기지 않는다. 문장은 학생에게 하는 설명으로 새로 쓴다.
-2. **레슨 계획**([02_product/02_course_creation/production/lesson_plan_input.md](../../production/lesson_plan_input.md))의 그 레슨 항목.
+2. **레슨 계획**([02_product/02_course_creation/production/lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md))의 그 레슨 항목.
 3. **레슨 계획이 가리킨 raw.** 이렇게 읽는다.
    1. 범위: 레슨 계획의 자료 메모와 자료 지정 행이 가리킨 파일과 부분만 연다.
    2. 보는 것: outline이 정한 개념마다 raw가 어떤 예, 비유, 순서, 대비로 설명하는지, 그리고 사실이 맞는지. outline에 없는 개념과 레슨 계획이 다음 레슨으로 넘긴 것은 가져오지 않는다.
@@ -68,21 +68,21 @@
 이 절이 대사를 쓰거나 고치기 전에 읽는 기준의 **하나뿐인 지도**다. dwight, Brian, 메인 세션이 같이 쓴다. 다른 문서(dwight_guide §3-1, ji-script-writing, ji-system-design)는 이 절을 가리키기만 하고 목록을 다시 적지 않는다(대사퀄리티 지속개선 grilling Round 9 Q1, Ji 2026-12-14). 아직 없는 파일은 건너뛰고 보고에 "없어서 못 읽음"을 적는다.
 
 - **기준 네 편을 통째로 읽는다. 말투의 출발점은 이 네 편이다.** 레슨 하나가 처음부터 끝까지 어떻게 흐르는지, 자리마다 Ji가 무엇을 말하고 무엇을 말하지 않는지, Ji의 목소리가 어떤지 본다. 문장은 옮기지 않는다. 판단을 배운다.
-  - 1-1: [02_product/02_course_creation/production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md](../../production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md)
-  - 1-2: [02_product/02_course_creation/production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md](../../production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md)
-  - 2-1: [02_product/02_course_creation/production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md](../../production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md) (conti 형식이다. 대사만 읽는다)
-  - Hangul-1: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md](../../production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md) (Ji 2026-12-13. 넷째로 더함, 대사퀄리티 지속개선 grilling D3·D4)
-- **Ji 목소리 프로필**: [Ji_목소리_프로필.md](../05_self-improve/Ji_목소리_프로필.md) 전체. 기준 네 편에서 Ji가 쓴 글자만으로 본 관찰이다. 규칙 목록이 아니다. 쓰기 시작하기 바로 전에 한 번 더 읽는다(목소리가 agent의 평균 영어로 돌아가지 않게).
-- **실례집**: [02_product/02_course_creation/instructions/05_self-improve/15_실례집.md](../05_self-improve/15_실례집.md). §0 "읽는 법"을 먼저 읽는다. 사례마다 Agent가 어떻게 판단했고 Ji가 어떻게 판정했는지를 본다. §11-4 기능별 최고 예는 dwight와 Brian 둘 다 읽는다(Ji 2026-12-14). 옮겨 쓸 문장이 아니라, 같은 기능의 자리가 해야 할 일을 재는 잣대다.
-- **v4 재료의 시험 중 원리**: 쓰기 전에는 지시서 "고른 Ji 결정" 칸이 가리킨 행만 읽는다. 그 행은 Ji 결정이라 이 가이드보다 앞선다. 나머지 "시험 중" 행([대사_guide_v4_재료.md](../05_self-improve/재료/대사_guide_v4_재료.md))의 판별 질문은 다 쓴 뒤 셀프 점검에서 본다([ji-script-writing §5](<../../../../.claude/skills/ji-script-writing/SKILL.md#5. 셀프 점검: 순서대로 한 번씩>)). 셀프 점검에서 이 가이드와 부딪히면 이 가이드가 앞선다. 규칙을 먼저 걸고 쓰면 기준 네 편과 실례집 대신 규칙으로 판단하게 된다(아래 줄, Ji 2026-12-14 빌드 5 Q5).
+  - 1-1: [02_product/02_course_creation/production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md](../../02_product/02_course_creation/production/Level_1/1_How_Korean_works/draft/1-1_draft_FINAL.md)
+  - 1-2: [02_product/02_course_creation/production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md](../../02_product/02_course_creation/production/Level_1/2_Showing_Respect/draft/1-2_draft_v9_ji_03.md)
+  - 2-1: [02_product/02_course_creation/production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md](../../02_product/02_course_creation/production/Level_2/1_은는_이가/draft/2-1_draft_ji_01.md) (conti 형식이다. 대사만 읽는다)
+  - Hangul-1: [02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_FINAL.md) (Ji 2026-12-13. 넷째로 더함, 대사퀄리티 지속개선 grilling D3·D4)
+- **Ji 목소리 프로필**: [Ji_목소리_프로필.md](../../02_product/02_course_creation/instructions/03_draft/Ji_목소리_프로필.md) 전체. 기준 네 편에서 Ji가 쓴 글자만으로 본 관찰이다. 규칙 목록이 아니다. 쓰기 시작하기 바로 전에 한 번 더 읽는다(목소리가 agent의 평균 영어로 돌아가지 않게).
+- **실례집**: [15_실례집.md](15_실례집.md). §0 "읽는 법"을 먼저 읽는다. 사례마다 Agent가 어떻게 판단했고 Ji가 어떻게 판정했는지를 본다. §11-4 기능별 최고 예는 dwight와 Brian 둘 다 읽는다(Ji 2026-12-14). 옮겨 쓸 문장이 아니라, 같은 기능의 자리가 해야 할 일을 재는 잣대다.
+- **v4 재료의 시험 중 원리**: 쓰기 전에는 지시서 "고른 Ji 결정" 칸이 가리킨 행만 읽는다. 그 행은 Ji 결정이라 이 가이드보다 앞선다. 나머지 "시험 중" 행([대사_guide_v4_재료.md](../../02_product/02_course_creation/instructions/05_self-improve/재료/대사_guide_v4_재료.md))의 판별 질문은 다 쓴 뒤 셀프 점검에서 본다([ji-script-writing §5](<ji-script-writing_SKILL.md#5. 셀프 점검: 순서대로 한 번씩>)). 셀프 점검에서 이 가이드와 부딪히면 이 가이드가 앞선다. 규칙을 먼저 걸고 쓰면 기준 네 편과 실례집 대신 규칙으로 판단하게 된다(아래 줄, Ji 2026-12-14 빌드 5 Q5).
 - **지난 지적을 머리에 걸고 문장 하나씩 피해 가며 쓰지 않는다.** 하지 말 것이 아니라 제대로 쓰인 글이 어떤지를 보고 쓴다. 기준 네 편과 실례집이 그 글이다.
 
 ## 4. 쓰는 법
 
 - **레슨 전체를 한 번에 쓴다.** 문단은 스스로 나눈다. 부분마다의 비중은 outline을 따르고, 얼마나 어떻게 싣는지는 Agent가 정한다.
 - **분량 목표는 없다.** outline의 비중대로 쓰고, 다 쓴 분량(단어 수, 150wpm 기준 분)을 보고에 적는다.
-- **설명 도구로 CLEAR와 4MAT을 쓴다.** outline이 고른 설명 수단을 문장으로 풀 때, 학생이 더 쉽게 이해하고 오래 기억하게 만드는 자리라면 자유롭게 쓴다. CLEAR는 Calibrate(학생이 지금 아는 것에 맞춰 시작하기. 녹화 레슨에서는 아래 신호어 줄대로 레슨 계획과 연관 레슨 대사로 안다), Link(아는 것에 잇기), Envision(그려 보이기), Abstraction(가장 단순한 한 줄로), Repeat(닫으며 묶기)다. 4MAT은 Why, What, How, What if다. 자료는 [05_teaching](../../../../05_teaching/05_teaching.md).
-  - 요소마다 기준 네 편에서 실제로 어떤 모양이었는지는 [Ji 목소리 프로필 §10](<../05_self-improve/Ji_목소리_프로필.md#10. 4MAT·CLEAR 관찰 (규칙이 아니라 관찰만)>), 자리(여는 말, 설명, 비유 등)마다 어느 요소가 일하는지는 [실례집 §11-4](<../05_self-improve/15_실례집.md#11-4. 기능별 최고 예 (잣대)>) "4MAT·CLEAR 매핑" 열에 있다. 관찰이다. 채울 목록이 아니다.
+- **설명 도구로 CLEAR와 4MAT을 쓴다.** outline이 고른 설명 수단을 문장으로 풀 때, 학생이 더 쉽게 이해하고 오래 기억하게 만드는 자리라면 자유롭게 쓴다. CLEAR는 Calibrate(학생이 지금 아는 것에 맞춰 시작하기. 녹화 레슨에서는 아래 신호어 줄대로 레슨 계획과 연관 레슨 대사로 안다), Link(아는 것에 잇기), Envision(그려 보이기), Abstraction(가장 단순한 한 줄로), Repeat(닫으며 묶기)다. 4MAT은 Why, What, How, What if다. 자료는 [05_teaching](../../05_teaching/05_teaching.md).
+  - 요소마다 기준 네 편에서 실제로 어떤 모양이었는지는 [Ji 목소리 프로필 §10](<../../02_product/02_course_creation/instructions/03_draft/Ji_목소리_프로필.md#10. 4MAT·CLEAR 관찰 (규칙이 아니라 관찰만)>), 자리(여는 말, 설명, 비유 등)마다 어느 요소가 일하는지는 [실례집 §11-4](<15_실례집.md#11-4. 기능별 최고 예 (잣대)>) "4MAT·CLEAR 매핑" 열에 있다. 관찰이다. 채울 목록이 아니다.
   - Envision(그려 보이기)은 화면기획이 맡는다. 대사는 말로만 하고, 학생에게 그려 보라는 지시를 대사에 넣지 않는다(Ji 2026-12-15).
   - 요소의 순서와 개수는 정해져 있지 않다. 순서를 정해 두면 흐름이 어색해지는 자리가 생긴다.
   - 맥락을 이 요소 안에서만 찾지 않는다. 맥락은 §1이 정한다.
@@ -91,7 +91,7 @@
 - **화면 메모를 같이 단다.** 대사를 쓰면서 무엇을 말로 하고 무엇을 화면에 맡길지 정하고, 화면이 맡을 것은 대사 사이에 짧은 메모로 단다(무엇을 보여 주는지만). 화면이 보여 주는 것(글자 생김새, 표, 단어 뜻, 예문)은 말로 다시 읽지 않는다. 학생이 이해해야 할 설명(이유, 관계, 왜 그런지)은 말이 맡는다. 설명을 화면으로 떠넘겨 말을 줄이지 않는다. 원칙은 display_guide.
   - 판별 질문: 화면을 끄고 소리만 들어도 이유와 관계가 들리는가? 화면을 켜면 말이 화면을 다시 읽고 있지 않은가?
 - **고칠 때는 흐름 전체를 본다.** 문장 하나를 바꾸면 대부분 다른 대사에도 영향을 준다. 끊기는 맥락과 흐름을 잇도록 전체를 손본다.
-- **다 쓰면 humanizer를 실제로 돌린다**([.claude/skills/humanizer/SKILL.md](../../../../.claude/skills/humanizer/SKILL.md), §4의 강의 대본 줄). humanizer는 도구다. 판단을 대신하지 않는다. 고친 결과가 뜻이나 흐름을 해치면 따르지 않는다.
+- **다 쓰면 humanizer를 실제로 돌린다**([.claude/skills/humanizer/SKILL.md](../../.claude/skills/humanizer/SKILL.md), §4의 강의 대본 줄). humanizer는 도구다. 판단을 대신하지 않는다. 고친 결과가 뜻이나 흐름을 해치면 따르지 않는다.
 - 산출물 위치와 이름은 production_guide_v3 step 3.
 
 ## 5. 정한 것
@@ -103,16 +103,16 @@
 5. **영어.**
    - 대사는 귀로 듣는 말이다. 글이 아니다. 처음부터 쓸 때는 Ji의 생각 순서와 안내를 따르고, 원어민 강사가 한 호흡에 말하는 영어로 쓴다.
    - Ji 문장을 다듬을 때: 생각 순서, 리듬, 강조는 두고 원어민 귀에 걸리는 곳만 고친다. 무엇을 왜 고쳤는지 알린다.
-   - 학생은 한국어는 초급이지만 영어와 사고는 고등학교 이상 교육을 받은 성인이다([01_brand.md §4](<../../../../_about/01_brand.md#4. 타깃 페르소나 (1차 ICP)>)). 말로 자연스러운 영어가 쉬운 영어라는 뜻이 아니다. 기준 인물은 **한국어를 처음 배우는 성인에게 대학 교양 강의를 하는 영어 원어민 강사**다. 이 강사는 개념을 정확히 짚는 단어와 뜻이 정확한 동사를 쓴다. 쉽게 하려고 개념을 막연한 말로 뭉개거나 아이에게 말하듯 낮추지 않는다. 그렇다고 글말이나 전문용어로 기울지도 않는다.
+   - 학생은 한국어는 초급이지만 영어와 사고는 고등학교 이상 교육을 받은 성인이다([01_brand.md §4](<../../_about/01_brand.md#4. 타깃 페르소나 (1차 ICP)>)). 말로 자연스러운 영어가 쉬운 영어라는 뜻이 아니다. 기준 인물은 **한국어를 처음 배우는 성인에게 대학 교양 강의를 하는 영어 원어민 강사**다. 이 강사는 개념을 정확히 짚는 단어와 뜻이 정확한 동사를 쓴다. 쉽게 하려고 개념을 막연한 말로 뭉개거나 아이에게 말하듯 낮추지 않는다. 그렇다고 글말이나 전문용어로 기울지도 않는다.
    - 판별 질문: 한국어를 처음 배우는 성인에게 대학 교양 강의를 하는 영어 원어민 강사가 이 자리에서 실제로 이렇게 말하는가? 아이에게 말하듯 낮춘 곳, 개념을 막연한 말로 뭉갠 곳, 글로 읽어야 자연스러운 곳은 없는가? 소리 내어 읽어 본다.
 6. **용어.**
-   - outline의 "용어와 표기"를 따른다. Ji가 만든 용어는 [glossary.md](../../glossary.md)에 나온 그대로 쓴다.
+   - outline의 "용어와 표기"를 따른다. Ji가 만든 용어는 [glossary.md](../../02_product/02_course_creation/glossary.md)에 나온 그대로 쓴다.
    - 그 밖의 한국어 문법 용어는 영어 term으로 쓴다. 예외: 받침, 존댓말, 반말은 한국어 그대로 쓴다.
    - 실제 있는 용어는 쓴다. 이름 없는 개념에는 이름을 지어 붙이지 않고 풀어 쓴다.
-7. **첫머리 인사는 레슨마다 Ji가 정한다.** Ji가 따로 정한 레슨(레슨 계획, outline, 지시서에 적힘)에만 인사를 쓴다([Hangul-1 ji_01 grilling](../05_self-improve/261224_brian-memory_before_audit/grilling/261213_Hangul-1_ji_01_grilling.md) Round 2 Q3, Ji 2026-12-14 빌드 4 Q9).
+7. **첫머리 인사는 레슨마다 Ji가 정한다.** Ji가 따로 정한 레슨(레슨 계획, outline, 지시서에 적힘)에만 인사를 쓴다([Hangul-1 ji_01 grilling](../../02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261213_Hangul-1_ji_01_grilling.md) Round 2 Q3, Ji 2026-12-14 빌드 4 Q9).
 8. **추상과 구체는 자리마다 고른다.** 추상 정의를 먼저 던지고 구체를 붙이는 게 좋을 때, 추상으로밖에 설명 못 할 때, 구체만으로 충분히 명료할 때가 있다. 판단 기준을 따로 두지 않는다. 판별은 학생이 한 번 듣고 이해하는가다.
 
 ## 6. 판단이 서지 않을 때
 
-- Ji의 의도에 관한 판단이 이 가이드와 outline으로 서지 않거나 둘로 갈리면 [ji_intention.md](../05_self-improve/ji_intention.md)에서 맞는 항목만 연다.
+- Ji의 의도에 관한 판단이 이 가이드와 outline으로 서지 않거나 둘로 갈리면 [ji_intention.md](../../02_product/02_course_creation/instructions/05_self-improve/ji_intention.md)에서 맞는 항목만 연다.
 - 그래도 좁혀지지 않으면 production_guide_v3 §3 "Ji에게 올리는 것"대로 추천을 붙여 올린다.

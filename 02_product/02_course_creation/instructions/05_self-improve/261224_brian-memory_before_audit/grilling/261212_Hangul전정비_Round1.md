@@ -1,6 +1,6 @@
 # grilling 기록: Hangul-1 테스트 전 정비 Round 1 (2026-12-12, 메인 세션)
 
-Ji가 메인 세션에서 grilling을 부름. agenda: 1 dwight 맥락, 2 Brian이 [revision_guide_v1.md](../../../04_revision/revision_guide_v1.md) 작성, 3 이해도 갱신. 이 Round는 agenda 1. 질문은 메인 세션 agent가 냈다(Brian 예측 아님, 이해도 셈 대상 여부는 Ji가 정하지 않음).
+Ji가 메인 세션에서 grilling을 부름. agenda: 1 dwight 맥락, 2 Brian이 [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md) 작성, 3 이해도 갱신. 이 Round는 agenda 1. 질문은 메인 세션 agent가 냈다(Brian 예측 아님, 이해도 셈 대상 여부는 Ji가 정하지 않음).
 - Round 번호는 이 grilling 안에서 1부터 센다(R36~R48 연번과 다름).
 - Ji 정정(같은 turn): 처음 요청의 "대사_guide_v3_초안.md도 우선 따르게함"은 잘못 넣은 것이라 무시.
 
@@ -22,7 +22,7 @@ Ji가 메인 세션에서 grilling을 부름. agenda: 1 dwight 맥락, 2 Brian�
 - Ji: "Round 1 - Q3 : hook이 닿는지만 확인할 수 있는 아주 간단한 프롬프트로 테스트만 해봐줘. 실제 제대로 불리는지 Hangul-1 시작하기 전에 점검하고 시작한다."
 - 결과: 바뀜. 새 세션 없이 지금 세션에서 짧은 시험 프롬프트로 Dwight와 Brian 둘 다 부름. 시험 결과는 log 2026-12-12 17:33 항목.
 
-# Round 2 (agenda 2: Brian이 [revision_guide_v1.md](../../../04_revision/revision_guide_v1.md)를 씀)
+# Round 2 (agenda 2: Brian이 [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)를 씀)
 
 ## Q1 Brian을 두 번 부름(이해 보고 먼저, 그다음 작성)
 - 의도: 이해가 틀린 채 가이드 한 편을 다 쓰는 걸 막음. 12-11 "최소 호출"과 부딪힘을 짚음.
@@ -30,7 +30,7 @@ Ji가 메인 세션에서 grilling을 부름. agenda: 1 dwight 맥락, 2 Brian�
 - Ji: "Round 2 - Q1 : OK / brian의 이해 보고를 받고 정확한지 네가 1차판단해서 보고해줘 / > brian의 보고 원문도 별도로 파일로 저장해놔."
 - 결과: 채택 + 더함(메인 1차 판단, Brian 보고 원문 파일 저장).
 
-## Q2 [revision_guide_v1.md](../../../04_revision/revision_guide_v1.md)를 instructions/에 새 파일로, 기존 revision_guide.md는 재료로
+## Q2 [revision_guide_v1.md](../../../../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)를 instructions/에 새 파일로, 기존 revision_guide.md는 재료로
 - Ji: "revision_guide_v1_재료.md로 파일명 바꿔서 이해과정_노트로 이동함. 재료로 두게 하는건 OK"
 - 결과: 바뀜(Ji가 직접 옮김). 재료 파일 실제 위치: [02_product/02_course_creation/instructions/05_self-improve/재료/revision_guide_v1_재료.md](../../재료/revision_guide_v1_재료.md).
 

@@ -7,7 +7,7 @@
 1. vault 맨 위(`c:\vault\koreanwithji_vault`)로 이동한 뒤 `brian` 서브에이전트를 부른다(CLAUDE.md §10). 하위 폴더에서 부르면 Brian 메모리가 읽히지 않는다.
 2. 아래 "Brian에게 줄 프롬프트" 블록 안을 한 글자도 바꾸지 않고 그대로 넘긴다. 내용을 보태거나 줄이지 않는다.
 3. Brian 보고는 토씨 하나 바꾸지 않고 Ji에게 전한다. 보고를 파일로 저장할지는 Ji에게 묻는다.
-4. 부르기 전 확인: [대사_guide_v3.md](../../../02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md)가 있는지, 산출물 자리에 [Hangul-1_draft_v3_brian_01.md](../../../02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v3_brian_01.md)가 이미 있지 않은지. 이미 있으면 부르지 않고 Ji에게 묻는다.
+4. 부르기 전 확인: [대사_guide_v3.md](../../270102_파일체계_재구성/대사_guide_v3.md)가 있는지, 산출물 자리에 [Hangul-1_draft_v3_brian_01.md](../../../02_product/02_course_creation/production/02_Hangul/1_Introduction_to_Hangul/draft/Hangul-1_draft_v3_brian_01.md)가 이미 있지 않은지. 이미 있으면 부르지 않고 Ji에게 묻는다.
 
 배경(Brian에게는 넘기지 않는다):
 - 대사 기준은 2026-12-12 grilling Round 1~4로 쓴 `대사_guide_v3.md`다. 기록은 [02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261212_대사가이드v3_grilling.md](../../../02_product/02_course_creation/instructions/05_self-improve/261224_brian-memory_before_audit/grilling/261212_대사가이드v3_grilling.md)에 있다.
@@ -26,7 +26,7 @@ Brian, Hangul-1 영어 대사를 처음부터 직접 써 줘.
 ## 이번 호출이 brian_guide와 다른 점 (이번 한 번, Ji 결정이 앞선다)
 - brian_guide §3-4의 "dwight판 수정" 흐름 대신 처음부터 쓴다. §3-4의 8(dwight판 평가와 가이드 개선 안)과 10의 "dwight 보고 §5 항목마다"는 하지 않는다. 9(셀프 검토)는 v3대로 마지막에 한 번 확인한다.
 - MEMORY "Brian 준비" 줄이 가리키는 Hangul-1 지시서는 열지 않는다. 입력은 아래에 다 적었다.
-- 대사 기준은 02_product/02_course_creation/instructions/03_draft/대사_guide_v3.md 하나다. 13_대사_guide_v3_재료.md는 읽지 않는다(그 §2의 Ji 결정 셋은 v3에 들어갔다). v3 맨 끝 "작성 기록"은 읽지 않고, v3 안의 _archive 링크는 따라가지 않는다.
+- 대사 기준은 _archive/270102_파일체계_재구성/대사_guide_v3.md 하나다. 13_대사_guide_v3_재료.md는 읽지 않는다(그 §2의 Ji 결정 셋은 v3에 들어갔다). v3 맨 끝 "작성 기록"은 읽지 않고, v3 안의 _archive 링크는 따라가지 않는다.
 - 레슨 계획 상태 칸에 Ji 확인을 적지 않는다. revision_guide_v1, self_check_system_v1, dwight_guide, 다른 레슨 파일은 고치지 않는다.
 
 ## 열지 않는 것

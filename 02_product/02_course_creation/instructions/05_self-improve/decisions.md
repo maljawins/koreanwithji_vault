@@ -47,7 +47,7 @@ Ji가 정한 것 가운데 Brian 일에 닿는 것. 줄마다 근거 원문 위�
 - → 방향 바뀜(Ji 2026-12-24, D-261224-1): Brian은 이 결정의 셀프 체크와 셀프 개선 몫(예측, 판정, 이해도 셈, 지표)을 하지 않는다. spector 기획 재료다.
 - 새 문구: 메모리와 맥락을 받은 대사 agent(dwight)가 Brian 지시서(→ 바뀜: 메인 세션이 쓴 지시서, D-261212-7)대로 쓰고 Brian이 고친 판에서, Ji가 고칠 곳이 취향 수준뿐. dwight판과 Brian판의 차이가 레슨마다 줄어드는지도 같이 본다(그 차이는 가이드와 맥락이 모자란 크기).
 - 옛 문구(Round 24): 맥락 없는 새 Agent가 가이드 v3와 실례집만 들고 레슨을 처음부터 썼을 때, Ji가 고칠 곳이 취향 수준뿐.
-- → 바뀜(Ji 2026-12-14, 대사퀄리티 지속개선 grilling Round 2 Q1·Round 4 Q1·Q2): 최종 목표는 Ji가 직접 쓴 대사와 구별되지 않는 판, 지금 단계 기준은 Ji의 수정이 전부 Ji 몫뿐(Agent 몫 0). 분류 "실패/취향"은 "Agent 몫/Ji 몫"으로. 정본은 [대사_guide_v3.md §0](<../03_draft/대사_guide_v3.md#0. 완료 기준>). 기록은 [261213_대사퀄리티_지속개선_grilling.md](261224_brian-memory_before_audit/grilling/261213_대사퀄리티_지속개선_grilling.md).
+- → 바뀜(Ji 2026-12-14, 대사퀄리티 지속개선 grilling Round 2 Q1·Round 4 Q1·Q2): 최종 목표는 Ji가 직접 쓴 대사와 구별되지 않는 판, 지금 단계 기준은 Ji의 수정이 전부 Ji 몫뿐(Agent 몫 0). 분류 "실패/취향"은 "Agent 몫/Ji 몫"으로. 정본은 [대사_guide_v3.md §0](<../../../../_archive/270102_파일체계_재구성/대사_guide_v3.md#0. 완료 기준>). 기록은 [261213_대사퀄리티_지속개선_grilling.md](261224_brian-memory_before_audit/grilling/261213_대사퀄리티_지속개선_grilling.md).
 - 반영한 곳(메인 세션): [brian.md](../../../../.claude/agents/brian.md) 2차 목적·A-2 정의, [대사_guide_v3_초안.md §0](<../../../../_archive/261212_대사가이드_v3초안/대사_guide_v3_초안.md#0. 완료 기준>), [재료/13_대사_guide_v3_재료.md §0](<재료/13_대사_guide_v3_재료.md#0. 완료 기준 (Ji, Round 24)>).
 
 ### D-261212-5. Hangul-1에서 Brian 이해도를 세는 법 (Ji 2026-12-12, Brian Q2 OK)

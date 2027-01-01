@@ -1,9 +1,11 @@
 # Brian guide: 레슨 작업에서 읽고 쓰는 길
 
+**지금은 쓰지 않음**(Ji 2026-12-30). 지금 대사 v1은 지시서를 받은 새 agent가 쓰고, Ji의 수정은 메인 세션이 반영한다([production_guide_v3.md §2](<../../../02_product/02_course_creation/instructions/production_guide_v3.md#2. step>)). 아래는 쓰던 때의 기록이다.
+
 상태: 2026-12-12 메인 세션 작성(Ji 지시: "brian이 읽고 써야 할 폴더 및 파일트리 다시 기획", 기획안 방향과 질문 1~4 OK). 2026-12-13 §3-2 평가 기준을 최신 기준으로 바꿈(Ji, 메인 세션 고침). 2026-12-14 §3을 작업 카드로 다시 씀(대사퀄리티 지속개선 grilling Round 11~14, 메인 세션 고침). 2026-12-24 Brian의 일을 dwight판 검토와 수정, Brian판, 보고로 좁힘(Ji, 메인 세션 고침). 카드는 B1 하나다.
 무엇: Brian이 레슨 작업에서 무엇을, 어떤 순서로, 어떻게 읽고, 어디에 쓰는지를 한 곳에 둔다(SSOT). brian.md와 MEMORY.md는 이 문서를 가리키고 읽을 목록을 따로 두지 않는다.
 나눔(Ji 2026-12-12, 어느 것도 앞서지 않는다): brian.md는 Ji가 정한 것(역할, 소통하는 법, 원칙, 메모리에 쌓는 것, 지킬 것)을 맡고 이 문서는 그것을 다시 적지 않고 가리킨다. MEMORY는 상태를 맡는다. 같은 것을 두 곳에서 말하지 않으므로 순서가 없다. 그래도 다른 말을 하면 보고에 올린다.
-두지 않는 것: 다른 문서의 내용. 위치와 읽는 법만 둔다([CLAUDE.md §5](<../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)). 고치는 법은 [revision_guide_v1.md](../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md)가 맡고 여기는 가리키기만 한다(Ji 2026-12-12).
+두지 않는 것: 다른 문서의 내용. 위치와 읽는 법만 둔다([CLAUDE.md §5](<../../../CLAUDE.md#5. 문서 작성 원칙 (Single Source of Truth)>)). 고치는 법은 [revision_guide_v1.md](../../../_archive/270102_파일체계_재구성/revision_guide_v1.md)가 맡고 여기는 가리키기만 한다(Ji 2026-12-12).
 고치는 법: 메인 세션이 고칠 안을 내고 Ji의 "응" 뒤에 고친다. 파일 경로는 모두 vault 맨 위 `c:\vault\koreanwithji_vault\` 기준이다. `{L}`은 레슨 식별자(예: Hangul-1)다.
 
 ---
@@ -58,7 +60,7 @@
   5. [ji-script-writing](../../skills/ji-script-writing/SKILL.md) "Brian이 검토할 때".
   6. ji_intention: 가이드로 Ji 의도 판단이 서지 않거나 둘로 갈릴 때만, 필요한 항목만 연다. 근거표는 갈릴 때 그 절만([CLAUDE.md §1-1](<../../../CLAUDE.md#1-1. 레슨 제작>) 2).
 - **하는 것**(이 순서로):
-  1. **검토와 수정**: 최신 기준(3-2)으로 dwight판을 검토하고, `draft/`의 Brian판(production_guide_v3 §5)을 새로 쓴다. 고친 곳마다 수정 의도 주석. 고치는 법은 [revision_guide_v1.md](../../../02_product/02_course_creation/instructions/04_revision/revision_guide_v1.md). 대사 본문과 주석에 두 스킬을 쓰지 않는 것은 [brian.md](../../agents/brian.md) "Ji와 소통하는 법" 다섯째 줄.
+  1. **검토와 수정**: 최신 기준(3-2)으로 dwight판을 검토하고, `draft/`의 Brian판(production_guide_v3 §5)을 새로 쓴다. 고친 곳마다 수정 의도 주석. 고치는 법은 [revision_guide_v1.md](../../../_archive/270102_파일체계_재구성/revision_guide_v1.md). 대사 본문과 주석에 두 스킬을 쓰지 않는 것은 [brian.md](../../agents/brian.md) "Ji와 소통하는 법" 다섯째 줄.
   2. **내기 전 확인**: production_guide_v3 §3의 잠정 방식(대사_guide대로 이행됐는지 마지막 확인).
   3. **보고**: [dwight_guide §5](<../dwight/dwight_guide.md#5. 보고 (dwight와 Brian이 같은 파일 형식으로 쓴다, 대사퀄리티 지속개선 grilling Round 15 Q2, Ji 2026-12-14)>)와 같은 파일 형식으로 레슨 폴더 `feedback/{YYMMDD}_{L}_v{N}_brian_{NN}_보고.md`에 쓰고 10·11(Brian만)을 더한다(Round 15 Q2). dwight도 읽는 파일이라 Brian 메모리 폴더 파일은 링크하지 않는다(dwight_guide §6).
 - **쓰는 것**: Brian판과 그 레슨 폴더 인덱스 행, 보고(레슨 폴더 `feedback/`). 하지 않는 것: 레슨 계획 상태 칸은 메인 세션이 FINAL 때 적는다(production_guide_v3 step 3). Brian판 frontmatter의 작성log 칸(날짜부터 토큰소모금액까지)은 적지 않는다: 자기 토큰을 셀 수 없어 부른 세션이 quality-cost-tracking 스킬로 채운다(Ji 2026-12-26).
