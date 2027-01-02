@@ -1239,3 +1239,48 @@
 - 이행: [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md) Numbers-6의 배 행을 고치고 식을 통째로 익히게 한다는 행을 더함. [production_guide_v3.md](../../02_product/02_course_creation/instructions/production_guide_v3.md) §3 셀프 검토에 ji_edit판은 revision_guide_v2 §1의 7을 더함. [270102_Numbers-6_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-6_handoff.md)를 맞춤. 이 항목까지 넣어 post-Numbers-5에 커밋하고 push함. mp4는 넣지 않음.
 - 특이사항: 없음.
 <!-- claude-turn:c4e758da-270102232040 -->
+
+## 2027-01-02 23:26 Numbers-6 시작: outline v1과 대사 지시서, v1 맡김
+- Ji가 시킨 것: Numbers-6 handoff를 읽고 작업을 시작한다.
+- 이해한 것: handoff §첫 순서대로 outline, 지시서, 새 agent의 v1까지 가고 v1을 Ji에게 낸다. outline은 Ji 확인을 기다리지 않는다.
+- 이행:
+  - [Numbers-6_outline_v1.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/outline/Numbers-6_outline_v1.md)를 씀. 흐름은 사칙연산, 분수, 소수, 배 순서다. Ji 확인 전.
+  - [270102_Numbers-6_v1_dwight_01_대사_지시서.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/지시서/270102_Numbers-6_v1_dwight_01_대사_지시서.md)를 쓰고 새 Opus agent에게 v1을 맡김. 이 항목을 쓸 때 agent는 아직 쓰는 중이었다.
+  - 레슨 폴더 인덱스에 outline 행과 지시서를 더함. 두 파일의 링크를 확인함.
+- 특이사항: 쓰기 전에 Ji에게 물을 것은 없었음(자료끼리 부딪히는 곳은 레슨 계획의 확정 행으로 풀림). 번과 배의 구별, 빼기와 마이너스의 구별은 Agent가 더함. 이십 배와 스무 배는 Ji에게 물을 것으로 남김. 커밋하지 않음.
+<!-- claude-turn:edeef7a7-270102232138 -->
+
+## 2027-01-02 23:30 Numbers-6 대사 v1 완성
+- Ji가 시킨 것: 새 지시는 없음. 앞 turn에 맡긴 v1이 끝났다는 알림을 받음.
+- 이해한 것: v1을 읽고 점검한 뒤 Ji의 첫 확인 자리로 낸다.
+- 이행: [Numbers-6_draft_v1_dwight_01.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/draft/Numbers-6_draft_v1_dwight_01.md)를 실례집과 대 보고, 분수에서 같은 뜻을 되풀이한 문장 하나(In other words, you first say how many parts there are ...)를 뺌. 974단어(약 6.5분). 작성log에 적고 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: Ji에게 물을 것 둘을 올림(쩜 뒤의 0을 영이라고도 하는지, 20이 넘는 배를 말할지). agent가 못 읽은 humanizer 23번부터는 세션이 읽고 대 봄. 2-1 draft 앞쪽 몇 문장은 agent가 못 읽음. 커밋하지 않음.
+<!-- claude-turn:edeef7a7-270102233017 -->
+
+## 2027-01-02 23:47 Numbers-6 대사 v2 통독, 고칠 점 제안
+- Ji가 시킨 것: 앞 turn의 질문 둘은 추천대로 한다(쩜 뒤의 영 문장은 그대로 두고, 20이 넘는 배는 넣지 않는다). v2를 통독해 고칠 점이 있으면 제안하고, 없으면 FINAL로 확정한다.
+- 이해한 것: 고칠 점이 있으면 FINAL을 만들지 않고 제안에서 멈춘다.
+- 이행: [Numbers-6_draft_v2_ji_01.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/draft/Numbers-6_draft_v2_ji_01.md)를 v1과 맞대고 끝까지 읽음. Ji가 고친 곳은 둘이다(1부의 는과 은을 equal로 생각해도 된다는 것, 2부의 half past ten). 고칠 점 둘을 제안함: 1부의 그 문장(each one이 는과 은을 가리키게 됨, 수학에서만이라는 범위), 4부 첫 문장(바로 앞의 열 시 반이 native Korean이라 글자 그대로는 사실이 아님). v2의 머리 칸을 맞추고 작성log와 레슨 폴더 인덱스에 적음.
+- 특이사항: FINAL은 만들지 않음. 는과 은에 대한 Ji의 새 결정은 레슨 계획의 "은/는은 설명하지 않는다" 행과 달라, 갱신안을 같이 올림. 커밋하지 않음.
+<!-- claude-turn:edeef7a7-270102234643 -->
+
+## 2027-01-02 23:49 Numbers-6 대사 FINAL 확정, 레슨 계획과 outline v2
+- Ji가 시킨 것: 앞 turn에 제안한 대로 반영해 FINAL로 확정하고 레슨 계획을 고친다.
+- 이해한 것: 레슨 계획은 제안한 Numbers-6, 1-1, 2-1과 상태 칸까지만 고친다. 통독에서 더 찾은 갱신안과 실례집 줄은 제안만 한다.
+- 이행:
+  - [Numbers-6_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/draft/Numbers-6_draft_FINAL.md): v2에서 1부의 는과 은 문장, 4부 첫 문장, 1부 화면 메모를 고침. 988단어(약 6.6분). 작성log 기록. [Numbers-6_draft_v2toFINAL_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/수정기록/Numbers-6_draft_v2toFINAL_수정기록.md)를 씀.
+  - [Numbers-6_outline_v2.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/outline/Numbers-6_outline_v2.md)와 [Numbers-6_outline_v1tov2_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/수정기록/Numbers-6_outline_v1tov2_수정기록.md)를 씀. Ji 확인 전.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): Numbers-6의 은/는 행을 고치고 1-1, 2-1로 가는 행을 더함. 1-1과 2-1 항목을 새로 만들어 짝 행을 하나씩 넣음. Numbers-6 상태 칸을 적음. 레슨 폴더 인덱스도 맞춤.
+- 특이사항: 되풀이 지적 0, Ji가 손댄 판 1로 두 합격선을 처음 넘음. Ji의 확인을 기다리는 것은 outline v2, 실례집에 올릴 두 줄, 레슨 계획 갱신안 셋(번과 배, 1-6, 5-11)이다. 커밋하지 않음.
+<!-- claude-turn:edeef7a7-270102234819 -->
+
+## 2027-01-02 23:52 Numbers-6 마무리와 post-Numbers-6 커밋
+- Ji가 시킨 것: 앞 turn에 올린 것을 전부 진행하고, post-Numbers-6 브랜치로 커밋하고 push한다.
+- 이해한 것: outline v2 확인, 실례집 두 줄, 레슨 계획 세 가지까지 한 커밋에 넣는다. mp4는 뺀다.
+- 이행:
+  - [Numbers-6_outline_v2.md](../../02_product/02_course_creation/production/03_Numbers/6_Doing_Math_in_Korean/outline/Numbers-6_outline_v2.md)를 Ji 확인 2027-01-02로 적고 수정기록, 레슨 폴더 인덱스, 레슨 계획 상태 칸을 맞춤.
+  - [실례집.md](../../02_product/02_course_creation/instructions/03_draft/실례집.md)에 Numbers-6 두 줄.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): 번과 배의 구별을 Numbers-4와 Numbers-6에, 분의의 의를 Numbers-6과 1-6에, 배를 Numbers-6과 5-11에 짝으로 적음. 1-6과 5-11은 항목을 새로 만듦(확인 필요 행).
+  - 이 항목까지 넣어 post-Numbers-6에 커밋하고 push함.
+- 특이사항: Numbers-7 handoff는 시키지 않아 쓰지 않음. 고친 두 문서의 링크만 확인하고 lesson-link-fix 전체 조사는 돌리지 않음.
+<!-- claude-turn:edeef7a7-270102235159 -->
