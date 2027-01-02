@@ -1284,3 +1284,24 @@
   - 이 항목까지 넣어 post-Numbers-6에 커밋하고 push함.
 - 특이사항: Numbers-7 handoff는 시키지 않아 쓰지 않음. 고친 두 문서의 링크만 확인하고 lesson-link-fix 전체 조사는 돌리지 않음.
 <!-- claude-turn:edeef7a7-270102235159 -->
+
+## 2027-01-02 23:56 Numbers-7 handoff
+- Ji가 시킨 것: Numbers-7 handoff를 쓴다.
+- 이해한 것: 새 세션이 이 문서만 보고 Numbers-7을 바로 시작하게 한다. 모양과 자리는 Numbers-6 handoff와 같게 한다.
+- 이행: [270102_Numbers-7_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-7_handoff.md)를 씀. raw 네 개와 Numbers-1~6 FINAL의 나이에 관한 말, 1-2의 7, 9, 11절을 대 봄.
+- 특이사항: Ji가 정할 것 둘을 올림(빠른 년생과 1-2의 친구 규칙, 계산의 예로 쓸 사람과 해). 레슨 계획과 1-2는 고치지 않음. 커밋하지 않음.
+<!-- claude-turn:edeef7a7-270102235410 -->
+
+## 2027-01-02 23:59 Numbers-7 handoff에 Ji 결정 둘
+- Ji가 시킨 것: 빠른 년생은 추천대로 한다. 나이 계산은 Ji 나이 말고 가상의 나이를 예로 쓴다(나이를 밝히기 싫음). handoff에 반영한다.
+- 이해한 것: handoff만 고친다. 나이를 밝히지 않으려면 계산뿐 아니라 년생과 빠른 년생의 예에서도 Ji의 태어난 해가 나오면 안 된다.
+- 이행: [270102_Numbers-7_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-7_handoff.md) §3의 "Ji가 정할 것"을 "Ji가 정한 것"으로 바꾸고, handoff에 적었던 Ji의 태어난 해와 나이를 뺌. production의 다른 레슨에 Ji의 나이가 나오는지 찾았고 없었음.
+- 특이사항: Ji가 빠른 년생이라는 말도 넣지 않는 것은 Agent 추측. 레슨 계획에는 두 결정이 아직 없어 갱신안을 올림. 커밋하지 않음.
+<!-- claude-turn:edeef7a7-270102235844 -->
+
+## 2027-01-03 00:00 Numbers-7 결정 둘을 레슨 계획에, 커밋
+- Ji가 시킨 것: 앞 turn에 올린 갱신안을 레슨 계획에 넣고 커밋하고 push한다.
+- 이해한 것: Numbers-7에 두 줄, 1-2에 한 줄. 브랜치는 지금 쓰는 post-Numbers-6이다.
+- 이행: [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md) Numbers-7에 가상의 인물 행과 "→ 1-2" 행을, 1-2에 "← Numbers-7" 확인 필요 행을 더함. [270102_Numbers-7_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-7_handoff.md)의 상태를 맞춤. 이 항목까지 넣어 커밋하고 push함. mp4는 넣지 않음.
+- 특이사항: 1-2 대사는 고치지 않음.
+<!-- claude-turn:edeef7a7-270103000007 -->
