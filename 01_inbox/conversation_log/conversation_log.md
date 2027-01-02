@@ -1225,3 +1225,17 @@
   - [270102_Numbers-6_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-6_handoff.md)를 씀. 이 항목까지 넣어 post-Numbers-5에 커밋하고 push함.
 - 특이사항: production_guide_v3 §3의 셀프 검토 줄에는 ji_edit판이 어디를 따르는지가 없다. revision_guide_v2 §1의 7번을 가리키게 하자고 보고만 함. lesson-link-fix 전체 조사는 돌리지 않고, 고친 문서 일곱 개의 링크만 확인함.
 <!-- claude-turn:c4e758da-270102231358 -->
+
+## 2027-01-02 23:19 Numbers-6 handoff에 Ji 결정 둘
+- Ji가 시킨 것: 삼 더하기 오는 팔은 통째로 익히게 하고 2.5배도 다룬다고 정함. handoff를 고치고, 수정 가이드 §1의 7번이 무슨 내용인지 물음.
+- 이해한 것: handoff만 고친다. 7번을 묻는 것은 production_guide_v3에 줄을 더할지에 대한 답이 아니다.
+- 이행: [270102_Numbers-6_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-6_handoff.md) §3의 두 줄을 결정으로 바꿈. 7번의 내용을 설명함.
+- 특이사항: 2.5배를 다루면 레슨 계획 Numbers-6의 "배 앞에서만 Native-Korean을 쓴다" 행과 부딪힘. 갱신안을 올리고 고치지 않음. production_guide_v3도 고치지 않음. 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102231851 -->
+
+## 2027-01-02 23:20 Numbers-6 레슨 계획 두 줄과 셀프 검토 줄, 커밋
+- Ji가 시킨 것: 앞 turn에 올린 안을 전부 진행하고 커밋하고 push한다.
+- 이해한 것: Numbers-6에서 정한 둘이 v1 agent가 받는 레슨 계획에도 있게 하고, 셀프 검토의 빠진 자리를 채운다.
+- 이행: [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md) Numbers-6의 배 행을 고치고 식을 통째로 익히게 한다는 행을 더함. [production_guide_v3.md](../../02_product/02_course_creation/instructions/production_guide_v3.md) §3 셀프 검토에 ji_edit판은 revision_guide_v2 §1의 7을 더함. [270102_Numbers-6_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-6_handoff.md)를 맞춤. 이 항목까지 넣어 post-Numbers-5에 커밋하고 push함. mp4는 넣지 않음.
+- 특이사항: 없음.
+<!-- claude-turn:c4e758da-270102232040 -->
