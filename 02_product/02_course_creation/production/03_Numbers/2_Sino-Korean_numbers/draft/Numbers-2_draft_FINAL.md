@@ -8,8 +8,8 @@
 
 <!--
 레슨: Numbers-2 Sino-Korean numbers (KWJ-L0012)
-상태: Ji 확정 2027-01-01. v10_ji_edit_06과 대사가 같다. 바뀐 곳과 까닭은 수정기록 v9tov10까지에 있다
-표기: # 섹션 / ## 소주제 / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거. 대사에서 영어로 읽는 숫자는 영어 스펠링, 한국어로 읽는 숫자는 한글. 화면 메모의 숫자는 아라비아 숫자. 대사의 심뉵, 시빌, 쩜은 들리는 소리를 적은 것이고, 화면에는 바른 철자와 [발음]을 같이 띄운다.
+상태: Ji 확정 2027-01-01. v10_ji_edit_06과 대사가 같다. 바뀐 곳과 까닭은 수정기록 v9tov10까지에 있다. 2027-01-02 화면 메모에서 [구십구점]과 [영쩜일오]만 뺐다(Ji)
+표기: # 섹션 / ## 소주제 / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거. 대사에서 영어로 읽는 숫자는 영어 스펠링, 한국어로 읽는 숫자는 한글. 화면 메모의 숫자는 아라비아 숫자. 대사의 심뉵, 시빌, 쩜은 들리는 소리를 적은 것이다. 화면의 [발음]은 대사가 발음을 직접 설명하는 곳에만 띄운다(Ji 2027-01-02).
 분량: 대사만 2,709단어, 150wpm 기준 약 18.1분
 -->
 
@@ -242,7 +242,7 @@ Money isn't the only thing that seems like a cardinal number in English but uses
 
 For scores, you add 점, which means "point," so ninety-nine points is 구십구 점. But sometimes, it's pronounced 쩜, and you already know the rules for that.
 
-> 화면: 시험지의 99점 = 구십구 점 [구십구점]. 이어서 [점] / [쩜] 두 칸이 빈 채로 뜬다.
+> 화면: 시험지의 99점 = 구십구 점. 이어서 [점] / [쩜] 두 칸이 빈 채로 뜬다.
 
 육 ends in a 기역, which is a tension-maker, so six points is 육쩜, and the same goes for a hundred points, which is 백쩜. 리을 ISN'T a tension-maker, but as you learned in lesson five of the 한글 section, a 지읒 becomes tense after a 리을 받침 in Sino-Korean words. So you get 일쩜, 칠쩜, and 팔쩜.
 
@@ -264,7 +264,7 @@ The difference between 공 and 영 is that you use 공 when you're reading digit
 
 And you use 영 when zero is an actual amount or value, like in scores, temperature, age, and math. So if a football match ends one-nil, that's 일 대 영, and "zero point one five" is 영쩜일오.
 
-> 화면: 영 칸에 1 : 0 일 대 영(축구 점수판, 대 = to), 0.15 = 영 점 일오 [영쩜일오], 온도계 0°C, 0살. 온도계와 0살은 말로 읽지 않는다.
+> 화면: 영 칸에 1 : 0 일 대 영(축구 점수판, 대 = to), 0.15 = 영 점 일오, 온도계 0°C, 0살. 온도계와 0살은 말로 읽지 않는다.
 
 As for temperature, 도 means "degrees," so twenty-five degrees is 이십오 도. 섭씨 is "Celsius" and 화씨 is "Fahrenheit," and they go in front of the number. But since Korea uses Celsius, people usually just say 이십오 도, without 섭씨. And if you wanted to say the same temperature in Fahrenheit, it'd be 화씨 칠십칠 도.
 

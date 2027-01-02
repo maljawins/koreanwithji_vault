@@ -1018,4 +1018,121 @@
   - [file-system-org_plan.md](../../02_product/02_course_creation/draft_qc/270101/file-system-org_plan.md)(그대로 복사), [270102_Numbers-4_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-4_handoff.md).
   - 브랜치 post-Numbers-3을 만들어 커밋하고 push. mp4는 넣지 않음.
 - 특이사항: Numbers-4는 다룰 것이 많아 한 레슨에 다 들어가는지 재 본 적이 없다고 핸드오프에 적음. 전부터 있던 깨진 링크 43곳 등은 고치지 않음. 2단계는 하지 않음.
+- 덧붙임: push 뒤 turn 끝 감지에 걸려, 12-21_audit가 보관함에서 원래 자리로 돌아온 것을 이름 장부에 한 줄 적음(이유는 Ji가 이 turn에 말한 것). 장부와 이 줄은 아직 커밋하지 않음.
 <!-- claude-turn:6b9e2d0e-270102005120 -->
+
+## 2027-01-02 01:02 2단계보다 Numbers-4를 먼저 하게 계획한 이유
+- Ji가 시킨 것: 왜 2단계(안 쓰는 자료 보관) 전에 Numbers-4를 하게 계획을 세웠는지 물음. Numbers-4는 별도 세션에서 핸드오프로 진행 중.
+- 이해한 것: 순서의 근거를 알고, 2단계를 미뤄도 Numbers-4에 해가 없는지 확인하려는 것(추정).
+- 이행: 이유를 답함. Numbers-4에서 읽는 기준 문서와 핸드오프를 검색해, 2단계 대상 폴더를 가리키는 곳이 없음을 확인. 파일은 고치지 않음.
+- 특이사항: 2단계는 Numbers-4 FINAL 뒤에 하자고 추천함. 정하는 것은 Ji.
+<!-- claude-turn:6b9e2d0e-270102010231 -->
+
+## 2027-01-02 01:03 Numbers-4 시작: outline v1과 대사 v1 맡김
+- Ji가 시킨 것: [270102_Numbers-4_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-4_handoff.md)대로 시작.
+- 이해한 것: 새 작업 방식으로 Numbers-4를 만든다. outline은 Ji 확인을 기다리지 않고, 첫 확인 자리는 대사 v1이다.
+- 이행:
+  - [Numbers-4_outline_v1.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/outline/Numbers-4_outline_v1.md), [270102_Numbers-4_v1_dwight_01_대사_지시서.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/지시서/270102_Numbers-4_v1_dwight_01_대사_지시서.md)를 쓰고, 새 Opus agent에게 대사 v1을 맡김. 레슨 폴더 인덱스에 outline 행을 더함.
+- 특이사항: 분량은 부분마다 어림해 약 2,900~3,100단어로, Numbers-2(2,709단어)와 비슷해 레슨을 나누자고 묻지 않음. 등과 위의 차이는 공식 구분을 찾지 못해 경향으로만 적었고 v1 보고에서 Ji에게 묻는다. v1은 아직 나오지 않음. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102005836 -->
+
+## 2027-01-02 01:09 Numbers-4 대사 v1 나옴, ji판 준비
+- Ji가 시킨 것: 새로 시킨 것 없음. 앞 turn에 맡긴 대사 v1이 끝나 이어서 함.
+- 이해한 것: v1을 점검해 Ji의 첫 확인 자리로 올린다.
+- 이행:
+  - [Numbers-4_draft_v1_dwight_01.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v1_dwight_01.md): 2,151단어, 약 14.3분. 세션이 끝까지 읽고 문장 셋을 고침(1부 첫 문단의 어순, 4부 "only for objects"가 앞의 사람·동물과 안 맞음, Summary의 "something"이 번과 살까지 개로 된다는 말로 들림).
+  - [Numbers-4_draft_v2_ji_01.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v2_ji_01.md): Ji가 고칠 판으로 복사. 작성log에 두 판을 적고 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: Ji에게 물을 것은 등과 위의 차이, 몇 살이에요?의 주의, nine or ten을 말하는 법, 화면의 [발음]. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102010852 -->
+
+## 2027-01-02 03:00 Numbers-4 대사 v3 (ji_edit_01)
+- Ji가 시킨 것: v2_ji_01의 수정과 피드백을 보고 v3를 만들어 달라. 오징어게임 클립을 17~25초만 노트북 화면에 맞춰 잘라 직접 삽입.
+- 이해한 것: Ji가 고친 논리와 피드백을 전부 반영하고, 그 때문에 어긋나는 자리까지 맞춘다. 손대지 않은 문단은 그대로 둔다.
+- 이행:
+  - [Numbers-4_draft_v3_ji_edit_01.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v3_ji_edit_01.md): 2,329단어, 약 15.5분. [Numbers-4_draft_v2tov3_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/수정기록/Numbers-4_draft_v2tov3_수정기록.md)에 바뀐 자리와 이유를 적음.
+  - [오징어게임_몇마리_clip.mp4](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/display/오징어게임_몇마리_clip.mp4): 기울기를 펴서 자른 새 파일(8초). 원본은 그대로 둠.
+  - 작성log에 기록하고 레슨 폴더 인덱스에 행을 더함. 링크 조사에서 깨진 링크는 전과 같은 43곳이고 이번 파일에는 없음.
+- 특이사항: 클립에 박힌 자막이 Ji 메모(survived)와 달리 are left다. 한국어 포스터는 그림책 표지이고 제목이 101마리로 적혀 있다. 이에요/예요 설명과 몇 명이에요?를 빼서 레슨 계획과 달라짐. 갱신안만 내고 고치지 않음. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102025231 -->
+
+## 2027-01-02 03:37 Numbers-4 대사 v5 (ji_edit_02)와 레슨 계획 세 줄
+- Ji가 시킨 것: v4_ji_02를 보고 v5를 만들어 달라. 앞 보고의 Q1(이십 번은 레슨에서 말하지 않음)은 OK. Q2(레슨 계획 세 줄)는 v5를 쓴 뒤 그에 맞게 고친다. 처음 요청은 중단하고 이 답을 붙여 다시 보냄.
+- 이해한 것: Ji가 고친 영어와 피드백 네 묶음(학년, 어림수, 여덟, honorific 동사)을 반영하고, 닿는 자리만 맞춘다.
+- 이행:
+  - [Numbers-4_draft_v5_ji_edit_02.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v5_ji_edit_02.md): 2,456단어, 약 16.4분. [Numbers-4_draft_v4tov5_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/수정기록/Numbers-4_draft_v4tov5_수정기록.md). 작성log에 v4, v5를 기록하고 레슨 폴더 인덱스를 고침.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): Numbers-4의 "→ 1-5", 1-5의 "← Numbers-4", Numbers-7의 "← Numbers-4" 행을 고침. 앞의 두 행은 지우지 않고, 받침 규칙은 1-5에서 처음 배운다는 내용으로 바꿈.
+- 특이사항: v5가 honorific 동사를 짧게 말해서 1-13과 이어지는 행도 걸림. 갱신안만 냄. 이삼십 명 같은 20~99의 어림수는 Sino-Korean이라 대사를 작은 수로 좁힘. v4 머리의 입력 칸에 v3이 아니라 v2가 적혀 있으나 Ji 판이라 고치지 않음. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102033308 -->
+<!-- claude-turn:eca53aeb-270102033420 -->
+
+## 2027-01-02 04:15 Numbers-4 대사 v7 (ji_edit_03)와 레슨 계획 1-13 두 줄
+- Ji가 시킨 것: v6_ji_03을 보고 v7을 만들어 달라. 앞 보고의 Q1은 이삼십 명부터 팔구십 명까지 다 말하고 일이십 명도 말한다. Q2(레슨 계획의 1-13 행)는 OK. 처음 요청은 중단하고 Q1 답을 정정해 다시 보냄.
+- 이해한 것: Ji가 고친 영어와 피드백 네 묶음(이십 개의 정식 규칙, 6부 첫 문단, 째, 여덟아홉)을 반영하고, 닿는 자리만 맞춘다.
+- 이행:
+  - [Numbers-4_draft_v7_ji_edit_03.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v7_ji_edit_03.md): 2,615단어, 약 17.4분. [Numbers-4_draft_v6tov7_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/수정기록/Numbers-4_draft_v6tov7_수정기록.md). 작성log에 v6, v7을 기록하고 레슨 폴더 인덱스를 고침.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): Numbers-4의 "→ 1-13"과 1-13의 "← Numbers-4" 행에 예요가 세요로 바뀐다고 짧게 말한다는 것을 더함.
+- 특이사항: Ji의 목록에 없던 오륙십 명은 세션이 넣음. 째의 숫자가 바뀌지 않는다는 말에 from "second" on을 세션이 넣음(첫째는 바뀜). 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102041049 -->
+<!-- claude-turn:eca53aeb-270102041204 -->
+<!-- claude-turn:eca53aeb-270102041247 -->
+
+## 2027-01-02 13:17 Numbers-4 대사 v9 (ji_edit_04)
+- Ji가 시킨 것: v8_ji_04를 읽고 v9를 만들어 달라.
+- 이해한 것: Ji가 고친 영어와 피드백(회, summary file, 막내와 맏이, 두 번째와 이등의 예, 학년, 어림수의 to와 10단위, 화면의 발음 표시)을 반영하고, 닿는 자리만 맞춘다.
+- 이행:
+  - [Numbers-4_draft_v9_ji_edit_04.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v9_ji_edit_04.md): 대사만 2,813단어, 150wpm 기준 약 18.8분. [Numbers-4_draft_v8tov9_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/수정기록/Numbers-4_draft_v8tov9_수정기록.md). 작성log에 v8, v9를 기록하고 레슨 폴더 인덱스를 고침.
+- 특이사항: Ji에게 물은 것은 둘. K-pop 그룹의 맏형을 말할지, 화면의 발음 표시를 빼는 것을 Numbers-2, 3과 앞으로의 레슨에도 적용할지. 레슨 계획의 Numbers-4 안의 행은 FINAL 뒤에 맞춤. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102131224 -->
+
+## 2027-01-02 13:21 Numbers 전체에 화면 발음 표시 기준 적용
+- Ji가 시킨 것: 맏형은 대사에서 말하지 않는다. 발음 표시를 빼는 것을 Numbers의 다른 레슨에도 적용한다. 여덟아홉처럼 대사가 발음을 직접 설명하는 구간에는 남긴다.
+- 이해한 것: 맏형은 v9 문장 그대로 둔다. 적용 범위는 Numbers 섹션이고, 아직 만들지 않은 Numbers-5~7도 들어간다.
+- 이행:
+  - [Numbers-2_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/2_Sino-Korean_numbers/draft/Numbers-2_draft_FINAL.md): 화면 메모에서 [구십구점], [영쩜일오]를 뺌. 나머지는 소리 바뀜과 점/쩜을 설명하는 구간이라 남김.
+  - [Numbers-3_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/3_Native_Korean_numbers/draft/Numbers-3_draft_FINAL.md): 3부 끝의 [아흐나홉]을 뺌. 열둘~열아홉 표와 스물다섯~아흔일곱 표는 대사가 규칙의 예외라고 말하는 구간이라 남김.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): 코스 공통 표에 Numbers 전체 행을 더함. 두 FINAL의 대사는 바뀌지 않음.
+- 특이사항: Numbers-3의 두 표를 남긴 것은 세션의 판단이라 Ji에게 알림. 화면 가이드는 Ji가 Numbers로 정해서 고치지 않음. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102132055 -->
+
+## 2027-01-02 14:04 Numbers-4 대사 v11 (ji_edit_05)
+- Ji가 시킨 것: v10_ji_05를 보고 v11을 만들어 달라.
+- 이해한 것: Ji가 고친 영어와 피드백(숫자를 하나씩 세는 것 생략, Sino-Korean만 쓰는 counter와 Dates and Time 예고, 번의 여는 문장, 5부 논리, 백한 마리의 까닭)을 반영하고, 예고가 겹치지 않게 맞춘다.
+- 이행:
+  - [Numbers-4_draft_v11_ji_edit_05.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_v11_ji_edit_05.md): 2,894단어, 약 19.3분. [Numbers-4_draft_v10tov11_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/수정기록/Numbers-4_draft_v10tov11_수정기록.md). 작성log에 v10, v11을 기록하고 레슨 폴더 인덱스를 고침.
+- 특이사항: 8부 끝의 Dates and Time 예고를 빼서 레슨 계획의 Numbers-4 "→ Numbers-5" 행(몇 시예요?로 예고하고 마무리)과 달라짐. Numbers-5의 짝 행과 함께 갱신안을 보고에 올리고 고치지 않음. through his word choice의 자리는 Ji가 다시 끝에 두어 그대로 따름. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102140156 -->
+
+## 2027-01-02 14:15 Numbers-4 대사 FINAL 확정, outline v2
+- Ji가 시킨 것: 레슨 계획 두 줄(Numbers-4와 Numbers-5의 레슨 사이 행)을 추천대로 고친다. Squid Game의 마리 문장은 새 판 없이 직접 고쳤으니 이대로 FINAL로 확정한다.
+- 이해한 것: Ji는 v10이라고 했지만 고친 파일은 v11_ji_edit_05다(v10의 그 문장은 옛것 그대로다). 지금의 v11을 그대로 FINAL로 저장하고 FINAL 뒤 맞추기를 한다.
+- 이행:
+  - [Numbers-4_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_FINAL.md): v11과 대사가 같다. 2,891단어, 약 19.3분. 작성log에 기록함.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): 승인받은 두 줄과 Numbers-4 상태 칸.
+  - [Numbers-4_outline_v2.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/outline/Numbers-4_outline_v2.md)와 [Numbers-4_outline_v1tov2_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/수정기록/Numbers-4_outline_v1tov2_수정기록.md). Ji 확인 전이다. draft 수정기록 v10tov11에 Ji의 마지막 수정을 더하고 레슨 폴더 인덱스를 고침.
+- 특이사항: 레슨 계획의 Numbers-4 안의 행과 실례집에 올릴 줄은 갱신안으로 보고에 올리고 고치지 않음. 새 작업 방식의 합격선 둘은 넘지 못함. 되풀이 지적은 0이어야 하는데 3건: Intro의 counter 되살리기(v1 agent, 실례집 Numbers-1 "상기한 뒤"), 7부의 "그럼 10단위는?"(세션, Hangul-5 "의문을 남긴다"), 5부 영화 제목의 맥락 제공(세션, 1-1 "맥락 제공없이"). 정확한 말을 쓴다는 이유까지 넓게 보면 잔과 병, school grades를 더해 5건(둘 다 v1 agent). Ji가 손댄 판은 2번이어야 하는데 6번(v2, v4, v6, v8, v10, v11). 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102141035 -->
+
+## 2027-01-02 14:35 Numbers-4 FINAL에서 Ji가 고친 곳 검토
+- Ji가 시킨 것: FINAL에서 직접 고친 첫째·둘째 문단과 여덟아홉 문단을 포함해 전체를 통독하고, 바뀐 곳을 검토하고 더 고칠 곳을 제안한다. 레슨 계획 수정은 이 뒤에 한 번에 한다.
+- 이해한 것: 제안만 하고 FINAL은 고치지 않는다. 앞 turn에 올린 갱신안(레슨 계획, outline v2, 실례집, 수정 가이드)은 대사가 정해질 때까지 멈춘다.
+- 이행: [Numbers-4_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_FINAL.md)를 v11과 맞대 바뀐 곳을 확인하고 전체를 읽음. 고칠 곳 셋을 영어 문안과 함께 제안함(첫째·둘째의 두 쓰임과 다섯째의 자리, 여덟아홉의 표기와 소리, thrice 앞 쉼표). 파일은 고치지 않음.
+- 특이사항: 여더라홉은 [Hangul-5_draft_FINAL.md](../../02_product/02_course_creation/production/02_Hangul/5_Sound_change_rules/draft/Hangul-5_draft_FINAL.md)의 여덟이 [여더리]와 표준 발음법 제15항에 맞음. 사전 표제어의 발음은 확인하지 못함. 옛 표기 여덜아홉이 레슨 계획 두 줄, outline v2, FINAL 주석에 남아 있어 대사 확정 뒤 같이 고쳐야 함.
+<!-- claude-turn:eca53aeb-270102143411 -->
+
+## 2027-01-02 14:41 Numbers-4 FINAL 세 곳 수정과 FINAL 뒤 맞추기
+- Ji가 시킨 것: 제안한 영어대로 FINAL을 고치고, 레슨 계획도 한 번에 고친다.
+- 이해한 것: 대사가 정해지면 한 번에 하기로 멈춰 둔 것(레슨 계획 갱신안, outline v2, 실례집, 수정 가이드 한 줄)을 모두 반영한다.
+- 이행:
+  - [Numbers-4_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/draft/Numbers-4_draft_FINAL.md): 6부 첫째와 둘째, 7부 여덟아홉과 예닐곱. 화면 메모와 주석을 맞춤. 2,910단어, 약 19.4분. 작성log 기록.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): Numbers-4 항목과 Numbers-5의 이십사 시간 행, 코스 공통 표의 여더라홉, 상태 칸.
+  - [Numbers-4_outline_v2.md](../../02_product/02_course_creation/production/03_Numbers/4_How_to_count/outline/Numbers-4_outline_v2.md): 바뀐 대사에 맞추고 Ji 확인으로 적음. 수정기록과 레슨 폴더 인덱스도 맞춤.
+  - [실례집.md](../../02_product/02_course_creation/instructions/03_draft/실례집.md): Numbers-4 열여섯 줄을 더하고, 같은 이유인 Hangul-5 한 줄을 뺌. [revision_guide_v2.md](../../02_product/02_course_creation/instructions/04_revision/revision_guide_v2.md) §3의 4번에서 "v1을 쓴 agent"를 "그 문장을 쓴 쪽"으로 바꿈.
+- 특이사항: 시간을 special case로 예고한다는 행은 새 예고 행과 합쳐 하나로 만듦. 커밋하지 않음.
+<!-- claude-turn:eca53aeb-270102143903 -->
+
+## 2027-01-02 14:49 Numbers-5 handoff와 post-Numbers-4 커밋
+- Ji가 시킨 것: 지금까지의 변경을 post-Numbers-4 브랜치로 커밋하고 push한다. 새 세션에서 Numbers-5를 만들 handoff를 쓴다.
+- 이해한 것: handoff를 먼저 쓰고 같은 커밋에 넣는다. 전처럼 mp4는 뺀다.
+- 이행: [270102_Numbers-5_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-5_handoff.md)를 씀. 레슨 계획과 raw를 읽고 찾은 어긋남(Ji_draft의 용어, 석 달과 넉 달, 며칠의 까닭, 24시간제)과 분량, Numbers-4에서 배운 것을 담음. 이 항목까지 넣어 post-Numbers-4에 커밋하고 push함.
+- 특이사항: 며칠의 어원은 국립국어원 설명과 대 보지 않아 확인할 것으로 적음.
+<!-- claude-turn:eca53aeb-270102144836 -->

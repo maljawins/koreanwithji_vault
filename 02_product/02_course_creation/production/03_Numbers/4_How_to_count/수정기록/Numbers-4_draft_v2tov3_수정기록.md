@@ -1,0 +1,44 @@
+---
+입력:
+  - "[Numbers-4_draft_v2_ji_01.md](../draft/Numbers-4_draft_v2_ji_01.md)"
+---
+# Numbers-4 대사 v2에서 v3으로
+
+2027-01-02. 결과는 [Numbers-4_draft_v3_ji_edit_01.md](../draft/Numbers-4_draft_v3_ji_edit_01.md)이고 Ji 확인 전이다. Ji가 v2에서 직접 고친 영어는 전을 v1로 적었다. 아래에 없는 대사는 v2 그대로다. "「」"는 Ji의 말 그대로다.
+
+| 앞에서 이미 한 말 | 바뀐 것 | 이유 |
+|---|---|---|
+| Intro. 3부에서 개는 사물에만 쓰고 사람과 동물은 따로 센다고 말한다 | 전: But when you're counting actual THINGS, like apples or people,<br>후: But when you're counting actual apples, people, or cats, | [Ji] 「actual THINGS 뒤에 people이 나옴.」 사람을 사물과 구분해야 한다는 뒤의 말과 부딪힌다 |
+| Intro. counter가 무엇인지는 Numbers-2에서 들었다 | 전: you also need a counter after the number.<br>후: you need to put a counter after the number. As I said in lesson two, a counter is the unit you use for counting something. | [Ji] 「전 레슨에서 counter가 뭐였는지 알려준 걸 다시 간략히 recap해주고 "also" 빼기.」 |
+| Intro. counter의 뜻을 바로 앞에서 되살렸다 | 전: English has something like this, too. In "two cups of water," "cup" is the unit you're counting the water in, and "piece" does the same job in "one piece of paper."<br>후: The English equivalent would be the "cups" in "two cups of coffee," or the "piece" in "one piece of paper." | [Ji] 「equivalent라는 단어를 넣어서 뒤의 "two cups of coffee"의 예시와 한 문장으로 합친다.」 |
+| Intro. coffee와 paper를 예로 들었다 | 전: But English only needs a word like that for certain things, like water and paper.<br>후: But English mostly needs a unit like that for uncountable nouns, such as coffee, paper, bread, or luggage. | [Ji] 「영어에서 "물과 종이"만 이런 것처럼 들림.」 |
+| Intro. 레슨의 개요를 말한다 | 전: and which ones you'll need the most. And once you know that, you'll also be able to say things like "first" and "second," or "one or two."<br>후: and learn several of the most essential ones. And once we've covered those, we'll learn how to talk about ORDER, like "first" and "second." | [Ji] 필수 counter 여러 개를 배운다는 뜻이 통하게, 주어는 we로. 「뒤에 가서 다루는 "one or two"는 번외 느낌이라서 여기서 언급하지 않는다」 |
+| 1부. 아직 어느 숫자도 보여 주지 않았다 | 전: And five of the native Korean numbers change a little / Four of them are one, two, three, and four. / The only other one that changes is twenty.<br>후: And some of the native Korean numbers change a little / (뺌) / And when you get to twenty, 스물 becomes 스무, ... Those are the only five numbers that change: one, two, three, four, and twenty. | [Ji] 「바뀌는 숫자가 다섯개라는 건 어떻게 바뀌는지 다 보여주고 나서 정리할 때 말해준다.」 |
+| 1부. 바로 뒤에 스물이 스무로 바뀐다는 말이 온다 | 전: From there, the numbers stay the way they are<br>후: From five to ten, the numbers stay the way they are | [추정] The only other one이 빠져서, from there만으로는 스물도 그대로라고 들린다 |
+| 1부. 하나부터 넷, 스물이 바뀌는 모양을 다 보았다 | 전: In bigger numbers, only the part right before the counter changes. ... So 스무 is only for twenty itself.<br>후: From eleven all the way to ninety-nine, it works the same way. Whenever a number ends in 하나, 둘, 셋, or 넷, that part becomes 한, 두, 세, or 네. ... But 스무 is ONLY for twenty itself. From twenty-one to twenty-nine, it's still 스물, ... | [Ji] 열한 개부터 아흔아홉 개는 똑같이 바뀌고, 「"스무"는 딱 20일 때만 적용」된다 |
+| 2부. 영어와 한국어의 어순을 맞댔다 | 전: So if someone asks you how many pencils you want, 세 개 is enough.<br>후: It's the same in English. If someone asks you, "How many pencils?" you'd just say "three" without repeating the word "pencils." So in Korean, 세 개 is enough. | [Ji] 영어에서도 pencil을 되풀이하지 않고 three라고만 답하는 것과 같다고 한다 |
+| 3부. 명이 사람을 세는 counter라고 말했다 | 전: And since 명 already tells you that you're counting people, you usually don't need a noun in front of it.<br>후: You CAN also say 사람 한 명, ... it's more common to leave 사람 out. When it matters what KIND of people you're counting, though, you do say the noun, like 학생 한 명, ... 선수 세 명, ... or 직원 네 명, ... | [Ji] 「"사람 한 명"도 쓰이기는 한다.」 생략이 더 흔하고, 어떤 사람인지가 중요하면 noun을 쓴다 |
+| 3부. 사람에게 개나 마리를 쓰면 disrespectful하다고 말했다 | 전(v1): 남규와 민수의 이름과 대사를 말로 인용<br>v2(Ji): 클립을 보여 주고, 명 대신 마리를 일부러 썼다는 것과 자막에서 그 느낌이 사라진다는 것만 말함 | [추정] 클립이 장면과 대사를 보여 주니 말로 다시 옮길 필요가 없다 |
+| 3부. 위의 Ji 문장 | 전(Ji): as if the survivors were animals, and makes it clear that he doesn't even view them as people with his vocabulary choice.<br>후: as if the survivors were animals, and his word choice makes it clear that he doesn't even view them as people. | [추정] with his vocabulary choice가 view에 걸려 들린다. 세션이 다듬음 |
+| 3부. 위의 Ji 문장 | 전(Ji): which you can't really blame the translators, since<br>후: and you can't really blame the translators, since | [추정] which가 걸릴 자리가 없다. 세션이 다듬음 |
+| 4부. 개로 거의 다 셀 수 있다고 말했다 | 전(v1) → v2(Ji): But if you can't remember 권 and you can get away with just saying 책 한 개 instead.<br>후: But if you can't remember 권, you can get away with just saying 책 한 개 instead. | [추정] and가 남아 문장이 끝나지 않는다. 세션이 다듬음 |
+| 4부. 사물마다 counter가 따로 있다고 말했다 | 전: 잔 works like "cup" or "glass" in English, and 병 works like "bottle," so<br>후: 잔 is the word for "cup" or "glass," and 병 is the word for "bottle," but you also use them as counters. | [Ji] 「"잔"과 "병"은 그 자체로 하나의 명사이기도 함. 때문에 works like이라는 word choice가 안 맞음.」 |
+| 4부. 장은 종이를 세는 counter라고 말했다 | 전: Two ten-thousand-won bills is 만 원짜리 두 장, with the native Korean 두,<br>후: Two ten-thousand-won bills is 만 원짜리 두 장. The 짜리 in there means "worth," so 만 원짜리 is literally "one that's worth ten thousand won." And you use the native Korean 두, | [Ji] 「"짜리"가 무슨 뜻인지 설명 필요」 |
+| 4부. 횟수도 counter로 센다고 말했다. 손흥민의 7번이 nominal number라는 것은 Numbers-1에서 들었다 | 더함: There's another 번 you'll want to keep apart from this one, though. It goes after some nominal numbers, like the number on an athlete's shirt, and it takes a SINO-Korean number. ... 칠 번 only tells you which player he is, while 일곱 번, with the native Korean number, means "seven times." | [Ji] Sino-Korean 뒤의 번은 횟수가 아니라 nominal number다. 손흥민을 다시 예로 들어 구분한다 |
+| 4부. 번을 끝냈다 | 전: And for age, it's 살, ... How age works in Korea is a whole topic of its own, so I'll cover that in the last lesson of this section.<br>후: 살을 다른 문단으로 떼고, 예고는 5부로 옮김 | [Ji] 「"번" 과 "살"을 한 문단에서 다루지 않고 나눠서 다룬다.」 예고를 옮긴 것은 [추정], 5부 메모에도 예고하라고 되어 있어 두 번 나오지 않게 했다 |
+| 5부. 20부터는 Sino-Korean으로도 센다고 말했다 | 전: With 살, you stick with native Korean no matter how high the number gets, so eighty-five years old is 여든다섯 살, not 팔십오 살.<br>후: With 살, you stick with native Korean numbers even after twenty, so twenty-five years old is 스물다섯 살, not 이십오 살. That's all you need to know about 살 for now. ... we'll go over it in detail in lesson seven. | [Ji] 「"팔십오 세"라는 말도 있음. no matter how high the number gets는 틀렸음.」 살은 간략히만 하고 lesson seven을 예고한다. 85를 25로 바꾼 것은 [추정], 85는 세가 흔한 나이다 |
+| 5부. 백 뒤의 숫자를 말하는 자리다 | 전(v1): 영화 제목의 어순과 띄어쓰기를 설명<br>v2(Ji): 설명을 빼고 영화 이름만 남김<br>후: As for the part after it, the rule is to use native Korean when you're counting. So the Korean title of the Disney movie ... is read 백한 마리 달마시안. But native speakers don't always follow the rule, so in real life, both 백한 마리 and 백일 마리 are perfectly fine for a hundred one animals. | [Ji] 「word order와 spacing의 문제가 아니다.」 규칙, 규칙대로 읽는 제목, 실생활에서는 둘 다 허용의 차례 |
+| 6부. ordinal을 만드는 법을 처음 보인다 | 전: 두 번째, 세 번째, 네 번째를 먼저 말하고 The odd one out is "first," which is 첫 번째<br>후: 첫 번째를 먼저 말하고(The odd one out은 뺌) From "second" on, 번째 goes after the number just like a counter does | [Ji] 「second부터 보여주지 말고 첫 번째부터 순서대로 설명.」 |
+| 6부. 첫 번째부터 스무 번째까지 들었다 | 더함: As a side note, Korean has another word that translates to "first": 처음. ... | [Ji] 처음은 for the very first time, 첫 번째는 the 1st one으로 갈라 준다 |
+| 6부. 첫째와 둘째가 형제 순서라고 말했다 | 더함: The youngest has a separate word, 막내.<br>이어지는 You can also use it to → You can also use 첫째, 둘째, and 셋째 to | [Ji] 막내를 더한다. it을 바꾼 것은 [추정], 막내를 가리키는 것으로 들린다 |
+| 8부. 몇은 숫자 자리에 들어간다고 말했다 | 뺌: But with 명, the ending is a little different: it's 몇 명이에요? That's because it's 이에요 after a 받침 and 예요 when there's no 받침. ... / and 이세요 is just a more respectful version of 이에요<br>후: We haven't covered the grammar behind full sentences yet, so for now, it's easiest to learn each of these as one whole phrase. | [Ji] 「문법 개념 설명하지 말고 지금은 그냥 통째로 phrase를 가르쳐 준다.」 |
+| 8부. 3부에서 손님은 분, 자기 일행은 명으로 센다고 들었다 | 전: 몇 명이에요?와 세 명이에요를 먼저 가르치고 식당의 몇 분이세요?로 감<br>후: 몇 명이에요?를 빼고 식당에서 몇 분이세요?를 바로 가르침. It means "How many of you are there?" | [Ji] 식당에서 실제로 들을 말이고, 몇 명이에요?는 「"How many are THEY?"처럼 들림.」 |
+| 8부. 몇 개예요?를 가르쳤다 | 전: And to answer, you just swap 몇 for the number: 세 개예요, or 세 명이에요.<br>후: And to answer that, you just swap 몇 for the number: 세 개예요. | [추정] 몇 분이세요?에 그대로 쓰면 세 분이세요가 되어 자기 일행을 높인다 |
+| 8부. 살을 배웠다 | 전: You can ask about age the same way, with 살. So "How old are you?" is 몇 살이에요?<br>후: You can ask about age with 몇, too. So "How old are you?" is 몇 살이세요? | [Ji] 몇 살이세요?를 가르친다. 첫 문장은 [추정], 끝이 이세요로 달라져 the same way가 맞지 않는다 |
+
+## 화면
+
+- Squid Game 클립: [오징어게임_몇마리_clip.mp4](../display/오징어게임_몇마리_clip.mp4)를 새로 만들어 3부에 넣었다. 원본 17~25초에서 노트북 화면만 펴서 잘랐다(960x720, 8초). 원본은 그대로 있다.
+- 클립에 박힌 영어 자막은 Ji 메모의 "How many do you think survived?"가 아니라 "How many do you think are left?"다. 자막이 둘 뜨지 않게 박힌 것을 그대로 썼다.
+- 영어 포스터와 한국어 표지를 5부 한 프레임에 넣었다. 한국어 쪽은 그림책 표지이고 제목이 101마리라고 숫자로 적혀 있다.
+- 나머지 화면 메모는 바뀐 대사에 맞췄다.

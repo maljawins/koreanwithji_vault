@@ -1,0 +1,31 @@
+---
+입력:
+  - "[Numbers-4_draft_v8_ji_04.md](../draft/Numbers-4_draft_v8_ji_04.md)"
+---
+# Numbers-4 대사 v8에서 v9로
+
+2027-01-02. 결과는 [Numbers-4_draft_v9_ji_edit_04.md](../draft/Numbers-4_draft_v9_ji_edit_04.md)이고 Ji 확인 전이다. Ji가 v8에서 직접 고친 영어는 전을 v7로 적었다. 아래에 없는 대사는 v8 그대로다. "「」"는 Ji의 말 그대로다.
+
+| 앞에서 이미 한 말 | 바뀐 것 | 이유 |
+|---|---|---|
+| Intro. 사진을 찍을 때는 무엇을 세는 것이 아니라고 했다 | 전(v7): counting actual apples, people, or cats,<br>v8(Ji): counting actual things or people, | [추정] 예를 늘어놓지 않고 세는 대상을 바로 말한다 |
+| 4부. 번으로 횟수를 셌다. buy와 purchase는 Numbers-1에서 들었다 | 더함: There's also a more formal way to count the number of times: 회. It only goes with Sino-Korean numbers, so "once" is 일 회, and "twice" is 이 회. You won't hear it much in everyday conversation, but you'll see it a lot in writing. So 한 번 and 일 회 are like "buy" and "purchase" from lesson one. A lot of the time, native Korean is what people use in everyday conversation, and Sino-Korean is what they use to sound fancy. | [Ji] 「Sino-Korean만 쓰이고, formal하게 number of times를 count하는 것. 일상 생활에서는 잘 쓰이지 않고 글에서 자주 볼 수 있다고 한다.」 「lesson one 에서 예시로 보여준 buy와 purchase처럼 native-Korean은 일상용, Sino-Korean은 격식있게 들리려고 (to sound fancy) 쓰이는 경우가 많다고 짚기.」 한 번과 일 회를 짝지은 것은 [추정], 번 자체는 한자어라 숫자가 다른 두 말을 맞댐 |
+| 4부. 회는 Sino-Korean 숫자하고만 쓴다고 막 말했다 | 전: There's another 번 you'll want to keep apart from this one, though. It goes after some nominal numbers, like the number on an athlete's shirt, and it takes a SINO-Korean number.<br>후: Sino-Korean numbers go with 번, too, but in that case, it's usually a nominal number, like the number on an athlete's shirt. | [Ji] 「위의 회에 이어서 자연스럽게 "Sino-Korean + 번"설명으로 넘어가는 문장으로 대체」 |
+| 4부. counter를 몇 개 배웠다 | 전: you'll find the rest of the common ones in the summary file<br>후: you'll find some of the other common ones in the summary file | [Ji] 「흔한 counter들 나머지 "전부"를 summary file에 넣어주겠다는 것 처럼 들림.」 |
+| 5부. 4부에서 회는 일 회부터 Sino-Korean이라고 했다 | 전: Up to nineteen, you'd only count with native Korean numbers.<br>후: Up to nineteen, you'd only count with native Korean numbers, apart from 회. | [추정] 회가 들어와 글자 그대로는 틀린 말이 되어 세션이 고침 |
+| 5부. 이십 마리에서 규칙이 늘 지켜지지 않는다고 했다 | 전(v7): stick to that rule, so in real life, both<br>v8(Ji): stick to that rule in real life, both<br>후: stick to that rule in real life, so both | [추정] Ji가 in real life를 앞 절에 붙였고, 두 문장이 쉼표로만 이어져 세션이 so를 넣음 |
+| 6부. 째는 형제자매가 태어난 순서라고 했다 | 전(v7): so 첫째 is the oldest child, and 둘째 is the second oldest. ... And for the youngest sibling, there's a separate word, 막내.(문단 끝)<br>v8(Ji): so 첫째 is the first-born, and 둘째 is the second-born and so on. And as for "the last-born", or the youngest one, we have a separate word: 막내.(바로 이어서)<br>후: 쉼표와 따옴표만 다듬음 | [추정] 태어난 순서라는 말에 맞춰 born으로 통일하고, 막내를 그 줄에 바로 잇는다 |
+| 6부. 막내는 형제자매 가운데 가장 어린 사람이라고 막 말했다 | 더함: 막내 isn't just for siblings, though. It's the youngest person in ANY group, which is why the youngest member of a K-pop group is called the 막내. The opposite of 막내 is 맏이, but that one's only for the oldest sibling. For the oldest person in other groups, there isn't one word that works for everyone like 막내 does. | [Ji] 「"막내"는 형제자매 뿐만이 아니라 어느 집단에서나 가장 어린 사람을 칭하는 뜻이라고 구별해준다.」 「K-pop idol 그룹 중 가장 어린 멤버가 막내라고 불린다.」 「"맏이" 라는 단어가 있는데 이건 가장 나이가 많은 형제자매만을 칭한다. 가족이 아닌 집단에서 가장 나이가 많은 사람을 칭하는 단어는 따로 없다.」 one word that works for everyone으로 좁힌 것은 [추정], K-pop 그룹에서는 맏형이라는 말을 쓴다 |
+| 6부. 첫째와 둘째가 태어난 순서라고 했다 | 전(v7): You can also use 첫째, 둘째, and 셋째 to list your points, like "first," "second," and "third" in English.<br>v8(Ji): You can also use 첫째, 둘째 to list your points, like "first of all," and "secondly" in English.<br>후: You can also use 첫째 and 둘째 to list your points, like "first of all" and "secondly" in English. | [추정] 영어에서 말할 거리를 늘어놓을 때 실제로 쓰는 말로 바꿨다. and와 쉼표는 세션이 다듬음 |
+| 6부. 이등은 겨뤄서 얻는 등수라고 했다 | 전: if you're the second person to hand in your exam, you're 두 번째.<br>후: if you're the second person to perform in a singing competition, you're 두 번째. | [Ji] 「시험지를 두 번째로 빨리 낸 것도 시험지를 빨리 낸 것을 기준으로 "이등"으로 쓰일 수 있다. 다른 예시를 든다.」 무대에 오르는 순서는 등수가 될 수 없다 |
+| 6부. 등과 위로 등수를 말했다 | 전: And for school grades, as in "first grade" in elementary school, you use<br>후: And to say which year of school you're in, like "first grade" in elementary school, you use | [Ji] 「성적을 뜻하는 "grade"가 아니라는 걸 더 명쾌하게 나타낸다.」 |
+| 7부. 일이백을 Numbers-2와 3부에서 one or two hundred라고 옮겼다 | 전(v7): a rough number, like "one or two" or "two or three." In Korean, you put the two numbers right next to each other, the same way you got 일이백, "one or two hundred."<br>후: a rough number, and in Korean, you do that by putting two numbers right next to each other. That's how you got 일이백. I've been translating it as "one or two hundred," but in English, "or" makes it sound like it's one or the other, while "to" gives you a range. And a rough number in Korean is closer to a range, so from here on, I'm going to use "to" instead, like "one to two hundred."<br>7부의 나머지 or와 제목도 to로 바꿈 | [Ji] 「영어로는 or과 to가 다른 용도로 쓰인다. "한두개" "일이십개"의 뜻은 "to"에 가깝다. 이 부분을 자연스럽게 설명에 녹여내고 "or"이 아닌 "to"로 설명해주겠다는 것을 밝힌다.」 |
+| 7부. native Korean 숫자는 99까지라고 들었다 | 전(v8, Ji): But 일이백 uses Sino-Korean numbers because native Korean numbers only go up to ninety-nine. So when both numbers are under ten, like "one or two," you use native Korean numbers.<br>후: Now, 일이백 uses Sino-Korean numbers because native Korean numbers only go up to ninety-nine. But even below a hundred, you don't always use native Korean numbers. When it goes up by tens, like "ten to twenty," you use Sino-Korean numbers, and when it goes up by ones, like "one to two," you use native Korean numbers. | [Ji] 「"only go up to ninety-nine", "under ten" → 그럼 10단위는? 이라는 생각이 들 수 있다. 일이십을 초반에 언급하여 100이하의 숫자 중 10단위는 Sino-Korean이 쓰이고 1단위는 Native-Korean이 쓰인다는 것에 대해 명료하게 구분하여 준다.」 |
+| 7부. 10단위는 Sino-Korean이라고 바로 앞에서 갈랐다 | 옮김: 일이십 명부터 팔구십 명까지의 문단을 7부 끝에서 이 자리로. 첫 문장은 The tens work the same way as 일이백.<br>다음 문단의 첫머리: And you use the forms → When it goes up by ones, you use the forms | [추정] 일이십이 앞에서 나오므로 끝에 두면 같은 말을 두 번 하게 된다 |
+
+## 화면
+
+- 전체: 발음 표시 [ ]를 뺐다. 대사가 발음을 설명하는 여덟아홉에만 남겼다. [Ji] 「학생은 이미 Hangul section에서 발음을 배웠다. 여덟아홉과 같이 explicitly 발음을 설명하는 경우가 아닌 이상 [멷싸리세요]와 같이 별도 발음 표시 삭제한다.」
+- 4부: 회 화면을 더했다.
+- 6부: 막내와 맏이 화면을 더하고, 시험지를 노래 대회로 바꿨다. 위와 학년 화면은 Ji가 나눈 대로다.
+- 7부: or가 to로 바뀌는 화면과, 10단위와 1단위가 갈리는 화면을 더했다.

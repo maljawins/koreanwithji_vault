@@ -8,8 +8,8 @@
 
 <!--
 레슨: Numbers-3 Native Korean numbers (KWJ-L0013)
-상태: Ji 확정 2027-01-01. v7_ji_edit_03과 대사가 같다. 바뀐 곳과 까닭은 수정기록 v6tov7까지에 있다
-표기: # 섹션 / ## 소주제 / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거. 대사에서 영어로 읽는 숫자는 영어 스펠링, 한국어로 읽는 숫자는 한글. 화면 메모의 숫자는 아라비아 숫자. 대사의 한국어 숫자는 바른 철자로 적는다. 소리가 다른 것은 화면 메모의 [발음]에 있고, 읽을 때는 그 발음으로 읽는다.
+상태: Ji 확정 2027-01-01. v7_ji_edit_03과 대사가 같다. 바뀐 곳과 까닭은 수정기록 v6tov7까지에 있다. 2027-01-02 3부 끝 화면 메모에서 [아흐나홉]만 뺐다(Ji)
+표기: # 섹션 / ## 소주제 / 일반 본문 = Ji가 읽을 대사 / "> 화면:" = 화면 메모 / HTML 주석 = 의도와 근거. 대사에서 영어로 읽는 숫자는 영어 스펠링, 한국어로 읽는 숫자는 한글. 화면 메모의 숫자는 아라비아 숫자. 대사의 한국어 숫자는 바른 철자로 적는다. 화면의 [발음]은 대사가 발음을 직접 다루는 곳(배운 규칙의 예외라 들리는 대로 익히라고 하는 두 표)에만 띄운다(Ji 2027-01-02).
 분량: 대사만 658단어, 150wpm 기준 약 4.4분
 -->
 
@@ -79,7 +79,7 @@ For everything in between, you put the smaller number after the ten, the same wa
 
 Ninety-nine is 아흔아홉, which is as far as native Korean numbers go. So the next number is 백, and from there on, you need the Sino-Korean numbers you learned in the last lesson.
 
-> 화면: Numbers-2의 수직선이 다시 뜬다. 99 아흔아홉 [아흐나홉]에서 Native Korean이 끝나고, 100 백부터 Sino-Korean.
+> 화면: Numbers-2의 수직선이 다시 뜬다. 99 아흔아홉에서 Native Korean이 끝나고, 100 백부터 Sino-Korean.
 
 <!--
 의도: 19까지는 방법이 같았다. 지난 레슨에서 이십을 만든 방법을 먼저 떠올리게 하고, native Korean은 20부터 단어가 따로 있다고 가른다. 예는 스물부터 아흔까지와 둘부터 아홉까지가 한 번씩 나오게 짝지었고, 지난 레슨에서 읽은 숫자와 겹치지 않는다. 소리는 2부와 같이 예외가 있다고만 알리고 들려준다. 99와 백은 이미 들은 말이라 짧게 잇는다.
