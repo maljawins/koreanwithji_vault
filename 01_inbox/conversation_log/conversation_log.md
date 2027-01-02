@@ -1136,3 +1136,92 @@
 - 이행: [270102_Numbers-5_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-5_handoff.md)를 씀. 레슨 계획과 raw를 읽고 찾은 어긋남(Ji_draft의 용어, 석 달과 넉 달, 며칠의 까닭, 24시간제)과 분량, Numbers-4에서 배운 것을 담음. 이 항목까지 넣어 post-Numbers-4에 커밋하고 push함.
 - 특이사항: 며칠의 어원은 국립국어원 설명과 대 보지 않아 확인할 것으로 적음.
 <!-- claude-turn:eca53aeb-270102144836 -->
+
+## 2027-01-02 15:10 Numbers-5 시작: outline v1과 대사 v1 맡김
+- Ji가 시킨 것: [270102_Numbers-5_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-5_handoff.md)를 읽고 작업 시작.
+- 이해한 것: 새 작업 방식으로 Numbers-5를 만든다. outline은 Ji 확인을 기다리지 않고, 첫 확인 자리는 대사 v1이다.
+- 이행:
+  - [Numbers-5_outline_v1.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/outline/Numbers-5_outline_v1.md), [270102_Numbers-5_v1_dwight_01_대사_지시서.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/지시서/270102_Numbers-5_v1_dwight_01_대사_지시서.md)를 쓰고, 새 Opus agent에게 대사 v1을 맡김. 레슨 폴더 인덱스에 outline 행을 더함.
+  - 며칠의 까닭을 국립국어원 글 둘(새국어소식 2000년 2월, 2005년 12월)과 대 봄. 영상의 "몇 + 을"은 단정하지 않고, 몇 월이 [며둴]이라 몇과 일을 붙인 말이 [며칠]이 될 수 없다는 것까지만 씀.
+- 특이사항: 분량은 어림으로 3,200~3,600단어(21~24분)이고 Hangul-5(3,891단어)보다 짧아 레슨을 나누자고 묻지 않음. 석 달과 넉 달은 한 줄로 넣고 v1 보고에서 Ji에게 알린다. v1은 아직 나오지 않음. 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102151042 -->
+
+## 2027-01-02 15:25 Numbers-5 대사 v1 나옴, ji판 준비
+- Ji가 시킨 것: 새로 시킨 것 없음. 앞 turn에 맡긴 대사 v1이 끝나 이어서 함.
+- 이해한 것: v1을 점검해 Ji의 첫 확인 자리로 올린다.
+- 이행:
+  - [Numbers-5_draft_v1_dwight_01.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v1_dwight_01.md)를 실례집과 outline에 대 보고 네 곳을 고침. 1부: 영어 연도를 둘로 나눠 읽는다는 말에 usually를 더함. 7부: 주가 usually Sino-Korean이라고만 해서 나머지가 남던 것에 한 주, 두 주를 더하고, can be either를 is either로 바꿈. 8부: 오월달을 Sometimes라고 하고 a lot이라고도 한 것을 하나로 맞춤.
+  - [Numbers-5_draft_v2_ji_01.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v2_ji_01.md)를 Ji가 고칠 사본으로 만듦. 두 판을 작성log에 적고 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: v1은 2,040단어(13.6분)로, 쓰기 전 어림(21~24분)보다 훨씬 짧다. outline의 내용은 다 들어 있다. Ji의 확인을 기다림. 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102152134 -->
+
+## 2027-01-02 16:33 Numbers-5 대사 v3: Ji의 첫 번째 수정 반영
+- Ji가 시킨 것: v2_ji_01에 단 메모를 반영한다. 도중에 내후년은 찾아보지 말라고 하고, 원래 3년 뒤였는데 2년 뒤라는 뜻으로도 인정됐다는 말과, 2년 뒤를 뜻하는 후년은 소개하되 잘 쓰이지 않는다는 말을 넣으라고 함.
+- 이해한 것: Ji가 고친 영어와 메모 15개를 레슨 흐름에 맞춰 넣고, 그 때문에 부딪히는 자리까지 고친다.
+- 이행:
+  - [Numbers-5_draft_v3_ji_edit_01.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v3_ji_edit_01.md)와 [Numbers-5_draft_v2tov3_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_draft_v2tov3_수정기록.md)를 씀. 시점 표현은 시계 앞에 새 4부로 넣음. 작성log에 적고 레슨 폴더 인덱스에 행을 더함.
+  - Ji에게 물은 것: 보름을 넣을지, 그끄저께 표기. 레슨 계획 갱신안은 보고에만 내고 고치지 않음.
+- 특이사항: 2,851단어(약 19분)로 v1의 13.6분보다 길어짐. 그끄저께가 표준 표기라는 것은 사전 원문이 아니라 인터넷 2차 자료로 봄. 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102162132 -->
+<!-- claude-turn:c4e758da-270102162404 -->
+<!-- claude-turn:c4e758da-270102162632 -->
+
+## 2027-01-02 16:45 Numbers-5 대사 v5: 그끄저께와 보름
+- Ji가 시킨 것: 1부의 시각 문장(And it's also how you tell time)은 v2에 이유를 달고 v3에서 직접 지웠다고 알림. 그끄저께가 사전에는 맞지만 다들 그그저께라고 한다는 것을 레슨에서 설명하고, 보름을 넣는다. 레슨 계획과 outline은 FINAL 뒤에 한 번에 고친다.
+- 이해한 것: Ji에게 보여 준 v3는 그대로 두고 Ji가 만든 v4_ji_02에서 이어 새 판을 쓴다.
+- 이행: [Numbers-5_draft_v5_ji_edit_02.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v5_ji_edit_02.md)와 [Numbers-5_draft_v4tov5_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_draft_v4tov5_수정기록.md)를 씀. 1부 화면 메모에 남아 있던 시계 비교도 뺌. v2tov3 수정기록의 1부 행을 Ji가 말한 이유로 고침. 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: FINAL 뒤 레슨 계획에 반영할 것은 닷새~아흐레·보름·스무날 행, 시점 표현 행, 한국 나이 레슨 사이 행(Numbers-5와 Numbers-7). v4_ji_02는 쓸 때 v3과 같았고 작성log에 적지 않음. 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102163900 -->
+
+## 2027-01-02 17:32 Numbers-5 대사 v7: 며칠을 다시 쓰고 일·날·낮을 더함
+- Ji가 시킨 것: v6_ji_03에 단 메모를 반영한다.
+- 이해한 것: 며칠은 소리가 아니라 한 단어라는 것으로 설명하고, 사람들이 틀리는 것은 몇일이라는 데 3부와 8부를 맞춘다. 일·날·낮은 번외, 주와 주일은 어느 숫자와 쓰는지로 가른다.
+- 이행: [Numbers-5_draft_v7_ji_edit_03.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v7_ji_edit_03.md)와 [Numbers-5_draft_v6tov7_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_draft_v6tov7_수정기록.md)를 씀. v4_ji_02와 v6_ji_03을 작성log에 적으면서 머리 칸의 담당을 Ji로, 비용 칸을 비움(본문은 그대로). 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: 메모의 clearly comes from은 국립국어원 설명과 달라 clearly LOOKS like로 쓰고 Ji에게 알림. FINAL 뒤 레슨 계획에 더할 것: 일·날·낮 행, 왜 며칠로 쓰는지 행(까닭이 소리에서 한 단어로 바뀜). 2,990단어(약 20분). 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102172132 -->
+
+## 2027-01-02 20:48 Numbers-5 대사 v9: Ji가 직접 고친 v8 반영
+- Ji가 시킨 것: v8_ji_04를 보고 v9를 만든다.
+- 이해한 것: v8에는 메모가 없고 Ji가 직접 고친 영어만 있다. Ji가 뺀 말은 되살리지 않고, 사실이나 영어가 틀린 곳과 그 수정 때문에 맞지 않게 된 곳만 고친다.
+- 이행: [Numbers-5_draft_v9_ji_edit_04.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v9_ji_edit_04.md)와 [Numbers-5_draft_v8tov9_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_draft_v8tov9_수정기록.md)를 씀. v8과 v9를 작성log에 적고(v8은 머리 칸의 담당을 Ji로, 비용 칸을 비움) 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: 며칠은 clearly comes from으로 Ji가 정함. 닷새가 다시 드문 쪽이 되어, FINAL 뒤 레슨 계획에서 닷새~아흐레 행을 고치자던 것은 거둠(보름과 스무날만 더함). 몇 시예요?의 대답은 화면에만 남음. 2,951단어(약 20분). 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102204334 -->
+
+## 2027-01-02 22:19 Numbers-5 대사 v11: Ji의 다섯 번째 수정과 Summary 메모 반영
+- Ji가 시킨 것: v10_ji_05에서 직접 고친 대사와 메모를 반영한다.
+- 이해한 것: 메모는 Summary 하나다. Ji가 적은 두 마디로 Summary를 새로 쓰고, 나머지는 Ji의 영어에서 걸리는 곳과 그 수정 때문에 맞지 않게 된 화면 메모만 고친다.
+- 이행: [Numbers-5_draft_v11_ji_edit_05.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_v11_ji_edit_05.md)와 [Numbers-5_draft_v10tov11_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_draft_v10tov11_수정기록.md)를 씀. v10과 v11을 작성log에 적고(v10은 머리 칸의 담당을 Ji로, 비용 칸을 비움) 레슨 폴더 인덱스에 행을 더함.
+- 특이사항: 단위마다 어느 숫자를 쓰는지 정리하던 옛 Summary 문단은 뺐고 화면의 표에만 남음. 24시간제는 이십삼 시 다음 공공 시로 끝남(FINAL 뒤 레슨 계획의 24시간제 행에 더할 것). 3,018단어(약 20분). 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102221541 -->
+
+## 2027-01-02 22:59 Numbers-5 대사 FINAL 확정, 레슨 계획과 outline v2
+- Ji가 시킨 것: v11을 FINAL로 확정하고 레슨 계획과 아웃라인을 고친다.
+- 이해한 것: Ji가 v11 파일에서 바로 고친 1부 이십일의 두 문장까지가 확정본이다. 레슨 계획 수정은 이 요청이 승인이고, 실례집은 시킨 것이 아니라 올릴 줄만 제안한다.
+- 이행:
+  - [Numbers-5_draft_FINAL.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/draft/Numbers-5_draft_FINAL.md): 대사는 지금 v11과 같음. 1부 이십일의 화면 메모와 주석만 맞춤. 3,010단어(약 20분). 작성log 기록. [Numbers-5_draft_v11toFINAL_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_draft_v11toFINAL_수정기록.md)를 씀.
+  - [Numbers-5_outline_v2.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/outline/Numbers-5_outline_v2.md)와 [Numbers-5_outline_v1tov2_수정기록.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/수정기록/Numbers-5_outline_v1tov2_수정기록.md)를 씀. Ji 확인 전.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): 코스 개요의 Numbers-5 핵심, Numbers-5 항목의 행 8개를 고치고 6개를 더함. 짝이 되는 Numbers-6 행 1개를 고치고 Numbers-7 행 1개를 더함. 상태 칸을 적음. 레슨 폴더 인덱스도 맞춤.
+- 특이사항: Ji의 확인을 기다리는 것은 outline v2와 실례집에 올릴 줄이다. 되풀이 지적 2(추정까지 넣으면 5), Ji가 손댄 판 6. 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102225409 -->
+
+## 2027-01-02 23:12 Numbers-5 FINAL 뒤 더 갱신할 자료 검토
+- Ji가 시킨 것: outline과 실례집 말고도 FINAL 확정으로 갱신해야 하는 자료가 무엇인지, 왜, 어떤 목적과 방향으로 할지 정리한다.
+- 이해한 것: 검토와 제안만 한다. 파일은 Ji의 "응" 뒤에 고친다.
+- 이행: 가이드, 레슨 계획, V8, 앞 레슨 FINAL, 목소리 프로필, 과정_기록, git 상태를 FINAL과 맞대 봄. 지금 할 것으로 넷을 올림.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): 뒤 레슨으로 이어지는 줄이 빠짐. Numbers-6(분과 분의는 같은 한자), 1-5(날짜와 요일 문장을 통째로 익힘), 1-14(무슨과 몇), 5-1(추운 날, 맑은 날, 기쁜 날). 이번 주, 지난주, 다음 주, 이번 달, 지난달, 다음 달은 V8에 자리가 없어 4-6을 추천함.
+  - [revision_guide_v2.md](../../02_product/02_course_creation/instructions/04_revision/revision_guide_v2.md) §1에 다시 쓴 뒤 읽는 단계, [지시서_틀.md](../../02_product/02_course_creation/instructions/03_draft/지시서_틀.md) §4의 3번에 앞 레슨에서 들은 말도 본다는 구절.
+  - Numbers-6 handoff, 커밋과 push.
+- 특이사항: [Ji_목소리_프로필.md](../../02_product/02_course_creation/instructions/03_draft/Ji_목소리_프로필.md)은 Numbers-7 뒤 한 번에 보자고 함. 앞 turn 보고에서 "you need both"를 Numbers-4에서 이미 한 말이라고 적은 까닭은 Ji의 말이 아니라 세션의 추정이라고 바로잡음. v11의 작성log 기록을 마침. 이 log와 작성log 말고 고친 파일은 없고 커밋하지 않음.
+<!-- claude-turn:c4e758da-270102230849 -->
+
+## 2027-01-02 23:16 Numbers-5 FINAL 뒤 갱신 마무리와 post-Numbers-5 커밋
+- Ji가 시킨 것: 앞 turn에 올린 것을 전부 진행하고 post-Numbers-5로 커밋하고 push한다.
+- 이해한 것: outline v2 확인, 실례집 일곱 줄, 뒤 레슨으로 이어지는 줄, 가이드 두 줄, Numbers-6 handoff까지 한 커밋에 넣는다. mp4는 뺀다.
+- 이행:
+  - [Numbers-5_outline_v2.md](../../02_product/02_course_creation/production/03_Numbers/5_Dates_Time/outline/Numbers-5_outline_v2.md)를 Ji 확인 2027-01-02로 적고, 정해지지 않았던 행선지를 채움. 수정기록, 레슨 폴더 인덱스, 레슨 계획 상태 칸을 맞춤.
+  - [실례집.md](../../02_product/02_course_creation/instructions/03_draft/실례집.md)에 Numbers-5 일곱 줄.
+  - [lesson_plan_input.md](../../02_product/02_course_creation/production/lesson_plan_input.md): Numbers-5에 뒤 레슨 행 다섯, 짝 행을 Numbers-6, 1-5, 1-14, 4-6, 5-1에 하나씩. 1-14, 4-6, 5-1은 항목을 새로 만듦. 이번 주, 다음 주 같은 말은 4-6으로 정함(Ji).
+  - [revision_guide_v2.md](../../02_product/02_course_creation/instructions/04_revision/revision_guide_v2.md) §1의 7번, [지시서_틀.md](../../02_product/02_course_creation/instructions/03_draft/지시서_틀.md) §4의 3번.
+  - [270102_Numbers-6_handoff.md](../../02_product/02_course_creation/draft_qc/270101/270102_Numbers-6_handoff.md)를 씀. 이 항목까지 넣어 post-Numbers-5에 커밋하고 push함.
+- 특이사항: production_guide_v3 §3의 셀프 검토 줄에는 ji_edit판이 어디를 따르는지가 없다. revision_guide_v2 §1의 7번을 가리키게 하자고 보고만 함. lesson-link-fix 전체 조사는 돌리지 않고, 고친 문서 일곱 개의 링크만 확인함.
+<!-- claude-turn:c4e758da-270102231358 -->
